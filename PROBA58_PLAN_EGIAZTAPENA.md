@@ -61,6 +61,12 @@
 - [ ] **No asumir** que la antigua versión CSV demuestra compatibilidad XLSX de la versión integrada `sarrerak.html`. Probar una colección de 18 preguntas cargada desde un XLSX real y verificar los selectores de ambos equipos.
 - [ ] Verificar que cambiar entre juegos actualiza el enlace de descarga mediante el botón de preparación, no solo en los catálogos estáticos.
 
+## Txantiloi-botoia — proba automatikoa
+
+- [x] Sortu `proba58-botoia-egiaztapena.html`: `txantiloiak-prestaketa.js` fitxategia iframe isolatuan kargatu eta zortzi jokoetarako esteka, etiketa, `download` atributua eta botoi bakarra egiaztatzen ditu.
+- [x] Erantsi proba honetarako esteka `proba58-egiaztapena.html` orrian.
+- [ ] **Ez da nabigatzailean exekutatu**: PROBA58 URL argitaratuan edo bere fitxategiak zerbitzatzen dituen tokiko zerbitzari batean ireki eta 10/10 emaitza egiaztatu. Ez du inportatzailea edo Firebase egiaztatzen.
+
 ## Precauciones
 
 **No interpretar** una URL existente, un archivo presente o una firma ZIP válida como prueba de que el importador funciona.
