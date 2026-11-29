@@ -30,12 +30,13 @@
       btn.href=new URL(files[i],document.baseURI).href;
       btn.setAttribute('download','');
       btn.removeAttribute('title');
-      btn.textContent='TXANTILOIA DESKARGATU';
+      if(btn.textContent!=='TXANTILOIA DESKARGATU')btn.textContent='TXANTILOIA DESKARGATU';
     }else{
       btn.href=new URL('txantiloiak.html#jokoa-'+i,document.baseURI).href;
       btn.removeAttribute('download');
       btn.title=i===6?'Joko honetan ikasleek definizioak zuzenean idazten dituzte':'Joko honen XLSX adibidea eskuragarri dago, ez txantiloi huts egiaztaturik';
-      btn.textContent=i===6?'TXANTILOIAK · AZALPENA':'XLSX ADIBIDEA IKUSI';
+      const label=i===6?'TXANTILOIAK · AZALPENA':'XLSX ADIBIDEA IKUSI';
+      if(btn.textContent!==label)btn.textContent=label;
     }
     const bank=document.getElementById('jtBankPilot');
     const tabs=bank && !bank.hidden && bank.querySelector('.jt-bank-tabs');
