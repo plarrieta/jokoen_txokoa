@@ -51,7 +51,7 @@
     const target=tabs || ((i===6 || (material && getComputedStyle(material).display==='none'))?config:material);
     if(!target) return;
     if(btn.parentElement!==target) {
-      if(target===config && material) config.insertBefore(btn,material);
+      if(target===config && material && material.parentElement===config) config.insertBefore(btn,material);
       else target.appendChild(btn);
     }
   }
