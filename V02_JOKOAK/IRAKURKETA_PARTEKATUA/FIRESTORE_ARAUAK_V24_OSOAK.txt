@@ -122,7 +122,13 @@ service cloud.firestore {
               && get(definitionPath(id,request.resource.data.candidate)).data.stage == 'write'
               && request.resource.data.candidate in get(sessionPath(id)).data.finalists)
             || (sessionPhase(id) == 'improvedvote'
-              && get(definitionPath(id,request.resource.data.candidate)).data.stage == 'improve')
+              && (
+                get(definitionPath(id,request.resource.data.candidate)).data.stage == 'improve'
+                || (
+                  request.resource.data.candidate == get(sessionPath(id)).data.winnerId
+                  && get(definitionPath(id,request.resource.data.candidate)).data.stage == 'write'
+                )
+              ))
           );
         allow update, delete: if false;
       }
