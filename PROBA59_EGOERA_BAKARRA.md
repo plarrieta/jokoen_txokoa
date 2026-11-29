@@ -101,3 +101,8 @@
 - [x] GitHuben dauden fitxategiekin **9 egiaztapen estatiko** gurutzatu dira kodez; guztiak ondo. Honek ez du ordezkatzen Node testaren benetako exekuzioa edo nabigatzaileko proba.
 - [ ] **Ez dago GitHub Actions exekuziorik oraindik ikusgai** (`actions/runs` kontsultan 0): ez esan CI pasatu dela. GitHub Actions erabilgarri dagoenean logak berrikusi, edota testa lokalki exekutatu.
 - [ ] `sarrerak.html` fitxategi erraldoiaren barne-egituraren aldaketak ez dira itsu-itsuan egin: konektoreak edukia hutsik itzultzen du tamainagatik. Main ez ukitu.
+
+## PROBA59 — Mugikorreko prestaketaren botoi gainjartzea
+- [x] **KODEAN:** `txantiloiak-prestaketa.css` fitxategian bankuko hiru ekintzen eremua (`#jtBankPilot .jt-bank-tabs`) flex-wrap bidez antolatu da; 570px azpian ekintza bakoitza lerro osoan agertzeko CSS gehitu da. `TXANTILOIA DESKARGATU` botoiaren sakagarria gutxienez 44px da. Commit `6381ebb`.
+- [x] **AUTOMATIKOKI FROGATUTA:** egitura honen erregresio-proba gehitu da `tests/proba59-smoke.test.mjs` fitxategian. Commit `568253c`. GitHub Actions `46291534973` **success** emaitzarekin amaitu da.
+- [ ] **BISUALKI EZ FROGATUTA:** benetako `sarrerak.html` prestaketa-pantailan ez da screenshot edo gailu bidez egiaztatu. Ez markatu zortzi pantailen gainjartzea erabat konponduta. Ez da `main` aldatu.
