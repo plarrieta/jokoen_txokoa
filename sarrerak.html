@@ -236,10 +236,19 @@ const src="<!doctype html><html lang=\"eu\"><head><meta charset=\"utf-8\"><meta 
   let link=document.getElementById('jtTemplateDownload');
   if(!link){link=document.createElement('a');link.id='jtTemplateDownload';link.textContent='↓ TXANTILOIA DESKARGATU';row.appendChild(link);}
   const index=gameIndex();
-  link.href='txantiloiak.html#jokoa-'+index;
-  link.setAttribute('aria-label',names[index]+' — txantiloia edo erabilera-argibideak ireki');
-  if(index===6){link.textContent='TXANTILOIAK · ARGIBIDEAK';}
-  else{link.textContent='↓ TXANTILOIA DESKARGATU';}
+  const templates=[
+    'adibideak/ARGI_UNITATEA_TXANTILOIA_XLSX.xlsx',
+    'adibideak/PANEL_EZKUTUAK_TXANTILOIA_XLSX_PROBA01.xlsx',
+    'adibideak/NOR_DA_NOR_TXANTILOIA_XLSX_PROBA01.xlsx',
+    'adibideak/TRIVIAL_TXANTILOIA_XLSX_PROBA01.xlsx',
+    'adibideak/BINGO_TXANTILOIA_XLSX_PROBA01.xlsx',
+    null,null,null
+  ];
+  link.href=templates[index]||('txantiloiak.html#jokoa-'+index);
+  if(templates[index])link.setAttribute('download','');
+  else link.removeAttribute('download');
+  link.setAttribute('aria-label',names[index]+' — '+(templates[index]?'XLSX txantiloia deskargatu':'eredua edo argibideak ireki'));
+  link.textContent=index===6?'TXANTILOIAK · ARGIBIDEAK':index>=5?'↓ XLSX EREDUA IKUSI':'↓ TXANTILOIA DESKARGATU';
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',draw);else draw();
  document.getElementById('nav')?.addEventListener('click',()=>queueMicrotask(draw));
