@@ -89,3 +89,12 @@ test('mobile: preparation template and bank buttons cannot be forced into one ro
  assert.ok(css.includes('overflow-wrap:anywhere'));
  assert.ok(css.includes('min-height:44px'));
 });
+
+test('shared-reading teacher fullscreen works standalone and embedded',()=>{
+ const teacher=file('jokoak/08_irak/irakaslea.html');
+ assert.ok(teacher.includes("if(window.parent!==window)"),'Embedded path must defer to parent');
+ assert.ok(teacher.includes("parent.postMessage({type:'jt-irak-toggle-fullscreen'},'*')"),'Keep integration event');
+ assert.ok(teacher.includes('document.documentElement.requestFullscreen()'),'Standalone entry needs requestFullscreen');
+ assert.ok(teacher.includes('document.exitFullscreen()'),'Standalone exit needs exitFullscreen');
+ assert.ok(teacher.includes("document.addEventListener('fullscreenchange',refreshLabel)"),'Keep label in sync with Esc');
+});
