@@ -1,0 +1,57 @@
+# JOKOEN TXOKOA — PROBA59 · ZER DAGO EGINDA ETA ZER FALTA
+**Eguneratua:** 2026-11-29. **Lan-adarra:** `proba59-itxiera-20261129`. **Ez batu main-era proba errealak egin arte.**
+
+## Helburua eta arauak
+- Zortzi jokoak soilik. Mantendu onartutako diseinu eta logika; ez berregin ARGI edo NOR DA NOR V7.
+- Kostua 0 €, publiko eta doan, irakasle-konturik gabe; jokoaren materiala XLSX bidez.
+- Sarrera bateratuen eredua MAKETA02. Mugitu aldaketak soilik egiaztatu ondoren.
+- **Ez markatu 'eginda' kodigoa egoteagatik bakarrik.** Egoerak: KODEAN / FROGATUTA / FALTA / EZ EGIAZTATUA.
+
+## PROBA58tik egiaztatutako kode-aldaketak
+- [x] **KODEAN:** zazpi txantiloi XLSX; bi berri: LETREN ERAZTUNAK eta IRAKURKETA PARTEKATUA.
+- [x] **KODEAN:** TXANTILOIA DESKARGATU estekak, erdiko botoia eta katalogoa. DEFINIZIOAK jokoan azalpena, ez XLSX.
+- [x] **KODEAN:** txantiloi-botoi zaharraren ikusgarritasuna ezabatzeko CSS; kontrol bikoiztua saihesteko.
+- [x] **KODEAN:** sarrerak.html-en base URL erlatiboa; probaren baliabideak main-etik nahasteko arriskua murrizten du.
+- [x] **KODEAN:** IRAKURKETA PARTEKATUA ikaslearen zerbitzariko idazketa-egiaztapena; irakaslearen bildumaren listener, cache eta errore-abisuen diagnostikoa.
+- [ ] **FROGATU:** Aurreko aldaketa guztiek nabigatzailean eta Firebase-rekin funtzionatzen dutela.
+
+## Lehentasuna 1 — multijokalari funtzionamendua
+- [ ] Irakasleak saioa ireki eta PIN zuzena ageri da.
+- [ ] A ikaslea sartzen da eta irakaslearen pantailan ageri da.
+- [ ] B ikaslea beste fitxa batean sartzen da: biak ageri dira, 2/25.
+- [ ] B ikaslea Edge eta leiho pribatuan probatu.
+- [ ] DEFINIZIOEN TXAPELKETA: sarbidea, bozketa 1 (4), bozketa 2 (2), finala, hobekuntzak, azken bozketa.
+- [ ] IRAKURKETA PARTEKATUA: irakurlea, laburtzailea, laburpena automatikoki irakaslearen pantailan, galderak, estatistikak, jarraipena.
+- [ ] Firebase-ko argitaratutako arauak eta erabiltzen diren projectId / PINak bat datozela egiaztatu. Ez ukitu arauak proba barik.
+
+## Lehentasuna 2 — zortzi sarrerak
+- [ ] MAKETA02 eredu berbera, goiburua, markoa, logotipoa, JOKOA HASI, MENU NAGUSIRA, JOKOEN TXOKORA ITZULI.
+- [ ] Goiko botoiak ez daude bikoiztuta edo gainjarrita.
+- [ ] Pantaila osoa funtzionatzen du.
+- [ ] BANKUKO JARDUERAK eta NIRE XLSX KARGATU funtzionatzen dute; hasieran karga-zerrendak hutsik.
+- [ ] TXANTILOIA DESKARGATU esteka zuzena ageri da joko bakoitzean, botoi bakarra.
+- [ ] Zazpi XLSX-fitxategiak deskargatu, bete, kargatu eta jokatu. Txantiloi hutsa ez da partida.
+
+## Lehentasuna 3 — aurretik adostutako zuzenketa zehatzak
+- [ ] ARGI: 7. solairuko hautapen anizkoitzaren markak; eskaileraren/solairuen altuera; 50 unitateko katalogotik bertsio zuzena; goiko kontrolak. **Ez berregin frogatutako jokoa.**
+- [ ] PANEL EZKUTUAK: kendu goiko ezkerreko puntuazioa; gurpila goiko eskuinean; PRESTAKETA bikoitza kendu; ASMATU! kolore ez-marroia.
+- [ ] LETREN ERAZTUNAK: ERANTZUNA hitzaren kolorea; goiburuko esaldi soberakina kendu; titulua erdian; letrak/tipografia eta botoiak; 18 galderako XLSX proba.
+- [ ] TRIVIAL: sei kolore bizi; hondo marroirik ez; irakaslearen dado/mugimendu/zuzenketa eskuzkoa eta 6 jokalari ikusgai.
+- [ ] BINGO: partaideen kutxa ez-marroia; ikonoak eta filigranak kendu; kartoiak sortu/inprimatu; XLSX gai ez-matematikoak.
+- [ ] NOR DA NOR?: V7 makina aurka mantendu; BAI/EZ/ZEHAZTU handiak, azken emaitza eta puntuazioa; kartak ondo bereiztu.
+- [ ] DEFINIZIOAK: liburuaren ikonoa, bertsio-zenbakia eta azpititulua kendu; botoi estandarrak; goiko kontrolen kokapena.
+- [ ] IRAKURKETA PARTEKATUA: ikasleen esteka indibiduala; irakurketa Chromebookean soilik; laburpen bidalia automatikoki irakaslearen INFORMAZIO PANTAILAn; 1–3 galdera.
+
+## Froga motak eta irteera-irizpidea
+1. GitHuben dagoela = **KODEAN**, ez **FROGATUTA**.
+2. Benetako nabigatzaile eta XLSX inportazio proba = **FROGATUTA**.
+3. Firebase benetako bi erabiltzaileko proba = **FROGATUTA**.
+4. Akatsak zuzenduta eta zortzi jokoetako oinarrizko saioak gaindituta soilik proposatu `main` eguneratzea.
+
+## Aurreko froga-baliabideak (ez bikoiztu)
+- `proba58-egiaztapena.html`: XLSX fitxategiak.
+- `proba58-botoia-egiaztapena.html`: txantiloi-botoia.
+- `proba58-baliabide-jatorria.html`: base URL eta baliabideen jatorria.
+- `PROBA58_FIREBASE_DIAGNOSTIKOA.md`: Firebase probaren xehetasunak.
+
+**OHARRA:** GitHub bidez 2026-11-29an egiaztatu da PROBA58 main-en aurretik 67 commit zegoela, eta 15 fitxategi berri edo aldatutakoak. Dokumentu honek ez du aurreko akatsak automatikoki konpondutzat ematen.
