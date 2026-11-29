@@ -64,3 +64,11 @@
 - [x] Kodearen baldintzak eta V47 ikasle-bozketa egiaztatu dira: fase3, bi finalistak, jatorrizkoaren botoa eta amaierako hautagaiak bat datoz.
 - [ ] **EZ DA FIREBASE-N ARGITARATU:** GitHubeko arau-fitxategia eguneratzea ez da Firebase kontsolako arauak argitaratzea. Ez publikatu proba errealak egin gabe.
 - [ ] Joko integratuaren `sarrerak.html` fitxategia (3,7 MB) ez da konektorearen edukitzat deskargagarri; kontuz, V47 fitxategiko konponketa batek ez du automatikoki integratutako bertsioa aldatzen.
+
+## PROBA59 — 29/11: aurkitutako blokeoak eta konponketa zehatzak
+- [x] **DEFINIZIOAK V47 / arauen desadostasuna**: `ezizenak` bildumarako ez zegoen berariazko baimenik. Orain aliasaren irakurketa `join` fasera mugatu da, eta alias berria ikaslearen fitxarekin batera transakzio atomikoan sortzen dela eskatzen da.
+- [x] **DEFINIZIOAK V47 / ikasle fitxaren egitura**: `ikasleak` dokumentuak erabiltzen duen `nickKey` onartzen da; balioa indizean ikasle horrekin bat datorrela egiaztatzen da.
+- [x] **DEFINIZIOAK V47 / berreskuratze-eskaera**: `eskaerak` dokumentuan bidaltzen den `nickKey` onartzen da, eta alias indizea existitzea eskatzen da. Commit `0851cbb`.
+- [x] **DEFINIZIOAK V47 / bi fitxen kasua**: fitxa bikoiztuak lehen ikaslearen saio anonimoa heredatzen badu eta beste ezizen batekin sartzen saiatzen bada, fitxa horretako saio anonimoa behin berrabiarazten du eta bigarren aldiz egiaztatzen du. Commit `3825f4d`.
+- [ ] **Ez da egiazko Firebase probetan baliozkotu**: bi ikasle, baimen argitaratuak, etapa guztiak eta sarrera bateratuko jokabidea. Arau-fitxategia GitHuben aldatzea ez da Firebase-n argitaratzea.
+- [ ] **Erabiltzailearen esku-hartzea Firebase kontsolan beharrezkoa izan daiteke**: segurtasun-arauak proba egokiaren ostean argitaratzea. Ez eskatu sekreturik; ez zabaldu arauak aztertu gabe.
