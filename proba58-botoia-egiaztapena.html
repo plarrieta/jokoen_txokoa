@@ -39,12 +39,13 @@ document.getElementById('start').onclick=async()=>{
  const button=document.getElementById('start'),status=document.getElementById('status'),results=document.getElementById('results');
  button.disabled=true;results.replaceChildren();status.textContent='Probatzen…';
  const frame=document.createElement('iframe');frame.title='Probako ingurune isolatua';
- // The iframe inherits this test page's base URL, so the real JS file is loaded.
- frame.srcdoc=`<!doctype html><meta charset="utf-8">
+ // Deliberately poison the document base. The module must still resolve XLSX URLs beside its own source.
+ const scriptURL=new URL('txantiloiak-prestaketa.js',document.URL).href;
+ frame.srcdoc=`<!doctype html><meta charset="utf-8"><base href="https://plarrieta.github.io/jokoen_txokoa/">
  <nav id="nav">${Array.from({length:8},(_,i)=>'<button type="button" '+(i===0?'class="active"':'')+'>'+i+'</button>').join('')}</nav>
  <div class="config"><div id="material"></div></div>
  <div id="jtBankPilot"><div class="jt-bank-tabs"></div></div>
- <script src="txantiloiak-prestaketa.js"><\/script>`;
+ <script src="${scriptURL}"><\/script>`;
  document.body.appendChild(frame);
  let pass=0,total=0;
  try{
@@ -59,12 +60,14 @@ document.getElementById('start').onclick=async()=>{
    nav.forEach((b,j)=>b.classList.toggle('active',i===j));
    await sleep(55);
    const btn=doc.getElementById('jt-txantiloia-proba58');
-   const url=new URL(expected[i],frame.contentWindow.document.baseURI);
+   const url=new URL(expected[i],scriptURL);
    const good=!!btn && btn.href===url.href && doc.querySelectorAll('#jt-txantiloia-proba58').length===1 && btn.parentElement===tabs &&
     (i===6?(!btn.hasAttribute('download')&&btn.textContent==='TXANTILOIAK · AZALPENA'):
            (btn.hasAttribute('download')&&btn.textContent==='TXANTILOIA DESKARGATU'));
    total++;if(report(labels[i],good,good?'esteka zuzena':'esteka, etiketa edo kokapena ez dator bat'))pass++;
   }
+  const poisoned=doc.baseURI.startsWith('https://plarrieta.github.io/jokoen_txokoa/') && new URL(expected[0],scriptURL).href!==new URL(expected[0],doc.baseURI).href;
+  total++;if(report('Base okerra: deskarga modulutik',poisoned,'<base> nagusira desbideratuta egon arren'))pass++;
   bank.hidden=true;material.style.display='none';nav.forEach((b,j)=>b.classList.toggle('active',j===6));
   await sleep(60);
   let btn=doc.getElementById('jt-txantiloia-proba58');
