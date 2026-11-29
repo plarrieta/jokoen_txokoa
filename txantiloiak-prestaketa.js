@@ -8,9 +8,9 @@
     'adibideak/NOR_DA_NOR_TXANTILOIA_XLSX_PROBA01.xlsx',
     'adibideak/TRIVIAL_TXANTILOIA_XLSX_PROBA01.xlsx',
     'adibideak/BINGO_TXANTILOIA_XLSX_PROBA01.xlsx',
+    'adibideak/LETREN_ERAZTUNAK_OSASUNA_ADIBIDEA.xlsx',
     null,
-    null,
-    null
+    'adibideak/IRAKURKETA_PARTEKATUA_LOKOMOZIO_APARATUAREN_OSASUNA.xlsx'
   ];
   const btn = document.createElement('a');
   btn.id='jt-txantiloia-proba58';
@@ -26,18 +26,24 @@
   }
   function update() {
     const i=gameIndex();
+    const isExample=i===5 || i===7;
+    const isLiveDefinition=i===6;
+    const destination=files[i] || 'txantiloiak.html#jokoa-'+i;
+    const href=new URL(destination,document.baseURI).href;
+    if(btn.href!==href)btn.href=href;
     if(files[i]){
-      btn.href=new URL(files[i],document.baseURI).href;
-      btn.setAttribute('download','');
-      btn.removeAttribute('title');
-      if(btn.textContent!=='TXANTILOIA DESKARGATU')btn.textContent='TXANTILOIA DESKARGATU';
-    }else{
-      btn.href=new URL('txantiloiak.html#jokoa-'+i,document.baseURI).href;
+      if(!btn.hasAttribute('download'))btn.setAttribute('download','');
+    }else if(btn.hasAttribute('download')){
       btn.removeAttribute('download');
-      btn.title=i===6?'Joko honetan ikasleek definizioak zuzenean idazten dituzte':'Joko honen XLSX adibidea eskuragarri dago, ez txantiloi huts egiaztaturik';
-      const label=i===6?'TXANTILOIAK · AZALPENA':'XLSX ADIBIDEA IKUSI';
-      if(btn.textContent!==label)btn.textContent=label;
     }
+    const label=isLiveDefinition?'TXANTILOIAK · AZALPENA':
+      isExample?'ADIBIDEA DESKARGATU':'TXANTILOIA DESKARGATU';
+    if(btn.textContent!==label)btn.textContent=label;
+    const info=isLiveDefinition?'Definizioak zuzenean sortzen dira jolasean; ez du XLSX kargarik behar.':
+      isExample?'XLSX adibidea deskargatu; ez da txantiloi huts egiaztatua.':
+      'Joko honen XLSX txantiloia deskargatu.';
+    if(btn.getAttribute('aria-label')!==info)btn.setAttribute('aria-label',info);
+    if(btn.title!==info)btn.title=info;
     const bank=document.getElementById('jtBankPilot');
     const tabs=bank && !bank.hidden && bank.querySelector('.jt-bank-tabs');
     const material=document.getElementById('material');
