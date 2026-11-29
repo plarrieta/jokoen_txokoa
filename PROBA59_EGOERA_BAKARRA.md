@@ -117,3 +117,10 @@
 - [x] **KODEAN (\`54b9fba\`):** irakasle-pantailako \`render()\`, \`renderQuestionDisplay()\` eta \`renderQuestionTeacher()\` funtzioak zuzendu dira. Aurreko paragrafoko galdera dokumentua Firestore-n oraindik egoteak ez du oraingo paragrafoko laburpena estaltzen.
 - [x] **AUTOMATIKOKI FROGATUTA (\`baa6a60\`):** paragrafoko indexaren kontratuaren test estatikoa gehitu da eta GitHub Actions \`46292604819\` exekuzioa **success** emaitzarekin amaitu da.
 - [ ] **EZ FROGATUTA:** jokalari errealekin amaierako laburpena eta galdera sekuentzia, eta sarrerak.html barruko aldaera integratua. \`main\` ez da aldatu.
+
+## PROBA59 — ZORTZI JOKOEN FITXATEGI INTEGRATUAN BENETAKO ALDAKETA (29/11)
+- [x] GitHub Actions-ek `sarrerak.html` fitxategi osoa ireki ahal izan du (~3,7 MB), nahiz eta elkarrizketako GitHub konektoreak fitxategiaren edukia hutsik eman.
+- [x] **BENETAKO KODEAN, `sarrerak.html` barruan:** IRAKURKETA PARTEKATUA jokoko hiru baldintza zuzendu dira; aurreko paragrafoko galderak ezin du hurrengo paragrafoko laburpena estali. Aldaketak 3 eredu zehatzetan bakarrik egin dira eta GitHub Actions-ek PROBA59 adarrera commit-a bultzatu du: `a9ba165`. Ez da `main` aldatu.
+- [x] `tests/proba59-smoke.test.mjs`: orain **sarrerak.html bertako** babes-baldintzak egiaztatzen ditu, ez soilik `jokoak/08_irak/irakaslea.html` fitxategikoak. Commit `a4ee5f8`.
+- [x] Behin integrazioa eginda, workflow automatikoa berriro **irakurketa hutsera** (`contents: read`) itzuli da, kodea automatikoki berridazten ez jarraitzeko. Commit `1b34ae2`. GitHub Actions run `46294348802`: **success**.
+- [ ] **Ez da arakatzailean zuzenean egiaztatu** laburpenaren trantsizioa, eta ez dira zortzi jokoen fluxu guztiak automatikoki frogatu. Ez argitaratu `main`-era horiek konpondu/frogatu gabe. Erabiltzaileari ez eskatu beste proba eskuzkorik.
