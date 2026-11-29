@@ -75,6 +75,15 @@
 - [ ] Confirmar en navegador que el participante aparece realmente en el panel docente después de la confirmación del servidor. Una lectura positiva en el alumno **no acredita** visibilidad en el profesor.
 - [ ] Auditar por separado el alumno integrado dentro de `sarrerak.html`: el archivo de 3,7 MB no se pudo recuperar íntegro para comprobar si replica el mismo código; no asumir que la corrección independiente alcanza la pantalla integrada.
 
+## Auditoría directa de `sarrerak.html` — integración PROBA58
+
+- [x] Archivo integrado completo inspeccionado mediante GitHub blob (3.699.817 caracteres). Confirma que carga `txantiloiak-prestaketa.js` y `txantiloiak-prestaketa.css`.
+- [x] **Hallazgo real:** además del módulo nuevo, `sarrerak.html` incluye el antiguo `jt-proba58-txantiloi-botoia`, que añade `#jtProba58TemplateRow` / `#jtTemplateDownload`. El antiguo control solo incorpora cinco XLSX y ofrece enlaces informativos para LETREN ERAZTUNAK e IRAKURKETA PARTEKATUA.
+- [x] Corrección preventiva en `txantiloiak-prestaketa.css`: `#jtProba58TemplateRow{display:none!important}` (commit `9f5c81b3`). No eliminar este nodo del DOM: el observador antiguo vuelve a crearlo si falta. Se mantiene visible el control centralizado `#jt-txantiloia-proba58`.
+- [x] Comprobado en el HTML integrado que `show(i)` cambia la clase `active` y `aria-pressed` de `#nav button`, señales que utiliza el módulo centralizado para determinar el juego.
+- [ ] **Atención al despliegue:** `sarrerak.html` contiene `<base href="https://plarrieta.github.io/jokoen_txokoa/">`; en una vista previa de otra ruta, la carga relativa del JS y CSS puede apuntar a la publicación principal, no a los archivos de PROBA58. No considerar válida una prueba de rama si sus recursos cargados proceden de `main`.
+- [ ] Verificar visualmente en navegador que solo aparece un botón, que el CSS centralizado se carga desde la versión correcta y que las descargas de juegos 5 y 7 son XLSX reales.
+
 ## Precauciones
 
 **No interpretar** una URL existente, un archivo presente o una firma ZIP válida como prueba de que el importador funciona.
