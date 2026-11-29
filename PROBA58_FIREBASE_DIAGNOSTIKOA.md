@@ -32,3 +32,9 @@ Data: 2026-11-29. **Kodea ikuskatu da; ez da benetako Firebase saio-probarik egi
 ## Erabakiak
 
 Ez aldatu Firebase arauak edo erabiltzaile-identifikazioa sintoma bakar baten arabera. Lehenik egiaztatu **argitaratutako** arauen eta fitxategiko arauen arteko berdintasuna, eta lotutako bi pantailen `projectId` eta `pin` berdinak direla. Ez dira benetako ikasleen izenak behar.
+
+## 29/11 — Panelaren diagnostiko iraunkorra
+
+- [x] `jokoak/08_irak/irakaslea.html` fitxategiko `render()` funtzioak jada ez du `status-conn` balioa zuzenean gainidazten: `showEnrollmentDiagnostics()` erabiltzen du (commit `88ea61e`).
+- [x] Horrek saioaren kontagailu-desadostasunaren abisua edo parte-hartzaileen listener-ak jakinarazitako konexio-errorea ezabatzea saihesten du, adibidez irakurlea aukeratzean panela berriro marrazten bada.
+- [ ] Benetako saioan egiaztatu errore-mezuak mantentzen direla, eta irakaslearen zerrenda ikasleen izen-ematearekin sinkronizatzen dela. Ez da oraindik nabigatzailean probatu.
