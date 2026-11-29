@@ -80,3 +80,12 @@ test('shared-reading student/teacher retain registration confirmations',()=>{
  assert.ok(teacher.includes('participantSnapshotFromCache===true || sessionSnapshotFromCache===true'));
  assert.ok(teacher.includes('{includeMetadataChanges:true}'));
 });
+
+test('mobile: preparation template and bank buttons cannot be forced into one row',()=>{
+ const css=file('txantiloiak-prestaketa.css');
+ assert.ok(css.includes('#jtBankPilot .jt-bank-tabs'));
+ assert.ok(css.includes('flex-wrap:wrap'));
+ assert.ok(css.includes('flex-direction:column'));
+ assert.ok(css.includes('overflow-wrap:anywhere'));
+ assert.ok(css.includes('min-height:44px'));
+});
