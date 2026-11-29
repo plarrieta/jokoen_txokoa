@@ -87,21 +87,39 @@ $('loginToggle').onclick=()=>fold('credentialsSection','credentialsBody','loginI
 $('fileToggle').onclick=()=>fold('fileSection','fileBody','fileInfo','fileToggle',!$('fileSection').classList.contains('collapsed'));
 function message(t,bad=false){$('state').textContent=t;$('state').className='notice '+(bad?'error':'');}
 
+let serverParticipantCount=null;
 let auth,db,uid=null,pin=null,stopSession=null,stopParticipants=null,stopSummary=null,stopSubmissions=null,stopQuestion=null,stopAnswers=null,participants=[],reading=null,paragraphIndex=0,usedReaders=[],round=0,selecting=false,previousReaderUid=null,summaryPhase=null,submissions=[],usedSummarizers=[],questionPhase=null,answers=[],autoPublishing=false,questionBusy=false;
 // Sesioa fitxan gordetzen da; beste fitxek ez dute irakaslea ordezkatzen.
 
+function showEnrollmentDiagnostics(){
+ if(!pin)return;
+ const visible=participants.length;
+ const server=serverParticipantCount;
+ const status=$('status-conn');
+ if(!Number.isInteger(server)){
+   status.textContent='IKASLEAK: '+visible+' / 25 · ZERBITZARIA EGIAZTATZEN';
+ }else if(server!==visible){
+   status.textContent='IKASLEAK: '+visible+' / 25 · FIRESTORE KONTAGAILUA: '+server;
+   status.title='Kontagailua eta erregistratutako dokumentuak ez datoz bat. Sareko eguneratzea itxaron edo Firestore arauak egiaztatu.';
+ }else{
+   status.textContent='IKASLEAK: '+visible+' / 25';
+   status.removeAttribute('title');
+ }
+}
 function render(names=[]){$('board').replaceChildren();for(let i=0;i<25;i++){const el=document.createElement('div');el.className='student '+(names[i]?'on':'');if(names[i] && participants[i]?.uid===previousReaderUid)el.classList.add('reader-current');const bulb=document.createElement('span');bulb.className='bulb';const name=document.createElement('span');name.className='nick';name.textContent=names[i]||'';el.append(bulb,name);$('board').append(el);} $('count').textContent=names.length+' / 25 IKASLE ERREGISTRATUTA';if(summaryPhase?.phase==='show' && (!questionPhase||questionPhase.phase==='done')) $('display').textContent=summaryPhase.selectedText||''; else if(questionPhase && questionPhase.phase!=='done') renderQuestionDisplay(); else if(summaryPhase?.phase==='writing') $('display').textContent='LABURPENA: '+(participants.find(p=>p.uid===summaryPhase.selectedUid)?.nick||'AUKERATUTA'); else if(summaryPhase?.phase==='idle') $('display').textContent='IRAKURLEA: '+(participants.find(p=>p.uid===previousReaderUid)?.nick||''); else $('display').textContent=names.length+' IKASLE SARTUTA';$('status-conn').textContent='IKASLEAK: '+names.length+' / 25';}
 function cleanListeners(){if(stopQuestion){stopQuestion();stopQuestion=null;}if(stopAnswers){stopAnswers();stopAnswers=null;}if(stopSummary){stopSummary();stopSummary=null;}if(stopSubmissions){stopSubmissions();stopSubmissions=null;}if(stopSession){stopSession();stopSession=null;}if(stopParticipants){stopParticipants();stopParticipants=null;}}
 function makePin(){let a=new Uint32Array(1);crypto.getRandomValues(a);return String(100000+a[0]%900000);}
 async function observe(newPin){
  cleanListeners();
- pin=newPin;participants=[];summaryPhase=null;questionPhase=null;answers=[];render();submissions=[];autoPublishing=false;watchQuestions(newPin);
+ pin=newPin;serverParticipantCount=null;participants=[];summaryPhase=null;questionPhase=null;answers=[];render();submissions=[];autoPublishing=false;watchQuestions(newPin);
  watchSummaries(newPin);
  $('pin').textContent=pin;
  $('copy').disabled=false;$('copyPin').disabled=false;$('closeSession').disabled=false;
  usedReaders=[];usedSummarizers=[];round=0;paragraphIndex=0;previousReaderUid=null;
  stopSession=onSnapshot(doc(db,'irakurketa_saioak',pin),s=>{
    if(!s.exists()){message('Saioa ez dago erabilgarri.',true);return;}
+   serverParticipantCount=Number.isInteger(s.data().participantCount)?s.data().participantCount:null;
+   showEnrollmentDiagnostics();
    if(!s.data().open)message('Saioa itxita dago.');
  },e=>message('Saioa entzutean: '+errorText(e),true));
  stopParticipants=onSnapshot(collection(db,'irakurketa_saioak',pin,'partehartzaileak'),s=>{
@@ -112,7 +130,7 @@ async function observe(newPin){
      return ta-tb || a.id.localeCompare(b.id);
    });
    participants=sorted.slice(0,25).map(x=>({uid:x.id,nick:x.data().nick}));
-   render(participants.map(x=>x.nick));updatePickStatus();renderSummaryChoices();
+   render(participants.map(x=>x.nick));showEnrollmentDiagnostics();updatePickStatus();renderSummaryChoices();
  },e=>{
    const note='IKASLEEN KONEXIO-ERROREA: '+errorText(e);
    $('status-conn').textContent='IKASLEAK: KONEXIO-ERROREA';
@@ -142,7 +160,7 @@ async function observe(newPin){
 render();
 try{if(!cfg?.apiKey||!cfg?.appId||!cfg?.projectId)throw Error('Bete firebase-config.js');
 const app=initializeApp(cfg);auth=initializeAuth(app,{persistence:browserSessionPersistence});db=getFirestore(app);
-onAuthStateChanged(auth,user=>{uid=user?.uid||null;const authorized=uid==='hW0ZtZEXfSNP6pTfBe5yu9J60Im1';$('account').textContent=user?.email?(authorized?user.email+' · baimenduta':user.email+' · ez baimenduta'):'Saioa hasi gabe';$('loginInfo').textContent=authorized?(user.email+' · BAIMENDUTA'):'IRAKASLEA: SARTU';if(authorized)fold('credentialsSection','credentialsBody','loginInfo','loginToggle',true);else fold('credentialsSection','credentialsBody','loginInfo','loginToggle',false);$('create').disabled=!authorized;$('resume').disabled=!authorized;$('exportResults').disabled=!authorized;updatePickStatus();if(!authorized && pin){cleanListeners();pin=null;$('pin').textContent='------';render();$('copy').disabled=true;$('copyPin').disabled=true;$('closeSession').disabled=true;}});$('login').disabled=false;message('Sartu irakasle-kontuarekin.');
+onAuthStateChanged(auth,user=>{uid=user?.uid||null;const authorized=uid==='hW0ZtZEXfSNP6pTfBe5yu9J60Im1';$('account').textContent=user?.email?(authorized?user.email+' · baimenduta':user.email+' · ez baimenduta'):'Saioa hasi gabe';$('loginInfo').textContent=authorized?(user.email+' · BAIMENDUTA'):'IRAKASLEA: SARTU';if(authorized)fold('credentialsSection','credentialsBody','loginInfo','loginToggle',true);else fold('credentialsSection','credentialsBody','loginInfo','loginToggle',false);$('create').disabled=!authorized;$('resume').disabled=!authorized;$('exportResults').disabled=!authorized;updatePickStatus();if(!authorized && pin){cleanListeners();serverParticipantCount=null;pin=null;$('pin').textContent='------';render();$('copy').disabled=true;$('copyPin').disabled=true;$('closeSession').disabled=true;}});$('login').disabled=false;message('Sartu irakasle-kontuarekin.');
 }catch(e){message(errorText(e),true);}
 $('login').onclick=async()=>{try{await signInWithEmailAndPassword(auth,$('email').value.trim(),$('password').value);$('password').value='';message('Saioa hasita. SORTU PIN bat.');}catch(e){message('Sarrera: '+errorText(e),true);}};
 $('create').onclick=async()=>{
