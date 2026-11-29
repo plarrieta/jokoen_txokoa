@@ -55,3 +55,12 @@
 - `PROBA58_FIREBASE_DIAGNOSTIKOA.md`: Firebase probaren xehetasunak.
 
 **OHARRA:** GitHub bidez 2026-11-29an egiaztatu da PROBA58 main-en aurretik 67 commit zegoela, eta 15 fitxategi berri edo aldatutakoak. Dokumentu honek ez du aurreko akatsak automatikoki konpondutzat ematen.
+
+## 29/11 — Konponketa funtzionalak kodean (PROBA59)
+- [x] IRAKURKETA PARTEKATUA irakasle-panelak saioaren eta parte-hartzaileen cacheko snapshotak bereizten ditu; saioaren listener errorea ikusgarri uzten du (`c8a6af2`).
+- [x] DEFINIZIOAK Firestore arauetan hirugarren bozketa (`vote2`) baimentzen da, `secondFinalists` zerrendako hautagaientzat soilik (`f4af6c7`).
+- [x] Azken bozketa: jatorrizko definizio irabazlea (`winnerId`) ere bozka daiteke, eta hobekuntzen botoak mantentzen dira (`c155d40`).
+- [x] Definizioak irakurtzeko baimenak `between2`, `vote2` eta `between3` faseetara zabaldu dira (`4f0d01d`).
+- [x] Kodearen baldintzak eta V47 ikasle-bozketa egiaztatu dira: fase3, bi finalistak, jatorrizkoaren botoa eta amaierako hautagaiak bat datoz.
+- [ ] **EZ DA FIREBASE-N ARGITARATU:** GitHubeko arau-fitxategia eguneratzea ez da Firebase kontsolako arauak argitaratzea. Ez publikatu proba errealak egin gabe.
+- [ ] Joko integratuaren `sarrerak.html` fitxategia (3,7 MB) ez da konektorearen edukitzat deskargagarri; kontuz, V47 fitxategiko konponketa batek ez du automatikoki integratutako bertsioa aldatzen.
