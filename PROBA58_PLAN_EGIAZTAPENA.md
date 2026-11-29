@@ -34,6 +34,13 @@
 - `adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx` (`GALDERAK`, `ARGIBIDEAK`).
 - `adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx` (`JARRAIBIDEAK`, `IRAKURKETA`, `PARAGRAFOAK`, `GALDERAK`).
 
+## Validaciones de plantillas (29/11/2026)
+
+- [x] Los siete XLSX se han recuperado por GitHub API y se ha inspeccionado su directorio OOXML, comprobando la presencia de hojas de cálculo. Esto **no** confirma que el importador del juego los acepte.
+- [x] En LETREN ERAZTUNAK e IRAKURKETA PARTEKATUA se han inspeccionado directamente hojas y columnas (archivos sin comprimir). El validador del navegador ahora comprueba ambos juegos, incluidos los encabezados de preguntas y que las zonas de actividad sigan vacías (`396758ad`).
+- [x] Catálogo actualizado con instrucciones concretas para rellenar las plantillas y aviso de que la plantilla vacía no es una partida jugable (`7e254478`).
+- [ ] Ejecutar el validador actualizado en navegador y probar XLSX con contenido real en cada importador.
+
 ## Diagnóstico adicional
 
 - [x] Auditoría estática de la inscripción y de la escucha de participantes de IRAKURKETA PARTEKATUA, con protocolo de reproducción documentado en `PROBA58_FIREBASE_DIAGNOSTIKOA.md`.
