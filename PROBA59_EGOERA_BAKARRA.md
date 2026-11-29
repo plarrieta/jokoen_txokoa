@@ -106,3 +106,9 @@
 - [x] **KODEAN:** `txantiloiak-prestaketa.css` fitxategian bankuko hiru ekintzen eremua (`#jtBankPilot .jt-bank-tabs`) flex-wrap bidez antolatu da; 570px azpian ekintza bakoitza lerro osoan agertzeko CSS gehitu da. `TXANTILOIA DESKARGATU` botoiaren sakagarria gutxienez 44px da. Commit `6381ebb`.
 - [x] **AUTOMATIKOKI FROGATUTA:** egitura honen erregresio-proba gehitu da `tests/proba59-smoke.test.mjs` fitxategian. Commit `568253c`. GitHub Actions `46291534973` **success** emaitzarekin amaitu da.
 - [ ] **BISUALKI EZ FROGATUTA:** benetako `sarrerak.html` prestaketa-pantailan ez da screenshot edo gailu bidez egiaztatu. Ez markatu zortzi pantailen gainjartzea erabat konponduta. Ez da `main` aldatu.
+
+## PROBA59 — IRAKURKETA PARTEKATUA: pantaila osoaren konponketa zehatza
+- [x] **KODEAN (\`ddb9bc1\`):** \"PANTAILA OSOA\" irakasle-botoiak \`jokoak/08_irak/irakaslea.html\` zuzenean irekitzen denean ere funtzionatzeko \`requestFullscreen\`/`exitFullscreen` erabili ditu; Esc bidez ateratzean botoiaren testua eta `aria-pressed` sinkronizatzen dira.
+- [x] **INTEGRAZIOA MANTENDUTA:** irakasle-pantaila iframe batean dagoenean, lehengo `jt-irak-toggle-fullscreen` mezua gurasoari bidaltzen dio; ez da guraso-leihoaren fullscreen logika ordezkatu.
+- [x] **KODEAN (\`b301cf2\`):** erregresio-proban bi bide horien presentzia eta Esc egoera egiaztatzen dira.
+- [ ] **EZ FROGATUTA BISUALKI:** iframe barruko parent listenerra edo nabigatzaileak fullscreen baimena ematen duen. `sarrerak.html` fitxategi integratuak oraindik aparteko egiaztapena behar du. Ez da `main` aldatu.
