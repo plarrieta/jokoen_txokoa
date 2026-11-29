@@ -1,0 +1,20 @@
+name: PROBA59 regression checks
+on:
+  push:
+    branches:
+      - proba59-itxiera-20261129
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout PROBA59
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check static game contracts (no Firebase mutations)
+        run: node --test tests/proba59-smoke.test.mjs
