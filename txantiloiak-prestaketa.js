@@ -8,9 +8,9 @@
     'adibideak/NOR_DA_NOR_TXANTILOIA_XLSX_PROBA01.xlsx',
     'adibideak/TRIVIAL_TXANTILOIA_XLSX_PROBA01.xlsx',
     'adibideak/BINGO_TXANTILOIA_XLSX_PROBA01.xlsx',
-    'adibideak/LETREN_ERAZTUNAK_OSASUNA_ADIBIDEA.xlsx',
+    'adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx',
     null,
-    'adibideak/IRAKURKETA_PARTEKATUA_LOKOMOZIO_APARATUAREN_OSASUNA.xlsx'
+    'adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx'
   ];
   const btn = document.createElement('a');
   btn.id='jt-txantiloia-proba58';
@@ -26,7 +26,7 @@
   }
   function update() {
     const i=gameIndex();
-    const isExample=i===5 || i===7;
+    const isExample=false;
     const isLiveDefinition=i===6;
     const destination=files[i] || 'txantiloiak.html#jokoa-'+i;
     const href=new URL(destination,document.baseURI).href;
