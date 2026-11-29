@@ -81,11 +81,11 @@ service cloud.firestore {
       match /definizioak/{docId} {
         allow get: if teacher() || (registered(id) && (
           resource.data.author == ownerUid(id)
-          || (resource.data.stage == 'write' && sessionPhase(id) in ['vote0','vote1','between','done','improve','improved','improvedvote','finished'])
+          || (resource.data.stage == 'write' && sessionPhase(id) in ['vote0','between','vote1','between2','vote2','between3','done','improve','improved','improvedvote','finished'])
           || (resource.data.stage == 'improve' && sessionPhase(id) in ['improvedvote','finished'])
         ));
         allow list: if teacher() || (registered(id) && (
-          (resource.data.stage == 'write' && sessionPhase(id) in ['vote0','vote1','between','done','improve','improved','improvedvote','finished'])
+          (resource.data.stage == 'write' && sessionPhase(id) in ['vote0','between','vote1','between2','vote2','between3','done','improve','improved','improvedvote','finished'])
           || (resource.data.stage == 'improve' && sessionPhase(id) in ['improvedvote','finished'])
         ));
         allow create: if registered(id)
