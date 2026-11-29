@@ -102,3 +102,9 @@
 - [x] `proba58-baliabide-jatorria.html` sortu da probako `sarrerak.html` iframe batean kargatzeko eta benetako `baseURI`, txantiloi JS/CSS estekak eta `main`-erako desbideratze posiblea erakusteko.
 - [ ] Proba-zerbitzari batean ireki, egiaztatu `sarrerak.html` eta bere baliabideak **benetan PROBA58tik** datozela. Diagnostikoa ez da Firebase saio-proba, ezta XLSX inportazio-proba ere.
 - [ ] Emaitza faltsu positiborik ez onartu: `main`-eko JavaScript/CSS erabiltzen baditu, proba ez dago gaindituta.
+
+## XLSX esteken oinarriaren zuzenketa (29/11/2026)
+
+- [x] `txantiloiak-prestaketa.js`-en deskargen URLak JavaScript moduluaren kokapenarekiko ebazten dira, ez dokumentuko `<base>` etiketarekiko (commit `e59a1e45`). Horrek main-era oker joateko arriskua murrizten du, baldin eta modulua bera benetan proba-bertsiotik kargatzen bada.
+- [x] `proba58-botoia-egiaztapena.html`-en `<base>` faltsu bat txertatu da kasu hori probatzeko, eta 11. egiaztapena gehitu da (commit `2b19da11`).
+- [ ] Proba hori benetako nabigatzailean exekutatzea falta da. Probako JavaScript-a main-etik kargatzen bada, ezin da baliozkotzat jo.
