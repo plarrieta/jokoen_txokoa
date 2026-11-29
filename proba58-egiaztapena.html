@@ -9,7 +9,7 @@ table{width:100%;border-collapse:collapse;margin:20px 0}th,td{text-align:left;pa
 .ok{color:#92f7c5}.bad{color:#ffa7a7}.pending{color:#ffda8b}
 </style></head>
 <body><a href="index.html">⌂ MENU NAGUSIRA</a><h1>PROBA58 · XLSX FITXATEGIAK</h1>
-<p>Proba automatiko honek GitHub Pages-en argitaratutako zazpi fitxategiak deskarga daitezkeela eta XLSX/ZIP sinadura eta beharrezko Office Open XML osagaiak (workbook, gutxienez orri bat eta [Content_Types].xml) daudela egiaztatzen du. LETREN ERAZTUNAK eta IRAKURKETA PARTEKATUA txantiloien orri-izenak eta goiburuak ere egiaztatzen ditu. Ez du jokoen inportatzailea edo Firebase konexioa baliozkotzen.</p>
+<p>Proba automatiko honek GitHub Pages-en argitaratutako zazpi fitxategiak deskarga daitezkeela eta XLSX/ZIP sinadura eta beharrezko Office Open XML osagaiak (workbook, gutxienez orri bat eta [Content_Types].xml) daudela egiaztatzen du. LETREN ERAZTUNAK eta IRAKURKETA PARTEKATUA txantiloien orri-izenak, galderen goiburuak eta jarduerak hutsik daudela ere egiaztatzen ditu. Ez du jokoen inportatzailea edo Firebase konexioa baliozkotzen.</p>
 <button id="run" type="button">7 FITXATEGIAK EGIAZTATU</button>
 <p id="summary" class="note" role="status" aria-live="polite">Egin klik egiaztatzeko.</p>
 <table><thead><tr><th>Jokoa</th><th>Fitxategia</th><th>Egoera</th></tr></thead><tbody id="results"></tbody></table>
@@ -59,12 +59,14 @@ const expectedTemplateSchema={
  'LETREN ERAZTUNAK':{
   sheets:['GALDERAK','ARGIBIDEAK'],
   headers:['BILDUMA','LETRA','MOTA','GALDERA','ERANTZUNA'],
-  headerSheet:1,headerRow:1
+  headerSheet:1,headerRow:1,emptyDataFrom:2
  },
  'IRAKURKETA PARTEKATUA':{
   sheets:['JARRAIBIDEAK','IRAKURKETA','PARAGRAFOAK','GALDERAK'],
   headers:['PARAGRAFO_ID','PARAGRAFOAREN TESTUA','OHARRAK (AUKERAKOA)'],
-  headerSheet:3,headerRow:3
+  headerSheet:3,headerRow:3,emptyDataFrom:4,
+  additionalHeaders:[{sheet:4,row:3,headers:['PARAGRAFO_ID','GALDERA_ZK','MOTA','GALDERA','A','B','C','D','ERANTZUN_ZUZENA','ONARTUTAKO_ERANTZUNAK','AZALPENA']}],
+  requiredEmptyCells:[{sheet:2,cell:'B4'},{sheet:3,from:4},{sheet:4,from:4}]
  }
 };
 async function zipXmlEntry(bytes,entryName){
@@ -105,14 +107,42 @@ async function checkTemplateSchema(bytes,name){
  const workbook=xmlParse(await zipXmlEntry(bytes,'xl/workbook.xml'));
  const sheetNames=[...workbook.getElementsByTagNameNS('*','sheet')].map(e=>e.getAttribute('name'));
  if(sheetNames.join('|')!==schema.sheets.join('|'))throw Error('Orri-izenak ez datoz bat: '+sheetNames.join(', '));
- const xml=xmlParse(await zipXmlEntry(bytes,'xl/worksheets/sheet'+schema.headerSheet+'.xml'));
- const rows=[...xml.getElementsByTagNameNS('*','row')];
- const header=rows.find(row=>Number(row.getAttribute('r'))===schema.headerRow);
- if(!header)throw Error('Goiburuko errenkada falta da');
- const cells=[...header.getElementsByTagNameNS('*','c')];
- const values=cells.map(cell=>[...cell.getElementsByTagNameNS('*','v'),...cell.getElementsByTagNameNS('*','t')].map(v=>v.textContent).join(''));
- if(schema.headers.some((h,i)=>values[i]!==h))throw Error('Zutabeen izenak ez datoz bat');
- return ' · fitxak eta zutabeak OK';
+ const cache=new Map();
+ async function sheet(n){
+  if(!cache.has(n))cache.set(n,xmlParse(await zipXmlEntry(bytes,'xl/worksheets/sheet'+n+'.xml')));
+  return cache.get(n);
+ }
+ function cellText(c){
+  if(!c)return '';
+  return [...c.getElementsByTagNameNS('*','v'),...c.getElementsByTagNameNS('*','t')].map(v=>v.textContent).join('');
+ }
+ async function assertHeader(sheetNum,rowNum,expected){
+  const doc=await sheet(sheetNum);
+  const row=[...doc.getElementsByTagNameNS('*','row')].find(x=>Number(x.getAttribute('r'))===rowNum);
+  if(!row)throw Error('Goiburuko errenkada falta da: '+sheetNum+'/'+rowNum);
+  const cells=[...row.getElementsByTagNameNS('*','c')];
+  for(let i=0;i<expected.length;i++){
+   const col=String.fromCharCode(65+i),c=cells.find(x=>x.getAttribute('r')===col+rowNum);
+   if(cellText(c)!==expected[i])throw Error('Goiburua ez dator bat: '+sheetNum+'!'+col+rowNum);
+  }
+ }
+ async function assertEmpty(sheetNum,fromRow,cell){
+  const doc=await sheet(sheetNum);
+  const rows=[...doc.getElementsByTagNameNS('*','row')];
+  for(const row of rows){
+   const number=Number(row.getAttribute('r'));
+   if(fromRow && number<fromRow)continue;
+   for(const c of row.getElementsByTagNameNS('*','c')){
+    if(cell && c.getAttribute('r')!==cell)continue;
+    if(cellText(c).trim())throw Error('Txantiloia ez dago hutsik: '+schema.sheets[sheetNum-1]+'!'+c.getAttribute('r'));
+   }
+  }
+ }
+ await assertHeader(schema.headerSheet,schema.headerRow,schema.headers);
+ for(const h of schema.additionalHeaders||[])await assertHeader(h.sheet,h.row,h.headers);
+ if(schema.emptyDataFrom)await assertEmpty(schema.headerSheet,schema.emptyDataFrom);
+ for(const e of schema.requiredEmptyCells||[])await assertEmpty(e.sheet,e.from,e.cell);
+ return ' · fitxak, zutabeak eta hutsuneak OK';
 }
 
 const button=document.getElementById('run'),tbody=document.getElementById('results'),summary=document.getElementById('summary');
