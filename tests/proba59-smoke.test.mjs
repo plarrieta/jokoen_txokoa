@@ -59,7 +59,7 @@ test('published-rule baseline retained in repo for definitions and shared readin
   "sessionPhase(id) in ['vote0','vote1','vote2','improvedvote']",
   "data.secondFinalists","data.winnerId",
   'match /irakurketa_saioak/{pin}',
-  'match /irakurketa_saioak/{pin}/partehartzaileak/{uid}',
+  'match /partehartzaileak/{uid}',
   'match /irakurketa_saioak/{pin}/galdera_artxiboa/{questionId}',
   'allow read, write: if false;'
  ];
