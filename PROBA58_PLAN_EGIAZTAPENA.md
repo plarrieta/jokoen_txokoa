@@ -108,3 +108,9 @@
 - [x] `txantiloiak-prestaketa.js`-en deskargen URLak JavaScript moduluaren kokapenarekiko ebazten dira, ez dokumentuko `<base>` etiketarekiko (commit `e59a1e45`). Horrek main-era oker joateko arriskua murrizten du, baldin eta modulua bera benetan proba-bertsiotik kargatzen bada.
 - [x] `proba58-botoia-egiaztapena.html`-en `<base>` faltsu bat txertatu da kasu hori probatzeko, eta 11. egiaztapena gehitu da (commit `2b19da11`).
 - [ ] Proba hori benetako nabigatzailean exekutatzea falta da. Probako JavaScript-a main-etik kargatzen bada, ezin da baliozkotzat jo.
+
+## Sarrerak: bertsioaren baliabideak isolatzea (29/11/2026)
+
+- [x] `sarrerak.html` fitxategiko `<base href="https://plarrieta.github.io/jokoen_txokoa/">` zuzendu da `<base href="./">` bihurtuz (`fbcac497`). GitHubeko diff-ean aldaketa hori bakarrik agertzen da.
+- [x] Orain bide erlatiboek sarrerak orria dagoen hedapenaren barruan bilatzen dituzte baliabideak, ez derrigorrez `main` argitalpenean.
+- [ ] Nabigatzaile batean benetako baliabideen URLak eta erantzunak egiaztatu, eta iframe bidezko jokoak/karga XLSX probatu. Aldaketa estatikoa ez da jokagarritasunaren froga.
