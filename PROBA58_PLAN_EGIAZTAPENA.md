@@ -33,6 +33,12 @@
 - `adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx` (`GALDERAK`, `ARGIBIDEAK`).
 - `adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx` (`JARRAIBIDEAK`, `IRAKURKETA`, `PARAGRAFOAK`, `GALDERAK`).
 
+## Diagnóstico adicional
+
+- [x] Auditoría estática de la inscripción y de la escucha de participantes de IRAKURKETA PARTEKATUA, con protocolo de reproducción documentado en `PROBA58_FIREBASE_DIAGNOSTIKOA.md`.
+- [ ] Verificar en Firebase Console que las reglas **publicadas** corresponden con las del repositorio.
+- [ ] Ejecutar los escenarios de dos alumnos: misma ventana en distintas pestañas, Edge y ventana privada.
+
 ## Precauciones
 
 **No interpretar** una URL existente, un archivo presente o una firma ZIP válida como prueba de que el importador funciona.
