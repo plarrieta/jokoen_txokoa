@@ -21,6 +21,7 @@
 - [ ] Confirmar pantalla completa y controles superiores, sin elementos duplicados ni solapamientos, en los 8 juegos.
 - [ ] Sesión Firebase: profesor crea PIN; primer alumno entra y aparece en pantalla docente.
 - [ ] Segundo alumno en otra pestaña/dispositivo entra sin bloqueo ni colisión de identificadores.
+  - Implementado reintento de identidad anónima de una sola vez para una colisión de UID con otro apodo (commit `2fa66596`); falta probar con dos pestañas, navegador privado y Chromebook.
 - [ ] Repetir entrada con Edge y ventana privada; revisar sincronización en tiempo real.
 - [ ] Repetir pruebas de DEFINIZIOEN TXAPELKETA e IRAKURKETA PARTEKATUA durante todas sus fases.
 - [ ] Revisar los 8 juegos antes de mezclar cambios con `main`.
