@@ -86,3 +86,11 @@
 - [x] Lehen bi ikasleen **inskripzioa eta irakaslearekiko sinkronizazioaren oinarrizko kasua** frogatutzat jo. Firebase argitaratuko konfigurazioarekin egin da, ez PROBA59ren aurrebistarekin.
 - [ ] Bozketen eta hobekuntzen fase osoak **ez dira frogatutzat jotzen**. Ez erabili 2/25ren frogaren pare.
 - Erabiltzailearen erabakia: **ez du proba gehiagorik egingo**. Ez eskatu beste proba eskuzkorik. Gainerako lanak kodearen analisi/egiaztapen automatizatuarekin egin, eta benetan frogatu gabekoak hala identifikatu.
+
+## PROBA59 — Firestore arauen iturri ofizialarekin sinkronizatua
+- [x] **GitHubeko arau-fitxategia eguneratu da erabiltzaileak Firebase kontsolatik emandako arau osoarekin.** 404 lerroko jatorrizko testuaren edukia bat dator; amaierako lerro-jauzia alde batera utzita, fitxategiak berdinak dira. Commit: `359718f`.
+- [x] Zehazki konparatuta: `ezizenak`, `ikasleak` (`nickKey`), `eskaerak`, `recuperaciones`, `vote2`, `improvedvote`, eta IRAKURKETA PARTEKATUAren bildumak mantendu dira.
+- [x] Aurreko abisua ("GitHubeko arauek Firebaseko zuzenketak galduko lituzkete") **konponduta PROBA59 adarrean**. Ez erabili lehenagoko commit zaharrak.
+- [x] ERABILTZAILEAK FROGATUTA: DEFINIZIOAK `MOLEKULA` saioan lehen eta bigarren ikasleak irakaslearen panelean 1/25 eta 2/25 gisa agertu dira, GitHub Pageseko bertsio publikoan.
+- [ ] **Ez frogatuta:** lehen/azken bozketa guztiak eta hobekuntzen saioa amaieraraino, IRAKURKETA PARTEKATUAren bi ikasleko saioa, eta zortzi sarreren ikuskapen bisuala.
+- [ ] **Ez da Firebase kontsolan ezer argitaratu eta ez da `main` aldatu.** Erabiltzaileak ez du proba gehiago egin nahi; ez eskatu.
