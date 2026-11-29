@@ -1,0 +1,34 @@
+# PROBA58 — Firebase ikasle/irakasle diagnostikoa
+
+Data: 2026-11-29. **Kodea ikuskatu da; ez da benetako Firebase saio-probarik egin.** Aldaketak ez dira `main` adarrera eraman behar proba praktikoak egin arte.
+
+## Azterketa estatikoa (IRAKURKETA PARTEKATUA)
+
+- `jokoak/08_irak/index.html`: ikasleak `signInAnonymously` + `browserSessionPersistence` erabiltzen ditu. `runTransaction` bidez `irakurketa_saioak/{pin}` dokumentuko `participantCount` handitzen da eta, transakzio berean, `irakurketa_saioak/{pin}/partehartzaileak/{uid}` sortzen da.
+- Ikaslearen interfazea ez da `ERREGISTRATUTA` egoerara pasatzen transakzioa amaitu aurretik. Ondoren `getDoc` egiaztapena egiten du; ez da irakaslearen pantailako agerpenaren froga.
+- Bigarren fitxak lehenengoaren UID bera erabiltzen badu eta ezizen desberdina badu, ikasle-kodeak `ANON_UID_COLLISION` detektatu eta behin `signOut` + `signInAnonymously` egiten du. Bi ikasleek ezizen bera erabiltzen badute, ez dago bereizketa-bermerik.
+- `jokoak/08_irak/irakaslea.html`: irakasleak **bilduma osoa** entzuten du `onSnapshot(collection(...,'partehartzaileak'))` bidez; ez du `joinedAt` eremuko `orderBy` iragazkirik erabiltzen, eta falta diren datak tokian ordenatzen ditu. `participantCount` eta benetako dokumentu-kopurua desberdinak direnean diagnostikoa bistaratzen du.
+- `V02_JOKOAK/IRAKURKETA_PARTEKATUA/FIRESTORE_ARAUAK_V24_OSOAK.txt` fitxategiak irakasleari `partehartzaileak` bildumarako `list` baimena ematen dio eta ikaslearen sarrera transakzio bateratua eskatzen du. **Ez dakigu fitxategi horretako arauak Firebase kontsolan benetan argitaratuta dauden.**
+- Proba bateratuaren `sarrerak.html` fitxategia handia da; haren txertatutako ikasle/irakasle bideak eta proiektuaren Firebase konfigurazioa benetako saioan egiaztatu behar dira. Aplikazioaren zenbait kopia egoteak bertsio-desadostasuna sor dezake.
+
+## Proba sekuentzialak, datu pertsonalik gabe
+
+1. Irakasleak **PROBA58en bertan** saio berria sortu; pantailan PINa eta `IKASLEAK: 0 / 25` agertu.
+2. Ikasle A beste nabigatzaile/fitxa batean sartu, ezizen bakarrarekin (`IKASLE_A`). Egiaztatu ikaslearen `ERREGISTRATUTA` mezua eta irakaslearen zerrendan agerpena.
+3. Ikasle B bigarren fitxan sartu, `IKASLE_B` ezizenarekin. Egiaztatu bi ezizenak eta `2 / 25`. Ez erabili bi pantailatan ikasle beraren kontua egiaztapen hori egiteko.
+4. Errepikatu B proba Edge-en, eta gero leiho pribatuan. Emaitza bakoitza banaka jaso.
+5. Irakaslearen pantailak `KONEXIO-ERROREA` edo `FIRESTORE KONTAGAILUA` erakusten badu, jaso testu zehatza. Ikasleak `permission-denied` jasotzen badu, egiaztatu proiektuko arau argitaratuak.
+6. Ikaslea `ERREGISTRATUTA` baina irakaslea `0 / 25` bada, ikaslearen fitxako PINa eta irakaslearena berdinak diren, baita bi fitxek Firebase `projectId` bera duten egiaztatu. Ez argitaratu API gakoak edo pasahitzak diagnostikoan.
+
+| Proba | Emaitza | Oharrak |
+|---|---|---|
+| A sartzen da eta agertzen da | EGIN GABE | |
+| B fitxa berri batean sartzen da | EGIN GABE | |
+| Edge | EGIN GABE | |
+| Leiho pribatua | EGIN GABE | |
+| Irakasleko izen/zerrenda eguneratzea | EGIN GABE | |
+| DEFINIZIOEN TXAPELKETA fluxua | EGIN GABE | |
+
+## Erabakiak
+
+Ez aldatu Firebase arauak edo erabiltzaile-identifikazioa sintoma bakar baten arabera. Lehenik egiaztatu **argitaratutako** arauen eta fitxategiko arauen arteko berdintasuna, eta lotutako bi pantailen `projectId` eta `pin` berdinak direla. Ez dira benetako ikasleen izenak behar.
