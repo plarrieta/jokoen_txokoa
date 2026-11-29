@@ -47,6 +47,13 @@
 - [ ] Verificar en Firebase Console que las reglas **publicadas** corresponden con las del repositorio.
 - [ ] Ejecutar los escenarios de dos alumnos: misma ventana en distintas pestañas, Edge y ventana privada.
 
+## Compatibilidad del cargador y enlaces — revisión estática
+
+- [x] Los siete enlaces coinciden exactamente, en el mismo orden, en `txantiloiak-prestaketa.js`, `txantiloiak.html` y `proba58-egiaztapena.html`. Falta comprobar el cambio de juego en navegador.
+- [x] Corregido un posible `NotFoundError` al insertar el botón de plantilla cuando `#material` no es hijo directo de `.config` (commit `a28cb150`).
+- [x] Comparadas las hojas y columnas de IRAKURKETA PARTEKATUA con `jokoak/08_irak/xlsx-reader.js`: exige `IRAKURKETA`, `PARAGRAFOAK`, `GALDERAK`, título en B4, texto a partir de fila 4 y 1–3 preguntas por párrafo; tipos `AUKERAK`, `EGIA_GE_ZURRA` o `LABURRA`. La pantalla del profesor llama a `window.IP_readWorkbook`.
+- [ ] Importar un XLSX rellenado desde la plantilla en una sesión de prueba real y comprobar todas las fases de lectura.
+
 ## Precauciones
 
 **No interpretar** una URL existente, un archivo presente o una firma ZIP válida como prueba de que el importador funciona.
