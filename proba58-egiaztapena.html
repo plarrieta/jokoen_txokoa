@@ -9,7 +9,7 @@ table{width:100%;border-collapse:collapse;margin:20px 0}th,td{text-align:left;pa
 .ok{color:#92f7c5}.bad{color:#ffa7a7}.pending{color:#ffda8b}
 </style></head>
 <body><a href="index.html">⌂ MENU NAGUSIRA</a><h1>PROBA58 · XLSX FITXATEGIAK</h1>
-<p>Proba automatiko honek GitHub Pages-en argitaratutako zazpi fitxategiak deskarga daitezkeela eta XLSX/ZIP sinadura dutela egiaztatzen du. Ez du edukien egitura, inportatzailea edo Firebase konexioa baliozkotzen.</p>
+<p>Proba automatiko honek GitHub Pages-en argitaratutako zazpi fitxategiak deskarga daitezkeela eta XLSX/ZIP sinadura eta beharrezko Office Open XML osagaiak (workbook, gutxienez orri bat eta [Content_Types].xml) daudela egiaztatzen du. Ez du jokoen inportatzailea edo Firebase konexioa baliozkotzen.</p>
 <button id="run" type="button">7 FITXATEGIAK EGIAZTATU</button>
 <p id="summary" class="note" role="status" aria-live="polite">Egin klik egiaztatzeko.</p>
 <table><thead><tr><th>Jokoa</th><th>Fitxategia</th><th>Egoera</th></tr></thead><tbody id="results"></tbody></table>
@@ -24,6 +24,36 @@ const assets=[
 ['BINGO!','adibideak/BINGO_TXANTILOIA_XLSX_PROBA01.xlsx'],
 ['LETREN ERAZTUNAK · ADIBIDEA','adibideak/LETREN_ERAZTUNAK_OSASUNA_ADIBIDEA.xlsx'],
 ['IRAKURKETA PARTEKATUA · ADIBIDEA','adibideak/IRAKURKETA_PARTEKATUA_LOKOMOZIO_APARATUAREN_OSASUNA.xlsx']];
+
+// Read the ZIP central directory: works without external libraries and does not
+// decompress or execute workbook content.
+function xlsxPackageIsValid(bytes){
+ const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+ const names=[];
+ let eocd=-1;
+ for(let p=bytes.length-22;p>=Math.max(0,bytes.length-65557);p--){
+  if(view.getUint32(p,true)===0x06054b50){eocd=p;break;}
+ }
+ if(eocd<0)throw Error('ZIP amaiera ez da aurkitu');
+ const entries=view.getUint16(eocd+10,true);
+ const start=view.getUint32(eocd+16,true);
+ const decoder=new TextDecoder('utf-8');
+ let at=start;
+ for(let i=0;i<entries;i++){
+  if(at+46>bytes.length||view.getUint32(at,true)!==0x02014b50)throw Error('ZIP direktorioa baliogabea');
+  const nameLength=view.getUint16(at+28,true);
+  const extra=view.getUint16(at+30,true);
+  const comment=view.getUint16(at+32,true);
+  if(at+46+nameLength+extra+comment>bytes.length)throw Error('ZIP sarrera osatugabea');
+  names.push(decoder.decode(bytes.subarray(at+46,at+46+nameLength)));
+  at+=46+nameLength+extra+comment;
+ }
+ if(!names.includes('[Content_Types].xml')||!names.includes('xl/workbook.xml')||
+    !names.some(n=>/^xl\/worksheets\/sheet[0-9]+\.xml$/.test(n)))
+   throw Error('XLSX barruko osagaiak falta dira');
+ return names.filter(n=>/^xl\/worksheets\/sheet[0-9]+\.xml$/.test(n)).length;
+}
+
 const button=document.getElementById('run'),tbody=document.getElementById('results'),summary=document.getElementById('summary');
 button.addEventListener('click',async()=>{
  button.disabled=true;summary.textContent='Fitxategiak egiaztatzen…';tbody.replaceChildren();
@@ -38,10 +68,11 @@ button.addEventListener('click',async()=>{
    if(!response.ok)throw Error('HTTP '+response.status);
    const b=new Uint8Array(await response.arrayBuffer());
    if(b.length<4||b[0]!==80||b[1]!==75||b[2]!==3||b[3]!==4)throw Error('XLSX/ZIP sinadurarik ez');
-   status.className='ok';status.textContent='OK · '+Math.round(b.length/1024)+' KB';ok++;
+   const sheets=xlsxPackageIsValid(b);
+   status.className='ok';status.textContent='OK · '+sheets+' orri · '+Math.round(b.length/1024)+' KB';ok++;
   }catch(e){status.className='bad';status.textContent='ERROREA · '+e.message;}
  }
- summary.textContent=ok+'/'+assets.length+' fitxategi zuzen deskargatuta. Egitura eta jokoen inportazio-probak aparte egin behar dira.';
+ summary.textContent=ok+'/'+assets.length+' fitxategik XLSX paketearen egitura zuzena dute. Jokoen inportazio-probak aparte egin behar dira.';
  button.disabled=false;
 });
 </script></body></html>
