@@ -72,3 +72,11 @@
 - [x] **DEFINIZIOAK V47 / bi fitxen kasua**: fitxa bikoiztuak lehen ikaslearen saio anonimoa heredatzen badu eta beste ezizen batekin sartzen saiatzen bada, fitxa horretako saio anonimoa behin berrabiarazten du eta bigarren aldiz egiaztatzen du. Commit `3825f4d`.
 - [ ] **Ez da egiazko Firebase probetan baliozkotu**: bi ikasle, baimen argitaratuak, etapa guztiak eta sarrera bateratuko jokabidea. Arau-fitxategia GitHuben aldatzea ez da Firebase-n argitaratzea.
 - [ ] **Erabiltzailearen esku-hartzea Firebase kontsolan beharrezkoa izan daiteke**: segurtasun-arauak proba egokiaren ostean argitaratzea. Ez eskatu sekreturik; ez zabaldu arauak aztertu gabe.
+
+## 29/11 — Erabiltzailearen Firebase kontsolako arauak jaso eta alderatu
+- Erabiltzaileak `definizioak` proiektuko Firestore **Rules** pantailako 404 lerroko arau-testua bidali du. Kontsolan agertzen den testua da; ez da berez froga bat saio osoa funtzionatzen ari dela.
+- **Arau horietan dagoeneko badaude** `ezizenak`, `ikasleak.nickKey`, `eskaerak.nickKey`, `recuperaciones`, `vote2` bi finalistekin eta `improvedvote` jatorrizko irabazlearekin.
+- Arau-testuan `nickPath(id,key)` laguntzailea, `nick`-aren egiaztapen osagarriak eta `showImprovements == true` denean hobekuntzen irakurketa ageri dira. Horiek ez daude modu berean PROBA59 adarreko azken arau-fitxategian. **Ez ordezkatu kontsolako arauak GitHubeko fitxategiarekin!**
+- [ ] Egiaztatu kontsolako testua egiazki azken argitaratutako bertsioa dela, argitaratze-fase berririk gabe.
+- [ ] Egin bi ikasleren saio errealeko proba, pantaila banatan: PIN → 1/25 → 2/25; gero DEFINIZIOAK bozketa hirukoitza eta hobekuntzak. Horrek erakutsiko du arauak eta frontenda elkarrekin dabiltzan ala ez.
+- [ ] PROBA59ko arau-fitxategia eguneratu soilik live arauen baldintza baliagarriak galdu gabe, test bidez egiaztatutako bateratzearekin. `main` adarra ez ukitu.
