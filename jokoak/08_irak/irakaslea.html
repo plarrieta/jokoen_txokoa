@@ -104,8 +104,14 @@ async function observe(newPin){
    if(!s.exists()){message('Saioa ez dago erabilgarri.',true);return;}
    if(!s.data().open)message('Saioa itxita dago.');
  },e=>message('Saioa entzutean: '+errorText(e),true));
- stopParticipants=onSnapshot(query(collection(db,'irakurketa_saioak',pin,'partehartzaileak'),orderBy('joinedAt')),s=>{
-   participants=s.docs.slice(0,25).map(x=>({uid:x.id,nick:x.data().nick}));
+ stopParticipants=onSnapshot(collection(db,'irakurketa_saioak',pin,'partehartzaileak'),s=>{
+   // Do not exclude legacy participants that lack joinedAt: order locally instead.
+   const sorted=s.docs.slice().sort((a,b)=>{
+     const ta=a.data().joinedAt?.toMillis?.()??Number.MAX_SAFE_INTEGER;
+     const tb=b.data().joinedAt?.toMillis?.()??Number.MAX_SAFE_INTEGER;
+     return ta-tb || a.id.localeCompare(b.id);
+   });
+   participants=sorted.slice(0,25).map(x=>({uid:x.id,nick:x.data().nick}));
    render(participants.map(x=>x.nick));updatePickStatus();renderSummaryChoices();
  },e=>{
    const note='IKASLEEN KONEXIO-ERROREA: '+errorText(e);
