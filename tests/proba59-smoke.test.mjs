@@ -106,3 +106,13 @@ test('shared-reading does not show previous paragraph question over a new summar
  assert.ok(teacher.includes("if(!questionPhase||questionPhase.phase==='done'||(summaryPhase&&questionPhase.paragraphIndex!==summaryPhase.paragraphIndex))return;"));
  assert.ok(teacher.includes("const isCurrent=!!state&&(!summaryPhase||state.paragraphIndex===summaryPhase.paragraphIndex)"));
 });
+
+test('integrated shared-reading game protects new paragraph summaries',()=>{
+ const integrated=file('sarrerak.html');
+ assert.ok(integrated.includes("questionPhase.paragraphIndex!==summaryPhase.paragraphIndex||questionPhase.phase==='done'"),
+   'A question from the previous paragraph must not conceal a current summary');
+ assert.ok(integrated.includes("const isCurrent=!!state&&(!summaryPhase||state.paragraphIndex===summaryPhase.paragraphIndex)"),
+   'Teacher question controls must match the current paragraph');
+ assert.ok(integrated.includes("if(!questionPhase||questionPhase.phase==='done'||(summaryPhase&&questionPhase.paragraphIndex!==summaryPhase.paragraphIndex))return;"),
+   'Previous questions must not render in the current paragraph');
+});
