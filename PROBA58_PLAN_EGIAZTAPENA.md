@@ -65,6 +65,7 @@
 
 - [x] Sortu `proba58-botoia-egiaztapena.html`: `txantiloiak-prestaketa.js` fitxategia iframe isolatuan kargatu eta zortzi jokoetarako esteka, etiketa, `download` atributua eta botoi bakarra egiaztatzen ditu.
 - [x] Erantsi proba honetarako esteka `proba58-egiaztapena.html` orrian.
+- [x] Ejecución aislada del **código real** de `txantiloiak-prestaketa.js` en un simulador de DOM JavaScript: 10/10 comprobaciones de selección de juego, enlace, etiqueta, descarga y recolocación superadas el 29/11/2026. **No equivale a una ejecución en navegador real.**
 - [ ] **Ez da nabigatzailean exekutatu**: PROBA58 URL argitaratuan edo bere fitxategiak zerbitzatzen dituen tokiko zerbitzari batean ireki eta 10/10 emaitza egiaztatu. Ez du inportatzailea edo Firebase egiaztatzen.
 
 ## Precauciones
