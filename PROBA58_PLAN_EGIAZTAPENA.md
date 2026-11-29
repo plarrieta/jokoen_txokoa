@@ -16,6 +16,7 @@
 - [ ] Abrir cada XLSX en Excel/Google Sheets y verificar pestañas, columnas, validaciones y ejemplos.
 - [ ] Confirmar que los 5 XLSX de plantilla se pueden importar y que el juego inicia con material real.
 - [x] Examinar estructura XLSX y crear plantillas sin actividades para LETREN ERAZTUNAK e IRAKURKETA PARTEKATUA.
+- [x] Verificar en el contenido OOXML que las dos plantillas nuevas incluyen hojas, encabezados y áreas de actividades vacías; mejora del comprobador PROBA58 para validar esquemas (commit `7fc2b5dc`). La ejecución en navegador y la importación real siguen pendientes.
 - [ ] Verificar el importador real de ambos juegos y probar una actividad creada desde las nuevas plantillas.
 - [ ] Verificar que cambiar de juego siempre muestra el enlace XLSX correcto.
 - [ ] Verificar que BANKUKO JARDUERAK y NIRE XLSX KARGATU siguen operativos sin datos precargados.
