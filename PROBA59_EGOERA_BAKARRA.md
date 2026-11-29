@@ -80,3 +80,9 @@
 - [ ] Egiaztatu kontsolako testua egiazki azken argitaratutako bertsioa dela, argitaratze-fase berririk gabe.
 - [ ] Egin bi ikasleren saio errealeko proba, pantaila banatan: PIN → 1/25 → 2/25; gero DEFINIZIOAK bozketa hirukoitza eta hobekuntzak. Horrek erakutsiko du arauak eta frontenda elkarrekin dabiltzan ala ez.
 - [ ] PROBA59ko arau-fitxategia eguneratu soilik live arauen baldintza baliagarriak galdu gabe, test bidez egiaztatutako bateratzearekin. `main` adarra ez ukitu.
+
+## 29/11 — PROBA ERREALA GAINDITUTA: DEFINIZIOAK, bi ikasle
+- [x] **ERREALKI FROGATUTA ERABILTZAILEAK:** GitHub Pages-eko `sarrerak.html?jokoa=6` irakasle-pantailan `MOLEKULA` kontzeptuko saioa sortu zen; lehen ikaslea fitxa batean sartu eta irakaslearen panela **1/25** izatera pasa zen; bigarren ikaslea beste nabigatzaile/leiho batean sartu eta panela **2/25** izatera pasa zen, bi fitxak okupatuta.
+- [x] Lehen bi ikasleen **inskripzioa eta irakaslearekiko sinkronizazioaren oinarrizko kasua** frogatutzat jo. Firebase argitaratuko konfigurazioarekin egin da, ez PROBA59ren aurrebistarekin.
+- [ ] Bozketen eta hobekuntzen fase osoak **ez dira frogatutzat jotzen**. Ez erabili 2/25ren frogaren pare.
+- Erabiltzailearen erabakia: **ez du proba gehiagorik egingo**. Ez eskatu beste proba eskuzkorik. Gainerako lanak kodearen analisi/egiaztapen automatizatuarekin egin, eta benetan frogatu gabekoak hala identifikatu.
