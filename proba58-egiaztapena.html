@@ -9,7 +9,7 @@ table{width:100%;border-collapse:collapse;margin:20px 0}th,td{text-align:left;pa
 .ok{color:#92f7c5}.bad{color:#ffa7a7}.pending{color:#ffda8b}
 </style></head>
 <body><a href="index.html">⌂ MENU NAGUSIRA</a><h1>PROBA58 · XLSX FITXATEGIAK</h1>
-<p>Proba automatiko honek GitHub Pages-en argitaratutako zazpi fitxategiak deskarga daitezkeela eta XLSX/ZIP sinadura eta beharrezko Office Open XML osagaiak (workbook, gutxienez orri bat eta [Content_Types].xml) daudela egiaztatzen du. Ez du jokoen inportatzailea edo Firebase konexioa baliozkotzen.</p>
+<p>Proba automatiko honek GitHub Pages-en argitaratutako zazpi fitxategiak deskarga daitezkeela eta XLSX/ZIP sinadura eta beharrezko Office Open XML osagaiak (workbook, gutxienez orri bat eta [Content_Types].xml) daudela egiaztatzen du. LETREN ERAZTUNAK eta IRAKURKETA PARTEKATUA txantiloien orri-izenak eta goiburuak ere egiaztatzen ditu. Ez du jokoen inportatzailea edo Firebase konexioa baliozkotzen.</p>
 <button id="run" type="button">7 FITXATEGIAK EGIAZTATU</button>
 <p id="summary" class="note" role="status" aria-live="polite">Egin klik egiaztatzeko.</p>
 <table><thead><tr><th>Jokoa</th><th>Fitxategia</th><th>Egoera</th></tr></thead><tbody id="results"></tbody></table>
@@ -54,6 +54,67 @@ function xlsxPackageIsValid(bytes){
  return names.filter(n=>/^xl\/worksheets\/sheet[0-9]+\.xml$/.test(n)).length;
 }
 
+// Irakurketa eta Letren txantiloi berriak: izenak eta zutabeak ere egiaztatu.
+const expectedTemplateSchema={
+ 'LETREN ERAZTUNAK':{
+  sheets:['GALDERAK','ARGIBIDEAK'],
+  headers:['BILDUMA','LETRA','MOTA','GALDERA','ERANTZUNA'],
+  headerSheet:1,headerRow:1
+ },
+ 'IRAKURKETA PARTEKATUA':{
+  sheets:['JARRAIBIDEAK','IRAKURKETA','PARAGRAFOAK','GALDERAK'],
+  headers:['PARAGRAFO_ID','PARAGRAFOAREN TESTUA','OHARRAK (AUKERAKOA)'],
+  headerSheet:3,headerRow:3
+ }
+};
+async function zipXmlEntry(bytes,entryName){
+ const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+ let eocd=-1;
+ for(let p=bytes.length-22;p>=Math.max(0,bytes.length-65557);p--)
+  if(view.getUint32(p,true)===0x06054b50){eocd=p;break;}
+ if(eocd<0)throw Error('ZIP amaiera falta da');
+ const entries=view.getUint16(eocd+10,true);let at=view.getUint32(eocd+16,true);
+ const decoder=new TextDecoder();
+ for(let i=0;i<entries;i++){
+  if(at+46>bytes.length||view.getUint32(at,true)!==0x02014b50)throw Error('ZIP direktorioa baliogabea');
+  const method=view.getUint16(at+10,true),length=view.getUint32(at+20,true),n=view.getUint16(at+28,true),extra=view.getUint16(at+30,true),comment=view.getUint16(at+32,true),local=view.getUint32(at+42,true);
+  const name=decoder.decode(bytes.subarray(at+46,at+46+n));
+  at+=46+n+extra+comment;
+  if(name!==entryName)continue;
+  if(local+30>bytes.length||view.getUint32(local,true)!==0x04034b50)throw Error('ZIP sarrera hondatuta');
+  const start=local+30+view.getUint16(local+26,true)+view.getUint16(local+28,true);
+  if(start+length>bytes.length)throw Error('ZIP datuak osatugabe');
+  const data=bytes.slice(start,start+length);
+  if(method===0)return decoder.decode(data);
+  if(method===8){
+   if(typeof DecompressionStream==='undefined')throw Error('Nabigatzaileak ez du XLSX deskonpresioa onartzen');
+   const stream=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+   return decoder.decode(await new Response(stream).arrayBuffer());
+  }
+  throw Error('ZIP konpresio-metodo ezezaguna');
+ }
+ throw Error('XLSX barruko fitxategia falta da: '+entryName);
+}
+function xmlParse(content){
+ const doc=new DOMParser().parseFromString(content,'application/xml');
+ if(doc.getElementsByTagName('parsererror').length)throw Error('XLSX XML baliogabea');
+ return doc;
+}
+async function checkTemplateSchema(bytes,name){
+ const schema=expectedTemplateSchema[name];if(!schema)return '';
+ const workbook=xmlParse(await zipXmlEntry(bytes,'xl/workbook.xml'));
+ const sheetNames=[...workbook.getElementsByTagNameNS('*','sheet')].map(e=>e.getAttribute('name'));
+ if(sheetNames.join('|')!==schema.sheets.join('|'))throw Error('Orri-izenak ez datoz bat: '+sheetNames.join(', '));
+ const xml=xmlParse(await zipXmlEntry(bytes,'xl/worksheets/sheet'+schema.headerSheet+'.xml'));
+ const rows=[...xml.getElementsByTagNameNS('*','row')];
+ const header=rows.find(row=>Number(row.getAttribute('r'))===schema.headerRow);
+ if(!header)throw Error('Goiburuko errenkada falta da');
+ const cells=[...header.getElementsByTagNameNS('*','c')];
+ const values=cells.map(cell=>[...cell.getElementsByTagNameNS('*','v'),...cell.getElementsByTagNameNS('*','t')].map(v=>v.textContent).join(''));
+ if(schema.headers.some((h,i)=>values[i]!==h))throw Error('Zutabeen izenak ez datoz bat');
+ return ' · fitxak eta zutabeak OK';
+}
+
 const button=document.getElementById('run'),tbody=document.getElementById('results'),summary=document.getElementById('summary');
 button.addEventListener('click',async()=>{
  button.disabled=true;summary.textContent='Fitxategiak egiaztatzen…';tbody.replaceChildren();
@@ -69,7 +130,8 @@ button.addEventListener('click',async()=>{
    const b=new Uint8Array(await response.arrayBuffer());
    if(b.length<4||b[0]!==80||b[1]!==75||b[2]!==3||b[3]!==4)throw Error('XLSX/ZIP sinadurarik ez');
    const sheets=xlsxPackageIsValid(b);
-   status.className='ok';status.textContent='OK · '+sheets+' orri · '+Math.round(b.length/1024)+' KB';ok++;
+   const schemaStatus=await checkTemplateSchema(b,name);
+   status.className='ok';status.textContent='OK · '+sheets+' orri · '+Math.round(b.length/1024)+' KB'+schemaStatus;ok++;
   }catch(e){status.className='bad';status.textContent='ERROREA · '+e.message;}
  }
  summary.textContent=ok+'/'+assets.length+' fitxategik XLSX paketearen egitura zuzena dute. Jokoen inportazio-probak aparte egin behar dira.';
