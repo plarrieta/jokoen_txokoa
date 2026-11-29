@@ -107,7 +107,13 @@ async function observe(newPin){
  stopParticipants=onSnapshot(query(collection(db,'irakurketa_saioak',pin,'partehartzaileak'),orderBy('joinedAt')),s=>{
    participants=s.docs.slice(0,25).map(x=>({uid:x.id,nick:x.data().nick}));
    render(participants.map(x=>x.nick));updatePickStatus();renderSummaryChoices();
- },e=>message('Ikasleak entzutean: '+errorText(e),true));
+ },e=>{
+   const note='IKASLEEN KONEXIO-ERROREA: '+errorText(e);
+   $('status-conn').textContent='IKASLEAK: KONEXIO-ERROREA';
+   $('count').textContent=note;
+   $('count').setAttribute('role','alert');
+   message('Ikasleak entzutean: '+errorText(e),true);
+ });
  // V16ko arauek oraindik ez dute /kontrola/egoera irakurtzen uzten.
  // Aukerako berreskuratze honek ez du saioaren sorkuntza edo berreskuratzea hondatuko.
  try{
