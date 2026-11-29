@@ -3,3 +3,45 @@
    Keep its row in the DOM (the legacy observer recreates a deleted row),
    but show only the centralized download control with all seven XLSX files. */
 #jtProba58TemplateRow{display:none!important}
+
+/* PROBA59: botoien gainjartzea saihestu bankuaren prestaketan.
+   Eragina bankuko fitxetan eta txantiloi-botoian bakarrik. */
+#jtBankPilot .jt-bank-tabs {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:stretch;
+  gap:8px;
+  min-width:0;
+}
+#jtBankPilot .jt-bank-tabs > button,
+#jtBankPilot .jt-bank-tabs > a {
+  min-width:0;
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  box-sizing:border-box;
+}
+#jtBankPilot .jt-bank-tabs > .jt-txantiloia-proba58 {
+  flex:1 1 190px;
+  margin:0;
+  min-width:min(100%,190px);
+}
+@media (max-width:570px) {
+  #jtBankPilot .jt-bank-tabs {
+    display:flex;
+    flex-direction:column;
+  }
+  #jtBankPilot .jt-bank-tabs > button,
+  #jtBankPilot .jt-bank-tabs > a {
+    flex:none;
+    width:100%;
+    margin:0;
+    min-height:44px;
+  }
+  .config > .jt-txantiloia-proba58,
+  #material > .jt-txantiloia-proba58 {
+    width:100%;
+    margin:8px 0;
+    min-height:44px;
+  }
+}
