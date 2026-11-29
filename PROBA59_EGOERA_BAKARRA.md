@@ -94,3 +94,10 @@
 - [x] ERABILTZAILEAK FROGATUTA: DEFINIZIOAK `MOLEKULA` saioan lehen eta bigarren ikasleak irakaslearen panelean 1/25 eta 2/25 gisa agertu dira, GitHub Pageseko bertsio publikoan.
 - [ ] **Ez frogatuta:** lehen/azken bozketa guztiak eta hobekuntzen saioa amaieraraino, IRAKURKETA PARTEKATUAren bi ikasleko saioa, eta zortzi sarreren ikuskapen bisuala.
 - [ ] **Ez da Firebase kontsolan ezer argitaratu eta ez da `main` aldatu.** Erabiltzaileak ez du proba gehiago egin nahi; ez eskatu.
+
+## PROBA59 — Automatikoki egiaztatzeko tresnak
+- [x] `tests/proba59-smoke.test.mjs`: Node.js integratutako test-sistemarekin (kanpo-mendekotasunik eta kosturik gabe), 8 menu-estekak eta irudiak, 7 XLSX bideak/ZIP sinadurak, txantiloi-botoia, Firestore arauen egitura, definizioen bozketa-kontratua eta IRAKURKETAren ikasle/irakasle berrespenak egiaztatzeko testa sortu da. Commit `46d9247`, zuzenketa `c5e63b1`.
+- [x] `.github/workflows/proba59-smoke.yml`: PROBA59 adarreko aldaketetan testak abiarazteko workflowa gehitu da. Commit `b5c4cef`.
+- [x] GitHuben dauden fitxategiekin **9 egiaztapen estatiko** gurutzatu dira kodez; guztiak ondo. Honek ez du ordezkatzen Node testaren benetako exekuzioa edo nabigatzaileko proba.
+- [ ] **Ez dago GitHub Actions exekuziorik oraindik ikusgai** (`actions/runs` kontsultan 0): ez esan CI pasatu dela. GitHub Actions erabilgarri dagoenean logak berrikusi, edota testa lokalki exekutatu.
+- [ ] `sarrerak.html` fitxategi erraldoiaren barne-egituraren aldaketak ez dira itsu-itsuan egin: konektoreak edukia hutsik itzultzen du tamainagatik. Main ez ukitu.
