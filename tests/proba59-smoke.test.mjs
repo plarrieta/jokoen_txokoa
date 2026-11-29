@@ -98,3 +98,11 @@ test('shared-reading teacher fullscreen works standalone and embedded',()=>{
  assert.ok(teacher.includes('document.exitFullscreen()'),'Standalone exit needs exitFullscreen');
  assert.ok(teacher.includes("document.addEventListener('fullscreenchange',refreshLabel)"),'Keep label in sync with Esc');
 });
+
+test('shared-reading does not show previous paragraph question over a new summary',()=>{
+ const teacher=file('jokoak/08_irak/irakaslea.html');
+ assert.ok(teacher.includes("questionPhase.paragraphIndex!==summaryPhase.paragraphIndex||questionPhase.phase==='done'"));
+ assert.ok(teacher.includes("questionPhase.paragraphIndex===summaryPhase.paragraphIndex)) renderQuestionDisplay()"));
+ assert.ok(teacher.includes("if(!questionPhase||questionPhase.phase==='done'||(summaryPhase&&questionPhase.paragraphIndex!==summaryPhase.paragraphIndex))return;"));
+ assert.ok(teacher.includes("const isCurrent=!!state&&(!summaryPhase||state.paragraphIndex===summaryPhase.paragraphIndex)"));
+});
