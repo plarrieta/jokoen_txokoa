@@ -96,3 +96,9 @@
 
 - `txantiloiak.html`: catálogo XLSX y explicaciones por juego.
 - `proba58-egiaztapena.html`: pruebas de descarga y estructura básica OOXML.
+
+## Kontrol berria: baliabideen jatorria (0575d237)
+
+- [x] `proba58-baliabide-jatorria.html` sortu da probako `sarrerak.html` iframe batean kargatzeko eta benetako `baseURI`, txantiloi JS/CSS estekak eta `main`-erako desbideratze posiblea erakusteko.
+- [ ] Proba-zerbitzari batean ireki, egiaztatu `sarrerak.html` eta bere baliabideak **benetan PROBA58tik** datozela. Diagnostikoa ez da Firebase saio-proba, ezta XLSX inportazio-proba ere.
+- [ ] Emaitza faltsu positiborik ez onartu: `main`-eko JavaScript/CSS erabiltzen baditu, proba ez dago gaindituta.
