@@ -490,11 +490,18 @@ el('v34enter').onclick=async()=>{
  try{
   if(auth.currentUser&&!auth.currentUser.isAnonymous)await signOut(auth);
   if(!auth.currentUser)await signInAnonymously(auth);
-  const uid=auth.currentUser.uid,key=nickKey(nick),root=doc(db,'saioak',pin);
+  let uid=auth.currentUser.uid;const key=nickKey(nick),root=doc(db,'saioak',pin);
   const snap=await getDoc(root);if(!snap.exists())throw Error('PIN hori ez dago.');
-  const mine=await getDoc(doc(db,'saioak',pin,'ikasleak',uid));
+  let mine=await getDoc(doc(db,'saioak',pin,'ikasleak',uid));
+  if(mine.exists() && mine.data().nickKey!==key){
+   // A copied tab can retain another student's anonymous identity.
+   // Isolate this tab with a new anonymous login, then check it again.
+   await signOut(auth);
+   uid=(await signInAnonymously(auth)).user.uid;
+   mine=await getDoc(doc(db,'saioak',pin,'ikasleak',uid));
+  }
   if(mine.exists()){
-   if(mine.data().nickKey!==key)throw Error('Gailu honetan beste izen bat erregistratuta dago.');
+   if(mine.data().nickKey!==key)throw Error('Identifikatzaile bera beste ikasle batek erabiltzen du.');
    studentReady(pin,mine.data().nick,uid);return;
   }
   const recovery=await getDoc(doc(db,'saioak',pin,'recuperaciones',uid));
