@@ -38,3 +38,9 @@ Ez aldatu Firebase arauak edo erabiltzaile-identifikazioa sintoma bakar baten ar
 - [x] `jokoak/08_irak/irakaslea.html` fitxategiko `render()` funtzioak jada ez du `status-conn` balioa zuzenean gainidazten: `showEnrollmentDiagnostics()` erabiltzen du (commit `88ea61e`).
 - [x] Horrek saioaren kontagailu-desadostasunaren abisua edo parte-hartzaileen listener-ak jakinarazitako konexio-errorea ezabatzea saihesten du, adibidez irakurlea aukeratzean panela berriro marrazten bada.
 - [ ] Benetako saioan egiaztatu errore-mezuak mantentzen direla, eta irakaslearen zerrenda ikasleen izen-ematearekin sinkronizatzen dela. Ez da oraindik nabigatzailean probatu.
+
+## 29/11 — Cacheko datuak eta zerbitzariko zerrenda bereiztea
+
+- [x] `jokoak/08_irak/irakaslea.html`: parte-hartzaileen `onSnapshot` entzungailuak `includeMetadataChanges:true` erabiltzen du, `snapshot.metadata.fromCache` aldaketak ere jasotzeko (commit `29355fe`).
+- [x] Zerrenda cachetik badator, `KACHEKO DATUAK` agertzen da. Zerbitzaritik datorrenean, kontagailuaren eta ikusgai dauden dokumentuen arteko diagnostiko normala itzultzen da.
+- [ ] Benetako proba: bi gailu, irakaslearen nabigatzailea eta ikaslearena; sare-konexioaren eta Firestore arauen egoera egiaztatu. Cacheko datuak izatea ez da, berez, Firebase arauen hutsegitearen froga.
