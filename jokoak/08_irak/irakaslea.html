@@ -89,6 +89,7 @@ function message(t,bad=false){$('state').textContent=t;$('state').className='not
 
 let serverParticipantCount=null;
 let participantListenerError=null;
+let participantSnapshotFromCache=null;
 let auth,db,uid=null,pin=null,stopSession=null,stopParticipants=null,stopSummary=null,stopSubmissions=null,stopQuestion=null,stopAnswers=null,participants=[],reading=null,paragraphIndex=0,usedReaders=[],round=0,selecting=false,previousReaderUid=null,summaryPhase=null,submissions=[],usedSummarizers=[],questionPhase=null,answers=[],autoPublishing=false,questionBusy=false;
 // Sesioa fitxan gordetzen da; beste fitxek ez dute irakaslea ordezkatzen.
 
@@ -103,7 +104,10 @@ function showEnrollmentDiagnostics(){
  const visible=participants.length;
  const server=serverParticipantCount;
  const status=$('status-conn');
- if(!Number.isInteger(server)){
+ if(participantSnapshotFromCache===true){
+   status.textContent='IKASLEAK: '+visible+' / 25 · KACHEKO DATUAK';
+   status.title='Ikasleen zerrenda nabigatzaileko cachetik dator. Ez dago zerbitzariko zerrenda berria baieztatuta.';
+ }else if(!Number.isInteger(server)){
    status.textContent='IKASLEAK: '+visible+' / 25 · ZERBITZARIA EGIAZTATZEN';
  }else if(server!==visible){
    status.textContent='IKASLEAK: '+visible+' / 25 · FIRESTORE KONTAGAILUA: '+server;
@@ -118,7 +122,7 @@ function cleanListeners(){if(stopQuestion){stopQuestion();stopQuestion=null;}if(
 function makePin(){let a=new Uint32Array(1);crypto.getRandomValues(a);return String(100000+a[0]%900000);}
 async function observe(newPin){
  cleanListeners();
- pin=newPin;serverParticipantCount=null;participantListenerError=null;participants=[];summaryPhase=null;questionPhase=null;answers=[];render();submissions=[];autoPublishing=false;watchQuestions(newPin);
+ pin=newPin;serverParticipantCount=null;participantListenerError=null;participantSnapshotFromCache=null;participants=[];summaryPhase=null;questionPhase=null;answers=[];render();submissions=[];autoPublishing=false;watchQuestions(newPin);
  watchSummaries(newPin);
  $('pin').textContent=pin;
  $('copy').disabled=false;$('copyPin').disabled=false;$('closeSession').disabled=false;
@@ -129,8 +133,9 @@ async function observe(newPin){
    showEnrollmentDiagnostics();
    if(!s.data().open)message('Saioa itxita dago.');
  },e=>message('Saioa entzutean: '+errorText(e),true));
- stopParticipants=onSnapshot(collection(db,'irakurketa_saioak',pin,'partehartzaileak'),s=>{
+ stopParticipants=onSnapshot(collection(db,'irakurketa_saioak',pin,'partehartzaileak'),{includeMetadataChanges:true},s=>{
    participantListenerError=null;
+   participantSnapshotFromCache=s.metadata.fromCache;
    $('count').removeAttribute('role');
    // Do not exclude legacy participants that lack joinedAt: order locally instead.
    const sorted=s.docs.slice().sort((a,b)=>{
@@ -142,6 +147,7 @@ async function observe(newPin){
    render(participants.map(x=>x.nick));showEnrollmentDiagnostics();updatePickStatus();renderSummaryChoices();
  },e=>{
    participantListenerError=errorText(e);
+   participantSnapshotFromCache=null;
    showEnrollmentDiagnostics();
    message('Ikasleak entzutean: '+participantListenerError,true);
  });
