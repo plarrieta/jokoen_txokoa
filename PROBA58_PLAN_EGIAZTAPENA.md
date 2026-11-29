@@ -15,10 +15,12 @@
 - [ ] Ejecutar `proba58-egiaztapena.html` desde una publicación de PROBA58 y confirmar que los **7 XLSX** dan OK (ya se apuntan las dos plantillas nuevas).
 - [ ] Abrir cada XLSX en Excel/Google Sheets y verificar pestañas, columnas, validaciones y ejemplos.
 - [ ] Confirmar que los 5 XLSX de plantilla se pueden importar y que el juego inicia con material real.
-- [x] Examinar estructura XLSX y crear plantillas sin actividades para LETREN ERAZTUNAK e IRAKURKETA PARTEKATUA.\n- [ ] Verificar el importador real de ambos juegos y probar una actividad creada desde las nuevas plantillas.
+- [x] Examinar estructura XLSX y crear plantillas sin actividades para LETREN ERAZTUNAK e IRAKURKETA PARTEKATUA.
+- [ ] Verificar el importador real de ambos juegos y probar una actividad creada desde las nuevas plantillas.
 - [ ] Verificar que cambiar de juego siempre muestra el enlace XLSX correcto.
 - [ ] Verificar que BANKUKO JARDUERAK y NIRE XLSX KARGATU siguen operativos sin datos precargados.
 - [ ] Confirmar pantalla completa y controles superiores, sin elementos duplicados ni solapamientos, en los 8 juegos.
+- [x] Retirar la etiqueta antigua `MAKETA01` del pie del menú principal (rama PROBA58).
 - [ ] Sesión Firebase: profesor crea PIN; primer alumno entra y aparece en pantalla docente.
 - [ ] Segundo alumno en otra pestaña/dispositivo entra sin bloqueo ni colisión de identificadores.
   - Implementado reintento de identidad anónima de una sola vez para una colisión de UID con otro apodo (commit `2fa66596`); falta probar con dos pestañas, navegador privado y Chromebook.
@@ -26,7 +28,12 @@
 - [ ] Repetir pruebas de DEFINIZIOEN TXAPELKETA e IRAKURKETA PARTEKATUA durante todas sus fases.
 - [ ] Revisar los 8 juegos antes de mezclar cambios con `main`.
 
-## Plantillas nuevas (commit 3de2ccf0)\n\n- `adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx` (`GALDERAK`, `ARGIBIDEAK`).\n- `adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx` (`JARRAIBIDEAK`, `IRAKURKETA`, `PARAGRAFOAK`, `GALDERAK`).\n\n## Precauciones
+## Plantillas nuevas (commit 3de2ccf0)
+
+- `adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx` (`GALDERAK`, `ARGIBIDEAK`).
+- `adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx` (`JARRAIBIDEAK`, `IRAKURKETA`, `PARAGRAFOAK`, `GALDERAK`).
+
+## Precauciones
 
 **No interpretar** una URL existente, un archivo presente o una firma ZIP válida como prueba de que el importador funciona.
 
