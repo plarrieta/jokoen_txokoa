@@ -1,1 +1,5 @@
 .jt-txantiloia-proba58{display:inline-flex!important;align-items:center;justify-content:center;min-height:44px;max-width:100%;margin:7px 5px;padding:10px 15px;border:2px solid #65d8ff;border-radius:7px;background:#134b64;color:#ecfbff!important;font:800 12px Consolas,monospace;text-decoration:none!important;letter-spacing:.3px;box-shadow:0 3px #072335,0 0 11px #24e6ff55;cursor:pointer;text-align:center}.jt-txantiloia-proba58:hover,.jt-txantiloia-proba58:focus-visible{background:#206b85;outline:2px solid #ffd766;outline-offset:2px}#jtBankPilot .jt-bank-tabs .jt-txantiloia-proba58{flex:1 1 170px;min-width:170px}#material>.jt-txantiloia-proba58{margin-top:12px}
+/* PROBA58: sarrerak.html contains an older embedded template control.
+   Keep its row in the DOM (the legacy observer recreates a deleted row),
+   but show only the centralized download control with all seven XLSX files. */
+#jtProba58TemplateRow{display:none!important}
