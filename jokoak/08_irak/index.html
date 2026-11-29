@@ -13,7 +13,7 @@
 <div class="notice">V24 · IRAK. → LABUR. → GALD.</div>
 </div></div><script src="firebase-config.js"></script><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
 import {initializeAuth,browserSessionPersistence,signInWithEmailAndPassword,signInAnonymously,signOut,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js';
-import {getFirestore,doc,collection,getDoc,setDoc,runTransaction,onSnapshot,query,orderBy,serverTimestamp,updateDoc,writeBatch} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
+import {getFirestore,doc,collection,getDoc,getDocFromServer,setDoc,runTransaction,onSnapshot,query,orderBy,serverTimestamp,updateDoc,writeBatch} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
 const $=id=>document.getElementById(id);
 const cfg=window.IP_FIREBASE_CONFIG;
 const errorText=e=>({ 'permission-denied':'Baimenik ez. Egiaztatu Firestore arauak eta irakasle-kontua.', 'unavailable':'Konexiorik ez. Egiaztatu Internet.', 'auth/invalid-credential':'Helbidea edo pasahitza ez dira zuzenak.'})[e.code] || (e.message||String(e));
@@ -63,9 +63,9 @@ for(let attempt=0;attempt<2;attempt++){
 }
 $('pin').disabled=true;$('nick').disabled=true;$('join').hidden=true;
 $('joined').hidden=false;$('greeting').textContent=nick;message(identityRefreshed?'Saioan erregistratuta. Fitxa honetarako identifikatzaile berria sortu da.':'Saioan erregistratuta.');currentPin=pin;watchSummaryStage(pin,nick);watchQuestions(pin);
-// Confirm the participant document is readable after the transaction succeeds.
-// This distinguishes successful local join from a missing Firestore document.
-getDoc(pr).then(snapshot=>{
+// Ask Firestore's server to confirm the participant document after the transaction.
+// A cache-only read could make a locally stored registration look server-verified.
+getDocFromServer(pr).then(snapshot=>{
  if(!snapshot.exists())message('KONTUZ: ez da ikaslearen erregistroa aurkitu zerbitzarian.',true);
  else if(snapshot.data().nick!==nick)message('KONTUZ: erregistratutako ezizena ez dator bat.',true);
 }).catch(err=>message('Erregistroa egiaztatzean: '+errorText(err),true));
