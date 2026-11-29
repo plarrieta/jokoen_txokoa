@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROBA58 · Txantiloien botoiaren probak</title>
+<style>
+:root{color-scheme:dark}body{font:15px system-ui,Arial,sans-serif;background:#0b1528;color:#e8f4ff;max-width:980px;margin:0 auto;padding:24px}
+h1{color:#ffdc81}a{color:#8edcff}button{background:#145773;color:#fff;border:2px solid #6be1fc;padding:12px 19px;border-radius:8px;font-weight:800;cursor:pointer}
+table{width:100%;border-collapse:collapse;margin:16px 0}td,th{text-align:left;padding:10px;border-bottom:1px solid #36506b} .ok{color:#92f7c5}.bad{color:#ffa7a7}.note{color:#bed1e5;line-height:1.55}iframe{position:absolute;width:0;height:0;border:0}
+</style>
+</head>
+<body>
+<a href="index.html">⌂ MENU NAGUSIRA</a>
+<h1>PROBA58 · TXANTILOIA DESKARGATU</h1>
+<p class="note">Proba honek PROBA58 adarreko <code>txantiloiak-prestaketa.js</code> benetako fitxategia kargatzen du isolatutako iframe batean. Zortzi jokoak, esteka egokia, botoi bakarra eta atal ezkutuan berrantolatzea egiaztatzen ditu. Ez du jokoen inportazioa edo Firebase egiaztatzen.</p>
+<button type="button" id="start">BOTOIAREN PROBAK EGIN</button>
+<p id="status" role="status" aria-live="polite">Egin klik probak hasteko.</p>
+<table><thead><tr><th>Proba</th><th>Emaitza</th></tr></thead><tbody id="results"></tbody></table>
+<script>
+'use strict';
+const expected=[
+'adibideak/ARGI_UNITATEA_TXANTILOIA_XLSX.xlsx',
+'adibideak/PANEL_EZKUTUAK_TXANTILOIA_XLSX_PROBA01.xlsx',
+'adibideak/NOR_DA_NOR_TXANTILOIA_XLSX_PROBA01.xlsx',
+'adibideak/TRIVIAL_TXANTILOIA_XLSX_PROBA01.xlsx',
+'adibideak/BINGO_TXANTILOIA_XLSX_PROBA01.xlsx',
+'adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx',
+'txantiloiak.html#jokoa-6',
+'adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx'
+];
+const labels=['ARGI','PANEL EZKUTUAK','NOR DA NOR?','TRIVIAL','BINGO','LETREN ERAZTUNAK','DEFINIZIOEN TXAPELKETA','IRAKURKETA PARTEKATUA'];
+const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+function report(label,passed,detail){
+ const tr=document.createElement('tr'),name=document.createElement('td'),result=document.createElement('td');
+ name.textContent=label;result.className=passed?'ok':'bad';result.textContent=(passed?'OK':'ERROREA')+(detail?' · '+detail:'');
+ tr.append(name,result);document.getElementById('results').append(tr);return passed;
+}
+document.getElementById('start').onclick=async()=>{
+ const button=document.getElementById('start'),status=document.getElementById('status'),results=document.getElementById('results');
+ button.disabled=true;results.replaceChildren();status.textContent='Probatzen…';
+ const frame=document.createElement('iframe');frame.title='Probako ingurune isolatua';
+ // The iframe inherits this test page's base URL, so the real JS file is loaded.
+ frame.srcdoc=`<!doctype html><meta charset="utf-8">
+ <nav id="nav">${Array.from({length:8},(_,i)=>'<button type="button" '+(i===0?'class="active"':'')+'>'+i+'</button>').join('')}</nav>
+ <div class="config"><div id="material"></div></div>
+ <div id="jtBankPilot"><div class="jt-bank-tabs"></div></div>
+ <script src="txantiloiak-prestaketa.js"><\/script>`;
+ document.body.appendChild(frame);
+ let pass=0,total=0;
+ try{
+  await new Promise((resolve,reject)=>{
+   const timeout=setTimeout(()=>reject(Error('iframe ez da kargatu')),8000);
+   frame.onload=()=>{clearTimeout(timeout);resolve();};
+   frame.onerror=()=>{clearTimeout(timeout);reject(Error('iframe errorea'));};
+  });
+  const doc=frame.contentDocument;
+  const nav=[...doc.querySelectorAll('#nav button')],bank=doc.getElementById('jtBankPilot'),tabs=doc.querySelector('.jt-bank-tabs'),material=doc.getElementById('material'),config=doc.querySelector('.config');
+  for(let i=0;i<8;i++){
+   nav.forEach((b,j)=>b.classList.toggle('active',i===j));
+   await sleep(55);
+   const btn=doc.getElementById('jt-txantiloia-proba58');
+   const url=new URL(expected[i],frame.contentWindow.document.baseURI);
+   const good=!!btn && btn.href===url.href && doc.querySelectorAll('#jt-txantiloia-proba58').length===1 && btn.parentElement===tabs &&
+    (i===6?(!btn.hasAttribute('download')&&btn.textContent==='TXANTILOIAK · AZALPENA'):
+           (btn.hasAttribute('download')&&btn.textContent==='TXANTILOIA DESKARGATU'));
+   total++;if(report(labels[i],good,good?'esteka zuzena':'esteka, etiketa edo kokapena ez dator bat'))pass++;
+  }
+  bank.hidden=true;material.style.display='none';nav.forEach((b,j)=>b.classList.toggle('active',j===6));
+  await sleep(60);
+  let btn=doc.getElementById('jt-txantiloia-proba58');
+  const moved=!!btn&&btn.parentElement===config&&doc.querySelectorAll('#jt-txantiloia-proba58').length===1;
+  total++;if(report('Prestaketa ezkutua / azalpena',moved,'botoi bakarra .config barruan'))pass++;
+  material.style.display='';nav.forEach((b,j)=>b.classList.toggle('active',j===0));
+  await sleep(60);btn=doc.getElementById('jt-txantiloia-proba58');
+  const restored=!!btn&&btn.parentElement===material&&btn.hasAttribute('download');
+  total++;if(report('Prestaketa berreskuratzea',restored,'material eremuan berriz'))pass++;
+ }catch(err){total++;report('Probako ingurunea',false,err.message||String(err));}
+ finally{frame.remove();button.disabled=false;status.textContent=pass+'/'+total+' proba gaindituta. Nabigatzaileko egiaztapena baino ez da; jokoko inportazioa eta Firebase aparte probatu behar dira.';}
+};
+</script>
+</body></html>
