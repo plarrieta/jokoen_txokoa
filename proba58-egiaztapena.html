@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PROBA58 · XLSX fitxategien egiaztapena</title>
+<style>
+:root{color-scheme:dark}body{font:16px system-ui,Arial,sans-serif;background:#0b1528;color:#e8f4ff;max-width:970px;margin:0 auto;padding:24px}
+h1{color:#ffdc81}a{color:#7edcff}p{line-height:1.55}.note{color:#bed1e5}
+button{background:#145773;color:white;border:2px solid #6be1fc;padding:12px 19px;border-radius:8px;font-weight:800;cursor:pointer}
+table{width:100%;border-collapse:collapse;margin:20px 0}th,td{text-align:left;padding:12px;border-bottom:1px solid #36506b}td:last-child{font-weight:bold}
+.ok{color:#92f7c5}.bad{color:#ffa7a7}.pending{color:#ffda8b}
+</style></head>
+<body><a href="index.html">⌂ MENU NAGUSIRA</a><h1>PROBA58 · XLSX FITXATEGIAK</h1>
+<p>Proba automatiko honek GitHub Pages-en argitaratutako zazpi fitxategiak deskarga daitezkeela eta XLSX/ZIP sinadura dutela egiaztatzen du. Ez du edukien egitura, inportatzailea edo Firebase konexioa baliozkotzen.</p>
+<button id="run" type="button">7 FITXATEGIAK EGIAZTATU</button>
+<p id="summary" class="note" role="status" aria-live="polite">Egin klik egiaztatzeko.</p>
+<table><thead><tr><th>Jokoa</th><th>Fitxategia</th><th>Egoera</th></tr></thead><tbody id="results"></tbody></table>
+<p class="note">DEFINIZIOEN TXAPELKETA: zuzenean sortutako definizioak erabiltzen ditu; ez du XLSX kargarik behar. Beste bi fitxategiak adibideak dira, ez txantiloi hutsak.</p>
+<script>
+'use strict';
+const assets=[
+['ARGI','adibideak/ARGI_UNITATEA_TXANTILOIA_XLSX.xlsx'],
+['PANEL EZKUTUAK','adibideak/PANEL_EZKUTUAK_TXANTILOIA_XLSX_PROBA01.xlsx'],
+['NOR DA NOR?','adibideak/NOR_DA_NOR_TXANTILOIA_XLSX_PROBA01.xlsx'],
+['TRIVIAL','adibideak/TRIVIAL_TXANTILOIA_XLSX_PROBA01.xlsx'],
+['BINGO!','adibideak/BINGO_TXANTILOIA_XLSX_PROBA01.xlsx'],
+['LETREN ERAZTUNAK · ADIBIDEA','adibideak/LETREN_ERAZTUNAK_OSASUNA_ADIBIDEA.xlsx'],
+['IRAKURKETA PARTEKATUA · ADIBIDEA','adibideak/IRAKURKETA_PARTEKATUA_LOKOMOZIO_APARATUAREN_OSASUNA.xlsx']];
+const button=document.getElementById('run'),tbody=document.getElementById('results'),summary=document.getElementById('summary');
+button.addEventListener('click',async()=>{
+ button.disabled=true;summary.textContent='Fitxategiak egiaztatzen…';tbody.replaceChildren();
+ let ok=0;
+ for(const [name,path] of assets){
+  const tr=document.createElement('tr');
+  const label=document.createElement('td');label.textContent=name;tr.append(label);
+  const cell=document.createElement('td');const link=document.createElement('a');link.href=path;link.textContent=path.split('/').pop();link.download='';cell.append(link);tr.append(cell);
+  const status=document.createElement('td');status.className='pending';status.textContent='…';tr.append(status);tbody.append(tr);
+  try{
+   const response=await fetch(path,{cache:'no-store'});
+   if(!response.ok)throw Error('HTTP '+response.status);
+   const b=new Uint8Array(await response.arrayBuffer());
+   if(b.length<4||b[0]!==80||b[1]!==75||b[2]!==3||b[3]!==4)throw Error('XLSX/ZIP sinadurarik ez');
+   status.className='ok';status.textContent='OK · '+Math.round(b.length/1024)+' KB';ok++;
+  }catch(e){status.className='bad';status.textContent='ERROREA · '+e.message;}
+ }
+ summary.textContent=ok+'/'+assets.length+' fitxategi zuzen deskargatuta. Egitura eta jokoen inportazio-probak aparte egin behar dira.';
+ button.disabled=false;
+});
+</script></body></html>
