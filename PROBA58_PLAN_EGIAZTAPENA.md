@@ -68,6 +68,13 @@
 - [x] Ejecución aislada del **código real** de `txantiloiak-prestaketa.js` en un simulador de DOM JavaScript: 10/10 comprobaciones de selección de juego, enlace, etiqueta, descarga y recolocación superadas el 29/11/2026. **No equivale a una ejecución en navegador real.**
 - [ ] **Ez da nabigatzailean exekutatu**: PROBA58 URL argitaratuan edo bere fitxategiak zerbitzatzen dituen tokiko zerbitzari batean ireki eta 10/10 emaitza egiaztatu. Ez du inportatzailea edo Firebase egiaztatzen.
 
+## Verificación de inscripción contra servidor (rama PROBA58)
+
+- [x] Comprobado que `jokoak/08_irak/firebase-config.js` y `V02_JOKOAK/IRAKURKETA_PARTEKATUA/firebase-config.js` son idénticos. Esto **no verifica** que las versiones integradas o publicadas usen el mismo proyecto.
+- [x] En la pantalla independiente del alumno `jokoak/08_irak/index.html`, la comprobación posterior al `runTransaction` usa ahora `getDocFromServer(pr)` en lugar de `getDoc(pr)` (commit `f2d11c29`). Así la comprobación exige respuesta del servidor y no depende de la caché local.
+- [ ] Confirmar en navegador que el participante aparece realmente en el panel docente después de la confirmación del servidor. Una lectura positiva en el alumno **no acredita** visibilidad en el profesor.
+- [ ] Auditar por separado el alumno integrado dentro de `sarrerak.html`: el archivo de 3,7 MB no se pudo recuperar íntegro para comprobar si replica el mismo código; no asumir que la corrección independiente alcanza la pantalla integrada.
+
 ## Precauciones
 
 **No interpretar** una URL existente, un archivo presente o una firma ZIP válida como prueba de que el importador funciona.
