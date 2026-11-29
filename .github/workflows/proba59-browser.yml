@@ -1,0 +1,37 @@
+name: PROBA59 browser verification
+on:
+  push:
+    branches:
+      - proba59-itxiera-20261129
+    paths:
+      - tests/proba59-browser-smoke.mjs
+      - .github/workflows/proba59-browser.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Chromium test runner
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Start local HTTP server
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/proba59-http.log 2>&1 &
+          sleep 2
+      - name: Test eight actual integrated game preparations
+        run: node tests/proba59-browser-smoke.mjs
+      - name: Save screenshots and browser report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proba59-browser-screenshots
+          path: artifacts/proba59-browser/
+          if-no-files-found: ignore
