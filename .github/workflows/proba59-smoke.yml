@@ -16,5 +16,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Audit the integrated 3.7MB game without modifying it
+        run: python tests/proba59-integrated-audit.py
       - name: Check static game contracts (no Firebase mutations)
         run: node --test tests/proba59-smoke.test.mjs
