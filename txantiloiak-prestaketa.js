@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   // Resolve downloads beside this module, never against an unrelated <base> tag.
-  const moduleBase = document.currentScript?.src || document.URL;
+  const moduleBase = document.currentScript?.src || document.baseURI;
   const files=[
     'adibideak/ARGI_UNITATEA_TXANTILOIA_XLSX.xlsx',
     'adibideak/PANEL_EZKUTUAK_TXANTILOIA_XLSX_PROBA01.xlsx',
