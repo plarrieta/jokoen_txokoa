@@ -114,3 +114,10 @@
 - [x] `sarrerak.html` fitxategiko `<base href="https://plarrieta.github.io/jokoen_txokoa/">` zuzendu da `<base href="./">` bihurtuz (`fbcac497`). GitHubeko diff-ean aldaketa hori bakarrik agertzen da.
 - [x] Orain bide erlatiboek sarrerak orria dagoen hedapenaren barruan bilatzen dituzte baliabideak, ez derrigorrez `main` argitalpenean.
 - [ ] Nabigatzaile batean benetako baliabideen URLak eta erantzunak egiaztatu, eta iframe bidezko jokoak/karga XLSX probatu. Aldaketa estatikoa ez da jokagarritasunaren froga.
+
+## Baieztapen zerbitzarikoa derrigorrezkoa (29/11/2026)
+
+- [x] `jokoak/08_irak/index.html`: ikasleak ez du `ERREGISTRATUTA` ikusten `getDocFromServer(pr)` deia amaitu, dokumentua existitzen dela egiaztatu eta `nick` / `uid` bat datozela baieztatu arte (commit `cf93fc3`).
+- [x] Zerbitzariko egiaztapenak huts egiten badu, sarrera-botoia berriro aktibatzen da. Transakzioak lehendik dagoen ikaslearen dokumentua berrerabiltzen du, kontagailua berriro handitu gabe.
+- [ ] Nabigatzaileko benetako proba: ikasleak zerbitzarian baieztapena jasotzen duenean irakaslearen panelean agertzen dela ziurtatu. **Zerbitzariko baieztapenak ez du irakaslearen `onSnapshot` entzungailuaren funtzionamendua frogatzen.**
+- [ ] Bi fitxen kasuak, Edge eta leiho pribatua, zuzenean probatu. `sarrerak.html` bide integratua bereiz aztertu.
