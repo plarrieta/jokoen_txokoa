@@ -118,7 +118,7 @@ function showEnrollmentDiagnostics(){
    status.removeAttribute('title');
  }
 }
-function render(names=[]){$('board').replaceChildren();for(let i=0;i<25;i++){const el=document.createElement('div');el.className='student '+(names[i]?'on':'');if(names[i] && participants[i]?.uid===previousReaderUid)el.classList.add('reader-current');const bulb=document.createElement('span');bulb.className='bulb';const name=document.createElement('span');name.className='nick';name.textContent=names[i]||'';el.append(bulb,name);$('board').append(el);} $('count').textContent=names.length+' / 25 IKASLE ERREGISTRATUTA';if(summaryPhase?.phase==='show' && (!questionPhase||questionPhase.phase==='done')) $('display').textContent=summaryPhase.selectedText||''; else if(questionPhase && questionPhase.phase!=='done') renderQuestionDisplay(); else if(summaryPhase?.phase==='writing') $('display').textContent='LABURPENA: '+(participants.find(p=>p.uid===summaryPhase.selectedUid)?.nick||'AUKERATUTA'); else if(summaryPhase?.phase==='idle') $('display').textContent='IRAKURLEA: '+(participants.find(p=>p.uid===previousReaderUid)?.nick||''); else $('display').textContent=names.length+' IKASLE SARTUTA';showEnrollmentDiagnostics();}
+function render(names=[]){$('board').replaceChildren();for(let i=0;i<25;i++){const el=document.createElement('div');el.className='student '+(names[i]?'on':'');if(names[i] && participants[i]?.uid===previousReaderUid)el.classList.add('reader-current');const bulb=document.createElement('span');bulb.className='bulb';const name=document.createElement('span');name.className='nick';name.textContent=names[i]||'';el.append(bulb,name);$('board').append(el);} $('count').textContent=names.length+' / 25 IKASLE ERREGISTRATUTA';if(summaryPhase?.phase==='show' && (!questionPhase||questionPhase.paragraphIndex!==summaryPhase.paragraphIndex||questionPhase.phase==='done')) $('display').textContent=summaryPhase.selectedText||''; else if(questionPhase && questionPhase.phase!=='done' && (!summaryPhase || questionPhase.paragraphIndex===summaryPhase.paragraphIndex)) renderQuestionDisplay(); else if(summaryPhase?.phase==='writing') $('display').textContent='LABURPENA: '+(participants.find(p=>p.uid===summaryPhase.selectedUid)?.nick||'AUKERATUTA'); else if(summaryPhase?.phase==='idle') $('display').textContent='IRAKURLEA: '+(participants.find(p=>p.uid===previousReaderUid)?.nick||''); else $('display').textContent=names.length+' IKASLE SARTUTA';showEnrollmentDiagnostics();}
 function cleanListeners(){if(stopQuestion){stopQuestion();stopQuestion=null;}if(stopAnswers){stopAnswers();stopAnswers=null;}if(stopSummary){stopSummary();stopSummary=null;}if(stopSubmissions){stopSubmissions();stopSubmissions=null;}if(stopSession){stopSession();stopSession=null;}if(stopParticipants){stopParticipants();stopParticipants=null;}}
 function makePin(){let a=new Uint32Array(1);crypto.getRandomValues(a);return String(100000+a[0]%900000);}
 async function observe(newPin){
@@ -403,15 +403,16 @@ function showLights(correct,wrong){
  $('oks').textContent=String(correct);$('bads').textContent=String(wrong);
 }
 function renderQuestionDisplay(){
- if(!questionPhase||questionPhase.phase==='done')return;
+ if(!questionPhase||questionPhase.phase==='done'||(summaryPhase&&questionPhase.paragraphIndex!==summaryPhase.paragraphIndex))return;
  const q=activeQuestion();
  if(q)$('display').textContent='GALD. '+(questionPhase.paragraphIndex+1)+'.'+(questionPhase.questionIndex+1)+' · '+q.text;
  else $('display').textContent='GALDERAK · KARGATU IRAKURKETA EXCELA';
 }
 function renderQuestionTeacher(){
  const state=questionPhase;
- $('questionTeacher').hidden=!state||state.phase==='done';
- if(!state||state.phase==='done')return;
+ const isCurrent=!!state&&(!summaryPhase||state.paragraphIndex===summaryPhase.paragraphIndex);
+ $('questionTeacher').hidden=!isCurrent||state.phase==='done';
+ if(!isCurrent||state.phase==='done')return;
  const q=activeQuestion(),current=answerList(),good=current.filter(a=>questionCorrect(q,a)).length,bad=current.length-good;
  $('questionStatus').textContent='GALDERA '+(state.questionIndex+1)+' / '+(reading?.questions?.[state.paragraphIndex]?.length||'?')+' · ERANTZUNAK '+current.length+' / '+participants.length;
  $('questionAnswers').replaceChildren();
