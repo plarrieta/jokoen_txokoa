@@ -112,3 +112,8 @@
 - [x] **INTEGRAZIOA MANTENDUTA:** irakasle-pantaila iframe batean dagoenean, lehengo `jt-irak-toggle-fullscreen` mezua gurasoari bidaltzen dio; ez da guraso-leihoaren fullscreen logika ordezkatu.
 - [x] **KODEAN (\`b301cf2\`):** erregresio-proban bi bide horien presentzia eta Esc egoera egiaztatzen dira.
 - [ ] **EZ FROGATUTA BISUALKI:** iframe barruko parent listenerra edo nabigatzaileak fullscreen baimena ematen duen. `sarrerak.html` fitxategi integratuak oraindik aparteko egiaztapena behar du. Ez da `main` aldatu.
+
+## PROBA59 — IRAKURKETA: paragrafo berriko laburpena eta aurreko galdera
+- [x] **KODEAN (\`54b9fba\`):** irakasle-pantailako \`render()\`, \`renderQuestionDisplay()\` eta \`renderQuestionTeacher()\` funtzioak zuzendu dira. Aurreko paragrafoko galdera dokumentua Firestore-n oraindik egoteak ez du oraingo paragrafoko laburpena estaltzen.
+- [x] **AUTOMATIKOKI FROGATUTA (\`baa6a60\`):** paragrafoko indexaren kontratuaren test estatikoa gehitu da eta GitHub Actions \`46292604819\` exekuzioa **success** emaitzarekin amaitu da.
+- [ ] **EZ FROGATUTA:** jokalari errealekin amaierako laburpena eta galdera sekuentzia, eta sarrerak.html barruko aldaera integratua. \`main\` ez da aldatu.
