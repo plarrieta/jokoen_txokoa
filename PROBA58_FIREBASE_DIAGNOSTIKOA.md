@@ -44,3 +44,11 @@ Ez aldatu Firebase arauak edo erabiltzaile-identifikazioa sintoma bakar baten ar
 - [x] `jokoak/08_irak/irakaslea.html`: parte-hartzaileen `onSnapshot` entzungailuak `includeMetadataChanges:true` erabiltzen du, `snapshot.metadata.fromCache` aldaketak ere jasotzeko (commit `29355fe`).
 - [x] Zerrenda cachetik badator, `KACHEKO DATUAK` agertzen da. Zerbitzaritik datorrenean, kontagailuaren eta ikusgai dauden dokumentuen arteko diagnostiko normala itzultzen da.
 - [ ] Benetako proba: bi gailu, irakaslearen nabigatzailea eta ikaslearena; sare-konexioaren eta Firestore arauen egoera egiaztatu. Cacheko datuak izatea ez da, berez, Firebase arauen hutsegitearen froga.
+
+## 29/11 — Sarrera bateratuko irakasle-panelaren sinkronizazioa
+
+- [x] Egiaztatuta: `sarrerak.html` fitxategiak `jt-irak-functional-proba32` scriptaren barruan irakaslearen HTML osoa dauka `gameDocument` gisa, eta `iframe.srcdoc` bidez abiarazten du. Beraz, `jokoak/08_irak/irakaslea.html`-en egindako aldaketak **ez dira automatikoki** sarrera bateratuan azaltzen.
+- [x] `sarrerak.html`-ko txertatutako irakasle-kodeari parte-hartzaileen zerbitzariko kontagailua, cachearen detekzioa (`includeMetadataChanges`) eta listener erroreen diagnostikoa gehitu zaizkio (commit `86b2162`). Kanpoko egitura, CSS, Firebase arauak eta beste zazpi jokoak ez dira aldatu.
+- [x] Txertatutako `gameDocument` katea JSON deskodetu, aldaketak zortzi aingura bakarretan aplikatu eta berriro kodetu da; kanpoko HTMLaren aurreko/ondorengo edukia bytez berdin mantendu da.
+- [ ] Nabigatzaileko benetako proba: menu nagusitik IRAKURKETA PARTEKATUA ireki eta irakaslearen kontrolak, PINa, bi ikasleen zerrenda eta cache/errore abisuak egiaztatu. Ez dago zuzeneko Firebase probaren frogarik.
+- [ ] Ikaslearen esteka bereizia eta `DEFINIZIOEN TXAPELKETA`ren fitxa-bikoizketa bereiz aztertu; irakaslearen integrazioaren konponketak ez ditu bi bide horiek automatikoki egiaztatzen.
