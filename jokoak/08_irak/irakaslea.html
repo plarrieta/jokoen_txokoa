@@ -88,11 +88,18 @@ $('fileToggle').onclick=()=>fold('fileSection','fileBody','fileInfo','fileToggle
 function message(t,bad=false){$('state').textContent=t;$('state').className='notice '+(bad?'error':'');}
 
 let serverParticipantCount=null;
+let participantListenerError=null;
 let auth,db,uid=null,pin=null,stopSession=null,stopParticipants=null,stopSummary=null,stopSubmissions=null,stopQuestion=null,stopAnswers=null,participants=[],reading=null,paragraphIndex=0,usedReaders=[],round=0,selecting=false,previousReaderUid=null,summaryPhase=null,submissions=[],usedSummarizers=[],questionPhase=null,answers=[],autoPublishing=false,questionBusy=false;
 // Sesioa fitxan gordetzen da; beste fitxek ez dute irakaslea ordezkatzen.
 
 function showEnrollmentDiagnostics(){
  if(!pin)return;
+ if(participantListenerError){
+   $('status-conn').textContent='IKASLEAK: KONEXIO-ERROREA';
+   $('count').textContent='IKASLEEN KONEXIO-ERROREA: '+participantListenerError;
+   $('count').setAttribute('role','alert');
+   return;
+ }
  const visible=participants.length;
  const server=serverParticipantCount;
  const status=$('status-conn');
@@ -111,7 +118,7 @@ function cleanListeners(){if(stopQuestion){stopQuestion();stopQuestion=null;}if(
 function makePin(){let a=new Uint32Array(1);crypto.getRandomValues(a);return String(100000+a[0]%900000);}
 async function observe(newPin){
  cleanListeners();
- pin=newPin;serverParticipantCount=null;participants=[];summaryPhase=null;questionPhase=null;answers=[];render();submissions=[];autoPublishing=false;watchQuestions(newPin);
+ pin=newPin;serverParticipantCount=null;participantListenerError=null;participants=[];summaryPhase=null;questionPhase=null;answers=[];render();submissions=[];autoPublishing=false;watchQuestions(newPin);
  watchSummaries(newPin);
  $('pin').textContent=pin;
  $('copy').disabled=false;$('copyPin').disabled=false;$('closeSession').disabled=false;
@@ -123,6 +130,8 @@ async function observe(newPin){
    if(!s.data().open)message('Saioa itxita dago.');
  },e=>message('Saioa entzutean: '+errorText(e),true));
  stopParticipants=onSnapshot(collection(db,'irakurketa_saioak',pin,'partehartzaileak'),s=>{
+   participantListenerError=null;
+   $('count').removeAttribute('role');
    // Do not exclude legacy participants that lack joinedAt: order locally instead.
    const sorted=s.docs.slice().sort((a,b)=>{
      const ta=a.data().joinedAt?.toMillis?.()??Number.MAX_SAFE_INTEGER;
@@ -132,11 +141,9 @@ async function observe(newPin){
    participants=sorted.slice(0,25).map(x=>({uid:x.id,nick:x.data().nick}));
    render(participants.map(x=>x.nick));showEnrollmentDiagnostics();updatePickStatus();renderSummaryChoices();
  },e=>{
-   const note='IKASLEEN KONEXIO-ERROREA: '+errorText(e);
-   $('status-conn').textContent='IKASLEAK: KONEXIO-ERROREA';
-   $('count').textContent=note;
-   $('count').setAttribute('role','alert');
-   message('Ikasleak entzutean: '+errorText(e),true);
+   participantListenerError=errorText(e);
+   showEnrollmentDiagnostics();
+   message('Ikasleak entzutean: '+participantListenerError,true);
  });
  // V16ko arauek oraindik ez dute /kontrola/egoera irakurtzen uzten.
  // Aukerako berreskuratze honek ez du saioaren sorkuntza edo berreskuratzea hondatuko.
