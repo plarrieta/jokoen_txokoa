@@ -54,6 +54,13 @@
 - [x] Comparadas las hojas y columnas de IRAKURKETA PARTEKATUA con `jokoak/08_irak/xlsx-reader.js`: exige `IRAKURKETA`, `PARAGRAFOAK`, `GALDERAK`, título en B4, texto a partir de fila 4 y 1–3 preguntas por párrafo; tipos `AUKERAK`, `EGIA_GE_ZURRA` o `LABURRA`. La pantalla del profesor llama a `window.IP_readWorkbook`.
 - [ ] Importar un XLSX rellenado desde la plantilla en una sesión de prueba real y comprobar todas las fases de lectura.
 
+## LETREN ERAZTUNAK — compatibilidad heredada
+
+- [x] Inspeccionado `V02_JOKOAK/LETREN_ERAZTUNA_TXOKO_V02.html`: el cargador histórico usa `accept=".csv,text/csv"` y lee texto CSV con las columnas `BILDUMA`, `LETRA`, `MOTA`, `GALDERA`, `ERANTZUNA`; exige 18 letras por colección.
+- [x] La plantilla XLSX nueva conserva esos encabezados, los valores `HASTEN` / `DAUKA` y la exigencia de 18 letras en las instrucciones.
+- [ ] **No asumir** que la antigua versión CSV demuestra compatibilidad XLSX de la versión integrada `sarrerak.html`. Probar una colección de 18 preguntas cargada desde un XLSX real y verificar los selectores de ambos equipos.
+- [ ] Verificar que cambiar entre juegos actualiza el enlace de descarga mediante el botón de preparación, no solo en los catálogos estáticos.
+
 ## Precauciones
 
 **No interpretar** una URL existente, un archivo presente o una firma ZIP válida como prueba de que el importador funciona.
