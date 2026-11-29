@@ -652,10 +652,36 @@ $('exportPdf').onclick=()=>doExport('pdf');
   if(prep)prep.addEventListener('click',e=>{e.preventDefault();returnToEntry();});
   const oldBack=document.getElementById('backToSetup');
   if(oldBack)oldBack.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();returnToEntry();},true);
-  // Ask the parent document to enter fullscreen so its iframe is also visible.
-  if(full)full.addEventListener('click',e=>{e.preventDefault();
-   try{parent.postMessage({type:'jt-irak-toggle-fullscreen'},'*');}catch(_){full.title='Erabili F11 nabigatzailean';}
-  });
+  // Integrated: let JOKOEN TXOKOA make the full frame fullscreen.
+  // Standalone: toggle this document directly (a parent message has no listener).
+  if(full){
+   const refreshLabel=()=>{
+    if(window.parent!==window)return;
+    const active=!!document.fullscreenElement;
+    full.textContent=active?'PANTAILA OSOTIK IRTEN':'PANTAILA OSOA';
+    full.setAttribute('aria-pressed',String(active));
+   };
+   document.addEventListener('fullscreenchange',refreshLabel);
+   refreshLabel();
+   full.addEventListener('click',async e=>{
+    e.preventDefault();
+    if(window.parent!==window){
+     try{parent.postMessage({type:'jt-irak-toggle-fullscreen'},'*');}
+     catch(_){full.title='Erabili F11 nabigatzailean';}
+     return;
+    }
+    try{
+     if(document.fullscreenElement){
+      await document.exitFullscreen();
+     }else if(document.documentElement.requestFullscreen){
+      await document.documentElement.requestFullscreen();
+     }else{
+      full.title='Erabili F11 nabigatzailean';
+     }
+    }catch(_){full.title='Pantaila osoa blokeatuta dago; erabili F11';}
+    refreshLabel();
+   });
+  }
  };
  document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init();
 })();
