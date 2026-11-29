@@ -40,6 +40,12 @@ await runTransaction(db,async tx=>{
 });
 $('pin').disabled=true;$('nick').disabled=true;$('join').hidden=true;
 $('joined').hidden=false;$('greeting').textContent=nick;message('Saioan erregistratuta.');currentPin=pin;watchSummaryStage(pin,nick);watchQuestions(pin);
+// Confirm the participant document is readable after the transaction succeeds.
+// This distinguishes successful local join from a missing Firestore document.
+getDoc(pr).then(snapshot=>{
+ if(!snapshot.exists())message('KONTUZ: ez da ikaslearen erregistroa aurkitu zerbitzarian.',true);
+ else if(snapshot.data().nick!==nick)message('KONTUZ: erregistratutako ezizena ez dator bat.',true);
+}).catch(err=>message('Erregistroa egiaztatzean: '+errorText(err),true));
 // V17.2: entzun lehenik kontrola; irakurgaiak dokumentua hautatutako
 // irakurleak soilik irekitzen du. Horrela saihesten dugu baimenik gabeko
 // irakurketa-harpidetza saioa hasi bezain laster.
