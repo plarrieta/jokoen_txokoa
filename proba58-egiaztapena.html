@@ -13,7 +13,7 @@ table{width:100%;border-collapse:collapse;margin:20px 0}th,td{text-align:left;pa
 <button id="run" type="button">7 FITXATEGIAK EGIAZTATU</button>
 <p id="summary" class="note" role="status" aria-live="polite">Egin klik egiaztatzeko.</p>
 <table><thead><tr><th>Jokoa</th><th>Fitxategia</th><th>Egoera</th></tr></thead><tbody id="results"></tbody></table>
-<p class="note">DEFINIZIOEN TXAPELKETA: zuzenean sortutako definizioak erabiltzen ditu; ez du XLSX kargarik behar. Beste bi fitxategiak adibideak dira, ez txantiloi hutsak.</p>
+<p class="note">DEFINIZIOEN TXAPELKETA: zuzenean sortutako definizioak erabiltzen ditu; ez du XLSX kargarik behar. Zazpi fitxategiak txantiloiak dira; edukiak eta jokoan inportatzea egiaztatu behar dira.</p>
 <script>
 'use strict';
 const assets=[
@@ -22,8 +22,8 @@ const assets=[
 ['NOR DA NOR?','adibideak/NOR_DA_NOR_TXANTILOIA_XLSX_PROBA01.xlsx'],
 ['TRIVIAL','adibideak/TRIVIAL_TXANTILOIA_XLSX_PROBA01.xlsx'],
 ['BINGO!','adibideak/BINGO_TXANTILOIA_XLSX_PROBA01.xlsx'],
-['LETREN ERAZTUNAK · ADIBIDEA','adibideak/LETREN_ERAZTUNAK_OSASUNA_ADIBIDEA.xlsx'],
-['IRAKURKETA PARTEKATUA · ADIBIDEA','adibideak/IRAKURKETA_PARTEKATUA_LOKOMOZIO_APARATUAREN_OSASUNA.xlsx']];
+['LETREN ERAZTUNAK','adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx'],
+['IRAKURKETA PARTEKATUA','adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx']];
 
 // Read the ZIP central directory: works without external libraries and does not
 // decompress or execute workbook content.
