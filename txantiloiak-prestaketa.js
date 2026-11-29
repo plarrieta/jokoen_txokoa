@@ -2,6 +2,8 @@
    Ez aldatu Firebase, jokoko kontrolak edo XLSX inportatzailea. */
 (() => {
   'use strict';
+  // Resolve downloads beside this module, never against an unrelated <base> tag.
+  const moduleBase = document.currentScript?.src || document.URL;
   const files=[
     'adibideak/ARGI_UNITATEA_TXANTILOIA_XLSX.xlsx',
     'adibideak/PANEL_EZKUTUAK_TXANTILOIA_XLSX_PROBA01.xlsx',
@@ -29,7 +31,7 @@
     const isExample=false;
     const isLiveDefinition=i===6;
     const destination=files[i] || 'txantiloiak.html#jokoa-'+i;
-    const href=new URL(destination,document.baseURI).href;
+    const href=new URL(destination,moduleBase).href;
     if(btn.href!==href)btn.href=href;
     if(files[i]){
       if(!btn.hasAttribute('download'))btn.setAttribute('download','');
