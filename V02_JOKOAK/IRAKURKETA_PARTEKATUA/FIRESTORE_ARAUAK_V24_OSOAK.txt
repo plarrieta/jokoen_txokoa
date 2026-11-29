@@ -106,7 +106,7 @@ service cloud.firestore {
         allow get: if teacher() || (student() && resource.data.author == ownerUid(id));
         allow list: if teacher();
         allow create: if registered(id)
-          && sessionPhase(id) in ['vote0','vote1','improvedvote']
+          && sessionPhase(id) in ['vote0','vote1','vote2','improvedvote']
           && voteId == ownerUid(id) + '_' + sessionPhase(id)
           && request.resource.data.keys().hasAll(['author','candidate','stage','createdAt'])
           && request.resource.data.keys().hasOnly(['author','candidate','stage','createdAt'])
@@ -121,6 +121,9 @@ service cloud.firestore {
             || (sessionPhase(id) == 'vote1'
               && get(definitionPath(id,request.resource.data.candidate)).data.stage == 'write'
               && request.resource.data.candidate in get(sessionPath(id)).data.finalists)
+            || (sessionPhase(id) == 'vote2'
+              && get(definitionPath(id,request.resource.data.candidate)).data.stage == 'write'
+              && request.resource.data.candidate in get(sessionPath(id)).data.secondFinalists)
             || (sessionPhase(id) == 'improvedvote'
               && (
                 get(definitionPath(id,request.resource.data.candidate)).data.stage == 'improve'
