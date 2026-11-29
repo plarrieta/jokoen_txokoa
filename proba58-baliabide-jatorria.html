@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROBA58 — Baliabideen jatorria</title>
+<style>body{font:16px system-ui;background:#101625;color:#f5f7fb;max-width:950px;margin:2rem auto;padding:1rem}a{color:#8edbff}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#202a3b;padding:1rem;border-radius:.5rem}iframe{width:100%;height:520px;border:2px solid #6c809e;border-radius:.5rem}.ok{color:#80eda4}.bad{color:#ffb5a7}.warn{color:#ffde8a}</style></head>
+<body><h1>PROBA58 — Baliabideen jatorriaren egiaztapena</h1>
+<p>Honek <code>sarrerak.html</code> probaren toki berean irekitzen du. Ez da Firebase edo XLSX inportazio proba.</p>
+<p id="status">Aztertzen...</p><pre id="result"></pre><iframe id="app" src="./sarrerak.html" title="PROBA58 sarrerak proba"></iframe>
+<script>
+const $=id=>document.getElementById(id);
+$('app').addEventListener('load',()=>{
+ try {
+  const d=$('app').contentDocument;
+  if(!d)throw Error('Ezin da iframe-a irakurri (beste jatorri bat)');
+  const base=d.baseURI;
+  const frame=d.location.href;
+  const scripts=[...d.scripts].map(x=>x.src).filter(Boolean);
+  const css=[...d.querySelectorAll('link[rel="stylesheet"]')].map(x=>x.href);
+  const resources=[...scripts,...css];
+  const relevant=resources.filter(x=>/txantiloiak-prestaketa\.(js|css)/.test(x));
+  const mainRoot='https://plarrieta.github.io/jokoen_txokoa/';
+  const testingMain=frame.startsWith(mainRoot) && !frame.includes('/proba58');
+  const diverted=relevant.filter(x=>x.startsWith(mainRoot) && !frame.startsWith(mainRoot));
+  const absent=['txantiloiak-prestaketa.js','txantiloiak-prestaketa.css'].filter(n=>!relevant.some(x=>x.includes(n)));
+  const lines=[
+   'Orriaren URL: '+frame,
+   'baseURI: '+base,
+   'PROBA58 JS/CSS: '+(relevant.length?relevant.join('\n'):'EZ DIRA AURKITU'),
+   'BESTE JATORRIRA BIDERATUTA: '+(diverted.length?diverted.join('\n'):'Ez'),
+   'FALTA: '+(absent.length?absent.join(', '):'Ezer ez'),
+   'OHARRA: benetako sarrerak orriko <base> etiketak probako baliabideak main-era bidera ditzake.'
+  ];
+  $('result').textContent=lines.join('\n\n');
+  if(testingMain || diverted.length || absent.length){
+    $('status').className='bad';
+    $('status').textContent='EZ GAINDITUA: argitaratutako main edo baliabide nahasiak. Ez hartu PROBA58 egiaztatutzat.';
+  } else {
+    $('status').className='warn';
+    $('status').textContent='Jatorria itxuraz egokia. Egiaztatu sareko erantzunak eta gero egin jolas-probak.';
+  }
+ }catch(e){$('status').className='bad';$('status').textContent='EZIN EGIAZTATU';$('result').textContent=String(e);}
+});
+</script></body></html>
