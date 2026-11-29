@@ -12,7 +12,7 @@
 <section id="classSummary" class="summary-show" hidden><h2>PARAGRAFOAREN LABURPENA</h2><div id="classSummaryText"></div></section><section id="questionForm" class="summary-form" hidden><h2 id="questionTitle">GALDERA</h2><div id="questionText"></div><div id="questionOptions"></div><input id="shortAnswer" type="text" maxlength="300" hidden placeholder="Idatzi erantzuna"><button id="sendAnswer" class="primary">BIDALI ERANTZUNA</button><div id="answerInfo" class="notice"></div></section>
 <div class="notice">V24 · IRAK. → LABUR. → GALD.</div>
 </div></div><script src="firebase-config.js"></script><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
-import {initializeAuth,browserSessionPersistence,signInWithEmailAndPassword,signInAnonymously,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js';
+import {initializeAuth,browserSessionPersistence,signInWithEmailAndPassword,signInAnonymously,signOut,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js';
 import {getFirestore,doc,collection,getDoc,setDoc,runTransaction,onSnapshot,query,orderBy,serverTimestamp,updateDoc,writeBatch} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
 const $=id=>document.getElementById(id);
 const cfg=window.IP_FIREBASE_CONFIG;
@@ -29,17 +29,40 @@ if(!/^\d{6}$/.test(pin)){message('Sei digituko PINa idatzi.',true);return;}
 if(nick.length<2||nick.length>18){message('Ezizena 2-18 karakterekoa izan behar da.',true);return;}
 busy=true;$('join').disabled=true;
 try{
-const sr=doc(db,'irakurketa_saioak',pin),pr=doc(db,'irakurketa_saioak',pin,'partehartzaileak',userId);
-await runTransaction(db,async tx=>{
-  const [ss,ps]=await Promise.all([tx.get(sr),tx.get(pr)]);
-  if(!ss.exists()||!ss.data().open)throw Error('PINa ez dago aktibo.');
-  if(ps.exists()){if(ps.data().nick!==nick)throw Error('Gailu hau beste ezizen batekin sartuta dago.');return;}
-  if(ss.data().participantCount>=25)throw Error('25 lekuak beteta daude.');
-  tx.update(sr,{participantCount:ss.data().participantCount+1});
-  tx.set(pr,{uid:userId,nick,joinedAt:serverTimestamp()});
-});
+const sr=doc(db,'irakurketa_saioak',pin);
+let pr,identityRefreshed=false;
+// A duplicated tab may inherit the anonymous Firebase session of the first
+// student. Retry once with a fresh tab-local identity only when nick collides.
+for(let attempt=0;attempt<2;attempt++){
+  pr=doc(db,'irakurketa_saioak',pin,'partehartzaileak',userId);
+  try{
+    await runTransaction(db,async tx=>{
+      const [ss,ps]=await Promise.all([tx.get(sr),tx.get(pr)]);
+      if(!ss.exists()||!ss.data().open)throw Error('PINa ez dago aktibo.');
+      if(ps.exists()){
+        if(ps.data().nick!==nick)throw Error('ANON_UID_COLLISION');
+        return; // Same student reconnecting; do not increment the count.
+      }
+      if(ss.data().participantCount>=25)throw Error('25 lekuak beteta daude.');
+      tx.update(sr,{participantCount:ss.data().participantCount+1});
+      tx.set(pr,{uid:userId,nick,joinedAt:serverTimestamp()});
+    });
+    break;
+  }catch(e){
+    if(e.message==='ANON_UID_COLLISION' && attempt===0){
+      // browserSessionPersistence isolates this tab from other ordinary tabs.
+      await signOut(auth);
+      const fresh=await signInAnonymously(auth);
+      userId=fresh.user.uid;
+      identityRefreshed=true;
+      continue;
+    }
+    if(e.message==='ANON_UID_COLLISION')throw Error('Beste ikasle batek identifikatzaile bera du. Ireki beste leiho pribatu bat.');
+    throw e;
+  }
+}
 $('pin').disabled=true;$('nick').disabled=true;$('join').hidden=true;
-$('joined').hidden=false;$('greeting').textContent=nick;message('Saioan erregistratuta.');currentPin=pin;watchSummaryStage(pin,nick);watchQuestions(pin);
+$('joined').hidden=false;$('greeting').textContent=nick;message(identityRefreshed?'Saioan erregistratuta. Fitxa honetarako identifikatzaile berria sortu da.':'Saioan erregistratuta.');currentPin=pin;watchSummaryStage(pin,nick);watchQuestions(pin);
 // Confirm the participant document is readable after the transaction succeeds.
 // This distinguishes successful local join from a missing Firestore document.
 getDoc(pr).then(snapshot=>{
