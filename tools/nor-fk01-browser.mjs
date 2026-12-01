@@ -36,7 +36,7 @@ try {
   const firstDescription=await f.locator('#board .tile .formula').first().innerText();
   assert.match(firstDescription,/Gorputz baten masa/);
   console.log('FK01_16_CONCEPTS_18_REAL_QUESTIONS_OK');
-  const q=f.locator('#questionButtons .option').filter({hasText:'Neurtu daitekeen magnitude fisikoa al da?'});
+  const q=f.locator('#questionButtons .option').filter({hasText:'Magnitude fisiko neurgarria al da?'});
   await q.click();
   const answer=await f.locator('#answerText').innerText();
   assert.ok(answer==='BAI'||answer==='EZ');
