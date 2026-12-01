@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARGI · JARDUEREN BANKUA · 50 UNITATE</title>
+<style>
+:root{color-scheme:dark;font-family:Verdana,Arial,sans-serif;background:#061b30;color:#f5fbff}
+*{box-sizing:border-box}
+body{margin:0;padding:0;background:#061b30}
+main{width:100%;margin:0 auto;border:1px solid #23c9f5;border-radius:4px;padding:12px;background:#082441}
+h1{font-size:clamp(13px,1.8vw,18px);margin:0 0 7px;color:#ffe178;font-weight:900}
+.small{font-size:11px;color:#b8d5e6;line-height:1.55;margin:5px 0 11px}
+.filters{display:grid;grid-template-columns:1fr 1.15fr;gap:8px;margin:12px 0}
+label{font-weight:bold;font-size:10px;color:#adf2ff;display:flex;flex-direction:column;gap:5px}
+input,select{width:100%;min-width:0;background:#0a1d37;color:#f4faff;border:1px solid #6abaff;border-radius:3px;padding:10px;font-size:12px}
+#count{color:#d7e8f4;font-size:11px;margin:8px 0}
+#list{display:flex;flex-direction:column;gap:6px;max-height:350px;overflow-y:auto;scrollbar-color:#4bc1e6 #082344}
+.item{border:1px solid #6a9bc0;background:#092950;border-radius:5px;padding:10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+.main{color:#fff;font-size:12px;font-weight:800;line-height:1.4}.sub{color:#a5c7e5;font-size:10px;margin-top:3px}
+.actions{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.act{border:1px solid #67bbff;background:#15558a;color:#fff;cursor:pointer;text-align:center;border-radius:4px;padding:8px 9px;text-decoration:none;font-size:10px;font-weight:900;white-space:nowrap;line-height:1.25}
+.act:hover,.act:focus-visible{background:#207cb1;outline:1px solid #ffdc61}
+.act.dl{background:#0b6252;border-color:#60dfb8}
+.special{color:#ffdc86;font-size:10px;font-style:italic;max-width:145px;text-align:right}
+#state{min-height:20px;margin-top:10px;color:#ffe87c;font-size:11px;line-height:1.5}
+@media(max-width:710px){.filters{grid-template-columns:1fr}.item{grid-template-columns:1fr}.actions{justify-content:flex-start}.act{flex:1;min-width:95px}.special{max-width:none;text-align:left}}
+</style>
+</head>
+<body>
+<main>
+<h1>JARDUEREN BANKUA · ARGI</h1>
+<p class="small">Hautatu arloa eta unitatea. <strong>JOKATU</strong>: jokoa ireki. <strong>ESTEKA KOPIATU</strong>: Classroomerako. <strong>XLSX DESKARGATU</strong>: edukia editatzeko kopia.</p>
+<div class="filters">
+<label for="subject">ARLOA<select id="subject"><option value="">GUZTIAK · Arlo guztiak</option></select></label>
+<label for="query">GAIA / UNITATEA<input id="query" type="search" placeholder="Kodea edo unitatearen izena…"></label>
+</div>
+<div id="count" aria-live="polite">50 unitate</div>
+<section id="list" aria-label="ARGIren 50 unitateak"></section>
+<div id="state" role="status">Bankua kargatzen…</div>
+</main>
+<script src="argi-bankua.js" defer></script>
+</body></html>
