@@ -2,7 +2,7 @@ name: ARGI 50 bank and downloadable XLSX browser verification
 on:
   push:
     branches: [argi-50-bankua-20261201]
-    paths: [.github/workflows/argi-bank-browser.yml]
+    paths: [.github/workflows/argi-bank-browser.yml, tools/argi-bank-browser.mjs, tools/argi-xlsx-validate.py]
 permissions:
   contents: read
 jobs:
