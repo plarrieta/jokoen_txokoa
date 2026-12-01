@@ -1,0 +1,13 @@
+name: ARGI setup only inspection
+on:
+  push:
+    branches: [botoiak-bateratu-20261201]
+    paths: [.github/workflows/inspect-argi-only.yml]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/inspect-argi-only.py
