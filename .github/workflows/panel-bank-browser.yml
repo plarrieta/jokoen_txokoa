@@ -1,0 +1,24 @@
+name: Validate 50 Panel Ezkutuak bank workbooks and live catalog
+on:
+  push:
+    branches: [panel-50-unitateak-20261201]
+    paths: [.github/workflows/panel-bank-browser.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/panel-50-validate.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/panel-http.log 2>&1 &
+          sleep 2
+          node tools/panel-bank-browser.mjs
