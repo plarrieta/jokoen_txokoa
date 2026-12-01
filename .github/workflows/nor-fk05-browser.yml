@@ -1,0 +1,32 @@
+name: Browser-check FK05 NOR DA NOR before publication
+on:
+  push:
+    branches: [nor-fk05-kalitatezko-bankua-20261201]
+    paths: [.github/workflows/nor-fk05-browser.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-audit --no-fund playwright@1.58.2
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/fk05-http.log 2>&1 &
+          sleep 2
+          node tools/nor-fk05-browser.mjs
+      - run: |
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from xml.etree import ElementTree as ET
+          p='/tmp/NOR_FK05_BANK.xlsx'
+          with ZipFile(p) as z:
+              assert z.testzip() is None
+              rows=ET.fromstring(z.read('xl/worksheets/sheet1.xml')).findall('.//{*}row')
+              assert len(rows)==17
+          print('FK05_BROWSER_DOWNLOADED_XLSX_VALID')
+          PY
