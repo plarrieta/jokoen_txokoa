@@ -2,7 +2,7 @@ name: Browser-check FK01 NOR DA NOR before publication
 on:
   push:
     branches: [nor-fk01-materiaren-propietateak-20261201]
-    paths: [.github/workflows/nor-fk01-browser.yml]
+    paths: [.github/workflows/nor-fk01-browser.yml, tools/nor-fk01-browser.mjs]
 permissions:
   contents: read
 jobs:
