@@ -1,0 +1,21 @@
+id,izena,azalpena,Zenbaki osoa da?,"Zenbaki arrunta da? (1, 2, 3...)",Zero da?,Negatiboa da?,Positiboa da?,Hamartar ez-osoa da?,Balio absolutua 5 baino handiagoa da?,Balio absolutua 10 edo handiagoa da?,Balio absolutua 3 baino txikiagoa da?,Zenbaki oso bikoitia da?,Zenbaki oso bakoitia da?,Zenbaki oso positiboen artean 3ren multiploa da?,Zenbaki osoen artean 5en multiploa da?,Zenbaki oso positiboen artean zenbaki lehena da?,2 baino handiagoa da?,5 baino txikiagoa da?,-2 baino txikiagoa da?,10 baino txikiagoa da?,"0 eta 5 artean dago, bi muturrak kenduta?","5 eta 10 artean dago, bi muturrak kenduta?",Dezimalak idazteko komaren ondoren zifra bat dauka?,Dezimalak idazteko komaren ondoren bi zifra dauzka?,Zenbaki oso negatiboa da?,Hamartar negatiboa da?,12ren zatitzaile positibo osoa da?,Karratu perfektu positiboa da?,10 baino handiagoa da?,Zenbaki oso negatiboa eta bikoitia da?
+MA01-01,-12,"-12: zenbaki osoa, negatiboa, bikoitia.",BAI,EZ,EZ,BAI,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI
+MA01-02,-8,"-8: zenbaki osoa, negatiboa, bikoitia.",BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI
+MA01-03,-5,"-5: zenbaki osoa, negatiboa, bakoitia.",BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,BAI,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ
+MA01-04,-3,"-3: zenbaki osoa, negatiboa, bakoitia.",BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ
+MA01-05,-1,"-1: zenbaki osoa, negatiboa, bakoitia.",BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ
+MA01-06,0,"0: zenbaki osoa, zeroa, bikoitia.",BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+MA01-07,1,"1: zenbaki osoa, positiboa, bakoitia.",BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ
+MA01-08,2,"2: zenbaki osoa, positiboa, bikoitia.",BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,BAI,EZ,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA01-09,3,"3: zenbaki osoa, positiboa, bakoitia.",BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,BAI,BAI,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA01-10,4,"4: zenbaki osoa, positiboa, bikoitia.",BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ
+MA01-11,5,"5: zenbaki osoa, positiboa, bakoitia.",BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+MA01-12,6,"6: zenbaki osoa, positiboa, bikoitia.",BAI,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA01-13,8,"8: zenbaki osoa, positiboa, bikoitia.",BAI,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+MA01-14,9,"9: zenbaki osoa, positiboa, bakoitia.",BAI,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ
+MA01-15,10,"10: zenbaki osoa, positiboa, bikoitia.",BAI,BAI,EZ,EZ,BAI,EZ,BAI,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+MA01-16,12,"12: zenbaki osoa, positiboa, bikoitia.",BAI,BAI,EZ,EZ,BAI,EZ,BAI,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ
+MA01-17,15,"15: zenbaki osoa, positiboa, bakoitia.",BAI,BAI,EZ,EZ,BAI,EZ,BAI,BAI,EZ,EZ,BAI,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ
+MA01-18,"0,5","0,5: hamartar finitua, positiboa.",EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+MA01-19,"-1,5","-1,5: hamartar finitua, negatiboa.",EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ
+MA01-20,"2,25","2,25: hamartar finitua, positiboa.",EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ
