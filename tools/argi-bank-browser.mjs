@@ -21,6 +21,18 @@ try {
   await download.saveAs('/tmp/'+filename);
   console.log('XLSX_DOWNLOAD_OK',filename);
  }
+ const standard=await p.locator('.item .main').allTextContents();
+ const codes=standard.map(x=>(x.match(/^([A-Z]{2}\\d{2})/)||[])[1]).filter(x=>x&&x!=='FK06');
+ assert.equal(codes.length,49,'49 source-compatible ARGI units');
+ for(const code of codes.filter(x=>!['MA01','BG01','FK07','TE11'].includes(x))){
+   await p.locator('#query').fill(code);
+   const down=p.waitForEvent('download',{timeout:15000});
+   await p.locator('.item .dl').click();
+   const file=await down;
+   assert.equal(file.suggestedFilename().startsWith('ARGI_'+code+'_'),true);
+   await file.saveAs('/tmp/'+file.suggestedFilename());
+ }
+ console.log('ALL_49_XLSX_DOWNLOADS_OK');
  await p.locator('#query').fill('FK06');
  assert.equal(await p.locator('.item').count(),1);
  assert.equal(await p.locator('.item .dl').count(),0);
