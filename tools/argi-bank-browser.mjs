@@ -59,5 +59,18 @@ try {
  await view.getByText('50 / 50 unitate').waitFor({timeout:15000});
  assert.equal(await view.locator('.item').count(),50);
  console.log('ARGI_INTEGRATED_BANK_50_OK');
+ await p.locator('#jtUnifiedLocal').click();
+ const fileInput=p.locator('#jtArgiLocalBlock input[type=file]');
+ console.log('ARGI_LOCAL_INPUT_COUNT',await fileInput.count());
+ if(await fileInput.count()){
+   await fileInput.setInputFiles('/tmp/ARGI_MA01_PX01.xlsx');
+   await p.waitForTimeout(450);
+   const detail=await p.evaluate(()=>({
+     notice:document.getElementById('jtArgiLocalBlock')?.innerText.slice(-1300),
+     option:document.getElementById('jtUnitMode')?.value,
+     buttonIds:[...document.querySelectorAll('#jtArgiLocalBlock button')].map(e=>[e.id,e.textContent.trim().slice(0,50)])
+   }));
+   console.log('ARGI_XLSX_LOCAL_IMPORT_RESULT',JSON.stringify(detail));
+ }
  await p.close();
 } finally {await b.close()}
