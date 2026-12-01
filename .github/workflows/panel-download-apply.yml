@@ -1,0 +1,20 @@
+name: Add XLSX download to Panel Ezkutuak cards
+on:
+  push:
+    branches: [panel-descargas-20261201]
+    paths: [.github/workflows/panel-download-apply.yml]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/panel-download-apply.py
+      - run: |
+          git diff --check
+          git add -- sarrerak.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Panel Ezkutuak: download original XLSX directly beside each HAUTATU button"
+          git push origin HEAD:panel-descargas-20261201
