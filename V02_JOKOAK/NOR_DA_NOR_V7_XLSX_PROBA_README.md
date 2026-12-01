@@ -20,3 +20,10 @@ Bankuko hautagailua GitHub Pages ingurunean erabiltzeko prestatuta dago. Fitxate
 
 ## Segurtasuna
 Ez aldatu `main` adarra azken probak egin arte.
+
+## 2026-12-01 — Bankuko FK01en arazoa aurkituta
+- `JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK01.xlsx` fitxategia aztertu da (lehen lan-orriko goiburuak).
+- Ezaugarri-zutabeek `Hau 1. erronkaren erantzun zuzena al da ...` gisako testua dute: ez dira NOR DA NOR? jokoaren ezaugarri semantikoak.
+- Proba-bertsioak mota horretako galderak **baztertzen ditu**, ez ditu baliozkotzat ematen.
+- FK01–FK10 V7 EDIZIORAKO XLSXek egitura teknikoaren proba lokala gainditu dute (20 txartel/fitxategi). Edukiaren pedagogia eta nabigatzaileko benetako karga egiaztatzeke daude.
+- Bankuko beste bederatzi XLSXak ez daude banan-banan egiaztatuta; ez dira automatikoki ontzat eman.
