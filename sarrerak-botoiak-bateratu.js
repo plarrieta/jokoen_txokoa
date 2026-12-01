@@ -27,7 +27,7 @@ style.textContent=`
 #material.jt-u-ready.jt-u-local > .fields{display:block!important}
 #material.jt-u-ready [data-jt-u-active-panel] > .tabs,#material.jt-u-ready [data-jt-u-active-panel] > .jt-bank-tabs{display:none!important}
 #jtArgiShare.jt-u-argi-compact > .jt59-main,#jtArgiShare.jt-u-argi-compact > .jt59-advanced{display:none!important}
-#jtArgiShare.jt-u-argi-compact.jt-u-argi-bank > .jt59-main{display:block!important}
+#jtArgiShare.jt-u-argi-compact.jt-u-argi-bank > .jt59-main{display:none!important}\n#jtArgiBankFrameWrap{display:none!important;margin:3px 0 0;padding:0}\n#jtArgiShare.jt-u-argi-compact.jt-u-argi-bank > #jtArgiBankFrameWrap{display:block!important}\n#jtArgiBankFrameWrap iframe{display:block;width:100%;height:600px;max-width:100%;border:0;border-radius:4px;background:#061b30}
 #jtArgiShare.jt-u-argi-compact.jt-u-argi-local > .jt59-advanced{display:block!important}
 #jtArgiShare.jt-u-argi-compact.jt-u-argi-local > .jt59-advanced > summary{display:none!important}
 @media(max-width:590px){#jtUnifiedButtons{gap:4px}#jtUnifiedButtons > button,#jtUnifiedButtons > a{font-size:8px!important;min-height:55px!important;height:55px!important;padding:4px 3px!important}}
@@ -85,6 +85,11 @@ function sync(){
   if(argi){
    const head=argi.querySelector('.jt59-head');
    if(head)head.after(row);else argi.prepend(row);
+   if(!document.getElementById('jtArgiBankFrameWrap')){
+    const wrap=document.createElement('div');wrap.id='jtArgiBankFrameWrap';
+    const iframe=document.createElement('iframe');iframe.title='ARGI · JARDUEREN BANKUA';iframe.src='argi-bankua.html';iframe.loading='lazy';
+    wrap.appendChild(iframe);row.after(wrap);
+   }
    argi.classList.add('jt-u-argi-compact');
    const select=document.getElementById('jtUnitMode');
    if(select){select.value='built';select.dispatchEvent(new Event('change',{bubbles:true}));}
