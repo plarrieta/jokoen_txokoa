@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEFINIZIOEN TXAPELKETA — IKASLEAREN SARRERA</title>
+<link rel="stylesheet" href="jokoak/08_irak/estiloa.css">
+<link rel="stylesheet" href="jokoak/08_irak/jt_ikasle_proba37.css">
+<style>
+body{min-height:100vh}
+.shell{max-width:680px!important;margin:26px auto!important}
+.joinlayout .panel{margin-top:12px}
+#game{position:fixed;inset:0;width:100%;height:100dvh;border:0;display:none;background:#071225;z-index:10}
+.notice{line-height:1.55}
+input{display:block}
+#join{width:100%}
+@media(max-width:700px){.shell{margin:12px!important}}
+</style>
+</head>
+<body>
+<div class="shell joinlayout" id="entry">
+<header><h1>◉ DEFINIZIOEN TXAPELKETA</h1></header>
+<div class="panel stack">
+<h2>IKASLEAREN SARRERA</h2>
+<label for="pin">SAIOAREN KODEA</label>
+<input id="pin" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" placeholder="6 digituko kodea">
+<label for="nick">EZIZENA</label>
+<input id="nick" maxlength="40" autocomplete="off" placeholder="Zure ezizena">
+<button id="join" class="primary" type="button" disabled>SARTU</button>
+<div id="state" class="notice" role="status">Jokoa prestatzen…</div>
+</div>
+</div>
+<iframe id="game" title="DEFINIZIOEN TXAPELKETA" src="sarrerak.html?jokoa=6" loading="eager"></iframe>
+<script>
+(()=>{
+'use strict';
+const frame=document.getElementById('game'), pin=document.getElementById('pin'),nick=document.getElementById('nick'),join=document.getElementById('join'),state=document.getElementById('state');
+let ready=false;
+function status(s,bad=false){state.textContent=s;state.style.color=bad?'#ff9fac':''}
+function setup(){
+ try{
+  const d=frame.contentDocument;
+  if(!d)return false;
+  const title=d.getElementById('title'),opts=d.getElementById('options'),start=d.getElementById('begin');
+  if(!title||title.textContent.trim()!=='DEFINIZIOEN TXAPELKETA'||!opts||!start)return false;
+  const role=opts.querySelector('select');
+  if(!role||!Array.from(role.options).some(o=>o.textContent.trim()==='Ikaslea'))return false;
+  role.selectedIndex=Array.from(role.options).findIndex(o=>o.textContent.trim()==='Ikaslea');
+  role.dispatchEvent(new Event('change',{bubbles:true}));
+  if(!d.getElementById('jtDefNick'))return false;
+  ready=true;join.disabled=false;
+  status('Prest. Idatzi PINa eta ezizena.');
+  return true;
+ }catch(e){return false}
+}
+frame.addEventListener('load',()=>{
+ if(setup())return;
+ let n=0;
+ const t=setInterval(()=>{
+  if(setup()||++n>35){clearInterval(t);if(!ready)status('Ezin izan da jokoa prestatu. Freskatu orria.',true)}
+ },120);
+});
+function submit(){
+ if(!ready){status('Jokoa ez dago prest. Freskatu orria.',true);return}
+ const code=pin.value.trim(),name=nick.value.trim();
+ if(!/^\d{6}$/.test(code)||!name){status('Idatzi 6 digituko PINa eta ezizena.',true);return}
+ const d=frame.contentDocument,opts=d.getElementById('options');
+ const role=opts.querySelector('select'),inp=opts.querySelector('input'),nickname=d.getElementById('jtDefNick');
+ if(!role||role.selectedIndex!==1||!inp||!nickname){status('Sarrera berriz prestatu behar da.',true);return}
+ inp.value=code;nickname.value=name;
+ d.getElementById('begin').click();
+ document.getElementById('entry').hidden=true;
+ frame.style.display='block';
+}
+join.addEventListener('click',submit);
+for(const el of [pin,nick])el.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();submit()}});
+})();
+</script>
+</body>
+</html>
