@@ -2,7 +2,7 @@ name: NOR V7 simplified preparation and visible final result
 on:
   push:
     branches: [nor-da-nor-50-unitateak-20261201]
-    paths: [.github/workflows/nor-v7-ui-patch.yml]
+    paths: [.github/workflows/nor-v7-ui-patch.yml, tools/nor-v7-ui-patch.py]
 permissions:
   contents: write
 jobs:
