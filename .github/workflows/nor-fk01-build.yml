@@ -2,7 +2,7 @@ name: Build vetted NOR DA NOR FK01 workbook
 on:
   push:
     branches: [nor-fk01-materiaren-propietateak-20261201]
-    paths: [.github/workflows/nor-fk01-build.yml]
+    paths: [.github/workflows/nor-fk01-build.yml, tools/nor-fk01-build.py]
 permissions:
   contents: write
 jobs:
