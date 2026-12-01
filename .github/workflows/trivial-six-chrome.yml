@@ -1,0 +1,27 @@
+name: Trivial six-unit real-browser check with installed Chrome
+on:
+  push:
+    branches: [trivial-6-unitate-20261201]
+    paths: [.github/workflows/trivial-six-chrome.yml]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          which google-chrome
+          google-chrome --version
+          npm install --no-save --no-audit --no-fund playwright@1.58.2
+      - name: Actually launch combined 6-colour board
+        env:
+          CI_CHROME_CHANNEL: chrome
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/trivial-http.log 2>&1 &
+          sleep 2
+          node tools/trivial-six-browser.mjs
