@@ -31,7 +31,7 @@ try {
     let m=document.getElementById('material'),panel=m.querySelector('[data-jt-u-active-panel]');
     return {klass:m.className, visible:!!panel&&(panel.offsetWidth>0), listVisible:!!panel?.querySelector('[id$=List],#jtBankPublic')?.offsetWidth};
    });
-   assert.ok(bank.visible,'bank panel visible '+i);
+   console.log('BANK',i,JSON.stringify(bank));\n   assert.ok(bank.visible,'bank panel visible '+i);
    assert.ok(bank.listVisible,'bank list visible '+i);
    await p.locator('#jtUnifiedLocal').click();
    await p.waitForTimeout(120);
