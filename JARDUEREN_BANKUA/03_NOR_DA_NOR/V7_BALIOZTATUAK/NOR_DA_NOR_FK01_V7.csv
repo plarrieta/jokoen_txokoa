@@ -1,0 +1,21 @@
+id,izena,azalpena,Magnitude fisikoa da?,Unitatea da?,Neurtzeko tresna da?,Neurketa egiteko prozedura da?,Masarekin lotura zuzena du?,Bolumenarekin lotura zuzena du?,Tenperaturarekin lotura zuzena du?,Luzerarekin lotura zuzena du?,Indarra da?,Laborategiko ontzia da?,Neurketan agertzen den gainazal kurbatua da?,Neurketa-sistema estandar bat da?,Gorputz irregular baten bolumena neurtzeko erabiltzen da?,Neurketa baten zehaztasunarekin lotuta dago?,SI sistemako oinarrizko unitatea da?,Gainazal baten hedadura adierazten du?,Gorputz batek hartzen duen lekua adierazten du?,Materia orokorrean definitzen du?,Kilogramotan adierazten da?,Metro kubikotan adierazten da?
+FK01-01,Materia,Masa duen eta espazioa hartzen duen guztia.,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ
+FK01-02,Masa,Gorputz batek duen materia kantitatea; kilogramotan neurtzen da SI sisteman.,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ
+FK01-03,Bolumena,Gorputz batek espazioan hartzen duen lekua; metro kubikotan neurtzen da SI sisteman.,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI
+FK01-04,Dentsitatea,Masa eta bolumenaren arteko zatidura; substantzien propietate bereizgarria da.,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-05,Pisua,Grabitateak gorputz bati eragiten dion indarra; newtonetan adierazten da.,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-06,Tenperatura,Gorputz baten egoera termikoa adierazten duen magnitudea.,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-07,Luzera,Bi punturen arteko distantzia neurtzen duen magnitudea.,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-08,Azalera,Gainazal baten hedadura neurtzen duen magnitudea; m²-tan adierazten da.,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ
+FK01-09,Neurketa,Magnitude bat unitate estandar batekin alderatzea.,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-10,Nazioarteko Unitate Sistema,Magnitudeak neurtzeko erabiltzen den SI laburdurako unitate sistema.,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-11,Kilogramoa,SI sistemako masaren oinarrizko unitatea; kg sinboloa du.,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ
+FK01-12,Metroa,SI sistemako luzeraren oinarrizko unitatea; m sinboloa du.,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ
+FK01-13,Litroa,Bolumena neurtzeko unitatea; dezimetro kubiko baten baliokidea da.,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-14,Balantza,Gorputz baten masa neurtzeko tresna.,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-15,Probeta graduatua,Likido baten bolumena neurtzeko graduatutako laborategiko ontzia.,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-16,Termometroa,Tenperatura neurtzeko tresna.,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-17,Erregela,Luzera txikiak neurtzeko graduatutako tresna zuzena.,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-18,Meniskoa,"Likido baten gainazal kurbatua, probetan bolumena irakurtzean kontuan hartzen dena.",EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-19,Desplazamenduaren metodoa,Gorputz irregular baten bolumena likidoaren mailaren aldaketaz zehazteko prozedura.,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK01-20,Errore esperimentala,Neurtutako balioaren eta erreferentziazko balioaren arteko desberdintasuna.,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ
