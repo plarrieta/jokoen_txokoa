@@ -1,0 +1,952 @@
+[
+  {
+    "code": "MA01",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "23",
+        "question": "Zein da 3 + 4 · 5 eragiketaren emaitza?"
+      },
+      {
+        "name": "35",
+        "question": "Zein da (3 + 4) · 5 adierazpenaren balioa?"
+      },
+      {
+        "name": "29",
+        "question": "Zein da zenbaki lehena?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA02",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Unitatea lau zati berdinetan banatu eta horietatik hiru hartzea",
+        "question": "Zer adierazten du 3/4 zatikiak?"
+      },
+      {
+        "name": "9/4",
+        "question": "Zein da zatiki ez-propioa?"
+      },
+      {
+        "name": "0,375",
+        "question": "Zenbat da 3/8 zenbaki hamartarretan?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA03",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "81",
+        "question": "Zenbat da 3⁴?"
+      },
+      {
+        "name": "16 eta −16",
+        "question": "Zein bikotek ditu balio hauek, hurrenez hurren: (−2)⁴ eta −2⁴?"
+      },
+      {
+        "name": "100.000",
+        "question": "Zenbat da 10⁵?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA04",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "2/3",
+        "question": "Lagun batek 12 urte ditu eta besteak 18. Zein da lehenaren adinaren eta bigarrenaren arteko arrazoia?"
+      },
+      {
+        "name": "12",
+        "question": "3/5 = x/20 bada, zenbat da x?"
+      },
+      {
+        "name": "10,50 €",
+        "question": "4 kg laranjak 6 € balio badute, zenbat balio dute 7 kg-k?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA05",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "27",
+        "question": "Segida hau dugu: 7, 12, 17, 22, ... Zer zenbaki dator ondoren?"
+      },
+      {
+        "name": "19",
+        "question": "4, 9, 14, 19, 24, ... segidan, zenbat da a4?"
+      },
+      {
+        "name": "3rekin biderkatu",
+        "question": "5, 15, 45, 135, ... segidan zer egin da pauso bakoitzean?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA06",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "3(x − 4)",
+        "question": "Zein adierazpen da «zenbaki bati 4 kendu eta emaitza hirukoiztu»?"
+      },
+      {
+        "name": "−4 eta 3",
+        "question": "Zein dira −4x²y monomioaren koefizientea eta maila?"
+      },
+      {
+        "name": "−3x²y",
+        "question": "Zein da 5x²y-ren antzekoa?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA07",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "5",
+        "question": "3x + 2 = 17 ekuazioa egiazkoa izateko, zenbat da x?"
+      },
+      {
+        "name": "3x − 2 = 10",
+        "question": "x = 4 balioa zein ekuazioren soluzioa da?"
+      },
+      {
+        "name": "x = 5",
+        "question": "x + 7 = 12 ekuaziotik zein ekuazio baliokide lor daiteke bi atalei 7 kenduta?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA08",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "(2, 3)",
+        "question": "2x + y = 7 ekuazioan, zein bikote da soluzioa?"
+      },
+      {
+        "name": "2",
+        "question": "x + y = 6 bada eta x = 4, zenbat da y?"
+      },
+      {
+        "name": "(3, 2)",
+        "question": "x + y = 5 eta x − y = 1 sistemaren soluzioa zein da?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA09",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Denbora",
+        "question": "Zein da aldagai askea?"
+      },
+      {
+        "name": "100 m",
+        "question": "Altuera 5 karratutxo bertikal igo bada, zenbat metro igo da?"
+      },
+      {
+        "name": "0–27 minutu",
+        "question": "Zein da funtzio horren definizio-eremua?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA10",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "d = 2t",
+        "question": "Zein da autoak t minututan egindako distantziaren formula?"
+      },
+      {
+        "name": "(0, 0)",
+        "question": "Zein puntutik igarotzen da beti y = mx motako funtzio baten grafikoa?"
+      },
+      {
+        "name": "Negatiboa",
+        "question": "Zer zeinu dauka zuzenaren maldak?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA11",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "70°",
+        "question": "Zer neurri du hirugarren angeluak?"
+      },
+      {
+        "name": "540°",
+        "question": "Zein da haren angelu guztien batura?"
+      },
+      {
+        "name": "120°",
+        "question": "Zenbat neurtzen du barruko angelu bakoitzak?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA12",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Kubo bat",
+        "question": "Zein da poliedroa?"
+      },
+      {
+        "name": "Lata: zilindroa; kaxa: ortoedroa",
+        "question": "Zein bikote da zuzena?"
+      },
+      {
+        "name": "90 cm²",
+        "question": "Oinarriaren perimetroa 18 cm bada eta altuera 5 cm bada, zein da aldeko azalera?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA13",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Irudiaren forma eta tamaina",
+        "question": "Mugimendu geometriko batean, zer mantentzen da beti?"
+      },
+      {
+        "name": "Alderantzizkoa",
+        "question": "Ispiluko isla zer motatako mugimendua da?"
+      },
+      {
+        "name": "(5,-1)",
+        "question": "A(2, 1) puntua (3, −2) bektorearekin lekualdatuz, zein da A' puntuaren koordenatua? Aukeratu koordenatu zuzenak."
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA14",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Ikastetxeko 240 ikasleak",
+        "question": "Ikastetxeko 240 ikasleren garraio-ohiturak aztertu nahi dira. Zein da populazioa?"
+      },
+      {
+        "name": "Lagina",
+        "question": "240 ikasletik ausaz 30 aukeratu dira. Zer dira 30 ikasle horiek?"
+      },
+      {
+        "name": "Kualitatiboa",
+        "question": "Ikasleen gustuko musika-estiloa zer aldagai mota da?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "MA15",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Notak batez bestekotik zenbat urruntzen diren jakiteko",
+        "question": "Bi taldeek batez besteko nota bera dute. Zergatik behar ditugu sakabanatze-parametroak?"
+      },
+      {
+        "name": "5",
+        "question": "Lau datu ditugu: 2, 4, 6 eta 8. Kalkulatu batez bestekoa."
+      },
+      {
+        "name": "4",
+        "question": "Ordenatutako datuak: 2, 3, 4, 7, 8. Zein da mediana?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK01",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Masa duelako eta lekua hartzen duelako",
+        "question": "Zein baieztapenek azaltzen du airea materia dela?"
+      },
+      {
+        "name": "Bolumena soilik",
+        "question": "Zein neurketak EZ luke nahikoa izango zura eta burdina bereizteko?"
+      },
+      {
+        "name": "Uretan nahastu eta behatu",
+        "question": "Zein probak lagunduko luke substantzia bat uretan disolbatzen den jakiten?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK02",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Likidoan",
+        "question": "Zein egoeratan dago ontziaren forma hartzen baina bolumen finkoa mantentzen duen materia?"
+      },
+      {
+        "name": "Ontzi berriaren barrualde osoan hedatu",
+        "question": "Gas bat ontzi handiago batera pasatzen badugu, zer egingo du?"
+      },
+      {
+        "name": "293 K",
+        "question": "20 °C-ko tenperatura duen gasa zenbat kelvinetan dago?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK03",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Substantzia puruak osagai bakarrez osatuta daude",
+        "question": "Zein baieztapenek bereizten ditu substantzia puruak eta nahasteak?"
+      },
+      {
+        "name": "Hidrogenoz eta oxigenoz osatuta dagoelako",
+        "question": "Zergatik da ura (H₂O) konposatua?"
+      },
+      {
+        "name": "Haren osagai desberdinak ikus daitezke",
+        "question": "Zein azalpen dagokio granitoari?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK04",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Globoak karga elektrikoa hartu duelako",
+        "question": "Zergatik hurbiltzen dira paper zatiak globoari?"
+      },
+      {
+        "name": "Elkar aldaratuko dute",
+        "question": "ARGIk bi gorputz negatiboki kargatu elkarrengana hurbildu ditu. Zer gertatuko da?"
+      },
+      {
+        "name": "Hostotxoek karga mota bera dutelako",
+        "question": "Zergatik urruntzen dira elektroskopioaren hostotxoak?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK05",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Ura (H₂O)",
+        "question": "Zein substantzia da konposatu kimikoa?"
+      },
+      {
+        "name": "Fe",
+        "question": "Zein dago zuzen idatzita?"
+      },
+      {
+        "name": "Zenbaki atomikoaren arabera",
+        "question": "Zein irizpideren arabera dago ordenatuta taula periodikoa?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK06",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Substantzia berriak sortzen dira",
+        "question": "Zer gertatzen da aldaketa kimiko batean?"
+      },
+      {
+        "name": "Ez da substantzia berririk sortzen",
+        "question": "Zer gertatzen da aldaketa fisiko batean?"
+      },
+      {
+        "name": "Erreakzioaren hasierako substantziak",
+        "question": "Zer dira erreaktiboak?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK07",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Oxigenoa",
+        "question": "Zer da errekuntza gertatzeko behar den erreaktiboetako bat?"
+      },
+      {
+        "name": "Energia askatzen dela",
+        "question": "ARGIk egurra erretzean beroa eta argia ikusten ditu. Zer ondoriozta dezake?"
+      },
+      {
+        "name": "Gatza eta ura",
+        "question": "Zein dira neutralizazioaren produktu orokorrak?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK08",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Positiboa",
+        "question": "Atomo batek 8 protoi eta 7 elektroi baditu, zein da haren karga?"
+      },
+      {
+        "name": "Elkar aldaratuko dute",
+        "question": "ARGIk bi objektu negatiboki kargatu hurbildu ditu. Zer gertatuko da?"
+      },
+      {
+        "name": "Kablea isolatzeko",
+        "question": "Zergatik erabiltzen da plastikoa kablearen kanpoaldean?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK09",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Eguzkiak ura berotzen duenean",
+        "question": "Zein egoeratan nabaritzen da energiak aldaketa eragiten duela?"
+      },
+      {
+        "name": "8,38 J",
+        "question": "2 cal zenbat joule dira?"
+      },
+      {
+        "name": "Energia elektrikoa argi eta bero bihurtzen da",
+        "question": "Zer gertatzen da bonbillan?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "FK10",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Pilotaren higidura aldatzen da",
+        "question": "ARGIk pilota geldi bati ostikoa eman dio. Zer ondorio mota ikusten da batez ere?"
+      },
+      {
+        "name": "Noranzkoa",
+        "question": "Bi indarrek 5 N balio dute baina kontrako noranzkoetan eragiten dute. Zer da desberdina?"
+      },
+      {
+        "name": "Elastikoa",
+        "question": "Malguki bat luzatu eta askatutakoan hasierako luzerara itzultzen da. Zein deformazio izan du?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG01",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Atomoa → molekula → zelula → ehuna",
+        "question": "Zein segidak jarraitzen du antolakuntzaren norabide zuzena?"
+      },
+      {
+        "name": "Molekula bat ez delako bere kabuz zelula biziduna",
+        "question": "Zergatik ez da ur molekula bat bizidunaren lehen antolakuntza-maila?"
+      },
+      {
+        "name": "Aparatua hainbat organoren elkarlanaz osatuta dagoelako",
+        "question": "Zergatik da zirkulazio-aparatua bihotza baino antolakuntza-maila konplexuagoa?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG02",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Elikagaiek energia eta materia ematen dizkigute",
+        "question": "Zein azalpen dator bat irakurritakoarekin?"
+      },
+      {
+        "name": "Ogia aukeratu eta jatea",
+        "question": "Pertsona batek ogi zati bat hartzen du. Zer da, testuaren definizioaren arabera, elikadura?"
+      },
+      {
+        "name": "Proteinek",
+        "question": "Gorputzak ehun hondatu bat konpondu behar badu, zein mantenugai motak du lotura zuzenena?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG03",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Zirkulazio-aparatuak",
+        "question": "Zein aparatu eramango du mantenugaia zeluletara?"
+      },
+      {
+        "name": "Zelulek mantenugaiak eta oxigenoa behar dituzte",
+        "question": "Testuaren arabera, zein ondorio da zuzena?"
+      },
+      {
+        "name": "Urdailera",
+        "question": "Zein organotara iristen da elikagaia hestegorritik igaro ondoren?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG04",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Oxigenoa zelulara eramatea eta hondakinak jasotzea",
+        "question": "Zelula batek oxigenoa erabiltzen badu, zein da odol-zirkulazioaren zeregina?"
+      },
+      {
+        "name": "Kapilarretan",
+        "question": "Zein odol-hoditan gertatzen da batez ere zelulekiko trukea?"
+      },
+      {
+        "name": "Bihotzak odola kanpora bultzatzea",
+        "question": "Zein gertakari dagokio sistoleari?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG05",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Estimulua hauteman eta erantzuna prestatzen duelako",
+        "question": "Zergatik kentzen du ARGIk eskua gainazal oso bero batetik?"
+      },
+      {
+        "name": "Nerbio-sistemak bulkadak erabiltzen ditu; sistema endokrinoak hormonak",
+        "question": "Zein baieztapen dator bat irakurgaiarekin?"
+      },
+      {
+        "name": "Dendritak → gorputz zelularra → axoia",
+        "question": "Zein da neuronaren barruko informazioaren ibilbide egokia?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG06",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Estimulua nerbio-bulkada bihurtzeko",
+        "question": "Zergatik behar ditu ARGIk zentzumen-hartzaileak?"
+      },
+      {
+        "name": "Gosea: barrukoa; argia: kanpokoa",
+        "question": "Zein bikote dago zuzen sailkatuta?"
+      },
+      {
+        "name": "Garunak ez luke ikusmen-informazioa jasoko",
+        "question": "Zer gertatuko litzateke ikusmen-nerbioak bulkadak bidaliko ez balitu?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG07",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Izaki bizidun berriak sortzea",
+        "question": "Zein da ugalketaren funtzio nagusia?"
+      },
+      {
+        "name": "Zigotoa",
+        "question": "Zer sortzen da obulu bat eta espermatozoide bat elkartzean?"
+      },
+      {
+        "name": "Hilekoaren zikloan endometrioa alda daiteke",
+        "question": "Zein azalpen da irakurgaiarekin bateragarria?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG08",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Ongizate mentala eta soziala ere kontuan hartu behar dira",
+        "question": "Anek gorputzean minik ez du, baina etengabe bakarrik eta oso triste sentitzen da. Zer ondorio aterako zenuke?"
+      },
+      {
+        "name": "Gripea infekziosoa da eta hezur-haustura ez-infekziosoa",
+        "question": "Zein sailkapen dator bat irakurgaiarekin?"
+      },
+      {
+        "name": "Onddoak, protozooak, bakterioak eta birusak",
+        "question": "Zein zerrendatan agertzen dira PDFan azaltzen diren lau patogeno mota?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG09",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Paisaian elementu naturalak eta gizakiak eraldatutakoak ikus daitezke",
+        "question": "Zein behaketa dator bat irakurgaiarekin?"
+      },
+      {
+        "name": "Hondartza — erliebe forma",
+        "question": "Zein bikote dago zuzen sailkatuta?"
+      },
+      {
+        "name": "Gizakiak paisaia aldatu du",
+        "question": "Mendi baten magalean errepide berria egiten badute, zein azalpen da zuzena?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG10",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Nebulosako materiala grabitatearen eraginez elkartu zen",
+        "question": "Zein azalpen dator bat irakurgaiarekin?"
+      },
+      {
+        "name": "Lurraren barnealderantz hondoratu ziren",
+        "question": "Zer ondoriozta daiteke material astunen kokapenaz?"
+      },
+      {
+        "name": "Barnealdeko materialei buruzko informazioa ematen dutelako",
+        "question": "Zergatik dira lagungarriak uhin sismikoak?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG11",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Gizakiak ingurunea alda dezake, onurarako edo kalterako",
+        "question": "Zein ondorio ateratzen da irakurgaitik?"
+      },
+      {
+        "name": "Tokikoa",
+        "question": "Herri bateko lantegi baten ondoko ibaian soilik ikusten den kutsadura zein motatakoa da?"
+      },
+      {
+        "name": "Erregai fosilak erretzea → CO₂ gehiago → berotegi-efektua areagotzea",
+        "question": "Zein lotura da egokiena?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG12",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Baliabide bat ustiatzeko erabilgarritasuna eta ondorioak aztertu behar dira",
+        "question": "Zein ondorio ateratzen da irakurgaitik?"
+      },
+      {
+        "name": "Berriztagarriak ere arduraz erabili behar dira",
+        "question": "Zein baieztapen da zuzena?"
+      },
+      {
+        "name": "Ura mugitzea → turbina → sorgailua → elektrizitatea",
+        "question": "Zein da zentral hidroelektrikoaren prozesuen ordena egokia?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG13",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Izaki bizidunak, uraren ezaugarriak eta haien harremanak",
+        "question": "Zer aztertuko zenuke urmael bateko ekosistema ikertzeko?"
+      },
+      {
+        "name": "Ekosfera Lurreko ekosistema guztien multzoa da",
+        "question": "Zein baieztapen da egokia?"
+      },
+      {
+        "name": "Uraren tenperatura",
+        "question": "Zein elementu dagokio biotopoari?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "BG14",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Tenperatura, argia eta hezetasuna",
+        "question": "Zein neurketa-multzok lagunduko luke lehorreko ekosistema baten baldintzak aztertzen?"
+      },
+      {
+        "name": "Tenperatura eta hezetasun baldintzak ez direlako berdinak",
+        "question": "Zergatik egon daitezke landare desberdinak zona hotzean eta beroan?"
+      },
+      {
+        "name": "Goroldioak eta likenak",
+        "question": "Zein landaredi aurkitzea litzateke koherenteena tundran?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE01",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Txip batean dagoen ordenagailu txikia",
+        "question": "Zein deskribapen dagokio mikrokontrolagailuari?"
+      },
+      {
+        "name": "Mugimendu-sentsorea",
+        "question": "Mugimendua detektatzen duen alarma batean, zer da sarrerako gailua?"
+      },
+      {
+        "name": "Hardwarea: Arduino plaka; softwarea: Arduino IDEa",
+        "question": "Zein aukerak bereizten ditu egoki hardwarea eta softwarea?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE02",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Txakurraren hezurdura",
+        "question": "Zein da egitura naturalaren adibidea?"
+      },
+      {
+        "name": "Automobilaren txasisa",
+        "question": "Zein da egitura artifiziala?"
+      },
+      {
+        "name": "Itxura polita izatea soilik",
+        "question": "Zein baldintza EZ da nahikoa egitura on bat diseinatzeko?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE03",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Elektroia",
+        "question": "Zein partikula da karga negatiboa duena?"
+      },
+      {
+        "name": "Kanpoaldea isolatzeko",
+        "question": "Zergatik du kobrezko kable batek plastikozko estalkia?"
+      },
+      {
+        "name": "Pila: sorgailua; motorra: hargailua",
+        "question": "Zein bikote da zuzena?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE04",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "4,5 V",
+        "question": "1,5 V-eko hiru pila seriean eta noranzko berean konektatuta, zer tentsio lortzen da?"
+      },
+      {
+        "name": "Tentsio osoa 3 V da",
+        "question": "Zer gertatzen da 1,5 V-eko bi pila seriean, polaritate berean, lotzen badira?"
+      },
+      {
+        "name": "Gainerakoak ere itzaltzen dira",
+        "question": "Zer gertatzen da seriean dauden hiru bonbilletako bat apurtzen bada?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE05",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Beharrak asetzeko arazo praktikoak konpontzea",
+        "question": "Zein da teknologiaren helburu nagusia?"
+      },
+      {
+        "name": "Esperimentazioa egitea",
+        "question": "Zer dator hipotesia proposatu ondoren?"
+      },
+      {
+        "name": "Diseinua",
+        "question": "Zer fase dator informazioa bilatu ondoren?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE06",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Objektuak zehaztasunez eta modu bateratuan adieraztea",
+        "question": "Zer da marrazketa teknikoaren helburu nagusia?"
+      },
+      {
+        "name": "210 × 297 mm",
+        "question": "Zein dira A4 orriaren neurriak?"
+      },
+      {
+        "name": "4H",
+        "question": "Zein arkatz da egokiena marra fin eta arinak egiteko?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE07",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Ordenagailuari agindu zehatzak eman",
+        "question": "Zer egiten dugu ordenagailu bat programatzean?"
+      },
+      {
+        "name": "Datuak edo aginduak jasotzea",
+        "question": "Zein da sarrera-blokearen eginkizuna?"
+      },
+      {
+        "name": "Bloke grafikoak elkartzen dira",
+        "question": "Zer ezaugarri du Scratchen programatzeko moduak?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE08",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Uhinaren punturik altuena",
+        "question": "Zer da uhinaren gailurra?"
+      },
+      {
+        "name": "Uhinaren altuera",
+        "question": "Zer aldatzen da anplitudea handitzean?"
+      },
+      {
+        "name": "8 Hz",
+        "question": "Uhin batek segundoko 8 oszilazio egiten baditu, zein da maiztasuna?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE09",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Beharrak asetzea eta arazoak konpontzea",
+        "question": "Zein da teknologiaren helburu nagusietako bat?"
+      },
+      {
+        "name": "Arku bat eta geziak egitea",
+        "question": "Zein da egokitzapen teknologikoaren adibidea?"
+      },
+      {
+        "name": "Animalia batzuek ere tresnak erabiltzen dituztela",
+        "question": "Zer erakusten du txinpantzeak tresna bat erabiltzen duen adibideak?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE10",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Palankak biratzeko duen euskarri-puntua",
+        "question": "Zer da palanka baten bermapuntua?"
+      },
+      {
+        "name": "Indarra aurrezten du, baina esfortzuaren desplazamendua handiagoa izan daiteke",
+        "question": "Zein baieztapen da zuzena indarra aurrezten duen palanka bati buruz?"
+      },
+      {
+        "name": "50 N",
+        "question": "R = 200 N, B₂ = 0,5 m eta B₁ = 2 m badira, zenbat da F?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  },
+  {
+    "code": "TE11",
+    "cards": 12,
+    "examples": [
+      {
+        "name": "Biraketa mugimendua mugimendu zuzenean",
+        "question": "Zer mugimendu bihurtzen du pinoi-kremailera mekanismoak?"
+      },
+      {
+        "name": "Kremailerak eta hari lotutako ateak",
+        "question": "Ate lerragarri automatikoan zein piezak egiten du desplazamendu zuzena?"
+      },
+      {
+        "name": "Mahaia igo eta jaisteko",
+        "question": "Zertarako erabiltzen da pinoi-kremailera mekanismoa zulatzeko makinan?"
+      }
+    ],
+    "note": "One true association per source question; requires didactic review for richer predicates"
+  }
+]
