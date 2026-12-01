@@ -1,0 +1,144 @@
+/* GURE TRIVIAL PURSUIT — Six curriculum units, one per board colour.
+   Leave the current game engine, its manual dice and controls, and local XLSX upload intact.
+   Feed six categories to the original CSV input inside the iframe.
+*/
+(()=>{
+'use strict';
+const BANK='JARDUEREN_BANKUA/04_TRIVIAL_PURSUIT/trivial-50-unitateak.json';
+const FRAME_ID='jtTrivialGame',GAME_INDEX=3;
+const titles=['GORRIA','LARANJA','URDINA','BERDEA','MOREA','ARROSA'];
+const colors=['#ee5869','#e7ad43','#389fe6','#47be76','#a976df','#e89dcb'];
+const nav=document.getElementById('nav'),options=document.getElementById('options'),material=document.getElementById('material'),begin=document.getElementById('begin');
+if(!nav||!options||!material||!begin)return;
+let db=null,choices=['','','','','',''],generation=0,uploadedSignature='',pending=false;
+const active=()=>Array.from(nav.querySelectorAll('button')).findIndex(b=>b.classList.contains('active'))===GAME_INDEX;
+const source=document.currentScript?.src||location.href;
+function el(tag,props){
+ const e=document.createElement(tag);for(const [k,v] of Object.entries(props||{})){if(k==='text')e.textContent=v;else e[k]=v;}return e;
+}
+const wrap=el('section',{id:'jtTrivialSix'});
+wrap.innerHTML='<h4>50 UNITATE · 6 GAIA HAUTATU</h4><p class="jt-trivial-guide">Hautatu sei unitate desberdin, baita arlo desberdinetakoak ere. Kolore bakoitzak unitate bat izango du.</p><div class="jt-six-grid" id="jtSixGrid"></div><div class="jt-six-actions"><strong id="jtSixCount" class="jt-six-count">0 / 6 unitate</strong><button type="button" class="jt-six-reset" id="jtSixReset">GARBITU</button></div><p id="jtSixStatus" class="jt-six-status" role="status" aria-live="polite">Aukeratu sei unitateak.</p>';
+const selects=[];
+const grid=wrap.querySelector('#jtSixGrid'),msg=wrap.querySelector('#jtSixStatus'),num=wrap.querySelector('#jtSixCount');
+for(let i=0;i<6;i++){
+ const cell=el('label',{className:'jt-six-box'});
+ const cap=el('span',{className:'jt-six-label'});
+ const dot=el('span',{className:'jt-six-color'});dot.style.background=colors[i];
+ cap.append(dot,document.createTextNode((i+1)+'. '+titles[i]));
+ const select=el('select');select.id='jtSixUnit'+i;select.setAttribute('aria-label',(i+1)+'. '+titles[i]+' · unitatea');
+ select.addEventListener('change',()=>{choices[i]=select.value;update()});
+ cell.append(cap,select);grid.append(cell);selects.push(select);
+}
+wrap.querySelector('#jtSixReset').addEventListener('click',()=>{choices=choices.map(()=> '');updateSelectors();update()});
+function status(text,bad=false){msg.textContent=text;msg.classList.toggle('jt-six-warning',bad)}
+function mount(){
+ const panel=document.getElementById('jtTrivialBank50');
+ if(!panel||panel.contains(wrap))return;
+ const native=panel.querySelector('#tbList');
+ if(native)native.before(wrap);else panel.append(wrap);
+ const oldGame=options.querySelector('select');
+ if(oldGame){
+  const block=oldGame.closest('label')||oldGame.parentElement;
+  if(block)block.style.display='none';
+ }
+}
+function updateSelectors(){for(let i=0;i<6;i++)selects[i].value=choices[i]||''}
+function populate(){
+ if(!db)return;
+ const possible=db.units.slice().sort((a,b)=>a.code.localeCompare(b.code,'eu'));
+ for(let i=0;i<6;i++){
+  selects[i].replaceChildren(el('option',{value:'',text:'— Aukeratu unitatea —'}));
+  for(const u of possible){
+   const o=el('option',{value:u.code,text:u.code+' · '+u.title+' ('+u.subject+')'});
+   selects[i].append(o);
+  }
+ }
+ updateSelectors();
+}
+function csvCell(v){
+ const s=String(v??'');
+ return /[",\r\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;
+}
+function makeCSV(){
+ const selected=choices.map(c=>db.units.find(u=>u.code===c));
+ const rows=[['JOKOA','IZENA','GAIA','GALDERA','A','B','C','D','ZUZENA']];
+ for(const u of selected){
+  const title=u.code+' · '+u.title;
+  for(const item of u.questions){
+   rows.push(['TRIMESTRE50','6 unitateko TRIVIAL',title,item.q,...item.options,item.correct]);
+  }
+ }
+ return '\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n')+'\r\n';
+}
+function readySelection(){const ids=choices.filter(Boolean);return ids.length===6&&new Set(ids).size===6}
+function update(){
+ if(!db)return;
+ const cnt=choices.filter(Boolean).length;
+ num.textContent=cnt+' / 6 unitate';
+ const unique=new Set(choices.filter(Boolean)).size===cnt;
+ if(!unique){status('Ezin da unitate bera bi koloretan aukeratu.',true);uploadedSignature='';return}
+ if(!readySelection()){status('Hautatu sei unitate desberdinak.');uploadedSignature='';return}
+ status('6 unitate hautatuta. Galderak prestatzen…');
+ queueUpload();
+}
+function queueUpload(){
+ if(pending)return;
+ pending=true;
+ requestAnimationFrame(()=>{pending=false;upload()});
+}
+function upload(){
+ if(!db||!active()||!readySelection()||!material.classList.contains('jt-u-bank'))return;
+ const frame=document.getElementById(FRAME_ID);
+ const doc=frame?.contentDocument;
+ const inner=doc?.getElementById('txokoFile'),start=doc?.getElementById('startButton');
+ if(!inner||!start){status('Jokoa prestatzen…');return}
+ const signature=choices.join('|');
+ if(uploadedSignature===signature&&!start.disabled)return;
+ const csv=makeCSV();
+ const file=new File([csv],'TRIVIAL_SEI_UNITATE.csv',{type:'text/csv;charset=utf-8'});
+ const transfer=new DataTransfer();transfer.items.add(file);
+ const ticket=++generation;
+ try{
+  inner.files=transfer.files;
+  inner.dispatchEvent(new Event('change',{bubbles:true}));
+  uploadedSignature=signature;
+  status(choices.join(' · ')+' — galderak kargatzen…');
+  const startTime=Date.now();
+  function check(){
+   if(ticket!==generation||!active()||!readySelection()||choices.join('|')!==signature)return;
+   if(start.disabled){
+    if(Date.now()-startTime>12000){status('Galderak ezin izan dira kargatu. Saiatu berriro.',true);uploadedSignature='';return}
+    setTimeout(check,130);return;
+   }
+   const loaded=doc.getElementById('gameSelect');
+   if(!loaded||!Array.from(loaded.options).some(o=>o.value==='TRIMESTRE50')){
+    if(Date.now()-startTime<12000){setTimeout(check,130);return}
+    status('Jokoaren hautagailua ez da prest.',true);uploadedSignature='';return;
+   }
+   loaded.value='TRIMESTRE50';
+   const oldGame=options.querySelector('select');if(oldGame)oldGame.value='TRIMESTRE50';
+   begin.disabled=false;
+   const total=choices.reduce((n,c)=>n+(db.units.find(u=>u.code===c)?.questions.length||0),0);
+   status('✓ '+total+' galdera prest · 6 unitate. Sakatu JOKOA HASI.');
+  }
+  setTimeout(check,180);
+ }catch(e){status('Kargatzean errorea: '+e.message,true);uploadedSignature=''}
+}
+function sync(){
+ mount();
+ if(!db||!active())return;
+ if(readySelection()&&material.classList.contains('jt-u-bank'))queueUpload();
+}
+const search=new URL(BANK,source);
+fetch(search,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(json=>{
+ if(!Array.isArray(json.units)||json.units.length!==50)throw Error('50 unitateko katalogoa ez dago osorik');
+ if(json.units.some(u=>!u.code||!Array.isArray(u.questions)||u.questions.length<10))throw Error('Galdera-bankua ez da zuzena');
+ db=json;populate();mount();update();
+}).catch(e=>status('Katalogoa kargatzean errorea: '+e.message,true));
+nav.addEventListener('click',()=>setTimeout(sync,0),true);
+material.addEventListener('click',e=>{if(e.target.closest('#jtUnifiedBank,#jtUnifiedLocal'))setTimeout(sync,0)},true);
+const attach=()=>document.getElementById(FRAME_ID)?.addEventListener('load',()=>setTimeout(sync,100));
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',attach,{once:true});else attach();
+new MutationObserver(()=>{if(active()&&!wrap.isConnected)mount()}).observe(options,{childList:true});
+mount();
+})();
