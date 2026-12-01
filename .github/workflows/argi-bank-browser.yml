@@ -1,0 +1,26 @@
+name: ARGI 50 bank and downloadable XLSX browser verification
+on:
+  push:
+    branches: [argi-50-bankua-20261201]
+    paths: [.github/workflows/argi-bank-browser.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Browser test of catalog, 4 real downloads, embedded bank
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/app-http.log 2>&1 &
+          sleep 2
+          node tools/argi-bank-browser.mjs
+      - name: Parse real XLSX packages and verify templates
+        run: python tools/argi-xlsx-validate.py
