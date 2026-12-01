@@ -1,0 +1,24 @@
+name: Verify independent student login
+on:
+  push:
+    branches: [ikasleen-sarrera-bi-joko-20261201]
+    paths: [.github/workflows/verify-student-login.yml]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Verify the two pupil entries
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/student-http.log 2>&1 &
+          sleep 2
+          node tools/verify-student-login.mjs
