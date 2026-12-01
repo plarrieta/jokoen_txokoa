@@ -12,7 +12,7 @@ try {
  assert.equal(n,51);
  assert.equal(await page.locator('#jtNorBank52 .tb-download').count(),51);
  assert.equal(await page.locator('#optionsTitle').locator('..').isVisible(),false,'mode block must be gone');
- await page.locator('#tbSubject').selectOption({label:'Matematika'});
+ await page.locator('#jtNorBank52 #tbSubject').selectOption({label:'Matematika'});
  assert.equal(await page.locator('#jtNorBank52 .tb-card').count(),15);
  const example=page.locator('#jtNorBank52 .tb-card').filter({hasText:'MA01'}).first();
  const evt=page.waitForEvent('download',{timeout:15000});
