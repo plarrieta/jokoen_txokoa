@@ -2,7 +2,7 @@ name: Trivial six-unit real-browser check with installed Chrome
 on:
   push:
     branches: [trivial-6-unitate-20261201]
-    paths: [.github/workflows/trivial-six-chrome.yml, tools/trivial-six-browser.mjs]
+    paths: [.github/workflows/trivial-six-chrome.yml, tools/trivial-six-browser.mjs, trivial-sei-unitate.js]
 permissions:
   contents: read
 jobs:
