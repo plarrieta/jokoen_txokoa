@@ -70,6 +70,57 @@ function makeCSV(){
  }
  return '\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n')+'\r\n';
 }
+
+function xlsxSix(){
+ const rows=[['JOKOA','IZENA','GAIA','GALDERA','A','B','C','D','ZUZENA']];
+ for(const code of choices){
+  const u=db.units.find(x=>x.code===code),topic=u.code+' · '+u.title;
+  for(const q of u.questions)rows.push(['TRIMESTRE50','6 unitateko TRIVIAL',topic,q.q,...q.options,q.correct]);
+ }
+ const enc=new TextEncoder();
+ const xe=x=>String(x??'').replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&apos;'}[c]));
+ function col(n){let out='';for(n++;n;n=Math.floor((n-1)/26))out=String.fromCharCode(65+(n-1)%26)+out;return out}
+ function sheet(lines){
+  let s='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>';
+  lines.forEach((row,i)=>{
+   s+='<row r="'+(i+1)+'">';
+   row.forEach((val,j)=>{
+    if(val===null||val===undefined||val==='')return;
+    s+='<c r="'+col(j)+(i+1)+'" t="inlineStr"><is><t xml:space="preserve">'+xe(val)+'</t></is></c>';
+   });
+   s+='</row>';
+  });
+  return s+'</sheetData></worksheet>';
+ }
+ function crc32(bytes){
+  let c=-1;
+  for(const byte of bytes){
+   c^=byte;
+   for(let j=0;j<8;j++)c=(c>>>1)^(-(c&1)&0xEDB88320);
+  }
+  return (c^-1)>>>0;
+ }
+ function zip(files){
+  const local=[],central=[];let offset=0;
+  const u16=v=>[v&255,(v>>>8)&255],u32=v=>[v&255,(v>>>8)&255,(v>>>16)&255,(v>>>24)&255];
+  const bytes=v=>Uint8Array.from(v);
+  for(const [name,xml] of files){
+   const filename=enc.encode(name),data=enc.encode(xml),crc=crc32(data);
+   const head=bytes([0x50,0x4B,0x03,0x04,...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0),...u32(crc),...u32(data.length),...u32(data.length),...u16(filename.length),...u16(0)]);
+   local.push(head,filename,data);
+   central.push(bytes([0x50,0x4B,0x01,0x02,...u16(20),...u16(20),...u16(0x0800),...u16(0),...u16(0),...u16(0),...u32(crc),...u32(data.length),...u32(data.length),...u16(filename.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(offset)]),filename);
+   offset+=head.length+filename.length+data.length;
+  }
+  const size=central.reduce((n,x)=>n+x.length,0);
+  const end=bytes([0x50,0x4B,0x05,0x06,...u16(0),...u16(0),...u16(files.length),...u16(files.length),...u32(size),...u32(offset),...u16(0)]);
+  return new Blob([...local,...central,end],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+ }
+ const types='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/worksheets/sheet2.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>';
+ const rels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>';
+ const wb='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="GALDERAK" sheetId="1" r:id="rId1"/><sheet name="JARRAIBIDEAK" sheetId="2" r:id="rId2"/></sheets></workbook>';
+ const wbRels='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet2.xml"/></Relationships>';
+ return zip([['[Content_Types].xml',types],['_rels/.rels',rels],['xl/workbook.xml',wb],['xl/_rels/workbook.xml.rels',wbRels],['xl/worksheets/sheet1.xml',sheet(rows)],['xl/worksheets/sheet2.xml',sheet([['6 UNITATEKO TRIVIAL'],['6 unitate · 6 GAIA · '+(rows.length-1)+' galdera']])]]);
+}
 function readySelection(){const ids=choices.filter(Boolean);return ids.length===6&&new Set(ids).size===6}
 function update(){
  if(!db)return;
@@ -94,8 +145,8 @@ function upload(){
  if(!inner||!start){status('Jokoa prestatzen…');return}
  const signature=choices.join('|');
  if(uploadedSignature===signature&&!start.disabled)return;
- const csv=makeCSV();
- const file=new File([csv],'TRIVIAL_SEI_UNITATE.csv',{type:'text/csv;charset=utf-8'});
+ const book=xlsxSix();
+ const file=new File([book],'TRIVIAL_SEI_UNITATE.xlsx',{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
  const transfer=new DataTransfer();transfer.items.add(file);
  const ticket=++generation;
  try{
