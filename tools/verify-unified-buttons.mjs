@@ -16,7 +16,8 @@ try {
    return {game:document.querySelector('#title')?.textContent,blocks,links,mode:material.className,argi:[...document.querySelectorAll('[id*=Argi],[id*=argi]')].filter(shown).slice(0,40).map(x=>({id:x.id,tag:x.tagName,text:x.textContent?.trim().slice(0,80)}))};
   });
   console.log('INITIAL',i,JSON.stringify(a));
-  if(i===0){console.log('ARGI_SPECIAL',JSON.stringify(a.argi));continue}\n  if(i===6){assert.equal(a.links.filter(x=>x.vis).length,0);continue}
+  if(i===0){console.log('ARGI_SPECIAL',JSON.stringify(a.argi));continue}
+  if(i===6){assert.equal(a.links.filter(x=>x.vis).length,0);continue}
   assert.equal(a.links.filter(x=>x.vis).length,3,'initial buttons '+i);
   if(i!==0){
    const three=a.links.filter(x=>x.vis);
