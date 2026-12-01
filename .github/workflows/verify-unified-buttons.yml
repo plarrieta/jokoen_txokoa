@@ -2,7 +2,7 @@ name: Verify three-button collapsed UI
 on:
   push:
     branches: [botoiak-bateratu-20261201]
-    paths: [.github/workflows/verify-unified-buttons.yml]
+    paths: [.github/workflows/verify-unified-buttons.yml, tools/verify-unified-buttons.mjs]
 permissions:
   contents: read
 jobs:
