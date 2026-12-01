@@ -1,0 +1,20 @@
+name: NOR DA NOR accept full XLSX question headers and explanation column
+on:
+  push:
+    branches: [nor-galdera-zuzenak-txantiloia-20261201]
+    paths: [.github/workflows/nor-template-patch.yml]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/nor-template-patch.py
+      - run: |
+          git diff --check
+          git add -- sarrerak.html V02_JOKOAK/NOR_DA_NOR_V7.html sarrerak-botoiak-bateratu.js
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "NOR DA NOR: accept AZALPENA and full question headers, keep legacy XLSX compatible"
+          git push origin HEAD:nor-galdera-zuzenak-txantiloia-20261201
