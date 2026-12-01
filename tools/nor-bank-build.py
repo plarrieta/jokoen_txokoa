@@ -29,7 +29,6 @@ def choose(code):
  for x in all_:
   key=norm(x['name'])
   if key in seen:continue
-  if len(key)<2:continue
   seen.add(key);picked.append(x)
   if len(picked)==12:break
  assert len(picked)>=12,(code,len(picked))
