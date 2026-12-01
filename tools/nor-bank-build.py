@@ -20,7 +20,7 @@ def candidate(code):
    if e['mota']!='aukeratu':continue
    at=e.get('atazak',{});a=at.get('aukerak') or [];idx=at.get('zuzena')
    if not isinstance(idx,int) or idx not in range(len(a)):continue
-   name=str(a[idx]).strip();q=str(e.get('galdera') or '').strip()
+   name=str(a[idx]).strip();q=str(e.get('galdera') or e.get('izenburua') or 'Unitatearen erronka').strip()
    if name and q:yield {'name':name,'q':q,'id':e['id']}
 def norm(s):return re.sub(r'\s+',' ',str(s)).strip(' .?!:').casefold()
 def choose(code):
@@ -68,7 +68,7 @@ for entry in entries:
  headings=['id','izena','formula']
  for i,x in enumerate(picked):
   question=re.sub(r'\s+',' ',x['q']).strip().rstrip('?')
-  headings.append('Hau erantzun zuzena al da: '+question)
+  headings.append('Hau '+str(i+1)+'. erronkaren erantzun zuzena al da: '+question)
  assert len(set(map(str.casefold,headings)))==len(headings)
  rows=[headings]
  for i,item in enumerate(picked):
