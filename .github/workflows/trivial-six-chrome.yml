@@ -25,3 +25,4 @@ jobs:
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/trivial-http.log 2>&1 &
           sleep 2
           node tools/trivial-six-browser.mjs
+          python3 tools/trivial-six-xlsx-validate.py
