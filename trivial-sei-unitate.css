@@ -19,3 +19,5 @@
 @media(max-width:670px){#jtTrivialSix .jt-six-grid{grid-template-columns:1fr}}
 
 #options.jt-six-bank-active .jt-six-legacy{display:none!important}
+
+#jtTrivialSix .jt-six-reset:disabled{opacity:.42;cursor:not-allowed}
