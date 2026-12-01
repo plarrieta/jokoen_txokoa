@@ -66,11 +66,27 @@ def save(path,rows):
   assert len(doc.findall(".//{*}row"))==11
 catpath=root/"JARDUEREN_BANKUA/katalogoa.json"
 catalog=json.loads(catpath.read_text())
+catalog["jarduerak"]=[e for e in catalog["jarduerak"] if not e["id"].endswith("-50")]
 assert len(catalog["jarduerak"])==10
+replacements={
+ ('BG01','Maila bakoitzaren arrastoa'):'EHUNAK FUNTZIO BEREKO ZELULEK OSATZEN DITUZTE',
+ ('BG04','ARGIren memoria-giltza'):'ZIRKULAZIO BIKOITZEAN ODOLAK BI ZIRKUITU EGITEN DITU',
+ ('BG06','ARGIren memoria-giltza'):'ZENTZUMEN HARTZAILEEK INGURUNEKO ESTIMULUAK HAUTEMATEN DITUZTE',
+ ('TE01','LEDa babestea'):'LED BAT BABESTEKO ERRESISTENTZIA ERABILTZEN DA',
+ ('TE05','Metodo zientifikoa'):'METODO ZIENTIFIKOAN BEHAKETA HIPOTESIA ESPERIMENTAZIOA ETA ONDORIOAK LANTZEN DIRA',
+ ('TE07','Programaren osagaiak'):'PROGRAMAZIOAN SARRERAK PROZESATU ETA IRTEERAK KONTROLATZEN DIRA',
+ ('TE09','Teknologia eta beste izaki bizidunak'):'ANIMALIA BATZUEK TRESNAK ERABILTZEN DITUZTE ARAZOAK KONPONTZEKO',
+ ('TE09','Berrikuntza eta gizartea'):'IKERKETAK ETA BERRIKUNTZAK ALDAKETA EKONOMIKOAK ETA SOZIALAK ERAGIN DITZAKETE',
+ ('TE10','Gurdiaren esfortzua'):'50 KILOGRAMOKO ZAMAREN PISUA 490 NEWTONEKOA DA',
+ ('TE11','Ate lerragarria'):'PINOIAK BIRATZEAN KREMAILERA ZUZENEAN MUGITZEN DA',
+ ('TE11','Abiadura murriztea'):'TORLOJU AMAIGABEA ETA KOROA ABIADURA ASKO MURRIZTEKO ERABILTZEN DIRA',
+ ('TE11','Espeka eta mikroetengailua'):'ESPEKAK MIKROETENGAILUA SAKATZEN DU BIRATZEN DENEAN'
+}
 report=[]; new=[]
 for e in entries:
  code=e["code"]
  lines=fk06 if code=="FK06" else panels(units[code])
+ lines=[(hint,replacements.get((code,hint),answer)) for hint,answer in lines]
  if code=="MA13" and len(lines)==9:
   lines.append(("Islapena","ISLAPEN AXIALA ARDATZ BATEKIKO ISPILU IRUDIA SORTZEN DU"))
  report.append({"code":code,"num":len(lines),"examples":lines[:3]})
