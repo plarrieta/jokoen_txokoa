@@ -2,7 +2,7 @@ name: Audit eight preparation screens
 on:
   push:
     branches: [botoiak-bateratu-20261201]
-    paths: [.github/workflows/audit-8-controls.yml]
+    paths: [.github/workflows/audit-8-controls.yml, tools/audit-8-controls.mjs]
 permissions:
   contents: read
 jobs:
