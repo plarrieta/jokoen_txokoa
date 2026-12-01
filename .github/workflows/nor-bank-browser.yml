@@ -2,7 +2,7 @@ name: NOR DA NOR verify 50 xlsx, downloads and end outcomes
 on:
   push:
     branches: [nor-da-nor-50-unitateak-20261201]
-    paths: [.github/workflows/nor-bank-browser.yml]
+    paths: [.github/workflows/nor-bank-browser.yml, tools/nor-bank-browser.mjs]
 permissions:
   contents: read
 jobs:
