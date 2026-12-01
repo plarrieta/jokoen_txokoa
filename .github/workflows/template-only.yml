@@ -36,7 +36,7 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright@1.58.2
           npx playwright install --with-deps chromium
-      - name: Run 16 checks: 8 games × 2 screen widths
+      - name: 'Run 16 checks: 8 games x 2 screen widths'
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/template-http.log 2>&1 &
           sleep 2
