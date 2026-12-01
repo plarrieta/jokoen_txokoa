@@ -1,0 +1,32 @@
+name: Browser-check Panel XLSX downloads and original selection
+on:
+  push:
+    branches: [panel-descargas-20261201]
+    paths: [.github/workflows/panel-download-browser.yml]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.58.2
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/panel-http.log 2>&1 &
+          sleep 2
+          node tools/panel-download-browser.mjs
+      - run: |
+          python3 - <<'PY'
+          from zipfile import ZipFile
+          from pathlib import Path
+          p=Path('/tmp/panel-recurso-descargado.xlsx')
+          with ZipFile(p) as z:
+              assert z.testzip() is None
+              assert 'xl/workbook.xml' in z.namelist()
+          print('PANEL_DOWNLOADED_XLSX_OPENXML_OK')
+          PY
