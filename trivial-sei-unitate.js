@@ -33,13 +33,13 @@ wrap.querySelector('#jtSixReset').addEventListener('click',()=>{choices=choices.
 function status(text,bad=false){msg.textContent=text;msg.classList.toggle('jt-six-warning',bad)}
 function mount(){
  const panel=document.getElementById('jtTrivialBank50');
- if(!panel||panel.contains(wrap))return;
+ if(!panel)return;
  const native=panel.querySelector('#tbList');
- if(native)native.before(wrap);else panel.append(wrap);
+ if(!panel.contains(wrap)){if(native)native.before(wrap);else panel.append(wrap);}
  const oldGame=options.querySelector('select');
  if(oldGame){
   const block=oldGame.closest('label')||oldGame.parentElement;
-  if(block)block.style.display='none';
+  if(block)block.classList.add('jt-six-legacy');
  }
 }
 function updateSelectors(){for(let i=0;i<6;i++)selects[i].value=choices[i]||''}
@@ -126,6 +126,7 @@ function upload(){
 }
 function sync(){
  mount();
+ options.classList.toggle('jt-six-bank-active',active()&&material.classList.contains('jt-u-bank'));
  if(!db||!active())return;
  if(readySelection()&&material.classList.contains('jt-u-bank'))queueUpload();
 }
