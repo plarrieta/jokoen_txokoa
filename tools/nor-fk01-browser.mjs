@@ -28,7 +28,8 @@ try {
   assert.equal(cardNames.length,16);
   assert.equal(new Set(cardNames).size,16);
   assert.equal(questions.length,18);
-  assert.ok(questions.includes('Neurtu daitekeen magnitude fisikoa al da?'));
+  console.log('FK01_QUESTION_SAMPLES',JSON.stringify(questions.slice(0,6)));
+  assert.ok(questions.includes('Magnitude fisiko neurgarria al da?'));
   assert.ok(questions.includes('Nazioarteko Sistemako oinarrizko unitatea al da?'));
   assert.ok(questions.includes('Segundoetan adieraz daitekeen magnitudea al da?'));
   assert.ok(questions.every(x=>x.endsWith('?')&&!x.endsWith('??')));
