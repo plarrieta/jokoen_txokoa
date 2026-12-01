@@ -42,15 +42,16 @@ prompts=[
 ("Masaren NSko oinarrizko unitatea al da?",lambda i,c:i==12),
 ("Luzeraren NSko oinarrizko unitatea al da?",lambda i,c:i==13),
 ("Denboraren NSko oinarrizko unitatea al da?",lambda i,c:i==14),
+("Segundoetan adieraz daitekeen magnitudea al da?",lambda i,c:i==4),
 ("Tenperatura termodinamikoaren NSko oinarrizko unitatea al da?",lambda i,c:i==15)
 ]
 answers=[[bool(fn(i,c)) for _,fn in prompts] for i,c in enumerate(items)]
-assert len(items)==16 and len(prompts)==17
+assert len(items)==16 and len(prompts)==18
 assert len(set(tuple(a) for a in answers))==16,"Every card must be distinguishable"
 assert all(0<sum(row[j] for row in answers)<16 for j in range(len(prompts))),"Every question must split cards"
 assert all(row[0]==(i<8) and row[1]==(8<=i<=11) and row[2]==(12<=i<=15) for i,row in enumerate(answers))
 assert [sum(row[j] for row in answers) for j in range(3,8)]==[2,1,4,4,3]
-assert all(a[13+i] for i,a in enumerate(answers[12:16]))
+assert all(a[13+i+(1 if i==3 else 0)] for i,a in enumerate(answers[12:16]))
 assert sum(sum(row) for row in answers)>20
 
 out=Path('JARDUEREN_BANKUA/03_NOR_DA_NOR/NOR_DA_NOR_FK01_MATERIAREN_PROPIETATEAK.xlsx')
@@ -84,7 +85,7 @@ dv=DataValidation(type="list",formula1='"BAI,EZ"',allow_blank=False)
 dv.showErrorMessage=True;dv.error="BAI edo EZ idatzi";ws.add_data_validation(dv);dv.add(f"D2:{get_column_letter(ws.max_column)}25")
 help_=wb.create_sheet('LAGUNTZA')
 notes=[
-('FK01 · Materiaren propietateak','16 txartel eta 17 galdera zientifiko.'),
+('FK01 · Materiaren propietateak','16 txartel eta 18 galdera zientifiko.'),
 ('JATORRIA','ARGI FK01: materiaren propietateak, magnitudeak, neurketa, dentsitatea eta NSko oinarrizko unitateak.'),
 ('ID','A zutabea: kode bakarra.'),
 ('IZENA','B zutabea: txartelean agertzen den kontzeptua.'),
@@ -112,12 +113,12 @@ wb.save(out)
 check=load_workbook(out,read_only=True,data_only=True)
 assert check.sheetnames==['KONTZEPTUAK','LAGUNTZA']
 raw=list(check['KONTZEPTUAK'].values)
-assert len(raw)==17 and len(raw[0])==20
+assert len(raw)==17 and len(raw[0])==21
 assert raw[0][2]=='azalpena' and all(str(q).endswith('?') for q in raw[0][3:])
 assert all(v in ('BAI','EZ') for row in raw[1:] for v in row[3:])
 assert len(set(tuple(row[3:]) for row in raw[1:]))==16
 assert [r[1] for r in raw[1:]]==[c[1] for c in items]
-print('FK01_XLSX_VALID',out, '16 cards / 17 natural questions / unique traits')
+print('FK01_XLSX_VALID',out, '16 cards / 18 natural questions / unique traits')
 catalog=Path('JARDUEREN_BANKUA/katalogoa.json')
 db=json.loads(catalog.read_text(encoding='utf-8'))
 assert not any(x['id']=='nor-fk01-16-2026' for x in db['jarduerak'])
