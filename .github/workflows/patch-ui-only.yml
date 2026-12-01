@@ -1,0 +1,20 @@
+name: Apply UI-only patch to test branch
+on:
+  push:
+    branches: [botoiak-bateratu-20261201]
+    paths: [.github/workflows/patch-ui-only.yml]
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/insert-ui-script.py
+      - run: |
+          git diff --check
+          git add -- sarrerak.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Load unified preparation toolbar in existing page"
+          git push origin HEAD:botoiak-bateratu-20261201
