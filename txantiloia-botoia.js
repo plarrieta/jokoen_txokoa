@@ -31,7 +31,7 @@
    const tabs=document.querySelector('#jtBankPilot .jt-bank-tabs');
    const material=document.getElementById('material');
    const config=document.querySelector('.config');
-   const target=visible(tabs)&&visible(tabs.closest('#jtBankPilot'))?tabs:visible(material)?material:config;
+   const target=document.getElementById('jtUnifiedButtons') || (visible(tabs)&&visible(tabs.closest('#jtBankPilot'))?tabs:visible(material)?material:config);
    if(!target)return;
    const href=new URL(templates[i],source).href;
    if(link.href!==href)link.href=href;
