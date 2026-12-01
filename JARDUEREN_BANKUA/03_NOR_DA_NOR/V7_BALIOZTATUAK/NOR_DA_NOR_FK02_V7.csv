@@ -1,0 +1,21 @@
+id,izena,azalpena,Materiaren egoera fisikoa da?,Egoera-aldaketa da?,Solido egoerarekin lotura zuzena du?,Likido egoerarekin lotura zuzena du?,Gas egoerarekin lotura zuzena du?,Solidoa likido bihurtzen da?,Likidoa solido bihurtzen da?,Likidotik gasera igarotzen da?,Likidoaren gainazalean bakarrik gerta daiteke?,Likidoaren barruan burbuilak sortzen dira?,Gasetik likidora igarotzen da?,Likido egoeratik igaro gabe aldatzen da?,Solidotik gasera zuzenean igarotzen da?,Gasetik solidora zuzenean igarotzen da?,Substantzia baten tenperatura bereizgarria da?,Irakitearekin lotutako tenperatura da?,Partikulen higiduran oinarritutako azalpen-eredua da?,Partikulen sakabanatze espontaneoa da?,Presioaren eraginez bolumena txikitzeko gaitasuna da?,Berotzean dimentsioak handitzearekin lotuta dago?,Indarra azalerarekin erlazionatzen duen magnitudea da?,Tenperatura neurtzeko SI unitatea da?,Tenperatura termodinamikoaren beheko muga da?,Gas ionizatua da?
+FK02-01,Solidoa,Forma eta bolumen ia finkoak dituen materiaren egoera.,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-02,Likidoa,Bolumen ia finkoa duen baina ontziaren forma hartzen duen materiaren egoera.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-03,Gasa,Ontziaren bolumen guztia hartzeko zabaltzen den materiaren egoera.,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-04,Urtzea,Solido bat likido bihurtzeko egoera aldaketa.,EZ,BAI,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-05,Solidotzea,Likido bat solido bihurtzeko egoera aldaketa.,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-06,Lurruntzea,"Likido baten gainazaletik gas egoerara igarotzeko prozesua, tenperatura askotan gerta daitekeena.",EZ,BAI,EZ,BAI,BAI,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-07,Irakitea,Likidoaren barruan burbuilak sortuz gertatzen den lurrunketa.,EZ,BAI,EZ,BAI,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-08,Kondentsazioa,Gasa likido bihurtzeko egoera aldaketa.,EZ,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-09,Sublimazioa,"Solidoa zuzenean gas bihurtzea, likido egoeratik igaro gabe.",EZ,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-10,Alderantzizko sublimazioa,"Gasa zuzenean solido bihurtzea, likido egoeratik igaro gabe.",EZ,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-11,Urtze puntua,Substantzia puru bat presio jakin batean urtzen den tenperatura.,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-12,Irakite puntua,Substantzia puru bat presio jakin batean irakiten hasten den tenperatura.,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-13,Teoria zinetikoa,Materiaren portaera partikulen mugimenduaren bidez azaltzen duen eredua.,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-14,Difusioa,"Partikulak berez zabaltzea, kontzentrazio handiko eremuetatik txikiagokoetara.",EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ
+FK02-15,Konpresibilitatea,Presiopean materia baten bolumena murrizteko gaitasuna; gasetan bereziki handia da.,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ
+FK02-16,Dilatazio termikoa,Tenperatura igotzean gorputzaren dimentsioak handitzeko joera.,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ
+FK02-17,Presioa,Gainazal unitateko eragiten den indarra.,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+FK02-18,Kelvina,Tenperatura termodinamikoaren SI unitatea; K sinboloa du.,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ
+FK02-19,Zero absolutua,Kelvin eskalan 0 K balioari dagokion tenperatura muga.,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ
+FK02-20,Plasma,Kargadun partikulek osatutako gas ionizatuaren antzeko materia egoera.,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI
