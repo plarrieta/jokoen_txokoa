@@ -4,6 +4,8 @@ import fs from 'node:fs/promises';
 const b=await chromium.launch({headless:true,args:['--no-sandbox']});
 try {
  const p=await b.newPage({viewport:{width:1366,height:900},acceptDownloads:true});
+ p.on('pageerror',e=>console.log('PAGE_ERROR',String(e)));
+ p.on('console',m=>{if(m.type()==='error')console.log('BROWSER_CONSOLE_ERROR',m.text())});
  const url='http://127.0.0.1:8765/argi-bankua.html';
  await p.goto(url,{waitUntil:'domcontentloaded'});
  await p.getByText('50 / 50 unitate').waitFor({timeout:18000});
@@ -27,7 +29,8 @@ try {
  assert.equal(codes.length,49,'49 source-compatible ARGI units');
  for(const code of codes.filter(x=>!['MA01','BG01','FK07','TE11'].includes(x))){
    await p.locator('#query').fill(code);
-   const down=p.waitForEvent('download',{timeout:15000});
+   console.log('TRY_DOWNLOAD',code);
+   const down=p.waitForEvent('download',{timeout:5000});
    await p.locator('.item .dl').click();
    const file=await down;
    assert.equal(file.suggestedFilename().startsWith('ARGI_'+code+'_'),true);
