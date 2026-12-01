@@ -1,0 +1,21 @@
+name: Create teacher-editable NOR DA NOR question-header XLSX
+on:
+  push:
+    branches: [nor-galdera-zuzenak-txantiloia-20261201]
+    paths: [.github/workflows/nor-template-create.yml]
+permissions:
+  contents: write
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -m pip install --quiet openpyxl
+          python tools/nor-template-create.py
+      - run: |
+          git add -- adibideak/NOR_DA_NOR_TXANTILOIA_GALDERAK_XLSX.xlsx
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add NOR DA NOR editable XLSX template with natural questions and help sheet"
+          git push origin HEAD:nor-galdera-zuzenak-txantiloia-20261201
