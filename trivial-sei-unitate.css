@@ -17,3 +17,5 @@
 #jtTrivialSix .jt-six-reset{cursor:pointer;background:#18456c;border:1px solid #5ccfff;border-radius:4px;padding:7px 12px;color:#fff;font:800 11px Consolas,monospace}
 #jtTrivialSix .jt-six-reset:hover{background:#236e9a}
 @media(max-width:670px){#jtTrivialSix .jt-six-grid{grid-template-columns:1fr}}
+
+#options.jt-six-bank-active .jt-six-legacy{display:none!important}
