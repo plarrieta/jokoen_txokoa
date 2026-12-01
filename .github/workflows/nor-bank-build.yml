@@ -2,7 +2,7 @@ name: Build 50 NOR DA NOR source-faithful XLSX decks
 on:
   push:
     branches: [nor-da-nor-50-unitateak-20261201]
-    paths: [.github/workflows/nor-bank-build.yml]
+    paths: [.github/workflows/nor-bank-build.yml, tools/nor-bank-build.py]
 permissions:
   contents: write
 jobs:
