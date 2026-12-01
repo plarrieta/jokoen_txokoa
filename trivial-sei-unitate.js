@@ -10,14 +10,14 @@ const titles=['GORRIA','LARANJA','URDINA','BERDEA','MOREA','ARROSA'];
 const colors=['#ee5869','#e7ad43','#389fe6','#47be76','#a976df','#e89dcb'];
 const nav=document.getElementById('nav'),options=document.getElementById('options'),material=document.getElementById('material'),begin=document.getElementById('begin');
 if(!nav||!options||!material||!begin)return;
-let db=null,choices=['','','','','',''],generation=0,uploadedSignature='',pending=false;
+let db=null,choices=['','','','','',''],generation=0,uploadedSignature='',loadedSignature='',pending=false;
 const active=()=>Array.from(nav.querySelectorAll('button')).findIndex(b=>b.classList.contains('active'))===GAME_INDEX;
 const source=document.currentScript?.src||location.href;
 function el(tag,props){
  const e=document.createElement(tag);for(const [k,v] of Object.entries(props||{})){if(k==='text')e.textContent=v;else e[k]=v;}return e;
 }
 const wrap=el('section',{id:'jtTrivialSix'});
-wrap.innerHTML='<h4>50 UNITATE · 6 GAIA HAUTATU</h4><p class="jt-trivial-guide">Hautatu sei unitate desberdin, baita arlo desberdinetakoak ere. Kolore bakoitzak unitate bat izango du.</p><div class="jt-six-grid" id="jtSixGrid"></div><div class="jt-six-actions"><strong id="jtSixCount" class="jt-six-count">0 / 6 unitate</strong><button type="button" class="jt-six-reset" id="jtSixReset">GARBITU</button></div><p id="jtSixStatus" class="jt-six-status" role="status" aria-live="polite">Aukeratu sei unitateak.</p>';
+wrap.innerHTML='<h4>50 UNITATE · 6 GAIA HAUTATU</h4><p class="jt-trivial-guide">Hautatu sei unitate desberdin, baita arlo desberdinetakoak ere. Kolore bakoitzak unitate bat izango du.</p><div class="jt-six-grid" id="jtSixGrid"></div><div class="jt-six-actions"><strong id="jtSixCount" class="jt-six-count">0 / 6 unitate</strong><button type="button" class="jt-six-reset" id="jtSixReset">GARBITU</button><button type="button" class="jt-six-reset" id="jtSixDownload" disabled>PARTIDA XLSX DESKARGATU</button></div><p id="jtSixStatus" class="jt-six-status" role="status" aria-live="polite">Aukeratu sei unitateak.</p>';
 const selects=[];
 const grid=wrap.querySelector('#jtSixGrid'),msg=wrap.querySelector('#jtSixStatus'),num=wrap.querySelector('#jtSixCount');
 for(let i=0;i<6;i++){
@@ -30,6 +30,14 @@ for(let i=0;i<6;i++){
  cell.append(cap,select);grid.append(cell);selects.push(select);
 }
 wrap.querySelector('#jtSixReset').addEventListener('click',()=>{choices=choices.map(()=> '');updateSelectors();update()});
+wrap.querySelector('#jtSixDownload').addEventListener('click',()=>{
+ if(!db||!readySelection())return;
+ const url=URL.createObjectURL(xlsxSix()),a=document.createElement('a');
+ a.href=url;a.download='TRIVIAL_'+choices.join('_')+'.xlsx';
+ a.style.display='none';document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),2000);
+ status('Partida XLSX deskargatuta · 6 unitate.');
+});
 function status(text,bad=false){msg.textContent=text;msg.classList.toggle('jt-six-warning',bad)}
 function mount(){
  const panel=document.getElementById('jtTrivialBank50');
@@ -124,6 +132,9 @@ function xlsxSix(){
 function readySelection(){const ids=choices.filter(Boolean);return ids.length===6&&new Set(ids).size===6}
 function update(){
  if(!db)return;
+ loadedSignature='';
+ begin.disabled=true;
+ wrap.querySelector('#jtSixDownload').disabled=!readySelection();
  const cnt=choices.filter(Boolean).length;
  num.textContent=cnt+' / 6 unitate';
  const unique=new Set(choices.filter(Boolean)).size===cnt;
@@ -168,6 +179,7 @@ function upload(){
    }
    loaded.value='TRIMESTRE50';
    const oldGame=options.querySelector('select');if(oldGame)oldGame.value='TRIMESTRE50';
+   loadedSignature=signature;
    begin.disabled=false;
    const total=choices.reduce((n,c)=>n+(db.units.find(u=>u.code===c)?.questions.length||0),0);
    status('✓ '+total+' galdera prest · 6 unitate. Sakatu JOKOA HASI.');
@@ -187,6 +199,13 @@ fetch(search,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status)
  if(json.units.some(u=>!u.code||!Array.isArray(u.questions)||u.questions.length<10))throw Error('Galdera-bankua ez da zuzena');
  db=json;populate();mount();update();
 }).catch(e=>status('Katalogoa kargatzean errorea: '+e.message,true));
+document.addEventListener('click',event=>{
+ if(!active()||!material.classList.contains('jt-u-bank'))return;
+ if(event.target.closest('#begin') && (!readySelection()||loadedSignature!==choices.join('|'))){
+  event.preventDefault();event.stopPropagation();event.stopImmediatePropagation();
+  status('Hautatu sei gai desberdin eta itxaron galderak prest egon arte.',true);
+ }
+},true);
 nav.addEventListener('click',()=>setTimeout(sync,0),true);
 material.addEventListener('click',e=>{if(e.target.closest('#jtUnifiedBank,#jtUnifiedLocal'))setTimeout(sync,0)},true);
 const attach=()=>document.getElementById(FRAME_ID)?.addEventListener('load',()=>setTimeout(sync,100));
