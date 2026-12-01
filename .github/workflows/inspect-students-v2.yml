@@ -1,0 +1,13 @@
+name: Inspect student selector second pass
+on:
+  push:
+    branches: [ikasleen-sarrera-bi-joko-20261201]
+    paths: [.github/workflows/inspect-students-v2.yml]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/inspect-students.py
