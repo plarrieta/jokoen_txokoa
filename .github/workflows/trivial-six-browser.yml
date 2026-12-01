@@ -1,0 +1,24 @@
+name: Browser-test 50-unit six-category Trivial
+on:
+  push:
+    branches: [trivial-6-unitate-20261201]
+    paths: [.github/workflows/trivial-six-browser.yml]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Choose six topics and actually launch the game
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/trivial-http.log 2>&1 &
+          sleep 2
+          node tools/trivial-six-browser.mjs
