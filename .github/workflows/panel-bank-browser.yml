@@ -2,7 +2,7 @@ name: Validate 50 Panel Ezkutuak bank workbooks and live catalog
 on:
   push:
     branches: [panel-50-unitateak-20261201]
-    paths: [.github/workflows/panel-bank-browser.yml]
+    paths: [.github/workflows/panel-bank-browser.yml, tools/panel-50-validate.py, tools/panel-bank-browser.mjs]
 permissions:
   contents: read
 jobs:
