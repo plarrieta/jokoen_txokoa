@@ -24,6 +24,16 @@ try {
  console.log('GAME_SELECTOR',n);
  assert.equal(n,'TRIMESTRE50');
  assert.equal(await p.locator('#begin').isDisabled(),false,'game start enabled with six topics');
+ const downloadEvent=p.waitForEvent('download',{timeout:15000});
+ await p.locator('#jtSixDownload').click();
+ const saved=await downloadEvent;await saved.saveAs('/tmp/selected-trivial.xlsx');
+ console.log('SIX_UNIT_XLSX_EXPORTED',saved.suggestedFilename());
+ await p.locator('#jtSixUnit5').selectOption('MA01');
+ assert.match(await p.locator('#jtSixStatus').innerText(),/Ezin da unitate bera/);
+ assert.equal(await p.locator('#begin').isDisabled(),true,'duplicate six-unit choice must not start');
+ await p.locator('#jtSixUnit5').selectOption('FK09');
+ await p.getByText('galdera prest',{exact:false}).first().waitFor({timeout:20000});
+ assert.equal(await p.locator('#begin').isDisabled(),false,'restoring valid selection must reload before start');
  await p.locator('#begin').click();
  await inner.locator('#gameScreen.active').waitFor({timeout:25000});
  await inner.getByText('Galderak prest!',{exact:false}).first().waitFor({timeout:15000});
