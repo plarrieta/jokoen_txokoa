@@ -2,7 +2,7 @@ name: Inspect student links read-only
 on:
   push:
     branches: [ikasleen-sarrera-bi-joko-20261201]
-    paths: [.github/workflows/inspect-students.yml]
+    paths: [.github/workflows/inspect-students.yml, tools/inspect-students.py]
 permissions:
   contents: read
 jobs:
