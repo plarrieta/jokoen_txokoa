@@ -1,0 +1,27 @@
+name: Trivial six-unit static safety verification
+on:
+  push:
+    branches: [trivial-6-unitate-20261201]
+    paths: [.github/workflows/trivial-six-static.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node --check trivial-sei-unitate.js
+          node --check tools/trivial-six-browser.mjs
+          python3 - <<'PY'
+          import json,re
+          from pathlib import Path
+          data=json.loads(Path('JARDUEREN_BANKUA/04_TRIVIAL_PURSUIT/trivial-50-unitateak.json').read_text())
+          units=data['units']
+          assert len(units)==50 and len(set(u['code'] for u in units))==50
+          assert all(len(u['questions'])>=10 for u in units)
+          assert all(len(q['options'])==4 and q['correct'] in 'ABCD' for u in units for q in u['questions'])
+          page=Path('sarrerak.html').read_text()
+          assert page.count('src="trivial-sei-unitate.js"')==1
+          print('STATIC_OK:',len(units),'unitate,',sum(len(u['questions']) for u in units),'galdera')
+          PY
