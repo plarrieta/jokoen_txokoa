@@ -1,0 +1,19 @@
+name: Build 50 curricular question pools for 6-category Trivial
+on:
+  push:
+    branches: [trivial-6-unitate-20261201]
+    paths: [.github/workflows/trivial-build-50.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/trivial-build-50.py
+      - run: |
+          git add -- JARDUEREN_BANKUA/04_TRIVIAL_PURSUIT/trivial-50-unitateak.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add 50 curricular question pools for six-colour Trivial setup"
+          git push origin HEAD:trivial-6-unitate-20261201
