@@ -1,0 +1,13 @@
+name: NOR setup integration inspection
+on:
+  push:
+    branches: [nor-da-nor-50-unitateak-20261201]
+    paths: [.github/workflows/nor-extra-inspect.yml]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/nor-extra-inspect.py
