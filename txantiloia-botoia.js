@@ -5,7 +5,7 @@
  const templates=[
   'adibideak/ARGI_UNITATEA_TXANTILOIA_XLSX.xlsx',
   'adibideak/PANEL_EZKUTUAK_TXANTILOIA_XLSX_PROBA01.xlsx',
-  'adibideak/NOR_DA_NOR_TXANTILOIA_XLSX_PROBA01.xlsx',
+  'adibideak/NOR_DA_NOR_TXANTILOIA_GALDERAK_XLSX.xlsx',
   'adibideak/TRIVIAL_TXANTILOIA_XLSX_PROBA01.xlsx',
   'adibideak/BINGO_TXANTILOIA_XLSX_PROBA01.xlsx',
   'adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx',
