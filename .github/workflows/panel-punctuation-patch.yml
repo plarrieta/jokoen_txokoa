@@ -1,0 +1,20 @@
+name: Patch Panel punctuation to be always visible
+on:
+  push:
+    branches: [panel-sinboloak-agerian-20261201]
+    paths: [.github/workflows/panel-punctuation-patch.yml]
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/panel-punctuation-patch.py
+      - run: |
+          git diff --check
+          git add -- sarrerak.html V02_JOKOAK/PANEL_EZKUTUAK_V2_BATERATUA.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Panel Ezkutuak: show punctuation, numbers and non-selectable symbols from start"
+          git push origin HEAD:panel-sinboloak-agerian-20261201
