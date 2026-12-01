@@ -1,0 +1,20 @@
+name: Build vetted FK05 NOR DA NOR workbook
+on:
+  push:
+    branches: [nor-fk05-kalitatezko-bankua-20261201]
+    paths: [.github/workflows/nor-fk05-build.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/nor-fk05-build.py
+      - run: |
+          git diff --check
+          git add -- JARDUEREN_BANKUA/katalogoa.json JARDUEREN_BANKUA/03_NOR_DA_NOR/NOR_DA_NOR_FK05_ELEMENTU_ETA_KONPOSATU_KIMIKOAK.xlsx
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "NOR DA NOR FK05: 16 scientific cards, 14 discriminating yes/no questions"
+          git push origin HEAD:nor-fk05-kalitatezko-bankua-20261201
