@@ -2,7 +2,7 @@ name: Inspect Trivial schema and game hookup
 on:
   push:
     branches: [trivial-6-unitate-20261201]
-    paths: [.github/workflows/trivial-inspect.yml]
+    paths: [.github/workflows/trivial-inspect.yml, tools/trivial-inspect.py]
 permissions:
   contents: read
 jobs:
