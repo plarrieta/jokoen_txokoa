@@ -1,0 +1,13 @@
+name: NOR DA NOR structure audit
+on:
+  push:
+    branches: [nor-da-nor-50-unitateak-20261201]
+    paths: [.github/workflows/nor-structure-audit.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/nor-structure-audit.py
