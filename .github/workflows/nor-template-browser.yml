@@ -2,7 +2,7 @@ name: NOR full question XLSX and legacy CSV in browser
 on:
   push:
     branches: [nor-galdera-zuzenak-txantiloia-20261201]
-    paths: [.github/workflows/nor-template-browser.yml]
+    paths: [.github/workflows/nor-template-browser.yml, txantiloia-botoia.js, tools/nor-template-browser.mjs]
 permissions:
   contents: read
 jobs:
