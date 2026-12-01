@@ -1,0 +1,20 @@
+name: Trivial response-neon patch in staging
+on:
+  push:
+    branches: [trivial-erantzun-neon-20261201]
+    paths: [.github/workflows/trivial-answer-neon-patch.yml]
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/trivial-answer-neon-patch.py
+      - run: |
+          git diff --check
+          git add -- sarrerak.html V02_JOKOAK/TRIVIAL_TXOKO_V02.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Trivial: highlight correct answer neon green and every wrong answer neon red"
+          git push origin HEAD:trivial-erantzun-neon-20261201
