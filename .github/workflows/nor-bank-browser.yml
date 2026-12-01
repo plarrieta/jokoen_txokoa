@@ -1,0 +1,22 @@
+name: NOR DA NOR verify 50 xlsx, downloads and end outcomes
+on:
+  push:
+    branches: [nor-da-nor-50-unitateak-20261201]
+    paths: [.github/workflows/nor-bank-browser.yml]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-audit --no-fund playwright@1.58.2
+      - run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/nor-http.log 2>&1 &
+          sleep 2
+          node tools/nor-bank-browser.mjs
+      - run: python tools/nor-bank-validation.py
