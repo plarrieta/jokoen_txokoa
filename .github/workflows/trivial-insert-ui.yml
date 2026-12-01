@@ -1,0 +1,20 @@
+name: Insert Trivial 6-unit control (staging only)
+on:
+  push:
+    branches: [trivial-6-unitate-20261201]
+    paths: [.github/workflows/trivial-insert-ui.yml]
+permissions:
+  contents: write
+jobs:
+  insert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/trivial-insert-ui.py
+      - run: |
+          git diff --check
+          git add -- sarrerak.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Activate six-unit Trivial preparation module without game engine changes"
+          git push origin HEAD:trivial-6-unitate-20261201
