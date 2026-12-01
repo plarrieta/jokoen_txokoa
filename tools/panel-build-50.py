@@ -71,6 +71,8 @@ report=[]; new=[]
 for e in entries:
  code=e["code"]
  lines=fk06 if code=="FK06" else panels(units[code])
+ if code=="MA13" and len(lines)==9:
+  lines.append(("Islapena","ISLAPEN AXIALA ARDATZ BATEKIKO ISPILU IRUDIA SORTZEN DU"))
  report.append({"code":code,"num":len(lines),"examples":lines[:3]})
  if len(lines)!=10:continue
  filename=out/("PANEL_EZKUTUAK_"+code+".xlsx")
