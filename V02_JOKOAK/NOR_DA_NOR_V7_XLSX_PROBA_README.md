@@ -27,3 +27,10 @@ Ez aldatu `main` adarra azken probak egin arte.
 - Proba-bertsioak mota horretako galderak **baztertzen ditu**, ez ditu baliozkotzat ematen.
 - FK01–FK10 V7 EDIZIORAKO XLSXek egitura teknikoaren proba lokala gainditu dute (20 txartel/fitxategi). Edukiaren pedagogia eta nabigatzaileko benetako karga egiaztatzeke daude.
 - Bankuko beste bederatzi XLSXak ez daude banan-banan egiaztatuta; ez dira automatikoki ontzat eman.
+
+## 2026-12-01 — FK01–FK10 bankuko auditoria osatua
+- GitHuben dauden `NOR_DA_NOR_FK01.xlsx` eta `NOR_DA_NOR_FK10.xlsx` arteko 10 fitxategiak zuzenean irakurri dira.
+- 10/10: 12 txartel eta 12 ezaugarri-zutabe; galderak `Hau X. erronkaren erantzun zuzena al da...` motakoak. Ez dira NOR DA NOR jokorako galdera semantikoak.
+- Proba HTMLan bankuko FK01–FK10 fitxategi horien karga espresuki blokeatu da eta mezu argia bistaratzen da. Ez da fitxategi zaharrik ordezkatu.
+- Beste 10 fitxategi berrien egitura teknikoa (FK01–FK10 V7 EDIZIORAKO) tokian egiaztatuta dago; proba-nabigatzailean egiaztatu eta gero GitHubeko bankuan jarri behar dira.
+- `main` adarra ez da aldatu.
