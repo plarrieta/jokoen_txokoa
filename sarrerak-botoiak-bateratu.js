@@ -22,7 +22,7 @@ style.textContent=`
 #jtUnifiedButtons > button[aria-expanded="true"]{background:#176c80!important;border-color:#ffe67a!important;box-shadow:0 0 7px #ffe67a88!important}
 #jtUnifiedButtons > a:hover,#jtUnifiedButtons > button:hover{filter:brightness(1.25)}
 #jtUnifiedButtons > a:focus-visible,#jtUnifiedButtons > button:focus-visible{outline:2px solid #ffe67a;outline-offset:3px}
-#material.jt-u-ready > :not(#materialTitle):not(#jtUnifiedButtons){display:none!important}
+#material.jt-u-ready > *{display:none!important}\n#material.jt-u-ready > #materialTitle{display:block!important}\n#material.jt-u-ready > #jtUnifiedButtons{display:grid!important}
 #material.jt-u-ready.jt-u-bank > [data-jt-u-active-panel],#material.jt-u-ready.jt-u-local > [data-jt-u-active-panel]{display:block!important}
 #material.jt-u-ready.jt-u-local > .fields{display:block!important}
 #material.jt-u-ready [data-jt-u-active-panel] > .tabs,#material.jt-u-ready [data-jt-u-active-panel] > .jt-bank-tabs{display:none!important}
