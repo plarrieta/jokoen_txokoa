@@ -9,7 +9,7 @@ replacement="""  info.append(strong,small);const btn=document.createElement('but
   else {dl.href=fileURL.href;dl.download=e.fitxategia.split('/').pop();dl.title=e.izenburua+' · XLSX deskargatu';}
   card.append(info,btn,dl);cards.append(card);}"""
 assert s.count(anchor)==1,('missing Panel card-render anchor',s.count(anchor))
-s=s.replace(anchor,\"card.append(info,btn,dl);cards.append(card);}\",1)
+s=s.replace(anchor,'card.append(info,btn,dl);cards.append(card);}',1)
 start=s.index("info.append(strong,small);const btn=document.createElement('button');")
 end=s.index("card.append(info,btn,dl);cards.append(card);}",start)
 new_block=s[start:end]
