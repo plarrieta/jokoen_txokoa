@@ -1,0 +1,13 @@
+name: Audit all ARGI source types
+on:
+  push:
+    branches: [argi-50-bankua-20261201]
+    paths: [.github/workflows/argi-all-audit.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/argi-audit-all.py
