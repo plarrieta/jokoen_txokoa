@@ -16,7 +16,36 @@ try {
    return {game:document.querySelector('#title')?.textContent,blocks,links,mode:material.className,argi:[...document.querySelectorAll('[id*=Argi],[id*=argi]')].filter(shown).slice(0,40).map(x=>({id:x.id,tag:x.tagName,text:x.textContent?.trim().slice(0,80)}))};
   });
   console.log('INITIAL',i,JSON.stringify(a));
-  if(i===0){console.log('ARGI_SPECIAL',JSON.stringify(a.argi));continue}
+  if(i===0){
+    assert.equal(a.links.filter(x=>x.vis).length,3,'ARGI initial three equal controls');
+    const before=await p.evaluate(()=>({
+      main:!!document.querySelector('#jtArgiShare .jt59-main')?.offsetWidth,
+      advanced:!!document.querySelector('#jtArgiShare .jt59-advanced')?.offsetWidth
+    }));
+    assert.equal(before.main,false,'ARGI bank collapsed');
+    assert.equal(before.advanced,false,'ARGI XLSX collapsed');
+    await p.locator('#jtUnifiedBank').click();
+    const bank=await p.evaluate(()=>({
+      main:!!document.querySelector('#jtArgiShare .jt59-main')?.offsetWidth,
+      mode:document.getElementById('jtUnitMode')?.value
+    }));
+    assert.ok(bank.main&&bank.mode==='built','ARGI bank opens built-in units');
+    await p.locator('#jtUnifiedLocal').click();
+    const local=await p.evaluate(()=>({
+      advanced:!!document.querySelector('#jtArgiShare .jt59-advanced')?.offsetWidth,
+      local:!!document.getElementById('jtArgiLocalBlock')?.offsetWidth,
+      mode:document.getElementById('jtUnitMode')?.value
+    }));
+    assert.ok(local.advanced&&local.local&&local.mode==='local','ARGI XLSX opens local form');
+    await p.locator('#jtUnifiedLocal').click();
+    const closed=await p.evaluate(()=>({
+      main:!!document.querySelector('#jtArgiShare .jt59-main')?.offsetWidth,
+      advanced:!!document.querySelector('#jtArgiShare .jt59-advanced')?.offsetWidth
+    }));
+    assert.ok(!closed.main&&!closed.advanced,'ARGI collapsed again');
+    console.log('ARGI_SWITCH_OK',JSON.stringify({before,bank,local,closed}));
+    continue
+   }
   if(i===6){assert.equal(a.links.filter(x=>x.vis).length,0);continue}
   assert.equal(a.links.filter(x=>x.vis).length,3,'initial buttons '+i);
   if(i!==0){
