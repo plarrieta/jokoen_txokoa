@@ -1,0 +1,34 @@
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+const b=await chromium.launch({channel:'chrome',headless:true,args:['--no-sandbox']});
+const page=await b.newPage({viewport:{width:1366,height:900},acceptDownloads:true});
+try {
+ await page.goto('http://127.0.0.1:8765/sarrerak.html?jokoa=2',{waitUntil:'domcontentloaded'});
+ await page.locator('#jtUnifiedBank').click();
+ const card=page.locator('#jtNorBank52 .tb-card').filter({hasText:'FK05'}).first();
+ await card.waitFor({state:'visible',timeout:18000});
+ const name=await card.innerText();
+ console.log('FK05_CARD',name.slice(0,200));
+ assert.match(name,/16 txartel/);
+ const event=page.waitForEvent('download',{timeout:14000});
+ await card.locator('.tb-download').click();
+ const file=await event;
+ await file.saveAs('/tmp/NOR_FK05_BANK.xlsx');
+ console.log('FK05_XLSX_DOWNLOAD_OK',file.suggestedFilename());
+ await card.locator('button').click();
+ await page.waitForFunction(()=>!document.querySelector('#begin')?.disabled,null,{timeout:16000});
+ console.log('FK05_BANK_IMPORT',await page.locator('#notice').innerText());
+ await page.locator('#begin').click();
+ const frame=page.frameLocator('#jtNorGame');
+ await frame.locator('#board .tile').first().waitFor({timeout:15000});
+ const cards=await frame.locator('#board .tile').count();
+ const questions=await frame.locator('#questionButtons .option').allInnerTexts();
+ console.log('FK05_GAME',cards,'cards;',questions.length,'questions; examples',JSON.stringify(questions.slice(0,3)));
+ assert.equal(cards,16);
+ assert.equal(questions.length,14);
+ assert.ok(questions.includes('Elementu kimikoa al da?'));
+ assert.ok(questions.includes('Gasa al da 20 °C-an eta 1 atm-an?'));
+ assert.ok(questions.includes('Formula unitatean bi oxigeno atomo al ditu?'));
+ assert.ok(questions.every(x=>x.endsWith('?')&&!x.endsWith('??')));
+ console.log('FK05_16_CARDS_14_REAL_QUESTIONS_OK');
+}finally{await b.close()}
