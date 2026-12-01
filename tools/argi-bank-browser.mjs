@@ -23,7 +23,7 @@ try {
  }
  await p.locator('#query').fill('');
  const standard=await p.locator('.item .main').allTextContents();
- const codes=standard.map(x=>(x.match(/^([A-Z]{2}\\d{2})/)||[])[1]).filter(x=>x&&x!=='FK06');
+ const codes=standard.map(x=>(x.match(/^([A-Z]{2}\d{2})/)||[])[1]).filter(x=>x&&x!=='FK06');
  assert.equal(codes.length,49,'49 source-compatible ARGI units');
  for(const code of codes.filter(x=>!['MA01','BG01','FK07','TE11'].includes(x))){
    await p.locator('#query').fill(code);
