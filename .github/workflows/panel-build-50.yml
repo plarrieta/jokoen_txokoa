@@ -1,0 +1,20 @@
+name: Build 50 panel bank resources on staging branch
+on:
+  push:
+    branches: [panel-50-unitateak-20261201]
+    paths: [.github/workflows/panel-build-50.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/panel-build-50.py
+      - run: |
+          git diff --check
+          git add -- JARDUEREN_BANKUA/katalogoa.json JARDUEREN_BANKUA/02_PANEL_EZKUTUAK/UNITATEAK_50
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add 50 curricular Panel Ezkutuak collections (500 panels)"
+          git push origin HEAD:panel-50-unitateak-20261201
