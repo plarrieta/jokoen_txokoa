@@ -13,6 +13,9 @@ try {
  const codes=['MA01','MA05','FK06','BG01','TE01','FK09'];
  for(let i=0;i<6;i++)await p.locator('#jtSixUnit'+i).selectOption(codes[i]);
  console.log('SIX_PICKED',codes.join(','));
+ await p.waitForTimeout(2500);
+ const debug=await p.evaluate(()=>{const f=document.querySelector('#jtTrivialGame'),d=f?.contentDocument;return{status:document.querySelector('#jtSixStatus')?.innerText,material:document.querySelector('#material')?.className,frameLoaded:!!d,innerInput:!!d?.getElementById('txokoFile'),innerInputValue:d?.getElementById('txokoFile')?.files?.[0]?.name,startDisabled:d?.getElementById('startButton')?.disabled,gameOptions:[...d?.getElementById('gameSelect')?.options||[]].map(x=>[x.value,x.text]),innerStatus:d?.getElementById('txokoFileStatus')?.innerText,outerBeginDisabled:document.querySelector('#begin')?.disabled}});
+ console.log('SIX_DEBUG',JSON.stringify(debug));
  await p.getByText('galdera prest',{exact:false}).first().waitFor({timeout:20000});
  console.log('STATUS',await p.locator('#jtSixStatus').innerText());
  const inner=p.frameLocator('#jtTrivialGame');
