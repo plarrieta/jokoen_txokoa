@@ -1,0 +1,13 @@
+name: Inspect Panel punctuation masking
+on:
+  push:
+    branches: [panel-sinboloak-agerian-20261201]
+    paths: [.github/workflows/panel-punctuation-inspect.yml]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/panel-punctuation-inspect.py
