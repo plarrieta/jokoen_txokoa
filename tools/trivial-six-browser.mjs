@@ -1,6 +1,6 @@
 import { chromium } from 'playwright';
 import assert from 'node:assert/strict';
-const b=await chromium.launch({headless:true,args:['--no-sandbox']});
+const b=await chromium.launch({channel:process.env.CI_CHROME_CHANNEL||undefined,headless:true,args:['--no-sandbox']});
 try {
  const p=await b.newPage({viewport:{width:1366,height:900}});
  p.on('pageerror',e=>console.log('PARENT_PAGE_ERROR',String(e)));
