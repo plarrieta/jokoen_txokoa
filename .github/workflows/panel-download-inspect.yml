@@ -1,0 +1,13 @@
+name: Inspect Panel embedded bank for download control
+on:
+  push:
+    branches: [panel-descargas-20261201]
+    paths: [.github/workflows/panel-download-inspect.yml]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/panel-download-inspect.py
