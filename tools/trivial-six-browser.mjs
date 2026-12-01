@@ -1,0 +1,37 @@
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+const b=await chromium.launch({headless:true,args:['--no-sandbox']});
+try {
+ const p=await b.newPage({viewport:{width:1366,height:900}});
+ p.on('pageerror',e=>console.log('PARENT_PAGE_ERROR',String(e)));
+ p.on('console',e=>{if(e.type()==='error')console.log('PARENT_CONSOLE_ERROR',e.text())});
+ await p.goto('http://127.0.0.1:8765/sarrerak.html?jokoa=3',{waitUntil:'domcontentloaded'});
+ await p.locator('#jtUnifiedBank').click();
+ await p.locator('#jtSixUnit0').waitFor({state:'visible',timeout:20000});
+ for(let i=0;i<6;i++)assert.equal(await p.locator('#jtSixUnit'+i+' option').count(),51);
+ assert.equal(await p.locator('#jtTrivialBank50 #tbList').isVisible(),false,'old one-game chooser must be hidden in new bank');
+ const codes=['MA01','MA05','FK06','BG01','TE01','FK09'];
+ for(let i=0;i<6;i++)await p.locator('#jtSixUnit'+i).selectOption(codes[i]);
+ console.log('SIX_PICKED',codes.join(','));
+ await p.getByText('galdera prest',{exact:false}).first().waitFor({timeout:20000});
+ console.log('STATUS',await p.locator('#jtSixStatus').innerText());
+ const inner=p.frameLocator('#jtTrivialGame');
+ await inner.locator('#gameSelect').waitFor({state:'attached',timeout:20000});
+ const n=await inner.locator('#gameSelect').inputValue();
+ console.log('GAME_SELECTOR',n);
+ assert.equal(n,'TRIMESTRE50');
+ assert.equal(await p.locator('#begin').isDisabled(),false,'game start enabled with six topics');
+ await p.locator('#begin').click();
+ await inner.locator('#gameScreen.active').waitFor({timeout:25000});
+ await inner.getByText('Galderak prest!',{exact:false}).first().waitFor({timeout:15000});
+ const state=await inner.locator('#currentGame').innerText();
+ const legend=await inner.locator('.theme-tag').allInnerTexts();
+ console.log('BOARD_TITLE',state,'LEGEND',JSON.stringify(legend));
+ assert.equal(legend.length,6);
+ for(const code of codes)assert.ok(legend.some(x=>x.includes(code)),code+' is missing from game');
+ const questions=await inner.locator('#counter').innerText();
+ console.log('QUESTION_COUNTER',questions);
+ const total=Number(questions.split('/').pop().trim());
+ assert.ok(total>=60,'at least ten per topic');
+ console.log('TRIVIAL_SIX_UNIT_GAME_SUCCESS',total);
+}finally{await b.close()}
