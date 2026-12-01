@@ -1,0 +1,902 @@
+[
+  {
+    "code": "MA01",
+    "num": 10,
+    "examples": [
+      [
+        "Eragiketen lehentasuna",
+        "LEHENENGO 4 · 5 = 20; GERO 3 + 20 = 23"
+      ],
+      [
+        "Parentesien eragina",
+        "ZENBAKI ETA ERAGIKETA BERAK ERABILITA, PARENTESIEK EMAITZA ALDA DEZAKETE: (3 + 4) · 5 EZ DA 3 + 4 · 5 BEZALAKOA"
+      ],
+      [
+        "Zenbaki lehenak",
+        "ZENBAKI LEHEN BATEK BI ZATITZAILE POSITIBO BAINO EZ DITU: 1 ETA BERA"
+      ]
+    ]
+  },
+  {
+    "code": "MA02",
+    "num": 10,
+    "examples": [
+      [
+        "Zatikia zer den",
+        "UNITATEA ZATIKATZEA ERABILGARRIA DA NEURTZEKO"
+      ],
+      [
+        "Propioak eta ez-propioak",
+        "ZATIKI PROPIO BATEAN ZENBAKITZAILEA IZENDATZAILEA BAINO TXIKIAGOA DA"
+      ],
+      [
+        "Zatikitik hamartarrera",
+        "ZATIKIA HAMARTAR BIHURTZEKO, ZENBAKITZAILEA IZENDATZAILEAZ ZATITZEN DA"
+      ]
+    ]
+  },
+  {
+    "code": "MA03",
+    "num": 10,
+    "examples": [
+      [
+        "Berreketa zer den",
+        "BERREKETA BATEK BIDERKAGAI BERA BEHIN ETA BERRIZ BIDERKATZEA LABURTZEN DU"
+      ],
+      [
+        "Zeinu negatiboak eta parentesiak",
+        "ZENBAKI NEGATIBO BATEN BERREKETA KALKULATZEAN, PARENTESIEI ERREPARATU BEHAR ZAIE"
+      ],
+      [
+        "Hamarren berreketak",
+        "10ⁿ BERREKETA, N BERRETZAILE POSITIBOA DENEAN, 1 ZENBAKIAREN ATZEAN N ZERO JARRIZ OSATZEN DA"
+      ]
+    ]
+  },
+  {
+    "code": "MA04",
+    "num": 10,
+    "examples": [
+      [
+        "Arrazoia ulertzen",
+        "BI ZENBAKIREN ARRAZOIA LEHENENGO ZENBAKIA BIGARRENAREKIN ZATITUTA LORTZEN DA"
+      ],
+      [
+        "Proportzio baten ezezaguna",
+        "PROPORTZIOA BI ARRAZOIREN BERDINTZA DA"
+      ],
+      [
+        "Proportzionala al da?",
+        "BI MAGNITUDE BATERA HANDITZEAK EZ DU NAHITAEZ PROPORTZIONALTASUN ZUZENA ESAN NAHI"
+      ]
+    ]
+  },
+  {
+    "code": "MA05",
+    "num": 10,
+    "examples": [
+      [
+        "Segida baten araua",
+        "SEGIDA ORDENAN EMANDAKO ZENBAKIEN MULTZOA DA"
+      ],
+      [
+        "Gaiaren tokia",
+        "SEGIDAKO GAIEK TOKI JAKINA DUTE: A1 LEHENENGO GAIA DA, A2 BIGARRENA ETA A3 HIRUGARRENA"
+      ],
+      [
+        "Biderkatuz sortutako segida",
+        "SEGIDA BATZUETAN, ZENBAKI BAKOITZA AURREKOAREKIN BIDERKATUZ LORTZEN DA HURRENGOA"
+      ]
+    ]
+  },
+  {
+    "code": "MA06",
+    "num": 10,
+    "examples": [
+      [
+        "Esalditik letrara",
+        "X-K ZENBAKI EZEZAGUN BAT ADIERAZTEN DU"
+      ],
+      [
+        "Esaldiak eta formulak",
+        "«HURRENGOA» X + 1 DA; «KARRATUA» X² DA"
+      ],
+      [
+        "Monomioaren elementuak",
+        "MONOMIO BATEAN KOEFIZIENTEAK ZENBAKIZKO FAKTOREA ADIERAZTEN DU; MAILAK LETREN BERRETZAILEEN BATURA"
+      ]
+    ]
+  },
+  {
+    "code": "MA07",
+    "num": 10,
+    "examples": [
+      [
+        "Ekuazioa zer den",
+        "EKUAZIOA EZEZAGUN BAT DUEN BERDINTZA-PROPOSAMENA DA"
+      ],
+      [
+        "Soluzioa egiaztatzea",
+        "EKUAZIO BAT EBAZTEAN, PROPOSATUTAKO BALIOA ORDEZKATZEN DUGU BERDINTZAREN BI ATALAK BERDINAK DIREN IKUSTEKO"
+      ],
+      [
+        "Ekuazio baliokideak",
+        "EKUAZIO BALIOKIDEEK SOLUZIO BERBERAK DITUZTE"
+      ]
+    ]
+  },
+  {
+    "code": "MA08",
+    "num": 10,
+    "examples": [
+      [
+        "Bi ezezaguneko ekuazioa",
+        "BI EZEZAGUN DITUZTEN EKUAZIO LINEALEK AX + BY = C ITXURA DUTE"
+      ],
+      [
+        "Ekuazioaren soluzioak",
+        "EKUAZIO LINEAL BATEN SOLUZIOAK PLANOAN ZUZEN BATEN PUNTUAK DIRA"
+      ],
+      [
+        "Soluzioa egiaztatzea",
+        "SISTEMA BATEKO SOLUZIOAK BI EKUAZIOAK ALDI BEREAN BETETZEN DITU; BAKARRA BETETZEA EZ DA NAHIKOA"
+      ]
+    ]
+  },
+  {
+    "code": "MA09",
+    "num": 10,
+    "examples": [
+      [
+        "Bi aldagai, istorio bat",
+        "HELIKOPTEROAREN HEGALDIA DESKRIBATZEN DUEN GRAFIKOAN DENBORA ARDATZ HORIZONTALEAN DAGO ETA ALTUERA ARDATZ BERTIKALEAN"
+      ],
+      [
+        "Grafikoko eskala",
+        "HELIKOPTEROAREN GRAFIKOAN KARRATUTXO HORIZONTALAK MINUTU BAT ADIERAZTEN DU ETA BERTIKALAK 20 METRO"
+      ],
+      [
+        "Definizio-eremua",
+        "GRAFIKO BATETIK EZIN DIRA BEHATU EZ DIREN UNEEI BURUZKO ONDORIO ZIURRAK ATERA"
+      ]
+    ]
+  },
+  {
+    "code": "MA10",
+    "num": 10,
+    "examples": [
+      [
+        "Autoa eta motorra",
+        "MOTOR BATEK MINUTU BAKOITZEAN KILOMETRO BAT EGITEN DU; AUTO BATEK, BERRIZ, BI KILOMETRO"
+      ],
+      [
+        "Zuzena jatorritik",
+        "Y = MX MOTAKO FUNTZIOEK PROPORTZIONALTASUN ZUZENA ADIERAZTEN DUTE"
+      ],
+      [
+        "Maldaren zeinua",
+        "BIZIKLETA BATEN ETXERAKO DISTANTZIA GUTXITU EGITEN DA DENBORA IGARO AHALA"
+      ]
+    ]
+  },
+  {
+    "code": "MA11",
+    "num": 10,
+    "examples": [
+      [
+        "Triangeluko hirugarren angelua",
+        "TRIANGELU BATEN HIRU BARRUKO ANGELUEN BATURA 180° DA"
+      ],
+      [
+        "Pentagonoaren angeluak",
+        "N ALDEKO POLIGONOAREN BARRUKO ANGELUEN BATURA 180°·(N − 2) DA"
+      ],
+      [
+        "Hexagono erregularra",
+        "HEXAGONO ERREGULARRAK SEI ANGELU BERDIN DITU"
+      ]
+    ]
+  },
+  {
+    "code": "MA12",
+    "num": 10,
+    "examples": [
+      [
+        "Poliedroa ala biraketa-gorputza?",
+        "POLIEDROA POLIGONO DIREN AURPEGI LAUEK MUGATUTAKO GORPUTZ GEOMETRIKO ITXIA DA"
+      ],
+      [
+        "Ontzien formak",
+        "FRESKAGARRI-LATA BATEK BI OINARRI ZIRKULAR BERDIN ETA ALBOKO GAINAZAL KURBATUA DITU"
+      ],
+      [
+        "Prismaren garapena",
+        "PRISMA ZUZENAREN ALDEKO GAINAZALA ZABALDUTA LAUKIZUZEN BAT LORTZEN DA"
+      ]
+    ]
+  },
+  {
+    "code": "MA13",
+    "num": 10,
+    "examples": [
+      [
+        "Mugimendu geometriko batean, zer mantentzen da beti",
+        "MUGIMENDUEK DISTANTZIAK ERE GORDETZEN DITUZTE"
+      ],
+      [
+        "Zein da biraketa positiboaren noranzkoa",
+        "ANGELU POSITIBOAK ERLOJUAREN AURKAKO NORANZKOAN NEURTZEN DIRA"
+      ],
+      [
+        "Memoria-erronka",
+        "MUGIMENDUA PLANOKO TRANSFORMAZIOA DA; IRUDIEK LEHENGO FORMA ETA TAMAINA GORDETZEN DITUZTE"
+      ]
+    ]
+  },
+  {
+    "code": "MA14",
+    "num": 10,
+    "examples": [
+      [
+        "Ikastetxeko 240 ikasleren garraio-ohiturak aztertu nahi dira. Zei",
+        "POPULAZIOA AZTERTU NAHI DIREN ELEMENTU GUZTIEN MULTZOA DA"
+      ],
+      [
+        "240 ikasletik ausaz 30 aukeratu dira. Zer dira 30 ikasle horiek",
+        "LAGINA POPULAZIOAREN AZPIMULTZOA DA"
+      ],
+      [
+        "Ikasleen gustuko musika-estiloa zer aldagai mota da",
+        "EZAUGARRIAK KATEGORIA BIDEZ EMATEN DIRA"
+      ]
+    ]
+  },
+  {
+    "code": "MA15",
+    "num": 10,
+    "examples": [
+      [
+        "Bi taldeek batez besteko nota bera dute. Zergatik behar ditugu sa",
+        "BATEZ BESTEKO BERDINA DUTEN BANAKETEK SAKABANATZE DESBERDINA IZAN DEZAKETE"
+      ],
+      [
+        "Datuak: 1, 2, 2, 3, 4, 2, 5. Zein da moda",
+        "2 HIRU ALDIZ AGERI DA; BESTEAK GUTXIAGOTAN"
+      ],
+      [
+        "Zein banaketak du desbideratze estandar handiagoa",
+        "BIGARRENAREN SAKABANATZEA 0 DA, LEHENENGOA EZ"
+      ]
+    ]
+  },
+  {
+    "code": "FK01",
+    "num": 10,
+    "examples": [
+      [
+        "Materia gure inguruan",
+        "MATERIA MASA DUEN ETA ESPAZIOAN LEKUA HARTZEN DUEN GUZTIA DA"
+      ],
+      [
+        "Propietate orokorrak",
+        "BOLUMENA PROPIETATE OROKORRA DA ETA EZ DU BEREZ MATERIALA IDENTIFIKATZEN"
+      ],
+      [
+        "Propietate bereizgarriak",
+        "DENTSITATEA, GOGORTASUNA, URETAN DISOLBAGARRITASUNA ETA EROANKORTASUN ELEKTRIKOA MATERIALEN PROPIETATE BEREIZGARRIAK DIRA"
+      ]
+    ]
+  },
+  {
+    "code": "FK02",
+    "num": 10,
+    "examples": [
+      [
+        "Hiru egoera fisikoak",
+        "SOLIDOEK BERE FORMA ETA BOLUMENA MANTENTZEN DITUZTE"
+      ],
+      [
+        "Gasa ontzi batean",
+        "GAS BATEKO PARTIKULAK ELKARRENGANDIK URRUN DAUDE, ETA ONTZIAREN BARRUAN MUGITZEN DIRA"
+      ],
+      [
+        "Tenperatura Kelvinetan",
+        "UNITATEAN ADIERAZTEN DENEZ, TENPERATURA ABSOLUTUA KELVIN ESKALAN NEURTZEN DA: T(K) = T(°C) + 273"
+      ]
+    ]
+  },
+  {
+    "code": "FK03",
+    "num": 10,
+    "examples": [
+      [
+        "Materia sailkatzen",
+        "MATERIA SUBSTANTZIA PURUZ EDO NAHASTEZ OSATUTA EGON DAITEKE"
+      ],
+      [
+        "Elementua ala konposatua?",
+        "SUBSTANTZIA PURUEN BARRUAN SUBSTANTZIA SINPLEAK EDO ELEMENTUAK ETA KONPOSATUAK BEREIZTEN DIRA"
+      ],
+      [
+        "Homogeneoa eta heterogeneoa",
+        "NAHASTE HOMOGENEOETAN EZIN DIRA OSAGAIAK BEGI HUTSEZ BEREIZI; NAHASTE HETEROGENEOETAN, BERRIZ, OSAGAIAK BEREIZ DAITEZKE"
+      ]
+    ]
+  },
+  {
+    "code": "FK04",
+    "num": 10,
+    "examples": [
+      [
+        "ARGIren globoaren misterioa",
+        "ARTILEAREKIN IGURTZITAKO GLOBO BATEK ILEA EDO PAPER ZATI TXIKIAK ERAKARTZEN DITU"
+      ],
+      [
+        "Kargen jokabidea",
+        "ELEKTROSTATIKAN, KARGA MOTA BEREKO GORPUTZEK ELKAR ALDARATZEN DUTE; KONTRAKO KARGA DUTENEK, BERRIZ, ELKAR ERAKARTZEN DUTE"
+      ],
+      [
+        "Elektroskopioaren hostotxoak",
+        "ELEKTROSKOPIOAK GORPUTZ BATEK KARGA ELEKTRIKOA DUEN ALA EZ JAKITEN LAGUNTZEN DU"
+      ]
+    ]
+  },
+  {
+    "code": "FK05",
+    "num": 10,
+    "examples": [
+      [
+        "Atomoa edo substantzia?",
+        "ELEMENTU KIMIKO BAT MOTA BEREKO ATOMOEZ OSATUTA DAGO"
+      ],
+      [
+        "Sinboloen mezua",
+        "ELEMENTU KIMIKOAK SINBOLOEN BIDEZ ADIERAZTEN DIRA"
+      ],
+      [
+        "Taula periodikoaren antolaketa",
+        "EGUNGO SISTEMA PERIODIKOAK ELEMENTUAK ZENBAKI ATOMIKOAREN ARABERA ORDENATZEN DITU"
+      ]
+    ]
+  },
+  {
+    "code": "FK06",
+    "num": 10,
+    "examples": [
+      [
+        "Aldaketa fisikoa",
+        "ALDAKETA FISIKO BATEAN EZ DA SUBSTANTZIA BERRIRIK SORTZEN"
+      ],
+      [
+        "Aldaketa kimikoa",
+        "ALDAKETA KIMIKO BATEAN SUBSTANTZIA BERRIAK SORTZEN DIRA"
+      ],
+      [
+        "Erreaktiboak",
+        "ERREAKTIBOAK ERREAKZIO KIMIKOAREN HASIERAKO SUBSTANTZIAK DIRA"
+      ]
+    ]
+  },
+  {
+    "code": "FK07",
+    "num": 10,
+    "examples": [
+      [
+        "Errekuntzaren arrastoa",
+        "OXIGENOA ERREAKTIBOA DA; CO₂ ETA URA PRODUKTUAK DIRA"
+      ],
+      [
+        "Argia eta beroa",
+        "ERREKUNTZA-ERREAKZIOAK EXOTERMIKOAK DIRA: ENERGIA ASKATZEN DUTE, ADIBIDEZ BERO ETA ARGI MODUAN"
+      ],
+      [
+        "Azidoa eta basea",
+        "AZIDO BATEK ETA BASE BATEK ELKARREKIN ERREAKZIONATZEN DUTENEAN, NEUTRALIZAZIOA GERTATZEN DA; GATZ BAT ETA URA SORTZEN DIRA"
+      ]
+    ]
+  },
+  {
+    "code": "FK08",
+    "num": 10,
+    "examples": [
+      [
+        "Karga baten zeinua",
+        "PROTOIAK KARGA POSITIBOA DUTE, ELEKTROIAK NEGATIBOA, ETA NEUTROIAK EZ DU KARGARIK"
+      ],
+      [
+        "Kargak elkarrekin",
+        "KARGA ELEKTRIKO BEREKO BI GORPUTZEK ELKAR ALDARATZEN DUTE"
+      ],
+      [
+        "Kablearen barrua",
+        "KOBREAREN BARRUAN ELEKTROIEK NAHIKO ERRAZ MUGI DAITEZKE; PLASTIKOAN, ALDIZ, KARGEN MUGIMENDUA ZAILAGOA DA"
+      ]
+    ]
+  },
+  {
+    "code": "FK09",
+    "num": 10,
+    "examples": [
+      [
+        "Energia zer den",
+        "ENERGIA GORPUTZETAN ALDAKETAK ERAGITEKO AHALMENA DA"
+      ],
+      [
+        "Energiaren unitatea",
+        "ENERGIA NAZIOARTEKO SISTEMAN JOULETAN (J) NEURTZEN DA"
+      ],
+      [
+        "Energiaren transferentzia",
+        "BONBILLA BATERA KORRONTE ELEKTRIKOA HELTZEN DA; BONBILLAK ENERGIA ARGIAN ETA BEROAN BIHURTZEN DU"
+      ]
+    ]
+  },
+  {
+    "code": "FK10",
+    "num": 10,
+    "examples": [
+      [
+        "Indarraren ondorioak",
+        "INDAR BATEK GORPUTZ BATEN HIGIDURA-EGOERA ALDA DEZAKE; ZENBAITETAN, HAREN FORMA ERE ALDA DEZAKE"
+      ],
+      [
+        "Indar bektoriala",
+        "INDARRA MAGNITUDE BEKTORIALA DA: MODULUA, NORABIDEA, NORANZKOA ETA APLIKAZIO-PUNTUA ERABILTZEN DIRA HURA ADIERAZTEKO"
+      ],
+      [
+        "Deformazio itzulgarria",
+        "GORPUTZ ELASTIKO BATEK HASIERAKO FORMA BERRESKURATZEN DU INDARRA DESAGERTZEN DENEAN, ELASTIKOTASUN-MUGA GAINDITU EZ BADA"
+      ]
+    ]
+  },
+  {
+    "code": "BG01",
+    "num": 10,
+    "examples": [
+      [
+        "Txikienetik handienera",
+        "GIZA GORPUTZA PARTIKULA TXIKIZ OSATUTA DAGO"
+      ],
+      [
+        "Bizidunaren lehen maila",
+        "MAILA ATOMIKOA ETA MOLEKULARRA IZAKI BIZIDUNETAN ETA BIZIGABEETAN AGER DAITEZKE"
+      ],
+      [
+        "Maila bakoitzaren arrastoa",
+        "TESTUKO DEFINIZIOAK APLIKATU BEHAR DIRA, EZ HITZAK SOILIK BURUZ JAKIN"
+      ]
+    ]
+  },
+  {
+    "code": "BG02",
+    "num": 10,
+    "examples": [
+      [
+        "Zergatik jaten dugu?",
+        "ELIKAGAIEI ESKER ENERGIA ETA MATERIA LORTZEN DITUGU"
+      ],
+      [
+        "Elikadura ala nutrizioa?",
+        "NUTRIZIOA, BERRIZ, MANTENUGAIEI ESKER MATERIA ETA ENERGIA LORTZEKO ORGANISMOAREN FUNTZIOA DA"
+      ],
+      [
+        "Bi mantenugai multzo",
+        "URA ETA GATZ MINERALAK MANTENUGAI EZ-ORGANIKOAK DIRA"
+      ]
+    ]
+  },
+  {
+    "code": "BG03",
+    "num": 10,
+    "examples": [
+      [
+        "Lau aparatuen lankidetza",
+        "NUTRIZIO-FUNTZIOAN DIGESTIO-, ARNAS-, ZIRKULAZIO- ETA IRAITZ-APARATUEK PARTE HARTZEN DUTE"
+      ],
+      [
+        "Zergatik behar dugu nutrizioa?",
+        "GIZA ZELULEK ENERGIA ETA MATERIA BEHAR DITUZTE"
+      ],
+      [
+        "Aparatu bakoitzaren lana",
+        "DIGESTIOAK ELIKAGAIAK SUBSTANTZIA SINPLEAGO BIHURTZEN DITU"
+      ]
+    ]
+  },
+  {
+    "code": "BG04",
+    "num": 10,
+    "examples": [
+      [
+        "Zer garraiatzen du zirkulazioak?",
+        "ZIRKULAZIOAK SUBSTANTZIAK ZELULETARA ERAMATEN DITU ETA HONDAKINAK HANDIK JASOTZEN DITU"
+      ],
+      [
+        "Arteria, zaina ala kapilarra?",
+        "ARTERIEK BIHOTZETIK GORPUTZERA ERAMATEN DUTE ODOLA"
+      ],
+      [
+        "Odolaren osagaiak",
+        "ODOLA PLASMAZ ETA ODOL-ZELULEZ OSATZEN DA"
+      ]
+    ]
+  },
+  {
+    "code": "BG05",
+    "num": 10,
+    "examples": [
+      [
+        "Mezua iritsi da",
+        "KANPOTIK ETA BARRUTIK INFORMAZIOA JASOTZEN DUGU: HOTZA, ZARATA, GOSEA EDO NEKEA"
+      ],
+      [
+        "Bi koordinatzaileak",
+        "NERBIO-SISTEMA NERBIO-EHUNEZ OSATUTA DAGO, ETA NEURONEN BIDEZ INFORMAZIOA AZKAR JASOTZEN ETA TRANSMITITZEN DU"
+      ],
+      [
+        "Neuronaren hiru atalak",
+        "NEURONAK NERBIO-BULKADAK TRANSMITITZEN DITUZTEN ZELULAK DIRA"
+      ]
+    ]
+  },
+  {
+    "code": "BG06",
+    "num": 10,
+    "examples": [
+      [
+        "Estimuluaren bidea",
+        "ZENTZUMEN-HARTZAILEEK INGURUNEKO ESTIMULUAK JASOTZEN DITUZTE ETA NERBIO-BULKADA BIHURTZEN DITUZTE"
+      ],
+      [
+        "Bi estimulu mota",
+        "GOSEA BARNEKO SEINALEA DA ETA ARGIA KANPOKOA"
+      ],
+      [
+        "Zentzumenen eginkizunak",
+        "BEGIAK ARGIA HAUTEMATEN DU; BELARRIAK SOINUA; AZALAK PRESIOA, TENPERATURA ETA MINA"
+      ]
+    ]
+  },
+  {
+    "code": "BG07",
+    "num": 10,
+    "examples": [
+      [
+        "Zergatik da beharrezkoa ugalketa?",
+        "IZAKI BIZIDUNEK NUTRIZIOA, HARREMANA ETA UGALKETA BEZALAKO BIZI-FUNTZIOAK EGITEN DITUZTE"
+      ],
+      [
+        "Bi gametoren elkarketa",
+        "SEXU BIDEZKO UGALKETAN BI GAMETO ELKARTZEN DIRA: OBULUA ETA ESPERMATOZOIDEA"
+      ],
+      [
+        "Organoa eta eginkizuna",
+        "EMAKUMEZKOEN UGALTZE-APARATUKO ORGANOEN FUNTZIO NAGUSIAK"
+      ]
+    ]
+  },
+  {
+    "code": "BG08",
+    "num": 10,
+    "examples": [
+      [
+        "Osasuna: hiru alderdiak",
+        "MOEREN ARABERA, OSASUNA ERABATEKO ONGIZATE FISIKO, MENTAL ETA SOZIALA DA"
+      ],
+      [
+        "Bi gaixotasun mota",
+        "GAIXOTASUN INFEKZIOSOAK AGENTE PATOGENOEK SORTZEN DITUZTE"
+      ],
+      [
+        "Agente patogenoak",
+        "AGENTE PATOGENOEK GAIXOTASUN INFEKZIOSOAK ERAGIN DITZAKETE"
+      ]
+    ]
+  },
+  {
+    "code": "BG09",
+    "num": 10,
+    "examples": [
+      [
+        "Paisaia zer da?",
+        "PAISAIA LEKU JAKIN BATETIK IKUS DAITEKEEN LURRALDE GUZTIA DA"
+      ],
+      [
+        "Erliebea eta paisaia",
+        "MENDIA, HARANA, HONDARTZA ETA ORDOKIA ERLIEBE-FORMAK DIRA"
+      ],
+      [
+        "Paisaiaren lau osagai",
+        "PAISAIAREN OSAGAIAK ELKARREKIN ERLAZIONATZEN DIRA: ERLIEBEA, LANDAREDIA, FAUNA ETA GIZAKIAREN ERAGINA"
+      ]
+    ]
+  },
+  {
+    "code": "BG10",
+    "num": 10,
+    "examples": [
+      [
+        "Eguzki-sistemaren sorrera",
+        "EGUZKI-SISTEMA DUELA 4.600 MILIOI URTE INGURUKO NEBULOSA BATETIK SORTU ZEN"
+      ],
+      [
+        "Lurraren lehen geruzak",
+        "LURRA SORTU ZENEAN BERO ZEGOEN; MATERIALAK DENTSITATEAREN ARABERA BEREIZI ZIREN: ASTUNENAK BARNERANTZ, ARINENAK KANPORANTZ"
+      ],
+      [
+        "Nola ezagutu Lurraren barrualdea?",
+        "METODO ZUZENEK ESKURAGARRI DAUDEN ARROKAK AZTERTZEN DITUZTE, BAINA SAKONERA MUGATUA DUTE"
+      ]
+    ]
+  },
+  {
+    "code": "BG11",
+    "num": 10,
+    "examples": [
+      [
+        "Ingurumena aldatzen dugunean",
+        "GIZAKIAK INGURUNEAN ALDAKETAK SORTZEN DITU ETXEBIZITZAK, ERREPIDEAK EDO LANTEGIAK ERAIKITZEAN"
+      ],
+      [
+        "Eraginen hiru mailak",
+        "GIZA JARDUEREN ERAGINAK GERTATZEN DIREN EREMUAREN ARABERA TOKIKOAK, ESKUALDEKOAK EDO MUNDUKOAK IZAN DAITEZKE"
+      ],
+      [
+        "CO₂ eta berotegi-efektua",
+        "ERREGAI FOSILAK ERRETZEAN KARBONO DIOXIDOA ISURTZEN DA ATMOSFERARA"
+      ]
+    ]
+  },
+  {
+    "code": "BG12",
+    "num": 10,
+    "examples": [
+      [
+        "Baliabide bat noiz da erabilgarria?",
+        "NATURA-BALIABIDEAK NATURATIK LORTZEN DITUGUN ONDASUNAK DIRA"
+      ],
+      [
+        "Berriztagarria ala berriztaezina?",
+        "BALIABIDE BERRIZTAGARRIAK MODU NATURALEAN BERRITZEN DIRA, BAINA NEURRIZ KANPOKO ERABILERAK AGORTU EDO KALTETU DITZAKE"
+      ],
+      [
+        "Baliabideak eta energia",
+        "ENERGIA ELEKTRIKOA ZENTRALETAN EKOIZTEN DA, HAINBAT BALIABIDEREN ENERGIA ERALDATUZ"
+      ]
+    ]
+  },
+  {
+    "code": "BG13",
+    "num": 10,
+    "examples": [
+      [
+        "Biosfera edo ekosistema?",
+        "BIOSFERA LURREAN BIZI DIREN IZAKI BIZIDUN GUZTIEN MULTZOA DA"
+      ],
+      [
+        "Ekosfera zer da?",
+        "LURREAN BASAMORTUAK, IBAIAK, LAKUAK, SABANAK ETA BASOAK DAUDE"
+      ],
+      [
+        "Biozenosia eta biotopoa",
+        "TENPERATURA INGURUNE FISIKOAREN EZAUGARRIA DA"
+      ]
+    ]
+  },
+  {
+    "code": "BG14",
+    "num": 10,
+    "examples": [
+      [
+        "Ekosistema bateko baldintzak",
+        "LEHORREKO EKOSISTEMETAN IZAKI BIZIDUNAK LEHORRALDEAN BIZI DIRA"
+      ],
+      [
+        "Zona klimatikoak",
+        "LURREKO EKOSISTEMAK ZONA HOTZEAN, EPELEAN ETA BEROAN BANA DAITEZKE"
+      ],
+      [
+        "Tundrako landaredia",
+        "TUNDRAN HOTZ HANDIA ETA UDALDI LABURRA IZATEN DIRA"
+      ]
+    ]
+  },
+  {
+    "code": "TE01",
+    "num": 10,
+    "examples": [
+      [
+        "Mikrokontrolagailua",
+        "MIKROKONTROLAGAILUA TXIP BATEAN INTEGRATUTAKO ORDENAGAILU TXIKIA DA"
+      ],
+      [
+        "Sarrera, prozesua eta irteera",
+        "SENTSOREAK MUGIMENDUAREN BERRI EMATEN DIO KONTROLAGAILUARI"
+      ],
+      [
+        "Arduino sistema",
+        "ARDUINO HARDWAREZ (PLAKA ELEKTRONIKOA) ETA SOFTWAREZ (PROGRAMAZIO-INGURUNEA) OSATUTAKO PLATAFORMA DA"
+      ]
+    ]
+  },
+  {
+    "code": "TE02",
+    "num": 10,
+    "examples": [
+      [
+        "Egitura naturalak",
+        "EGITURAK GORPUTZEI FORMA EMATEN DIETE ETA JASATEN DITUZTEN INDARREN AURREAN EUSTEN LAGUNTZEN DUTE"
+      ],
+      [
+        "Gizakiak egindako egiturak",
+        "EGITURA ARTIFIZIALAK GIZAKIAK ERAIKITZEN DITU"
+      ],
+      [
+        "Egitura erresistentea",
+        "EGITURA BATEK HIRU BALDINTZA BETE BEHAR DITU: ERRESISTENTEA IZATEA, EGONKORRA IZATEA ETA GEHIEGI EZ DEFORMATZEA"
+      ]
+    ]
+  },
+  {
+    "code": "TE03",
+    "num": 10,
+    "examples": [
+      [
+        "Atomoaren osagaiak",
+        "ATOMOAREN NUKLEOAN PROTOIAK ETA NEUTROIAK DAUDE; ELEKTROIAK NUKLEOAREN INGURUAN DAUDE"
+      ],
+      [
+        "Kablearen barrua eta kanpoa",
+        "KOBRE-HARIEK KORRONTEA PASATZEN UZTEN DUTE"
+      ],
+      [
+        "Zirkuitu baten lau familiak",
+        "OSAGAI ELEKTRIKOAK LAU FAMILIATAN SAILKATZEN DIRA: SORGAILUAK, EROALEAK, HARGAILUAK ETA KONTROL-ELEMENTUAK"
+      ]
+    ]
+  },
+  {
+    "code": "TE04",
+    "num": 10,
+    "examples": [
+      [
+        "Serieko konexioa",
+        "SERIEAN KONEKTATUTAKO SORGAILUAK BATA BESTEAREN ATZETIK LOTZEN DIRA"
+      ],
+      [
+        "Linternaren autonomia",
+        "PILA GEHIAGO SERIEAN JARRIZ TENTSIOA HANDI DAITEKE"
+      ],
+      [
+        "Bonbillak seriean",
+        "BI BONBILLA SERIEAN KONEKTATZEAN, KORRONTEAK BIDE BAKARRA DU"
+      ]
+    ]
+  },
+  {
+    "code": "TE05",
+    "num": 10,
+    "examples": [
+      [
+        "Zientzia eta teknologia",
+        "ZIENTZIAK NATURA ETA HAREN LEGEAK ULERTZEA DU HELBURU"
+      ],
+      [
+        "Metodo zientifikoa",
+        "DOKUMENTUAK METODO ZIENTIFIKOKO URRATS HAUEK AIPATZEN DITU: BEHAKETA, GALDERA, HIPOTESIA, ESPERIMENTAZIOA ETA ONDORIOAK"
+      ],
+      [
+        "Arazoa definitzea",
+        "BALDINTZEK IRTENBIDEAK BETE BEHARREKOA ZEHAZTEN DUTE"
+      ]
+    ]
+  },
+  {
+    "code": "TE06",
+    "num": 10,
+    "examples": [
+      [
+        "Marrazketa teknikoaren helburua",
+        "MARRAZKETA TEKNIKOAK KOMUNIKAZIO ZEHATZA AHALBIDETZEN DU"
+      ],
+      [
+        "A4 paperaren neurriak",
+        "DIN A4 ORRIAK 210 × 297 MM NEURTZEN DITU"
+      ],
+      [
+        "Arkatzaren gogortasuna",
+        "H LETRAK ARKATZ GOGORRAGOA ADIERAZTEN DU ETA B LETRAK BIGUNAGOA"
+      ]
+    ]
+  },
+  {
+    "code": "TE07",
+    "num": 10,
+    "examples": [
+      [
+        "Programatzea",
+        "ORDENAGAILUARI JARRAIBIDEAK EMANEZ, ZEREGINAK AUTOMATIZATZEKO PROGRAMAK SORTZEN DIRA"
+      ],
+      [
+        "Programaren osagaiak",
+        "DOKUMENTUAK SARRERA-BLOKEA, PROZESATZE-BLOKEA ETA IRTEERA-BLOKEA BEREIZTEN DITU"
+      ],
+      [
+        "Programazio-lengoaiak",
+        "SCRATCH PROGRAMAZIO-LENGOAIA GRAFIKOA DA, ETA KOMANDOAK BLOKEEN BIDEZ ELKARTZEN DIRA"
+      ]
+    ]
+  },
+  {
+    "code": "TE08",
+    "num": 10,
+    "examples": [
+      [
+        "Uhin baten ezaugarriak",
+        "UHINA PERTURBAZIO BATEN HEDAPENA DA; GRAFIKOAN GAILURRA ETA HARANA BEREIZ DAITEZKE"
+      ],
+      [
+        "Anplitudea",
+        "ANPLITUDEAK OREKA-POSIZIOTIK UHINAREN GAILURRERAKO EDO HARANERAKO DISTANTZIA ADIERAZTEN DU"
+      ],
+      [
+        "Maiztasuna",
+        "MAIZTASUNA SEGUNDO BATEAN GERTATZEN DIREN OSZILAZIOEN KOPURUA DA; HERTZETAN (HZ) ADIERAZTEN DA"
+      ]
+    ]
+  },
+  {
+    "code": "TE09",
+    "num": 10,
+    "examples": [
+      [
+        "Teknologia eta gizakia",
+        "TEKNOLOGIAK ARAZOEI ERANTZUN PRAKTIKOAK BILATZEN DIZKIE"
+      ],
+      [
+        "Egokitzapen teknologikoa",
+        "ARKUAK ETA GEZIAK GIZAKIAK EGINIKO TRESNAK DIRA; ANIMALIAREN ATZAPARRA, BERRIZ, EGOKITZAPEN BIOLOGIKOA DA"
+      ],
+      [
+        "Teknologia eta beste izaki bizidunak",
+        "DOKUMENTUAK AZALTZEN DU TEKNOLOGIA EZ DELA SOILIK GIZAKIONA: ANIMALIA BATZUEK TRESNAK ERABIL DITZAKETE"
+      ]
+    ]
+  },
+  {
+    "code": "TE10",
+    "num": 10,
+    "examples": [
+      [
+        "Palankaren osagaiak",
+        "EGINDAKO INDARRAK ETA ERRESISTENTZIAK BAKOITZAK BERE BESOA DUTE"
+      ],
+      [
+        "Abantaila mekanikoa",
+        "INDARRA GUTXITZEAREN TRUKE SARRITAN DESPLAZAMENDU HANDIAGOA EGIN BEHAR DA"
+      ],
+      [
+        "Palankaren legea",
+        "PALANKAREN OREKA: F · B₁ = R · B₂; F EGINDAKO INDARRA DA, R ERRESISTENTZIA ETA B₁ ETA B₂ HAIEN BESOAK"
+      ]
+    ]
+  },
+  {
+    "code": "TE11",
+    "num": 10,
+    "examples": [
+      [
+        "Pinoia eta kremailera",
+        "PINOIAK HORTZAK DITUEN GURPIL BIRAKARIA DA; KREMAILERA, BERRIZ, HORTZAK DITUEN BARRA ZUZENA"
+      ],
+      [
+        "Ate lerragarria",
+        "PDFKO ATE LERRAGARRIAN MOTOR BATI LOTUTAKO PINOIAK KREMAILERA BULTZATZEN DU"
+      ],
+      [
+        "Zulatzeko makinaren mahaia",
+        "ZUTABEAN ZULATZEKO MAKINAK KREMAILERA ETA PINOIA ERABILTZEN DITU LAN-MAHAIAREN ALTUERA DOITZEKO"
+      ]
+    ]
+  }
+]
