@@ -1,0 +1,51 @@
+name: Publish only template button to test branch
+on:
+  push:
+    branches: [solo-boton-txantiloia-20261201]
+    paths: [.github/workflows/template-only.yml]
+permissions:
+  contents: write
+jobs:
+  button:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Fetch two missing XLSX templates without altering games
+        run: |
+          git fetch origin proba59-itxiera-20261129
+          git show FETCH_HEAD:adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx > adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx
+          git show FETCH_HEAD:adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx > adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx
+      - name: Insert only script tag; preserve existing game HTML
+        run: python tools/add-template-button.py
+      - name: Verify XLSX signatures and single HTML change
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          for p in [Path('adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx'),Path('adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx')]:
+            assert p.read_bytes()[:4] == b'PK\x03\x04'
+          assert Path('sarrerak.html').read_text(encoding='utf-8').count('<script src="txantiloia-botoia.js" defer></script>') == 1
+          print("7 game templates ready; game page unchanged except one script tag")
+          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Chromium for a real UI check
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Run 16 checks: 8 games × 2 screen widths
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/template-http.log 2>&1 &
+          sleep 2
+          node tools/check-template-button.mjs
+      - name: Commit only allowed files to test branch
+        run: |
+          git diff --check
+          git add -- sarrerak.html adibideak/LETREN_ERAZTUNAK_TXANTILOIA_XLSX.xlsx adibideak/IRAKURKETA_PARTEKATUA_TXANTILOIA_XLSX.xlsx
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add only download template links in the seven preparation screens"
+          git push origin HEAD:solo-boton-txantiloia-20261201
