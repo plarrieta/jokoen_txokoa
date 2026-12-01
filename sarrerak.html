@@ -932,6 +932,9 @@ css.textContent=`
 #jtBankPilot select{min-width:0;width:100%;padding:8px 6px;color:#fff;background:#0a224c;border:1px solid #5ac2ff;border-radius:6px}
 #jtBankPilot .jt-bank-cards{display:grid;gap:8px;max-height:320px;overflow:auto}
 #jtBankPilot .jt-bank-card{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border:1px solid #799ad1;border-radius:10px;background:#0a224c;padding:10px 12px}
+#jtBankPilot .jt-bank-xlsx-download{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:37px;box-sizing:border-box;cursor:pointer;font-family:inherit;font-weight:900;font-size:.81rem;border-radius:8px;border:2px solid #5ac2ff;color:#e5faff;background:#124b59;padding:8px 11px;white-space:nowrap}
+#jtBankPilot .jt-bank-xlsx-download:hover{background:#176c78;border-color:#ffe67a}
+#jtBankPilot .jt-bank-xlsx-download[aria-disabled=true]{opacity:.4;pointer-events:none}
 #jtBankPilot .jt-bank-info{flex:1;min-width:160px}
 #jtBankPilot .jt-bank-info strong{display:block;color:#fff;font-size:.95rem}
 #jtBankPilot .jt-bank-info small{color:#b8daff;font-size:.79rem}
@@ -983,7 +986,11 @@ function render(){const before=selects.map(x=>x.value);
  const strong=document.createElement('strong');strong.textContent=e.izenburua;
  const small=document.createElement('small');small.textContent=e.arloa+' · '+e.maila+' · '+e.gaia;
  info.append(strong,small);const btn=document.createElement('button');btn.type='button';btn.textContent='▶ HAUTATU';btn.addEventListener('click',()=>load(e));
- card.append(info,btn);cards.append(card);}
+  const dl=document.createElement('a');dl.className='jt-bank-xlsx-download';dl.textContent='↓ XLSX DESKARGATU';
+  const fileURL=new URL(e.fitxategia,document.baseURI);
+  if(fileURL.origin!==location.origin){dl.removeAttribute('href');dl.setAttribute('aria-disabled','true');}
+  else {dl.href=fileURL.href;dl.download=e.fitxategia.split('/').pop();dl.title=e.izenburua+' · XLSX deskargatu';}
+ card.append(info,btn,dl);cards.append(card);}
 }
 for(const el of selects)el.addEventListener('change',()=>{revision++;clearFile();fb.textContent='';render();});
 async function load(e){if(!active()||mode!=='bank')return;const current=++revision;fb.textContent='XLSX kargatzen: '+e.izenburua+'…';
