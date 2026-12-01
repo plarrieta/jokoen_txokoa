@@ -1,0 +1,38 @@
+import { chromium } from 'playwright';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+const b=await chromium.launch({headless:true,args:['--no-sandbox']});
+try {
+ const p=await b.newPage({viewport:{width:1366,height:900},acceptDownloads:true});
+ const url='http://127.0.0.1:8765/argi-bankua.html';
+ await p.goto(url,{waitUntil:'domcontentloaded'});
+ await p.getByText('50 / 50 unitate').waitFor({timeout:18000});
+ assert.equal(await p.locator('.item').count(),50,'catalog must list 50 units');
+ assert.equal(await p.locator('.item .dl').count(),49,'exactly 49 standard xlsx downloads');
+ assert.equal(await p.locator('.item .special').count(),1,'FK06 custom is explicitly recognized');
+ for(const code of ['MA01','BG01','FK07','TE11']){
+  await p.locator('#query').fill(code);
+  assert.equal(await p.locator('.item').count(),1,'search '+code);
+  const event=p.waitForEvent('download',{timeout:15000});
+  await p.locator('.item .dl').click();
+  const download=await event;
+  const filename=download.suggestedFilename();
+  assert.match(filename,new RegExp('^ARGI_'+code+'_PX\\d\\d\\.xlsx$'));
+  await download.saveAs('/tmp/'+filename);
+  console.log('XLSX_DOWNLOAD_OK',filename);
+ }
+ await p.locator('#query').fill('FK06');
+ assert.equal(await p.locator('.item').count(),1);
+ assert.equal(await p.locator('.item .dl').count(),0);
+ assert.equal(await p.locator('.item .play').count(),1);
+ const gameHref=await p.locator('.item .play').getAttribute('href');
+ assert.match(gameHref,/argi_ikaslea\.html\?unit=FK06/);
+ await p.goto('http://127.0.0.1:8765/sarrerak.html?jokoa=0',{waitUntil:'domcontentloaded'});
+ await p.locator('#jtUnifiedBank').click();
+ await p.locator('#jtArgiBankFrameWrap iframe').waitFor({state:'visible',timeout:15000});
+ const view=p.frameLocator('#jtArgiBankFrameWrap iframe');
+ await view.getByText('50 / 50 unitate').waitFor({timeout:15000});
+ assert.equal(await view.locator('.item').count(),50);
+ console.log('ARGI_INTEGRATED_BANK_50_OK');
+ await p.close();
+} finally {await b.close()}
