@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="eu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080c20">
+<title>IKASLEEN SARRERA · JOKOEN TXOKOA</title>
+<style>
+:root{color-scheme:dark;--cyan:#4cecff;--pink:#ff75e9;--gold:#ffdf72}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#f5faff;font-family:Verdana,Arial,sans-serif;background:radial-gradient(ellipse at 20% 12%,#1d2550 0,transparent 42%),radial-gradient(ellipse at 84% 80%,#1c3559 0,transparent 46%),#080c20}
+.wrap{max-width:1050px;margin:0 auto;padding:34px 20px 55px}
+header{text-align:center;margin:10px auto 36px}
+.kicker{color:var(--cyan);font-size:clamp(.85rem,2vw,1.05rem);font-weight:900;letter-spacing:.18em}
+h1{margin:12px 0 12px;color:#fff;font-size:clamp(1.7rem,5vw,3rem);letter-spacing:.05em;text-shadow:0 3px 0 #344278}
+.intro{color:#d5e5f7;line-height:1.55;font-size:clamp(1rem,2vw,1.16rem)}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.game{display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px 20px 22px;background:#0d1832;border:3px solid var(--cyan);border-radius:16px;box-shadow:0 0 0 3px #263b5a,inset 0 0 22px #0b3156;min-width:0}
+.game:nth-child(2){border-color:var(--pink);box-shadow:0 0 0 3px #482851,inset 0 0 22px #35183e}
+.logo{width:100%;height:220px;object-fit:contain;display:block;filter:drop-shadow(0 5px 12px #020510)}
+.game h2{font-size:clamp(1.04rem,2.4vw,1.42rem);margin:18px 0 10px;line-height:1.35}
+.game p{margin:0 0 24px;color:#c5d6e8;line-height:1.5;flex:1}
+.enter{display:block;width:100%;max-width:310px;min-height:60px;padding:17px 18px;border:2px solid #fff;border-radius:10px;background:#0b7897;color:#fff;font-weight:900;font-size:1.15rem;letter-spacing:.04em;text-decoration:none;box-shadow:0 5px 0 #05495d}
+.game:nth-child(2) .enter{background:#a02b8e;box-shadow:0 5px 0 #601452}
+.enter:hover,.enter:focus-visible{outline:3px solid var(--gold);outline-offset:3px;filter:brightness(1.16)}
+footer{text-align:center;margin-top:35px;font-size:.92rem;color:#bacce5}
+footer strong{color:var(--gold)}
+@media(max-width:670px){.wrap{padding:24px 14px 42px}.games{grid-template-columns:1fr;gap:22px}.logo{height:180px}.game{padding:18px 16px 24px}header{margin-bottom:26px}}
+@media(prefers-reduced-motion:no-preference){.enter{transition:filter .15s,transform .15s}.enter:active{transform:translateY(3px)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+<div class="kicker">JOKOEN TXOKOA</div>
+<h1>IKASLEEN SARRERA</h1>
+<p class="intro">Aukeratu jokoa. Ondoren, idatzi irakasleak emandako saio-kodea eta zure ezizena.</p>
+</header>
+<section class="games" aria-label="Ikasleentzako jokoak">
+<article class="game">
+<img class="logo" src="irudiak/07_def.png" alt="Definizioen Txapelketa jokoaren logotipoa">
+<h2>DEFINIZIOEN TXAPELKETA</h2>
+<p>Aukeratu <strong>IKASLEA</strong> sarbidea, eta sartu irakasleak emandako PINa.</p>
+<a class="enter" href="sarrerak.html?jokoa=6">JOKORA SARTU</a>
+</article>
+<article class="game">
+<img class="logo" src="irudiak/08_irak.png" alt="Irakurketa Partekatua jokoaren logotipoa">
+<h2>IRAKURKETA PARTEKATUA</h2>
+<p>Sartu saioaren 6 digituko kodea eta zure ezizena.</p>
+<a class="enter" href="jokoak/08_irak/index.html">JOKORA SARTU</a>
+</article>
+</section>
+<footer><strong>IKASLEAK</strong> · Bi joko, sarrera bakarra · JOKOEN TXOKOA</footer>
+</main>
+</body>
+</html>
