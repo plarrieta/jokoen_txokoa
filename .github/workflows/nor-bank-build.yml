@@ -1,0 +1,19 @@
+name: Build 50 NOR DA NOR source-faithful XLSX decks
+on:
+  push:
+    branches: [nor-da-nor-50-unitateak-20261201]
+    paths: [.github/workflows/nor-bank-build.yml]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/nor-bank-build.py
+      - run: |
+          git add -- JARDUEREN_BANKUA/katalogoa.json JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add 50 source-grounded 12-card Nor Da Nor XLSX collections"
+          git push origin HEAD:nor-da-nor-50-unitateak-20261201
