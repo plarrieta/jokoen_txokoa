@@ -15,3 +15,6 @@
 #jtNorBank52 p{font-size:.8rem}
 #jtNorBank52 #tbFeedback{color:#ffe67a;min-height:1em}
 @media(max-width:650px){#jtNorBank52 .tb-filters{grid-template-columns:1fr}}
+#jtNorBank52 .tb-download{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:37px;box-sizing:border-box;cursor:pointer;font:800 .78rem inherit;border-radius:7px;border:2px solid #5ac2ff;color:#e5faff;background:#12545a;padding:8px 11px;white-space:nowrap}
+#jtNorBank52 .tb-download:hover{background:#187b80;border-color:#ffe67a}
+#jtNorBank52 .tb-download[aria-disabled=true]{opacity:.4;pointer-events:none}

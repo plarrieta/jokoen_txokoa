@@ -31,7 +31,7 @@ function render(){opt(selects[0],vals('arloa',entries));const first=entries.filt
  count.textContent=filtered.length+' jarduera';cards.replaceChildren();
  for(const e of filtered){const card=document.createElement('div');card.className='tb-card';const caption=document.createElement('div');
  const title=document.createElement('strong');title.textContent=e.izenburua;const desc=document.createElement('small');desc.textContent=[e.arloa,e.maila,e.gaia].filter(Boolean).join(' · ');caption.append(title,desc);
- const b=document.createElement('button');b.type='button';b.textContent='▶ HAUTATU';b.onclick=()=>load(e);card.append(caption,b);cards.append(card);}
+ const b=document.createElement('button');b.type='button';b.textContent='▶ HAUTATU';b.onclick=()=>load(e);const dl=document.createElement('a');dl.className='tb-download';dl.textContent='↓ XLSX DESKARGATU';const url=new URL(e.fitxategia,document.baseURI);if(url.origin===location.origin){dl.href=url.href;dl.download=e.fitxategia.split('/').pop()}else dl.setAttribute('aria-disabled','true');card.append(caption,b,dl);cards.append(card);}
  if(!filtered.length){const d=document.createElement('p');d.textContent='Ez dago jarduerarik iragazki hauekin.';cards.append(d);}}
 for(const s of selects)s.addEventListener('change',()=>{request++;clear();status.textContent='';render();});
 async function load(e){if(!active()||mode!=='bank')return;const n=++request;status.textContent='XLSX kargatzen: '+e.izenburua+'…';
