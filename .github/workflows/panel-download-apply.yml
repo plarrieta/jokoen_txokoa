@@ -2,7 +2,7 @@ name: Add XLSX download to Panel Ezkutuak cards
 on:
   push:
     branches: [panel-descargas-20261201]
-    paths: [.github/workflows/panel-download-apply.yml]
+    paths: [.github/workflows/panel-download-apply.yml, tools/panel-download-apply.py]
 permissions:
   contents: write
 jobs:
