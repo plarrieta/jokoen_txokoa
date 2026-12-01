@@ -21,6 +21,7 @@ try {
   await download.saveAs('/tmp/'+filename);
   console.log('XLSX_DOWNLOAD_OK',filename);
  }
+ await p.locator('#query').fill('');
  const standard=await p.locator('.item .main').allTextContents();
  const codes=standard.map(x=>(x.match(/^([A-Z]{2}\\d{2})/)||[])[1]).filter(x=>x&&x!=='FK06');
  assert.equal(codes.length,49,'49 source-compatible ARGI units');
