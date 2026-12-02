@@ -1,0 +1,21 @@
+id,izena,azalpena,Zatikia positiboa da?,Zatikia negatiboa da?,Zero balio du?,Bere balio absolutua 1 baino txikiagoa da?,Bat baino handiagoa da?,Izendatzailea bikoitia da?,Izendatzailea 3ren multiploa da?,Zenbakitzailearen balio absolutua bakoitia da?,Zenbakitzailearen balio absolutua 5 edo handiagoa da?,Zatikia jadanik sinplifikatuta dago (zatiki laburtezina da)?,Izendatzailea 5 da?,Izendatzailea 4 da?,Izendatzailea 3 da?,Izendatzailea 2 da?,Hamartar zehatza ematen du?,Hamartar periodiko infinitua ematen du?,Balioa 2 baino handiagoa da?,Balioa -1 baino txikiagoa da?
+MA02-01,1/2,1/2 zatikia. Balio sinplifikatua: 1/2. Positiboa.,BAI,EZ,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ
+MA02-02,1/3,1/3 zatikia. Balio sinplifikatua: 1/3. Positiboa.,BAI,EZ,EZ,BAI,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ
+MA02-03,2/3,2/3 zatikia. Balio sinplifikatua: 2/3. Positiboa.,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ
+MA02-04,3/4,3/4 zatikia. Balio sinplifikatua: 3/4. Positiboa.,BAI,EZ,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-05,4/5,4/5 zatikia. Balio sinplifikatua: 4/5. Positiboa.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-06,5/4,5/4 zatikia. Balio sinplifikatua: 5/4. Positiboa.,BAI,EZ,EZ,EZ,BAI,BAI,EZ,BAI,BAI,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-07,7/3,7/3 zatikia. Balio sinplifikatua: 7/3. Positiboa.,BAI,EZ,EZ,EZ,BAI,EZ,BAI,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,BAI,EZ
+MA02-08,-1/2,-1/2 zatikia. Balio sinplifikatua: -1/2. Negatiboa.,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ
+MA02-09,-3/4,-3/4 zatikia. Balio sinplifikatua: -3/4. Negatiboa.,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-10,-5/2,-5/2 zatikia. Balio sinplifikatua: -5/2. Negatiboa.,EZ,BAI,EZ,EZ,EZ,BAI,EZ,BAI,BAI,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI
+MA02-11,0/5,0/5 zatikia. Balio sinplifikatua: 0. Zero.,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-12,4/4,4/4 zatikia. Balio sinplifikatua: 1. Positiboa.,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-13,6/8,6/8 zatikia. Balio sinplifikatua: 3/4. Positiboa.,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-14,2/6,2/6 zatikia. Balio sinplifikatua: 1/3. Positiboa.,BAI,EZ,EZ,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ
+MA02-15,9/6,9/6 zatikia. Balio sinplifikatua: 3/2. Positiboa.,BAI,EZ,EZ,EZ,BAI,BAI,BAI,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-16,10/4,10/4 zatikia. Balio sinplifikatua: 5/2. Positiboa.,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ
+MA02-17,-2/3,-2/3 zatikia. Balio sinplifikatua: -2/3. Negatiboa.,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ
+MA02-18,-6/8,-6/8 zatikia. Balio sinplifikatua: -3/4. Negatiboa.,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA02-19,8/3,8/3 zatikia. Balio sinplifikatua: 8/3. Positiboa.,BAI,EZ,EZ,EZ,BAI,EZ,BAI,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,BAI,EZ
+MA02-20,5/10,5/10 zatikia. Balio sinplifikatua: 1/2. Positiboa.,BAI,EZ,EZ,BAI,EZ,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
