@@ -1,5 +1,5 @@
 {
-  "version": 33,
+  "version": 34,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -931,9 +931,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Elektrizitatea",
-      "izenburua": "FK08 · Elektrizitatea · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK08.xlsx",
+      "izenburua": "FK08 · Elektrizitatea · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · magnitude eta zirkuitu elektrikoei buruz berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK08_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
