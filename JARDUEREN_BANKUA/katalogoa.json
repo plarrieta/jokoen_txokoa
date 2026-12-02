@@ -1,5 +1,5 @@
 {
-  "version": 53,
+  "version": 54,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1140,9 +1140,9 @@
       "arloa": "Teknologia eta Digitalizazioa",
       "maila": "DBH",
       "gaia": "Elektrizitatea 1",
-      "izenburua": "TE03 · Elektrizitatea 1 · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE03.xlsx",
+      "izenburua": "TE03 · Elektrizitatea 1 · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · magnitudeak, neurketak eta zirkuituak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE03_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
