@@ -1,5 +1,5 @@
 {
-  "version": 45,
+  "version": 46,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -788,9 +788,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Funtzio linealak eta koadratikoak",
-      "izenburua": "MA10 · Funtzio linealak eta koadratikoak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA10.xlsx",
+      "izenburua": "MA10 · Funtzio linealak eta koadratikoak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · maldak, erpinak eta erroak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA10_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
