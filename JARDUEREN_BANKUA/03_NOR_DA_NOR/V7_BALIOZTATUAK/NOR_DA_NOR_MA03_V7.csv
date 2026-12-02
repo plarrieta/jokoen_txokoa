@@ -1,0 +1,21 @@
+id,izena,azalpena,Berreketa bat da?,Erro karratua da?,Erro kubikoa da?,Berreketaren oinarria negatiboa da?,Berreketaren oinarria zero da?,Berreketaren oinarria zatikia da?,Berretzaile negatiboa du?,Berretzailea zero da?,Berretzaile bikoitia du?,Berretzaile bakoitia du?,Berretzailea bi da?,Berretzailea hiru da?,Errokizuna negatiboa da?,Errokizuna zatikia da?,Emaitza positiboa da?,Emaitza negatiboa da?,Emaitza zero da?,Emaitza zenbaki osoa da?,Emaitza zenbaki irrazionala da?,Emaitza 10 baino handiagoa da?,Emaitza 0 eta 1 artean dago?,Emaitza zenbaki oso bikoitia da?,Emaitza zenbaki oso bakoitia da?,Emaitza karratu perfektu ez-negatiboa da?
+MA03-01,2³,2 oinarria hirugarren berretzaileaz: 2 × 2 × 2.,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ
+MA03-02,3²,3 oinarria ber bi: 3 × 3.,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI
+MA03-03,(−2)³,Oinarri negatiboa eta berretzaile bakoitia: (−2) × (−2) × (−2).,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ
+MA03-04,(−3)²,Oinarri negatiboa eta berretzaile bikoitia: (−3) × (−3).,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI
+MA03-05,5⁰,Zero berretzailea: zero ez den oinarriaren emaitza 1 da.,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI
+MA03-06,10²,Hamarren berreketa: 10 × 10.,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI
+MA03-07,2⁻²,Berretzaile negatiboa: 1 / 2² = 1/4.,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA03-08,(−2)⁴,Oinarri negatiboa eta berretzaile bikoitia: (−2) × (−2) × (−2) × (−2).,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI
+MA03-09,0³,Zero oinarria eta berretzaile positiboa: 0.,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,BAI,EZ,BAI
+MA03-10,1⁷,Bat oinarria: 1 bere buruarekin biderkatuta zazpi aldiz.,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI
+MA03-11,√49,49ren erro karratu nagusia: 7.,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ
+MA03-12,√81,81en erro karratu nagusia: 9.,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI
+MA03-13,√2,2ren erro karratu positiboa; zenbaki irrazionala.,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ
+MA03-14,√0,0ren erro karratu nagusia: 0.,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,BAI,EZ,BAI
+MA03-15,∛(−27),−27ren erro kubikoa: −3.,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ
+MA03-16,∛64,64ren erro kubikoa: 4.,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,BAI
+MA03-17,4³,4 oinarria hirugarren berretzaileaz: 4 × 4 × 4.,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI
+MA03-18,(−1)⁵,−1 oinarria eta berretzaile bakoitia: −1.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ
+MA03-19,(1/2)²,Zatiki positiboaren karratua: 1/4.,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA03-20,√(1/4),1/4 zatiaren erro karratu nagusia: 1/2.,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
