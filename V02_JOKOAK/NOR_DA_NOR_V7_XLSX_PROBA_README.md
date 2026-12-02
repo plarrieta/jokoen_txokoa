@@ -45,3 +45,13 @@ Ez aldatu `main` adarra azken probak egin arte.
 - **Ez dago oraindik amaituta:** Chrome/Edgeko nabigatzailean benetako partida osoko proba; galderen azken egiaztapen pedagogikoa; XLSX editagarriak GitHubeko bankuan argitaratzea.
 - **GitHub Pages** ohiko argitalpenak ez du automatikoki `proba/nor-da-nor-v7-xlsx` adarra argitaratzen. Ez esan proba-jokoa zuzenean eskuragarri dagoenik, harik eta proba-argitalpena egin arte.
 - `main` adarra ez da aldatu.
+
+## 2026-12-02 — 25 CSVen azken karga-auditoria eta probako botoia
+- Proba-adarrean argitaratutako **25 CSVak banan-banan irakurri** dira GitHuben, ez soilik disko lokaleko kopiak.
+- Egiaztatu da: 20 txartel unitateko, BAI/EZ balioak, id bakarrak, zutabe kopuru egokia eta 20 sinadura desberdin. **25/25 gaindituta** (500 txartel eta 739 galdera-zutabe).
+- Jokoaren proba-HTMLan **25 UNITATEAK EGIAZTATU** botoia gehitu da. Botoiak nabigatzailetik 25 CSVak `fetch` bidez irakurri, jokoaren `parseCSV` eta `buildData` funtzioak exekutatu eta emaitzak pantailan bistaratzen ditu.
+- **Botoiaren nabigatzaileko benetako exekuzioa ez da oraindik egiaztatu**: proba-adarra ez da GitHub Pagesen argitaratu eta ez dago browser-automatizaziorako GitHubeko HTMLa lokalki eskuragarri.
+- Erabili proba-HTMLa eta haren `JARDUEREN_BANKUA` karpeta zerbitzari berean. `file:` bidez irekitzean, hautagailuan `CSV/XLSX` fitxategia lokalki aukeratu; urruneko banku-karga ez dabil modu horretan.
+- Behin 25/25 arrakastaz egiaztatuta, benetako partida batean sekretua aukeratu, galderak egin, txartelak baztertu eta amaierako egoera egiaztatu; lehenengo FK01, MA08 eta MA15 unitateekin.
+- Irakaslearen azken berrikuspen pedagogikoa eta XLSX editagarriak bankuan jartzea oraindik egiteke.
+- `main` adarra ez da aldatu.
