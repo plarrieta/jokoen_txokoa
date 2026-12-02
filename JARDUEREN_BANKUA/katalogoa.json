@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -975,9 +975,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Giza elikadura",
-      "izenburua": "BG02 · Giza elikadura · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG02.xlsx",
+      "izenburua": "BG02 · Giza elikadura · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri errealekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG02_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
