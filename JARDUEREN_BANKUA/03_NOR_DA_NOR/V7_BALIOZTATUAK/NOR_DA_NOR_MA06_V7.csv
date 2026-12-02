@@ -1,0 +1,21 @@
+id,izena,azalpena,Monomioa da (gai bakarra du)?,Binomioa da (bi gai ditu)?,Trinomioa da (hiru gai ditu)?,x aldagaia ageri da?,y aldagaia ageri da?,Bi aldagai desberdin ditu?,Zero mailakoa da (konstante hutsa)?,Lehen mailakoa da?,Bigarren mailakoa da?,Hirugarren mailakoa da?,Gai askearen balioa zero ez dena da?,Gai askea positiboa da?,Gai askea negatiboa da?,Koefiziente negatiboren bat du?,Koefiziente positiboren bat du?,x² duen gairen bat ageri da?,x³ duen gairen bat ageri da?,x-ren lehen berreturako gairen bat du?,xy motako gai mistoren bat du?,x²y gaia ageri da?,Monomioa da eta koefiziente negatiboa du?,Monomioa da eta koefizientearen balio absolutua 1 baino handiagoa da?,x-ren lehen mailako gaiaren koefizientea positiboa da?,x-ren lehen mailako gaiaren koefizientea negatiboa da?,y-ren lehen mailako gaiaren koefizientea negatiboa da?,Gai askea 1 da?
+MA06-01,3x,3 eta x biderkatuta: monomio lineala.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ
+MA06-02,−2x,−2 koefizientea duen x aldagaiko monomio lineala.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ
+MA06-03,x²,x-ren karratua: bigarren mailako monomioa.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+MA06-04,−4x²,−4 koefizientea duen bigarren mailako monomioa.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ
+MA06-05,5,Aldagairik gabeko konstante positiboa.,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ
+MA06-06,−7,Aldagairik gabeko konstante negatiboa.,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ
+MA06-07,2x + 3,Lehen mailako binomioa; gai askea 3 da.,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA06-08,x − 4,Lehen mailako binomioa; gai askea −4 da.,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA06-09,x² + 2x + 1,Bigarren mailako trinomioa; gai askea 1 da.,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,BAI,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI
+MA06-10,3x² − 2,Bigarren mailako binomioa; gai askea −2 da.,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,BAI,BAI,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+MA06-11,2x² + 5x − 1,Bigarren mailako trinomioa; gai askea −1 da.,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,BAI,BAI,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA06-12,x³,Hirugarren mailako monomioa.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
+MA06-13,−x³,Hirugarren mailako monomio negatiboa.,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ
+MA06-14,4xy,x eta y bi aldagaien biderkadura duen bigarren mailako monomioa.,BAI,EZ,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ
+MA06-15,−3xy,−3 koefizientea eta xy osagaia dituen monomioa.,BAI,EZ,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ
+MA06-16,2x²y,Bi aldagai dituen hirugarren mailako monomioa.,BAI,EZ,EZ,BAI,BAI,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ
+MA06-17,x + y,Bi aldagaiko lehen mailako binomioa.,EZ,BAI,EZ,BAI,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ
+MA06-18,2x − 2y,"Bi aldagaiko lehen mailako binomioa, koefiziente positibo eta negatiboekin.",EZ,BAI,EZ,BAI,BAI,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ
+MA06-19,x³ + 1,Hirugarren mailako binomioa; gai askea 1 da.,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI
+MA06-20,x² − y²,Bi aldagai dituen bigarren mailako binomioa.,EZ,BAI,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ
