@@ -1,5 +1,5 @@
 {
-  "version": 49,
+  "version": 50,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -832,9 +832,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Taula eta grafiko estatistikoak",
-      "izenburua": "MA14 · Taula eta grafiko estatistikoak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA14.xlsx",
+      "izenburua": "MA14 · Taula eta grafiko estatistikoak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · taulen eta grafikoen datu estatistikoak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA14_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
