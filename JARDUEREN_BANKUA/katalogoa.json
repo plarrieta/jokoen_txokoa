@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1107,9 +1107,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Lurreko ekosistemak",
-      "izenburua": "BG14 · Lurreko ekosistemak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG14.xlsx",
+      "izenburua": "BG14 · Lurreko ekosistemak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · ekosistemen ezaugarri ekologikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG14_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
