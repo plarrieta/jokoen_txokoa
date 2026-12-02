@@ -1,5 +1,5 @@
 {
-  "version": 60,
+  "version": 61,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1217,9 +1217,9 @@
       "arloa": "Teknologia eta Digitalizazioa",
       "maila": "DBH",
       "gaia": "Mekanika 1",
-      "izenburua": "TE10 · Mekanika 1 · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE10.xlsx",
+      "izenburua": "TE10 · Mekanika 1 · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · palankak, makina sinpleak, transmisioak eta magnitudeak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE10_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
