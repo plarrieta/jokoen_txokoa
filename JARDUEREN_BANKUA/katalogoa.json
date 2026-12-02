@@ -1,5 +1,5 @@
 {
-  "version": 41,
+  "version": 42,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -744,9 +744,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Hizkuntza aljebraikoa",
-      "izenburua": "MA06 · Hizkuntza aljebraikoa · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA06.xlsx",
+      "izenburua": "MA06 · Hizkuntza aljebraikoa · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · monomio eta polinomioen ezaugarriekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA06_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
