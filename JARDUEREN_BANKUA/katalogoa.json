@@ -1,5 +1,5 @@
 {
-  "version": 55,
+  "version": 56,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1162,9 +1162,9 @@
       "arloa": "Teknologia eta Digitalizazioa",
       "maila": "DBH",
       "gaia": "Prozesu teknologikoa",
-      "izenburua": "TE05 · Prozesu teknologikoa · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE05.xlsx",
+      "izenburua": "TE05 · Prozesu teknologikoa · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · prozesuaren faseak, dokumentuak eta probak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE05_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
