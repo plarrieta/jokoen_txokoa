@@ -1,5 +1,5 @@
 {
-  "version": 37,
+  "version": 38,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -700,9 +700,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Zatikiak",
-      "izenburua": "MA02 · Zatikiak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA02.xlsx",
+      "izenburua": "MA02 · Zatikiak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · zatikien ezaugarri matematikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA02_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
