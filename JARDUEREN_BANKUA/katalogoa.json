@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1052,9 +1052,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Paisaia eta erliebea. Kanpo-geologia",
-      "izenburua": "BG09 · Paisaia eta erliebea. Kanpo-geologia · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG09.xlsx",
+      "izenburua": "BG09 · Paisaia eta erliebea. Kanpo-geologia · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri geologikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG09_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
