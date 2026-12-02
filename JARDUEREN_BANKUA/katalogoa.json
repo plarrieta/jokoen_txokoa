@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1063,9 +1063,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Lurraren barruko dinamika",
-      "izenburua": "BG10 · Lurraren barruko dinamika · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG10.xlsx",
+      "izenburua": "BG10 · Lurraren barruko dinamika · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri geologikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG10_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
