@@ -1,5 +1,5 @@
 {
-  "version": 51,
+  "version": 52,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1118,9 +1118,9 @@
       "arloa": "Teknologia eta Digitalizazioa",
       "maila": "DBH",
       "gaia": "Arduino",
-      "izenburua": "TE01 · Arduino · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE01.xlsx",
+      "izenburua": "TE01 · Arduino · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · Arduino osagaien erabilerak eta ezaugarriak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE01_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
