@@ -55,3 +55,12 @@ Ez aldatu `main` adarra azken probak egin arte.
 - Behin 25/25 arrakastaz egiaztatuta, benetako partida batean sekretua aukeratu, galderak egin, txartelak baztertu eta amaierako egoera egiaztatu; lehenengo FK01, MA08 eta MA15 unitateekin.
 - Irakaslearen azken berrikuspen pedagogikoa eta XLSX editagarriak bankuan jartzea oraindik egiteke.
 - `main` adarra ez da aldatu.
+
+## 2026-12-02 — Chromium bidezko proba independentea
+- Chromium eta Playwright erabilita, **25 unitate, 500 sekretu eta 739 galdera-zutabe** probatu dira HTML proba autonomoan.
+- BAI/EZ erantzunen araberako txartel-bazterketa eta erantzuna identifikatzea: **500/500 kasutan arrakasta, 0 errore; gehienez 8 galdera kasuko**.
+- FK01, MA08 eta MA15: 3 partida interaktibo automatizatu ere osatu dira.
+- HTML proba fitxategia: `NOR_DA_NOR_25_UNITATE_NABIGATZAILE_PROBA.html` (elkarrizketan deskargatzeko eskainia; ez da repo ofizialean integratu).
+- **Kontuz:** Hau ez da V7 HTML ofizialaren nabigatzaileko proba. Ingurune lokal honen segurtasun politikak `file:` eta `localhost` bidezko nabigazioa blokeatu ditu; HTML edukia `page.set_content()` bidez txertatu da.
+- GitHub Pagesek 25 CSVak `fetch` bidez benetan kargatzen dituela, V7ren interfazea, eta XLSX kargatzailea egiaztatzea falta da.
+- `main` adarra ez da aldatu.
