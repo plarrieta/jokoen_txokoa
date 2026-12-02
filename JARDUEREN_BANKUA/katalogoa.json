@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -942,9 +942,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Energia",
-      "izenburua": "FK09 · Energia · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK09.xlsx",
+      "izenburua": "FK09 · Energia · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · energia-forma eta transferentziei buruz berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK09_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
