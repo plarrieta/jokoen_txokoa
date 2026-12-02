@@ -1,5 +1,5 @@
 {
-  "version": 29,
+  "version": 30,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -887,9 +887,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Materia: propietate elektrikoak eta atomoa",
-      "izenburua": "FK04 · Materia: propietate elektrikoak eta atomoa · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK04.xlsx",
+      "izenburua": "FK04 · Materia: propietate elektrikoak eta atomoa · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · atomoa, ioiak eta elektrizitateari buruzko ezaugarriekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK04_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
