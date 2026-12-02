@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -920,9 +920,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Kimika jardunean",
-      "izenburua": "FK07 · Kimika jardunean · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK07.xlsx",
+      "izenburua": "FK07 · Kimika jardunean · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · industria, produktu eta ingurumen-prozesuen ezaugarriekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK07_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
