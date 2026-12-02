@@ -1,5 +1,5 @@
 {
-  "version": 50,
+  "version": 51,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -843,9 +843,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Parametro estatistikoak",
-      "izenburua": "MA15 · Parametro estatistikoak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA15.xlsx",
+      "izenburua": "MA15 · Parametro estatistikoak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · batezbestekoak, medianak, modak eta heinak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA15_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
