@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -953,9 +953,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Indarrak eta haien eraginak",
-      "izenburua": "FK10 · Indarrak eta haien eraginak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK10.xlsx",
+      "izenburua": "FK10 · Indarrak eta haien eraginak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · indar eta Newtonen legeen ezaugarriekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK10_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
