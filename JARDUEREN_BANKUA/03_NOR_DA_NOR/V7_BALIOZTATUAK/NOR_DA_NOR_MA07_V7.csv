@@ -1,0 +1,21 @@
+id,izena,azalpena,Lehen mailako ekuazioa da?,Bigarren mailako ekuazioa da?,Gutxienez soluzio erreal bat du?,Bi soluzio erreal desberdin ditu?,Soluzio erreal bakarra du?,Ez du soluzio errealik?,Soluzio positiboren bat du?,Soluzio negatiboren bat du?,Zero soluzioa da?,Soluzio erreal guztiak osoak dira?,Soluzio erreal ez-osoren bat du?,Soluzio errealetako bat 1 da?,Soluzio errealetako bat −2 da?,Soluzio errealetako bat 3 da?,Bi soluzio errealen zeinuak kontrakoak dira?,Bi soluzio errealak positiboak dira?,Bi soluzio errealak negatiboak dira?,Bigarren mailakoa da eta diskriminantea positiboa du?,Bigarren mailakoa da eta diskriminantea zero du?,Bigarren mailakoa da eta diskriminantea negatiboa du?,x²-ren koefizientea 1 da?,x²-ren koefizientea 1 baino handiagoa da?,x-ren koefizientea negatiboa da?,x-ren koefizientea positiboa da?,Gai askea zero da?,Gai askea positiboa da?,Gai askea negatiboa da?,Bigarren mailako ekuazio osatugabea da?
+MA07-01,x + 3 = 0,Lehen mailakoa; soluzioa −3 da.,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ
+MA07-02,2x − 8 = 0,Lehen mailakoa; soluzioa 4 da.,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ
+MA07-03,3x + 6 = 0,Lehen mailakoa; soluzioa −2 da.,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ
+MA07-04,5x − 5 = 0,Lehen mailakoa; soluzioa 1 da.,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ
+MA07-05,4x = 0,Lehen mailakoa; soluzioa 0 da.,BAI,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ
+MA07-06,2x − 3 = 0,Lehen mailakoa; soluzioa 3/2 da.,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ
+MA07-07,−3x − 6 = 0,Lehen mailakoa; soluzioa −2 da.,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ
+MA07-08,x² − 9 = 0,Bigarren mailakoa; soluzioak −3 eta 3 dira.,EZ,BAI,BAI,BAI,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI
+MA07-09,x² − 4x + 3 = 0,Bigarren mailakoa; soluzioak 1 eta 3 dira.,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ
+MA07-10,x² + 5x + 6 = 0,Bigarren mailakoa; soluzioak −3 eta −2 dira.,EZ,BAI,BAI,BAI,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ
+MA07-11,x² + 4x + 4 = 0,Bigarren mailakoa; soluzio bikoitza −2 da.,EZ,BAI,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ
+MA07-12,x² + 1 = 0,Bigarren mailakoa; ez du soluzio errealik.,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI
+MA07-13,x² − 2 = 0,Bigarren mailakoa; soluzioak ±√2 dira.,EZ,BAI,BAI,BAI,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,BAI,BAI
+MA07-14,2x² − 8x = 0,Bigarren mailakoa; soluzioak 0 eta 4 dira.,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,BAI
+MA07-15,x² − 6x + 9 = 0,Bigarren mailakoa; soluzio bikoitza 3 da.,EZ,BAI,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ
+MA07-16,x² + 2x + 5 = 0,Bigarren mailakoa; ez du soluzio errealik.,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ
+MA07-17,3x² − 12 = 0,Bigarren mailakoa; soluzioak −2 eta 2 dira.,EZ,BAI,BAI,BAI,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,BAI,BAI
+MA07-18,x² − x − 6 = 0,Bigarren mailakoa; soluzioak −2 eta 3 dira.,EZ,BAI,BAI,BAI,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,BAI,BAI,BAI,EZ,EZ,BAI,EZ,EZ,BAI,EZ,BAI,EZ,EZ,EZ,BAI,EZ
+MA07-19,2x² + 2x = 0,Bigarren mailakoa; soluzioak −1 eta 0 dira.,EZ,BAI,BAI,BAI,EZ,EZ,EZ,BAI,BAI,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,EZ,EZ,EZ,BAI,EZ,BAI,BAI,EZ,EZ,BAI
+MA07-20,x² − 2x + 2 = 0,Bigarren mailakoa; ez du soluzio errealik.,EZ,BAI,EZ,EZ,EZ,BAI,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,EZ,BAI,BAI,EZ,BAI,EZ,EZ,BAI,EZ,EZ
