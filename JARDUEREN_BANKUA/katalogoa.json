@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -964,9 +964,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Giza gorputzaren antolakuntza",
-      "izenburua": "BG01 · Giza gorputzaren antolakuntza · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG01.xlsx",
+      "izenburua": "BG01 · Giza gorputzaren antolakuntza · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri zientifikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG01_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
