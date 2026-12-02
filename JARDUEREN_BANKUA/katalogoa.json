@@ -1,5 +1,5 @@
 {
-  "version": 27,
+  "version": 28,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -865,9 +865,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Materia: egoera fisikoak",
-      "izenburua": "FK02 · Materia: egoera fisikoak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK02.xlsx",
+      "izenburua": "FK02 · Materia: egoera fisikoak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · egoera fisiko eta aldaketen ezaugarriekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK02_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
