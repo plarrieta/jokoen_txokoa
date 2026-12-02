@@ -1,5 +1,5 @@
 {
-  "version": 43,
+  "version": 44,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -766,9 +766,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Ekuazio-sistemak",
-      "izenburua": "MA08 · Ekuazio-sistemak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA08.xlsx",
+      "izenburua": "MA08 · Ekuazio-sistemak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · sistemen soluzioak eta bateragarritasuna berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA08_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
