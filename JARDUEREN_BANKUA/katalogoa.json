@@ -1,5 +1,5 @@
 {
-  "version": 23,
+  "version": 24,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1085,9 +1085,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Natura-baliabideak",
-      "izenburua": "BG12 · Natura-baliabideak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG12.xlsx",
+      "izenburua": "BG12 · Natura-baliabideak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri zientifikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG12_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
