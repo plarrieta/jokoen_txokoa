@@ -1,5 +1,5 @@
 {
-  "version": 28,
+  "version": 29,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -876,9 +876,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Materia: nola ageri den",
-      "izenburua": "FK03 · Materia: nola ageri den · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK03.xlsx",
+      "izenburua": "FK03 · Materia: nola ageri den · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · substantzia puru eta nahasteen ezaugarriekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK03_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
