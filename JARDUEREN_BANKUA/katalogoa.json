@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1041,9 +1041,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Osasuna eta gaixotasuna",
-      "izenburua": "BG08 · Osasuna eta gaixotasuna · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG08.xlsx",
+      "izenburua": "BG08 · Osasuna eta gaixotasuna · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri zientifikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG08_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
