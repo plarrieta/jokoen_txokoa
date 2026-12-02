@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -997,9 +997,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Nutrizioa II: zirkulazio- eta iraitz-aparatuak",
-      "izenburua": "BG04 · Nutrizioa II: zirkulazio- eta iraitz-aparatuak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG04.xlsx",
+      "izenburua": "BG04 · Nutrizioa II: zirkulazio- eta iraitz-aparatuak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri zientifikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG04_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
