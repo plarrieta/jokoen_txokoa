@@ -1,5 +1,5 @@
 {
-  "version": 26,
+  "version": 27,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -854,9 +854,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Materiaren propietateak",
-      "izenburua": "FK01 · Materiaren propietateak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK01.xlsx",
+      "izenburua": "FK01 · Materiaren propietateak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · neurketa eta materia kontzeptuekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK01_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
