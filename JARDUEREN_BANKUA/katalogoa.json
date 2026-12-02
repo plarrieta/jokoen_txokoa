@@ -1,5 +1,5 @@
 {
-  "version": 46,
+  "version": 47,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -799,9 +799,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Geometria lauaren elementuak",
-      "izenburua": "MA11 · Geometria lauaren elementuak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA11.xlsx",
+      "izenburua": "MA11 · Geometria lauaren elementuak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · irudi geometrikoen ezaugarriak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA11_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
