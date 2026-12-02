@@ -1,5 +1,5 @@
 {
-  "version": 54,
+  "version": 55,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1151,9 +1151,9 @@
       "arloa": "Teknologia eta Digitalizazioa",
       "maila": "DBH",
       "gaia": "Elektrizitatea 2",
-      "izenburua": "TE04 · Elektrizitatea 2 · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE04.xlsx",
+      "izenburua": "TE04 · Elektrizitatea 2 · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · Ohm-en legea, konexioak eta energia-kalkuluak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE04_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
