@@ -1,5 +1,5 @@
 {
-  "version": 58,
+  "version": 59,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1195,9 +1195,9 @@
       "arloa": "Teknologia eta Digitalizazioa",
       "maila": "DBH",
       "gaia": "Komunikazio teknologiak",
-      "izenburua": "TE08 · Komunikazio teknologiak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE08.xlsx",
+      "izenburua": "TE08 · Komunikazio teknologiak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · sareko gailuak, protokoloak eta segurtasuna berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE08_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
