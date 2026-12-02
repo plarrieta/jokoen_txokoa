@@ -1,5 +1,5 @@
 {
-  "version": 47,
+  "version": 48,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -810,9 +810,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Irudiak espazioan",
-      "izenburua": "MA12 · Irudiak espazioan · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA12.xlsx",
+      "izenburua": "MA12 · Irudiak espazioan · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · gorputz geometrikoen ezaugarriak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA12_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
