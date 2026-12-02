@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -689,9 +689,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Zenbaki arruntak, osoak eta hamartarrak",
-      "izenburua": "MA01 · Zenbaki arruntak, osoak eta hamartarrak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA01.xlsx",
+      "izenburua": "MA01 · Zenbaki arruntak, osoak eta hamartarrak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · zenbakien ezaugarri matematikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA01_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
