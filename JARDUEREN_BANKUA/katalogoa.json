@@ -1,5 +1,5 @@
 {
-  "version": 38,
+  "version": 39,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -711,9 +711,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Berreketak eta erroak",
-      "izenburua": "MA03 · Berreketak eta erroak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA03.xlsx",
+      "izenburua": "MA03 · Berreketak eta erroak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · berreketen eta erroen ezaugarri matematikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA03_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
