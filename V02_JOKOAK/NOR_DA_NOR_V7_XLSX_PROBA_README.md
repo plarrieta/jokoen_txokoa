@@ -34,3 +34,14 @@ Ez aldatu `main` adarra azken probak egin arte.
 - Proba HTMLan bankuko FK01–FK10 fitxategi horien karga espresuki blokeatu da eta mezu argia bistaratzen da. Ez da fitxategi zaharrik ordezkatu.
 - Beste 10 fitxategi berrien egitura teknikoa (FK01–FK10 V7 EDIZIORAKO) tokian egiaztatuta dago; proba-nabigatzailean egiaztatu eta gero GitHubeko bankuan jarri behar dira.
 - `main` adarra ez da aldatu.
+
+## 2026-12-02 — 25 unitateko proba-bankuko egiaztapena
+
+- FK01–FK10 eta MA01–MA15: GitHuben dauden **25 CSV fitxategiak zuzenean irakurri eta aztertu dira**, `V7_BALIOZTATUAK` karpetatik.
+- Guztira: **500 txartel**, **739 BAI/EZ galdera-zutabe**.
+- 25/25: `id, izena, azalpena` goiburuak, 20 kontzeptu, zutabe kopuru koherentea eta 20 sinadura desberdin.
+- Fitxategi lokal guztietan gainera egiaztatu da galdera bakoitzak gutxienez BAI bat eta EZ bat duela.
+- Hautagailuko testu zaharrak zuzendu dira: 25 unitateak eta `azalpena`/`formula` onartzea argi azaltzen da.
+- **Ez dago oraindik amaituta:** Chrome/Edgeko nabigatzailean benetako partida osoko proba; galderen azken egiaztapen pedagogikoa; XLSX editagarriak GitHubeko bankuan argitaratzea.
+- **GitHub Pages** ohiko argitalpenak ez du automatikoki `proba/nor-da-nor-v7-xlsx` adarra argitaratzen. Ez esan proba-jokoa zuzenean eskuragarri dagoenik, harik eta proba-argitalpena egin arte.
+- `main` adarra ez da aldatu.
