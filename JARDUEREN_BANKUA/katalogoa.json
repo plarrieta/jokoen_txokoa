@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1019,9 +1019,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Harremana II: zentzumenak eta lokomozio-aparatua",
-      "izenburua": "BG06 · Harremana II: zentzumenak eta lokomozio-aparatua · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG06.xlsx",
+      "izenburua": "BG06 · Harremana II: zentzumenak eta lokomozio-aparatua · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri zientifikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG06_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
