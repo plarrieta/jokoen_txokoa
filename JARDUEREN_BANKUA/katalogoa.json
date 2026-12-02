@@ -1,5 +1,5 @@
 {
-  "version": 42,
+  "version": 43,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -755,9 +755,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Lehen eta bigarren mailako ekuazioak",
-      "izenburua": "MA07 · Lehen eta bigarren mailako ekuazioak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA07.xlsx",
+      "izenburua": "MA07 · Lehen eta bigarren mailako ekuazioak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · ekuazioen soluzio eta diskriminanteak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA07_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
