@@ -1,5 +1,5 @@
 {
-  "version": 30,
+  "version": 31,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -898,9 +898,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Elementu eta konposatu kimikoak",
-      "izenburua": "FK05 · Elementu eta konposatu kimikoak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK05.xlsx",
+      "izenburua": "FK05 · Elementu eta konposatu kimikoak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · elementu eta konposatuen ezaugarri kimikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK05_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
