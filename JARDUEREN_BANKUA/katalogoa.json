@@ -1,5 +1,5 @@
 {
-  "version": 48,
+  "version": 49,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -821,9 +821,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Mugimenduak planoan. Frisoak eta mosaikoak",
-      "izenburua": "MA13 · Mugimenduak planoan. Frisoak eta mosaikoak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA13.xlsx",
+      "izenburua": "MA13 · Mugimenduak planoan. Frisoak eta mosaikoak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · transformazioen eta ereduen ezaugarriak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA13_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
