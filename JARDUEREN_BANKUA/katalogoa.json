@@ -1,5 +1,5 @@
 {
-  "version": 44,
+  "version": 45,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -777,9 +777,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Funtzioak eta grafikoak",
-      "izenburua": "MA09 · Funtzioak eta grafikoak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA09.xlsx",
+      "izenburua": "MA09 · Funtzioak eta grafikoak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · funtzioen balioak eta grafikoen ezaugarriak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA09_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
