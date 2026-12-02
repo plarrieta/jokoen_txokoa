@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -986,9 +986,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Nutrizioa I: digestio-aparatua eta arnas aparatua",
-      "izenburua": "BG03 · Nutrizioa I: digestio-aparatua eta arnas aparatua · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG03.xlsx",
+      "izenburua": "BG03 · Nutrizioa I: digestio- eta arnas aparatuak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri zientifikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG03_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
