@@ -1,5 +1,5 @@
 {
-  "version": 40,
+  "version": 41,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -733,9 +733,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Zenbaki-segidak",
-      "izenburua": "MA05 · Zenbaki-segidak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA05.xlsx",
+      "izenburua": "MA05 · Zenbaki-segidak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · segiden arau matematikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA05_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
