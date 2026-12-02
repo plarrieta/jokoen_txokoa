@@ -1,5 +1,5 @@
 {
-  "version": 39,
+  "version": 40,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -722,9 +722,9 @@
       "arloa": "Matematika",
       "maila": "DBH",
       "gaia": "Proportzionaltasun-problemak eta ehunekoenak",
-      "izenburua": "MA04 · Proportzionaltasun-problemak eta ehunekoenak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA04.xlsx",
+      "izenburua": "MA04 · Proportzionaltasun-problemak eta ehunekoenak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · proportzionaltasun eta ehunekoen kalkuluak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_MA04_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
