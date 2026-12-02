@@ -1,5 +1,5 @@
 {
-  "version": 31,
+  "version": 32,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -909,9 +909,9 @@
       "arloa": "Fisika eta Kimika",
       "maila": "DBH",
       "gaia": "Aldaketa kimikoak",
-      "izenburua": "FK06 · Aldaketa kimikoak · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK06.xlsx",
+      "izenburua": "FK06 · Aldaketa kimikoak · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · erreakzio eta kontzeptu kimikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_FK06_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
