@@ -1,5 +1,5 @@
 {
-  "version": 59,
+  "version": 60,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1206,9 +1206,9 @@
       "arloa": "Teknologia eta Digitalizazioa",
       "maila": "DBH",
       "gaia": "Teknologia eta gizartea",
-      "izenburua": "TE09 · Teknologia eta gizartea · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE09.xlsx",
+      "izenburua": "TE09 · Teknologia eta gizartea · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · mugarri historikoak, onurak, jasangarritasuna eta arriskuak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE09_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
