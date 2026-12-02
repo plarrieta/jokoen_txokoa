@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1228,9 +1228,9 @@
       "arloa": "Teknologia eta Digitalizazioa",
       "maila": "DBH",
       "gaia": "Mekanika 2",
-      "izenburua": "TE11 · Mekanika 2 · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE11.xlsx",
+      "izenburua": "TE11 · Mekanika 2 · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · transmisio-erlazioak, abiadurak eta mugimendu-eraldaketak berrikusiak",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_TE11_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     }
   ]
