@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -1030,9 +1030,9 @@
       "arloa": "Biologia eta Geologia",
       "maila": "DBH",
       "gaia": "Giza ugalketa",
-      "izenburua": "BG07 · Giza ugalketa · 20 txartel",
-      "egilea": "Jokoen Txokoa",
-      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG07.xlsx",
+      "izenburua": "BG07 · Giza ugalketa · 20 txartel · berrikusia",
+      "egilea": "Jokoen Txokoa · kontzeptu eta ezaugarri zientifikoekin berrikusia",
+      "fitxategia": "JARDUEREN_BANKUA/03_NOR_DA_NOR/UNITATEAK_50/NOR_DA_NOR_BG07_BERRIKUSIA.xlsx",
       "egoera": "ARGITARATUA"
     },
     {
