@@ -1,0 +1,3536 @@
+{
+  "date": "2026-12-03",
+  "purpose": "BG01-BG13 corrected LETREN ERAZTUNAK source rows, prepared for XLSX export",
+  "letters": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "G",
+    "H",
+    "I",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "R",
+    "S",
+    "T",
+    "U",
+    "Z"
+  ],
+  "units": [
+    {
+      "code": "01",
+      "source": "LETREN_ERAZTUNAK_GIZA_GORPUTZAREN_ANTOLAKUNTZA.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odola bihotzetik kanpora garraiatzen duen hodia.",
+          "ERANTZUNA": "Arteria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odola odol-hodietan zehar bultzatzen duen organoa.",
+          "ERANTZUNA": "Bihotza"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Informazio genetikoa gordetzen duen molekula.",
+          "ERANTZUNA": "DNA"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Antzeko funtzioa duten zelulen multzo antolatua.",
+          "ERANTZUNA": "Ehun"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Informazio hereditarioa duen DNAren zati bat.",
+          "ERANTZUNA": "Gene"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Eskeletoa osatzen duen ehun gogorreko organoa.",
+          "ERANTZUNA": "Hezurra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odoleko glukosa-maila erregulatzen laguntzen duen hormona.",
+          "ERANTZUNA": "Intsulina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Substantzien trukea ahalbidetzen duen odol-hodi oso mehea.",
+          "ERANTZUNA": "Kapilarra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hezurrak elkarri lotzen laguntzen duen egitura.",
+          "ERANTZUNA": "Lotailua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zelularen barrualdea kanpoaldetik bereizten duen geruza.",
+          "ERANTZUNA": "Mintz plasmatikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Bulkada nerbiosoak transmititzen espezializatutako zelula.",
+          "ERANTZUNA": "Neurona"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Funtzio jakin bat betetzen duten ehun desberdinez osatutako egitura.",
+          "ERANTZUNA": "Organo"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolaren koagulazioan parte hartzen duen zelula-zatia.",
+          "ERANTZUNA": "Plaketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Proteinak sintetizatzen dituen egitura zelularra.",
+          "ERANTZUNA": "Erribosoma"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elkarrekin lotutako organoen multzo funtzionala.",
+          "ERANTZUNA": "Sistema"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Muskulua hezurrari lotzen dion egitura.",
+          "ERANTZUNA": "Tendoia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaien digestio mekaniko eta kimikoan parte hartzen duen organoa.",
+          "ERANTZUNA": "Urdaila"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Izaki bizidunen egitura eta funtzioaren oinarrizko unitatea.",
+          "ERANTZUNA": "Zelula"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputza kanpotik estaltzen eta babesten duen organoa.",
+          "ERANTZUNA": "Azala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odola bihotzerantz garraiatzen duen hodia.",
+          "ERANTZUNA": "Bena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaiak molekula xurgagarriagoetan eraldatzeko prozesua.",
+          "ERANTZUNA": "Digestioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ugalketa sexualean parte hartzen duen gameto arra.",
+          "ERANTZUNA": "Espermatozoidea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Besteak beste, behazuna ekoizten duen organoa.",
+          "ERANTZUNA": "Gibela"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputzaren barne-baldintzak egonkor mantentzeko erregulazioa.",
+          "ERANTZUNA": "Homeostasia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Metabolismoaren hondakinak gorputzetik kanporatzeko prozesua.",
+          "ERANTZUNA": "Iraizketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "DNA eta proteinaz osatutako egitura, informazio genetikoa antolatzen duena.",
+          "ERANTZUNA": "Kromosoma"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Aztertzeko hautatzen den material edo banako-zatia.",
+          "ERANTZUNA": "Lagin"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gernua aldi baterako gordetzen duen organoa.",
+          "ERANTZUNA": "Maskuria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zelula eukariotoaren informazio genetiko gehiena gordetzen duen organulua.",
+          "ERANTZUNA": "Nukleoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ugalketa sexualean parte hartzen duen gameto emea.",
+          "ERANTZUNA": "Obulua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Aminoazidoz osatutako biomolekula.",
+          "ERANTZUNA": "Proteina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Nerbio-sistema zentralaren organo nagusietako bat.",
+          "ERANTZUNA": "Garuna"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elkarrekin lotutako organoen multzo funtzionala.",
+          "ERANTZUNA": "Sistema"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Organo edo ehun bat gorputz batera aldatzeko prozedura medikoa.",
+          "ERANTZUNA": "Transplante"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Izaki bizidunek ondorengoak sortzeko duten bizi-funtzioa.",
+          "ERANTZUNA": "Ugalketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mintzaren eta nukleoaren arteko zelula-eremua.",
+          "ERANTZUNA": "Zitoplasma"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Fekundazioa",
+          "new": "Zelula"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Funtzio",
+          "new": "Zitoplasma"
+        }
+      ]
+    },
+    {
+      "code": "02",
+      "source": "LETREN_ERAZTUNAK_BG02_GIZA_ELIKADURA.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Landareek energia biltegiratzeko erabiltzen duten karbohidrato konplexua.",
+          "ERANTZUNA": "Almidoi"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hemoglobinaren osagaia den eta oxigenoaren garraioan parte hartzen duen minerala.",
+          "ERANTZUNA": "Burdina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Pertsona batek ohikotasunez jaten eta edaten dituen elikagaien multzoa.",
+          "ERANTZUNA": "Dieta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputzak mantenugaiak lortzeko jaten edo edaten duen produktua.",
+          "ERANTZUNA": "Elikagai"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Garia eta beste zereal batzuetan dagoen proteina multzoa.",
+          "ERANTZUNA": "Gluten"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mikroorganismoek azukreak beste substantzia batzuetan eraldatzen dituzten prozesua.",
+          "ERANTZUNA": "Hartzitzea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaiak izotza eratzeko adina hoztuz kontserbatzeko teknika.",
+          "ERANTZUNA": "Izoztea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaien energia adierazteko erabiltzen den neurri-unitatea.",
+          "ERANTZUNA": "Kaloria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Indaba, dilista edo garbantzua bezalako hazi jangarrien multzoa.",
+          "ERANTZUNA": "Lekale"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hezurren osaeran eta gorputzaren erregulazioan parte hartzen duen mantenugai ez-organikoa.",
+          "ERANTZUNA": "Mineral"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Organismoak mantenugaiak lortu, eraldatu eta erabiltzeko egiten dituen prozesuen multzoa.",
+          "ERANTZUNA": "Nutrizioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Irinarekin, urarekin eta normalean legamiarekin egiten den elikagaia.",
+          "ERANTZUNA": "Ogi"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaia denbora jakin batez berotuz mikroorganismo kaltegarriak murrizteko tratamendua.",
+          "ERANTZUNA": "Pasteurizazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Sukaldaritzan ale gisa kontsumitzen den zereal ezaguna.",
+          "ERANTZUNA": "Arroz"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputzeko fluidoen orekan parte hartzen duen minerala.",
+          "ERANTZUNA": "Sodio"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Gorputzak kantitate txikitan behar duen mantenugai erregulatzailea.",
+          "ERANTZUNA": "Bitamina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputzeko erreakzio eta garraio-prozesuetarako ezinbestekoa den substantzia.",
+          "ERANTZUNA": "Ura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hesteetako igarotzea errazten duen landare-jatorriko osagai ez-digerigarria.",
+          "ERANTZUNA": "Zuntza"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Sistema immunologikoak substantzia jakin baten aurrean duen gehiegizko erantzuna.",
+          "ERANTZUNA": "Alergia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zelula prokariotoz osatutako izaki mikroskopikoa.",
+          "ERANTZUNA": "Bakterio"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagai batetik uraren zati handi bat kentzea, kontserbatzeko besteak beste.",
+          "ERANTZUNA": "Deshidratazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ontzian elikagaiaren osagaiak eta bestelako informazioa erakusten duen testua.",
+          "ERANTZUNA": "Etiketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Eguneko lehen otordua.",
+          "ERANTZUNA": "Gosari"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaiak prestatzean eta maneiatzean kutsadura saihesteko ohituren multzoa.",
+          "ERANTZUNA": "Higiene"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Tiroideko hormonak ekoizteko behar den minerala.",
+          "ERANTZUNA": "Iodo"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hezurrak eta hortzak osatzen laguntzen duen mineral garrantzitsua.",
+          "ERANTZUNA": "Kaltzio"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Esnean naturalki dagoen azukrea.",
+          "ERANTZUNA": "Laktosa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Begiz normalean ikusten ez den izaki mikroskopikoa.",
+          "ERANTZUNA": "Mikroorganismo"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Elikagaia gordetzeko, babesteko eta garraiatzeko erabiltzen den edukiontzia.",
+          "ERANTZUNA": "Ontzi"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagai prestatu baten elaborazioan erabiltzen den substantzia edo produktua.",
+          "ERANTZUNA": "Osagai"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Aminoazidoz osatutako mantenugai organikoa, ehunak eraikitzen eta mantentzen laguntzen duena.",
+          "ERANTZUNA": "Proteina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Otordu batean kontsumitzen den elikagai baten kantitatea.",
+          "ERANTZUNA": "Errazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "DAUKA",
+          "GALDERA": "Ugaztunen ugatzetatik datorren elikagai likidoa.",
+          "ERANTZUNA": "Esne"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Elikagaia mikroorganismoek hondatzea atzeratzeko erabiltzen den gehigarria.",
+          "ERANTZUNA": "Kontserbatzaile"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Industria bidez asko formulatutako produktua, maiz osagai eta gehigarri ugari dituena.",
+          "ERANTZUNA": "Ultraprozesatu"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Glutenak eragindako erantzun immunearen ondoriozko gaixotasun kronikoa.",
+          "ERANTZUNA": "Zeliakia"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Fruta",
+          "new": "Zuntza"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Afari",
+          "new": "Zeliakia"
+        }
+      ]
+    },
+    {
+      "code": "03",
+      "source": "LETREN_ERAZTUNAK_BG03_GIZA_NUTRIZIOA_I.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaiak digestio-aparatuan sartzen diren barrunbea.",
+          "ERANTZUNA": "Ahoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odola bihotzerantz garraiatzen duen odol-hodia.",
+          "ERANTZUNA": "Bena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Heste meharraren lehen zatia, behazuna eta pankreako zukua jasotzen dituena.",
+          "ERANTZUNA": "Duodenoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Erreakzio kimikoak azkartzen dituen katalizatzaile biologikoa.",
+          "ERANTZUNA": "Entzima"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Besteak beste behazuna ekoizten duen eta mantenugaien metabolismoan parte hartzen duen organoa.",
+          "ERANTZUNA": "Gibela"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaiak birrintzeko erabiltzen den atzeko hortza.",
+          "ERANTZUNA": "Hagin"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Metabolismoaren hondakinak organismotik kanporatzeko prozesua.",
+          "ERANTZUNA": "Iraizketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Urdailean elikagaia zuku gastrikoarekin nahastean sortzen den masa erdi-likidoa.",
+          "ERANTZUNA": "Kimoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Listu-guruinek sortzen duten eta elikagaia hezetzen duen likidoa.",
+          "ERANTZUNA": "Listua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaia listuarekin nahasten eta irensten laguntzen duen ahoko muskulu-organoa.",
+          "ERANTZUNA": "Mihia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Organismoak bizitzeko behar dituen materia eta energia lortu eta erabiltzeko egiten dituen prozesuen multzoa.",
+          "ERANTZUNA": "Nutrizioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mantenugai asko hesteetatik gorputzeko ehunetara eramaten dituen fluidoa.",
+          "ERANTZUNA": "Odola"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Urdailean proteinak zatitzen hasten den entzima.",
+          "ERANTZUNA": "Pepsina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Odola bihotzetik kanpora garraiatzen duen odol-hodia.",
+          "ERANTZUNA": "Arteria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Sartzen den airea iragazi, hezetu eta epeltzen laguntzen duten barrunbeak.",
+          "ERANTZUNA": "Sudur-barrunbeak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Laringetik bronkioetara airea eramaten duen hodia.",
+          "ERANTZUNA": "Trakea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorozkiak gorputzetik ateratzeko digestio-hodiaren azken irekidura.",
+          "ERANTZUNA": "Uzkia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Urdailak jariatzen duen likido azidoa, elikagaien digestioan parte hartzen duena.",
+          "ERANTZUNA": "Zuku gastrikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolaren eta airearen arteko gas-trukea gertatzen den biriketako zakutxo mikroskopikoak.",
+          "ERANTZUNA": "Albeoloak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gas-trukea gauzatzen duten arnas aparatuko bi organo nagusiak.",
+          "ERANTZUNA": "Birikak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Partikulak kontzentrazio handiagoko eremutik txikiagokora berez mugitzea.",
+          "ERANTZUNA": "Difusioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gantz-tanta handiak tanta txikiagotan banatuta gelditzen diren nahastea.",
+          "ERANTZUNA": "Emultsioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Giltzurrunek odoletik iragazitako eta erregulatutako hondakin- eta ur-disoluzioa.",
+          "ERANTZUNA": "Gernua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaiak moztu eta txikitzen dituzten ahoko egitura gogorrak.",
+          "ERANTZUNA": "Hortzak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Izerdi-guruinek izerdia kanporatzea, besteak beste gorputz-tenperatura erregulatzeko.",
+          "ERANTZUNA": "Izerditzea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Heste lodiaren zatirik luzeena, gorozkien eraketan parte hartzen duena.",
+          "ERANTZUNA": "Kolona"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gantzak zatitzen laguntzen duen digestio-entzima.",
+          "ERANTZUNA": "Lipasa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hortzek elikagaia mekanikoki txikitzeko egiten duten ekintza.",
+          "ERANTZUNA": "Mastekatzea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Heste meharraren azken zatia, heste lodira iritsi aurrekoa.",
+          "ERANTZUNA": "Ileona"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorozkiak kanporatu aurretik aldi baterako metatzen diren azken heste-zatia.",
+          "ERANTZUNA": "Ondestea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Digestio-entzimak eta odoleko glukosa erregulatzeko hormonak sortzen dituen organoa.",
+          "ERANTZUNA": "Pankrea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Elikadura-boloa ahotik faringera eta hestegorrira igarotzeko ekintza.",
+          "ERANTZUNA": "Irenstea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "DAUKA",
+          "GALDERA": "Almidoiaren digestioa hasten duen listuko entzima.",
+          "ERANTZUNA": "Amilasa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zelulek energia transferitzeko erabiltzen duten molekula.",
+          "ERANTZUNA": "ATP"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Elikagaiak bildu eta zuku gastrikoarekin nahasten dituen organoa.",
+          "ERANTZUNA": "Urdaila"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolak gorputzeko hodietan zehar egiten duen mugimendua.",
+          "ERANTZUNA": "Zirkulazioa"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Faringea",
+          "new": "Zuku gastrikoa"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Linfa",
+          "new": "Zirkulazioa"
+        }
+      ]
+    },
+    {
+      "code": "04",
+      "source": "LETREN_ERAZTUNAK_BG04_GIZA_NUTRIZIOA_II.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hemoglobina edo globulu gorri funtzionalen kopurua behar baino txikiagoa izatea.",
+          "ERANTZUNA": "Anemia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odola gorputzeko odol-hodietan zehar bultzatzen duen muskulu-organoa.",
+          "ERANTZUNA": "Bihotza"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Bihotzeko barrunbe bat erlaxatu eta odolez betetzen den fasea.",
+          "ERANTZUNA": "Diastolea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Globulu gorriaren beste izena.",
+          "ERANTZUNA": "Eritrozitoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nefronan odol-plasmaren iragazketa hasten den kapilar-sarea.",
+          "ERANTZUNA": "Glomerulua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputzak funtzionatzeko behar duen ur-egoera egokia mantentzea.",
+          "ERANTZUNA": "Hidratazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Metabolismoan sortutako hondakinak gorputzetik kanporatzeko prozesua.",
+          "ERANTZUNA": "Iraizketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odola galtzea mugatzeko koagulua eratzen duen prozesua.",
+          "ERANTZUNA": "Koagulazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Globulu zuriaren beste izena.",
+          "ERANTZUNA": "Leukozitoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Organismo bateko zeluletan gertatzen diren erreakzio kimiko guztien multzoa.",
+          "ERANTZUNA": "Metabolismoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Odola ehunetatik bihotzera itzultzen duen hodia.",
+          "ERANTZUNA": "Bena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ura mintz erdiiragazkor baten bidez kontzentrazio-desberdintasunaren arabera mugitzea.",
+          "ERANTZUNA": "Osmosia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Arterien hormetan bihotz-taupaden ondorioz hautematen den erritmoa.",
+          "ERANTZUNA": "Pultsua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Proteinen metabolismotik datorren nitrogenodun hondakin nagusietako bat.",
+          "ERANTZUNA": "Urea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Bihotzeko barrunbe batek odola bultzatzeko uzkurtzen den fasea.",
+          "ERANTZUNA": "Sistolea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odoleko plaketaren beste izena.",
+          "ERANTZUNA": "Trombozitoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gernua giltzurrunetik maskurira eramaten duen hodia.",
+          "ERANTZUNA": "Ureterra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odola gorputz osoan zehar garraiatzen duten bihotzak eta odol-hodiek osatutako sistema.",
+          "ERANTZUNA": "Zirkulazio-aparatua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ezkerreko bentrikulutik irten eta gorputzera odola banatzen duen arteria nagusia.",
+          "ERANTZUNA": "Aorta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolak noranzko bakarrean zirkulatzen laguntzen duen egitura.",
+          "ERANTZUNA": "Balbula"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Giltzurrunek nahikoa iragazten ez dutenean odoleko hondakinak kentzen laguntzen duen tratamendua.",
+          "ERANTZUNA": "Dialisi"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Bihotzaren barruko gainazala estaltzen duen geruza.",
+          "ERANTZUNA": "Endokardioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolak zelulei eramaten dien energia-iturri ohikoenetako azukrea.",
+          "ERANTZUNA": "Glukosa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Globulu gorrietan dagoen eta oxigenoa lotzen duen proteina.",
+          "ERANTZUNA": "Hemoglobina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ehun batera odol nahikoa iritsi ez eta ehun horretako zelulak hiltzea.",
+          "ERANTZUNA": "Infartua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Substantzien trukea ahalbidetzen duen pareta meheko odol-hodi txikia.",
+          "ERANTZUNA": "Kapilarra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hodi linfatikoetatik zirkulatzen duen likidoa.",
+          "ERANTZUNA": "Linfa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Bihotzaren hormako muskulu-geruza.",
+          "ERANTZUNA": "Miokardioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Giltzurrunaren oinarrizko unitate funtzionala, iragazketa eta berrxurgapena egiten dituena.",
+          "ERANTZUNA": "Nefrona"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Substantziak garraiatzen eta gorputzaren defentsan laguntzen duen ehun likidoa.",
+          "ERANTZUNA": "Odola"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolaren zati likidoa, ura eta hainbat substantzia disolbatu dituena.",
+          "ERANTZUNA": "Plasma"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Giltzurrunek sortzen duten eta hondakin disolbatuak daramatzan likidoa.",
+          "ERANTZUNA": "Gernua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputzeko likidoen orekarekin eta nerbio-bulkadekin lotutako ioia.",
+          "ERANTZUNA": "Sodioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odol-hodi baten barruan eratzen den odol-koagulua.",
+          "ERANTZUNA": "Tronboa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gernua maskuritik kanpoaldera eramaten duen hodia.",
+          "ERANTZUNA": "Uretra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolak ibilbide oso batean bihotzetik bi aldiz igarotzen duen zirkulazioa.",
+          "ERANTZUNA": "Zirkulazio bikoitza"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Fibrinogenoa",
+          "new": "Zirkulazio-aparatua"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Fibrina",
+          "new": "Zirkulazio bikoitza"
+        }
+      ]
+    },
+    {
+      "code": "05",
+      "source": "LETREN_ERAZTUNAK_BG05_GIZA_HARREMANA_ETA_KOORDINAZIOA_I.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Informazio jakin bati baliabide mentalak bideratzeko prozesua.",
+          "ERANTZUNA": "Arreta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "DAUKA",
+          "GALDERA": "Garuneko neurotransmisore inhibitzaile nagusietako bat.",
+          "ERANTZUNA": "GABA"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mugimenduaren kontrolean, motibazioan eta sari-sistemetan parte hartzen duen neurotransmisorea.",
+          "ERANTZUNA": "Dopamina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hartzaile batek hauteman eta erantzuna eragin dezakeen aldaketa.",
+          "ERANTZUNA": "Estimulua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolean dagoen glukosaren kontzentrazioa.",
+          "ERANTZUNA": "Gluzemia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odolaren bidez helburu-zelulei mezuak helarazten dizkien substantzia kimikoa.",
+          "ERANTZUNA": "Hormona"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Esperientziaren ondorioz ezagutzak edo trebetasunak eskuratzeko prozesua.",
+          "ERANTZUNA": "Ikaskuntza"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mielinadun axoietan bulkada Ranvierren nodo batetik bestera hedatzeko modua.",
+          "ERANTZUNA": "Kondukzio saltatoria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Plangintzan, mugimendu boluntarioetan eta beste funtzio batzuetan parte hartzen duen garun-azaleko eremua.",
+          "ERANTZUNA": "Lobulu frontala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Axoi batzuk inguratzen dituen eta seinalearen transmisioa bizkortzen duen estalkia.",
+          "ERANTZUNA": "Mielina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zuntz sentsitiboak eta motorrak dituen nerbioa.",
+          "ERANTZUNA": "Nerbio mistoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nerbio-sistema zentralean mielina ekoizten duen glia-zelula.",
+          "ERANTZUNA": "Oligodendrozitoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ugatzetan esnea ekoiztea sustatzen duen hormona.",
+          "ERANTZUNA": "Prolaktina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Gorputzaren jarrera egonkor mantentzeko gaitasuna.",
+          "ERANTZUNA": "Oreka"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Neurona batek beste zelula bati seinalea pasatzeko erabiltzen duen lotura funtzionala.",
+          "ERANTZUNA": "Sinapsia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Tiroideak sortzen duen eta metabolismoaren erregulazioan parte hartzen duen hormona.",
+          "ERANTZUNA": "Tiroxina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Aktibazio edo tentsio emozional handiko egoera, nerbio-sistemarekin lotua.",
+          "ERANTZUNA": "Urduritasuna"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mugimenduen koordinazioan eta orekan parte hartzen duen entzefaloaren atala.",
+          "ERANTZUNA": "Zerebeloa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nerbio-bulkada neurona-gorputzetik urrun eramaten duen luzakina.",
+          "ERANTZUNA": "Axoia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Orno-kanalean dagoen eta entzefaloaren eta gorputzaren arteko seinaleak garraiatzen dituen egitura.",
+          "ERANTZUNA": "Bizkarrezur-muina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Beste neurona batzuetatik seinaleak jasotzen dituen neuronaren luzakin adarkatua.",
+          "ERANTZUNA": "Dendrita"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nerbio-agindu bati erantzunez jarduten duen muskulua edo guruina.",
+          "ERANTZUNA": "Efektorea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Pentsamendua, memoria eta borondatezko mugimendu asko kontrolatzen dituen entzefaloaren atala.",
+          "ERANTZUNA": "Garuna"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nerbio-sistema eta sistema endokrinoa koordinatzen laguntzen duen entzefaloko eremua.",
+          "ERANTZUNA": "Hipotalamoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odoleko glukosa-kontzentrazioa jaisten laguntzen duen hormona.",
+          "ERANTZUNA": "Intsulina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Estres-erantzunean eta metabolismoan parte hartzen duen giltzurrun gaineko hormonetako bat.",
+          "ERANTZUNA": "Kortisola"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Garunaren eta gorputzaren jarduera bereziak dituen atseden-egoera errepikakorra.",
+          "ERANTZUNA": "Loaldia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Informazioa kodetu, gorde eta berreskuratzeko gaitasuna.",
+          "ERANTZUNA": "Memoria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nerbio-bulkadak sortu eta transmititzen dituen zelula espezializatua.",
+          "ERANTZUNA": "Neurona"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Erditzean umetokiaren uzkurdurak eta edoskitzaroan esnearen kanporatzea sustatzen dituen hormona.",
+          "ERANTZUNA": "Oxitozina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Beste funtzio batzuen artean intsulina eta glukagoia askatzen dituen organoa.",
+          "ERANTZUNA": "Pankrea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mielina-zorroko bi segmenturen arteko tarte laburra.",
+          "ERANTZUNA": "Ranvierren nodoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Neuronaren nukleoa eta organulu gehienak biltzen dituen zelula-gorputza.",
+          "ERANTZUNA": "Soma"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lepoaren aurrealdean dagoen eta metabolismoari eragiten dioten hormonak sortzen dituen guruina.",
+          "ERANTZUNA": "Tiroidea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Azaleko kontaktuak eta presioak hautemateko zentzua.",
+          "ERANTZUNA": "Ukimena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "DAUKA",
+          "GALDERA": "Nerbio-sistema zentralean neuronei euskarria ematen dien glia-zelula mota.",
+          "ERANTZUNA": "Astrozitoa"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Feedback negatiboa",
+          "new": "Zerebeloa"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Hipofisia",
+          "new": "Astrozitoa"
+        }
+      ]
+    },
+    {
+      "code": "06",
+      "source": "LETREN_ERAZTUNAK_BG06_GIZA_HARREMANA_ETA_KOORDINAZIOA_II.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Pelbisaren eta femurraren arteko artikulazioaren ingurua.",
+          "ERANTZUNA": "Aldaka"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Argia jasotzen duen ikusmen-organoa.",
+          "ERANTZUNA": "Begia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Disolbatutako substantzia kimikoak hautemateko zentzua.",
+          "ERANTZUNA": "Dastamena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Besaurreko bi hezurretako bat, hatz lodiaren aldekoa.",
+          "ERANTZUNA": "Erradioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hezurrei lotuta gorputzaren borondatezko mugimendua ahalbidetzen duen muskulu mota.",
+          "ERANTZUNA": "Gihar eskeletikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Besoaren goiko ataleko hezurra.",
+          "ERANTZUNA": "Humerua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mailuaren eta estribuaren arteko erdiko belarriko hezurtxoa.",
+          "ERANTZUNA": "Ingudea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Koloreak eta argi biziko xehetasunak hautematen dituen fotohartzailea.",
+          "ERANTZUNA": "Konoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hezurrek, artikulazioek eta muskuluek osatutako mugimendu-sistema.",
+          "ERANTZUNA": "Lokomozio-aparatua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Erdiko belarriko hiru hezurtxoetako lehena.",
+          "ERANTZUNA": "Mailua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ehunari kalte egin diezaioketen estimuluak hautematen dituen hartzailea.",
+          "ERANTZUNA": "Nozizeptorea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "DAUKA",
+          "GALDERA": "Makularen erdialdeko eremua, ikusmen-zorroztasun handienekoa.",
+          "ERANTZUNA": "Fobea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Tibiaren alboan dagoen zangoko hezur meheagoa.",
+          "ERANTZUNA": "Peronea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Begiaren aurreko geruza garden eta kurbatua, argia errefraktatzen duena.",
+          "ERANTZUNA": "Kornea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Bular-kaiola osatzen duen hezur kurbatuetako bakoitza.",
+          "ERANTZUNA": "Saihets-hezurra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Muskulua hezurrari lotzen dion ehun konektibozko egitura.",
+          "ERANTZUNA": "Tendoia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Azaleko kontaktua eta presioa hautemateko zentzua.",
+          "ERANTZUNA": "Ukimena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Estimulu mota jakin batzuk hautemateko hartzaileak dituen organoa.",
+          "ERANTZUNA": "Zentzumen-organoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputza estaltzen duen eta babes- zein sentimen-funtzioak dituen organoa.",
+          "ERANTZUNA": "Azala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Besoaren aurrealdeko muskulua, ukondoaren flexioan parte hartzen duena.",
+          "ERANTZUNA": "Bizepsa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Epidermisaren azpiko geruza, odol-hodiak eta hartzaileak dituena.",
+          "ERANTZUNA": "Dermisa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Begi-globoaren kanpoko geruza sendo eta zuria.",
+          "ERANTZUNA": "Esklera"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Garuna babesten duten buruko hezurren multzoa.",
+          "ERANTZUNA": "Garezurra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ehun gogor mineralizatuz osatutako eskeletoko pieza.",
+          "ERANTZUNA": "Hezurra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Begi-niniaren diametroa aldatzen duen koloredun egitura.",
+          "ERANTZUNA": "Irisa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Soinu-dardarak nerbio-seinale bihurtzen dituen barne-belarriko egitura kiribila.",
+          "ERANTZUNA": "Koklea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Artikulazio batean hezurrak elkarren artean lotzen dituen ehun konektibo sendoa.",
+          "ERANTZUNA": "Lotailua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Dastamen-papilak dituen eta elikagaien manipulazioan laguntzen duen organoa.",
+          "ERANTZUNA": "Mihia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Femurraren, tibiaren eta errotularen arteko artikulazio nagusia.",
+          "ERANTZUNA": "Belauna"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zangoaren eta oinaren arteko artikulazio-eremua.",
+          "ERANTZUNA": "Orkatila"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Enborraren behealdean gorputzaren pisua hanketara transmititzen duen hezur-egitura.",
+          "ERANTZUNA": "Pelbisa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Bizkarrezurra osatzen duen hezurretako bakoitza.",
+          "ERANTZUNA": "Ornoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Usain-molekulak usaimen-hartzaileetara iristeko bidea eskaintzen duen organoa.",
+          "ERANTZUNA": "Sudurra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zangoko bi hezurretako handiena, gorputzaren pisuari eusten diona.",
+          "ERANTZUNA": "Tibia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Glutamatoarekin eta beste konposatu batzuekin lotutako dastamen-kalitatea.",
+          "ERANTZUNA": "Umamia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Estimulua nerbio-seinale bihurtzen laguntzen duen zelula edo egitura.",
+          "ERANTZUNA": "Zentzumen-hartzailea"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Harreman-funtzioa",
+          "new": "Zentzumen-organoa"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Femurra",
+          "new": "Zentzumen-hartzailea"
+        }
+      ]
+    },
+    {
+      "code": "07",
+      "source": "LETREN_ERAZTUNAK_BG07_GIZA_UGALKETA.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Haurdunaldia prebenitzeko erabiltzen den metodo edo baliabidea.",
+          "ERANTZUNA": "Antisorgailua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Umetokia kanpoaldearekin lotzen duen hodi muskularra.",
+          "ERANTZUNA": "Bagina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Baginan umetoki-lepoa estaltzeko jartzen den antisorgailu hesi-formakoa.",
+          "ERANTZUNA": "Diafragma"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Haurra umetokitik kanpora jaiotzen den prozesua.",
+          "ERANTZUNA": "Erditzea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "DNAren zati bat, ezaugarri biologikoetan eragin dezakeen informazioa duena.",
+          "ERANTZUNA": "Genea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Tratatu gabeko GIBaren infekzioaren fase aurreratuan ager daitekeen sindromea.",
+          "ERANTZUNA": "HIESa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Obulua eta espermatozoidea laborategian elkartzen diren ugalketa lagunduko teknika.",
+          "ERANTZUNA": "In vitro ernalketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Bakterio batek eragindako sexu-transmisiozko infekzioa.",
+          "ERANTZUNA": "Klamidia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Fetua inguratzen eta kolpeetatik babesten duen likidoa.",
+          "ERANTZUNA": "Likido amniotikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zelula ama baten antzeko informazio genetikoa duten bi alaba-zelula sortzen dituen zatiketa.",
+          "ERANTZUNA": "Mitosia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Informazio genetikoa gordetzen duen molekula.",
+          "ERANTZUNA": "DNA"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Obulutegiak obozito heldua askatzen duen unea.",
+          "ERANTZUNA": "Obulazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Semenaren parte den likidoa jariatzen duen gizonezkoen guruina.",
+          "ERANTZUNA": "Prostata"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Barrabilak biltzen eta haien tenperatura erregulatzen laguntzen duen azal-poltsa.",
+          "ERANTZUNA": "Eskrotoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Treponema pallidum bakterioak eragindako infekzioa.",
+          "ERANTZUNA": "Sifilisa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gizonezkoen sexu-ezaugarrietan eta espermatozoideen sorreran parte hartzen duen hormona.",
+          "ERANTZUNA": "Testosterona"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Enbrioia ezarri eta fetua garatzen den emakumezkoen ugaltze-aparatuko organoa.",
+          "ERANTZUNA": "Umetokia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ernalketaren ondoren sortzen den lehen zelula diploidea.",
+          "ERANTZUNA": "Zigotoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Sexu-harremanetarako parte-hartzaile guztien baimen aske, argi eta itzulgarria.",
+          "ERANTZUNA": "Adostasuna"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Emakumezkoen kanpoko genitalen multzoa.",
+          "ERANTZUNA": "Bulba"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Umetoki barruan osasun-profesionalak jartzen duen antisorgailu txikia.",
+          "ERANTZUNA": "DIUa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Giza garapenaren hasierako faseko organismoa, ernalketaren ondorengo zortzigarren astera arte.",
+          "ERANTZUNA": "Enbrioia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Immunitate-sistemari eraso diezaiokeen giza immunoeskasiaren birusa.",
+          "ERANTZUNA": "GIB"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Giza papilomaren birusaren siglak.",
+          "ERANTZUNA": "HPB"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Sexu-harremanen bidez transmititu daitezkeen infekzioen siglak.",
+          "ERANTZUNA": "ITS"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Haurdunaldia eta sexu-transmisiozko infekzio asko prebenitzen laguntzen duen hesi-metodoa.",
+          "ERANTZUNA": "Kondoia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Obulazioa eragiten laguntzen duen eta barrabiletan testosteronaren ekoizpena bultzatzen duen hormona.",
+          "ERANTZUNA": "LH"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gametoen sorreran kromosoma kopurua erdira murrizten duen zelula-zatiketa mota.",
+          "ERANTZUNA": "Meiosia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Haurtzaroaren eta helduaroaren arteko garapen-etapa biologiko eta soziala.",
+          "ERANTZUNA": "Nerabezaroa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Emakumezkoen gametoa, espermatozoidearekin elkartu daitekeena.",
+          "ERANTZUNA": "Obulua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Amaren eta fetuaren artean substantzien trukea ahalbidetzen duen haurdunaldiko organoa.",
+          "ERANTZUNA": "Plazenta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Gernua kanporatzeko hodia, eta gizonezkoengan semena ere garraiatzen duena.",
+          "ERANTZUNA": "Uretra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Espermatozoideak eta ugaltze-guruinen jariakinak dituen likidoa.",
+          "ERANTZUNA": "Semena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Infekzio jakin batzuen aurrean immunitate-babesa sortzeko prebentzio-neurria.",
+          "ERANTZUNA": "Txertaketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Espezie bereko ondorengo berriak sortzea ahalbidetzen duen bizi-funtzioa.",
+          "ERANTZUNA": "Ugalketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Fetua eta plazenta elkartzen dituen eta odol-hodiak dituen egitura.",
+          "ERANTZUNA": "Zilbor-hestea"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Fetua",
+          "new": "Zigotoa"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "FSH",
+          "new": "Zilbor-hestea"
+        }
+      ]
+    },
+    {
+      "code": "08",
+      "source": "LETREN_ERAZTUNAK_BG08_OSASUNA_ETA_GAIXOTASUNA.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Substantzia edo jokabide baten kontsumoa edo errepikapena kontrolatzeko zailtasuna.",
+          "ERANTZUNA": "Adikzioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Patogeno bat ostalari batetik bestera eraman dezakeen izakia, eltxoa adibidez.",
+          "ERANTZUNA": "Bektorea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Objektu edo gainazaletan mikroorganismo patogeno asko suntsitzeko prozedura.",
+          "ERANTZUNA": "Desinfekzioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurralde edo talde batean espero baino gaixotasun-kasu gehiago agertzea.",
+          "ERANTZUNA": "Epidemia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mikroorganismo patogenoek edo beste agente infekzioso batzuek eragindako gaixotasuna.",
+          "ERANTZUNA": "Gaixotasun infekziosoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gorputza garbi mantenduz infekzio-arriskua gutxitzeko ohiturak.",
+          "ERANTZUNA": "Higiene pertsonala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Agente infekzioso bat gorputzean sartu eta bertan ugaldu edo hedatu den egoera.",
+          "ERANTZUNA": "Infekzioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Patogeno bat gorputzera sartzeko edo pertsonen artean pasatzeko modua.",
+          "ERANTZUNA": "Kutsatze-bidea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Defentsa immunitarioan parte hartzen duen odoleko zelula mota.",
+          "ERANTZUNA": "Leukozitoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zelulak kontrolik gabe ugaltzen diren eta inguruko ehunak inbaditu ditzaketen gaixotasunen multzoa.",
+          "ERANTZUNA": "Minbizia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Gaixotasun bat eskualde batean modu iraunkorrean agertzea.",
+          "ERANTZUNA": "Endemia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Biztanleriaren osasuna babesteko eta hobetzeko ekintza antolatuen arloa.",
+          "ERANTZUNA": "Osasun publikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Beste organismo baten kontura bizi den eta kalte egin diezaiokeen izakia.",
+          "ERANTZUNA": "Parasitoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Ugaltzeko zelula ostalari bat behar duen agente infekziosoa.",
+          "ERANTZUNA": "Birusa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Egunaren zati handi bat ia mugitu gabe emateko ohitura.",
+          "ERANTZUNA": "Sedentarismoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Tabakoaren kontsumoarekin lotutako mendekotasuna eta osasun-arriskua.",
+          "ERANTZUNA": "Tabakismoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "DAUKA",
+          "GALDERA": "Ongizate fisiko, mental eta sozialarekin lotutako egoera, ez gaixotasunik eza bakarrik.",
+          "ERANTZUNA": "Osasuna"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Osasun-langileak behatu edo neur dezakeen gaixotasunaren adierazlea.",
+          "ERANTZUNA": "Zeinu klinikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Normalean kaltegabea den substantzia baten aurrean sistema immunitarioak ematen duen gehiegizko erantzuna.",
+          "ERANTZUNA": "Alergia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Sintomarik gabeko pertsonetan gaixotasun jakin bat goiz bilatzeko azterketa.",
+          "ERANTZUNA": "Baheketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Odoleko glukosa handiegiarekin lotutako gaixotasun metabolikoen multzoa.",
+          "ERANTZUNA": "Diabetesa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Eskakizun edo mehatxu baten aurrean organismoak ematen duen erantzuna.",
+          "ERANTZUNA": "Estresa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Organismoaren funtzionamendu normala aldatzen duen egoera.",
+          "ERANTZUNA": "Gaixotasuna"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Arteria-presioa denbora luzean handiegia izatea.",
+          "ERANTZUNA": "Hipertentsioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nahigabe gertatzen den eta lesioak eragin ditzakeen gertaera.",
+          "ERANTZUNA": "Istripua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Agente infekzioso bat pertsona edo ingurune batetik beste batera igarotzea.",
+          "ERANTZUNA": "Kutsadura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Atseden egokia sustatzeko ordutegi eta ohitura multzoa.",
+          "ERANTZUNA": "Loaren higienea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zelulen hazkunde anormalaren ondorioz sortutako masa; onbera edo gaiztoa izan daiteke.",
+          "ERANTZUNA": "Tumorea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Gaixoak sentitzen duen eta adieraz dezakeen osasun-arazo baten agerpena.",
+          "ERANTZUNA": "Sintoma"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Pentsatzeko, sentitzeko eta eguneroko erronkei aurre egiteko ongizatearekin lotutako osasun-arloa.",
+          "ERANTZUNA": "Osasun mentala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hainbat herrialde edo kontinentetan hedatzen den epidemia.",
+          "ERANTZUNA": "Pandemia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Gorputzaren tenperatura normalean baino handiagoa izatea, sarritan infekzio bati lotua.",
+          "ERANTZUNA": "Sukarra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gaixotasunak prebenitzeko, diagnostikatzeko edo tratatzeko erabiltzen den substantzia edo prestakina.",
+          "ERANTZUNA": "Sendagaia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Sistema immunitarioa patogeno baten aurrean prestatzen laguntzen duen prestakin biologikoa.",
+          "ERANTZUNA": "Txertoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "DAUKA",
+          "GALDERA": "Lesio edo infekzio baten aurrean gertatzen den defentsa-erantzuna, gorritasuna eta hantura eragin ditzakeena.",
+          "ERANTZUNA": "Hantura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Animalia ornodunen eta gizakien artean modu naturalean transmiti daitekeen infekzioa.",
+          "ERANTZUNA": "Zoonosia"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Fagozitosia",
+          "new": "Zeinu klinikoa"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Linfozitoa",
+          "new": "Zoonosia"
+        }
+      ]
+    },
+    {
+      "code": "09",
+      "source": "LETREN_ERAZTUNAK_BG09_PAISAIA_ETA_ERLIEBEA_KANPO_GEOLOGIA.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Higadura-eragile batek daramatzan partikulek arroka urratzea.",
+          "ERANTZUNA": "Abrasioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Itsasoa lehorrean barrurantz sartzen den kostaldeko eremua.",
+          "ERANTZUNA": "Badia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Karst eremu batean sortzen den sakonune itxi naturala.",
+          "ERANTZUNA": "Dolinoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mapako distantziaren eta errealitateko distantziaren arteko erlazioa.",
+          "ERANTZUNA": "Eskala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Higatutako materialak agente geologikoen bidez lekuz aldatzeko prozesua.",
+          "ERANTZUNA": "Garraioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Presio atmosferikoaren aldeek eragindako airearen mugimendua.",
+          "ERANTZUNA": "Haizea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ibai bateko urak normalean zeharkatzen duen lurreko bidea.",
+          "ERANTZUNA": "Ibilgua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Kaltzio karbonatoz osatutako arroka sedimentarioa, ur azidotuak disolba dezakeena.",
+          "ERANTZUNA": "Kareharria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Maldatik lur edo harri kantitate handia behera erortzea edo irristatzea.",
+          "ERANTZUNA": "Luizia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurraren gainazalaren inklinazioa edo desnibelaren eta distantziaren arteko erlazioa.",
+          "ERANTZUNA": "Malda"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Haizeak garraiatu eta metatutako hareaz osatutako muinoa.",
+          "ERANTZUNA": "Duna"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Haizeak normalean itsasoaren gainazalean sortutako uhinak.",
+          "ERANTZUNA": "Olatuak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ia alde guztietatik urez inguratuta dagoen eta lehorrarekin lotura duen lurra.",
+          "ERANTZUNA": "Penintsula"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Ilargiaren eta Eguzkiaren grabitateak eragindako itsas mailaren igoera eta jaitsiera periodikoa.",
+          "ERANTZUNA": "Marea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Garraiatu eta metatu den harri, mineral edo materia organikoko partikula.",
+          "ERANTZUNA": "Sedimentua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Oso ale finez osatutako sedimentua; bustitzean plastikoa izan ohi da.",
+          "ERANTZUNA": "Buztina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ibai baten ibilguan ura bat-batean beherantz erortzen den zatia.",
+          "ERANTZUNA": "Ur-jauzia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Glaziar batek mendiaren goialdean higatutako anfiteatro itxurako sakonunea.",
+          "ERANTZUNA": "Zirkoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ibaiaren higadurak arroketan sortutako haran sakon eta estua.",
+          "ERANTZUNA": "Arroila"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Prezipitazio oso urriak jasotzen dituen eskualdea.",
+          "ERANTZUNA": "Basamortua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ibai batek bokalean jalkinak metatzean sor dezakeen lur-eremu adarkatua.",
+          "ERANTZUNA": "Delta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Normalean ibai bat baino ur-emari txikiagoa duen ur korrontea.",
+          "ERANTZUNA": "Erreka"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Itsasoaren sargune zabala, neurri handiko badia baino handiagoa izan ohi dena.",
+          "ERANTZUNA": "Golkoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Urak, haizeak, izotzak edo grabitateak materialak askatu eta kentzeko prozesua.",
+          "ERANTZUNA": "Higadura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ibilgu batean zehar isurtzen den ur korronte naturala.",
+          "ERANTZUNA": "Ibaia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Itsasoaren eta kontinente edo uharte baten arteko mugako lurraldea.",
+          "ERANTZUNA": "Kostaldea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Urez nahastutako partikula oso finek osatutako jalkin biguna.",
+          "ERANTZUNA": "Loihia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Inguruko lurrekiko altuera handia duen erliebe-forma.",
+          "ERANTZUNA": "Mendia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Mendi edo goi-lurren arteko eremu beheratua, sarritan ibai batek zeharkatua.",
+          "ERANTZUNA": "Harana"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Eremu idor batean ura eta landaredia dauden lekua.",
+          "ERANTZUNA": "Oasia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurralde batean ikusten diren elementu natural eta gizatiarren multzoa.",
+          "ERANTZUNA": "Paisaia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Harrien higaduratik edo bestelako jatorrietatik datozen ale txikiez osatutako sedimentua.",
+          "ERANTZUNA": "Harea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Karst ingurune batean beherantz garatzen den zulo edo barrunbe sakona.",
+          "ERANTZUNA": "Simasa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Kareharriaren eta antzeko arroka disolbagarrien disoluzioak sortutako erliebea.",
+          "ERANTZUNA": "Karsta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Alde guztietatik urez inguratuta dagoen lehor zatia.",
+          "ERANTZUNA": "Uhartea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "DAUKA",
+          "GALDERA": "Arrokak lekuan bertan desegin edo eraldatzea, lekuz aldatu gabe.",
+          "ERANTZUNA": "Meteorizazioa"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Deflazioa",
+          "new": "Zirkoa"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Akuiferoa",
+          "new": "Meteorizazioa"
+        }
+      ]
+    },
+    {
+      "code": "10",
+      "source": "LETREN_ERAZTUNAK_BG10_LURRAREN_SORRERA_EGITURA_ETA_DINAMIKA.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Orokorrean geruza zaharrenak erdigunean dituen tolestura.",
+          "ERANTZUNA": "Antiklinala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Laba basaltikoa hoztean sortzen den arroka igneo bolkanikoa.",
+          "ERANTZUNA": "Basaltoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Material baten masa eta bolumenaren arteko erlazioa.",
+          "ERANTZUNA": "Dentsitatea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Sumenditik laba, gas edo material piroklastikoak kanporatzea.",
+          "ERANTZUNA": "Erupzioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Magma sakonean poliki hoztean sortzen den arroka igneo plutonikoa.",
+          "ERANTZUNA": "Granitoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "India eta Eurasia plaken talkarekin lotutako mendikatea.",
+          "ERANTZUNA": "Himalaia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurrikara baten ondorioak leku jakin batean zenbaterainokoak diren adierazten duen neurria.",
+          "ERANTZUNA": "Intentsitate sismikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Sumendiaren gainaldeko irteera edo sakonune nagusia.",
+          "ERANTZUNA": "Kraterra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurraren gainazalera iritsi den magma.",
+          "ERANTZUNA": "Laba"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurraren barruan dagoen arroka urtua edo partzialki urtua.",
+          "ERANTZUNA": "Magma"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurraren barneko geruza, batez ere burdinaz eta nikelez osatua.",
+          "ERANTZUNA": "Nukleoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Kontinenteen artean hedatzen den ur gaziko eremu zabala.",
+          "ERANTZUNA": "Ozeanoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Iraganean kontinente gehienak elkartzen zituen superkontinentea.",
+          "ERANTZUNA": "Pangea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "HASTEN",
+          "GALDERA": "Litosfera luzatu eta haustean sortzen den sakonune luzanga.",
+          "ERANTZUNA": "Rifta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zeharkako uhin sismiko sekundarioa, solidoetan soilik hedatzen dena.",
+          "ERANTZUNA": "S uhina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Itsasoan ur-masa handiak bat-batean desplazatzean sortutako uhin luzeen multzoa.",
+          "ERANTZUNA": "Tsunamia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Ozeano-plaken arteko subdukzioan sortutako uharte bolkanikoen lerroa.",
+          "ERANTZUNA": "Uharte-arkua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "DAUKA",
+          "GALDERA": "Lurraren kanpoaldeko geruza solido eta meheena.",
+          "ERANTZUNA": "Lurrazala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Litosferaren azpiko mantuko eremu deformagarria.",
+          "ERANTZUNA": "Astenosfera"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurraren erdigunean dagoen nukleoaren zati solidoa.",
+          "ERANTZUNA": "Barne-nukleoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Bi plaka elkarrengandik urruntzen diren muga-higidura.",
+          "ERANTZUNA": "Dibergentzia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hipohentroaren gaineko lurrazaleko puntua.",
+          "ERANTZUNA": "Epizentroa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurraren barneko beroarekin lotutako fenomenoen eta energiaren multzoa.",
+          "ERANTZUNA": "Geotermia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Itsas hondoaren hedapenaren eredua garatu zuen geologoa.",
+          "ERANTZUNA": "Harry Hess"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Dortsaletan lurrazal ozeaniko berria eratuz itsas hondoa zabaltzeko prozesua.",
+          "ERANTZUNA": "Itsas hondoaren hedapena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Material beroa igo eta hotzagoa jaistean gertatzen den mugimendua.",
+          "ERANTZUNA": "Konbekzioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Eguzki-sistemako hirugarren planeta, geruza desberdinez osatua.",
+          "ERANTZUNA": "Lurra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurrazalaren eta nukleoaren arteko geruza, arroka beroek osatua.",
+          "ERANTZUNA": "Mantua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Konpresioz hedatzen den uhin sismiko primarioa, solido eta likidoetatik pasa daitekeena.",
+          "ERANTZUNA": "P uhina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Mendikateak eratzeko prozesu geologikoen multzoa.",
+          "ERANTZUNA": "Orogenesia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Gainazal-unitateko eragiten den indarra.",
+          "ERANTZUNA": "Presioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Lurraren gainazaletik gas bolkanikoak askatzen diren irekidura.",
+          "ERANTZUNA": "Fumarola"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Magma, gasak edo material bolkanikoak gainazalera ateratzen diren egitura.",
+          "ERANTZUNA": "Sumendia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Arroka-geruzak hautsi gabe deformatzean sortzen den kurbadura.",
+          "ERANTZUNA": "Tolestura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Lurrikararen energia lurrean zehar hedatzen duen uhina.",
+          "ERANTZUNA": "Uhin sismikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "DAUKA",
+          "GALDERA": "Plaka bat beste baten azpian mantuan sartzeko prozesua.",
+          "ERANTZUNA": "Subdukzioa"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Faila",
+          "new": "Uharte-arkua"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Fosila",
+          "new": "Uhin sismikoa"
+        }
+      ]
+    },
+    {
+      "code": "11",
+      "source": "LETREN_ERAZTUNAK_BG11_INGURUMENAREN_GAINEKO_ERAGINAK.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein kutsadura mota eragiten du gaueko argiztapen artifizial desegokiak?",
+          "ERANTZUNA": "Argi-kutsadura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da lur lehorretako degradazio-prozesua, klima eta giza jarduerarekin lotua?",
+          "ERANTZUNA": "Basamortutzea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen da espezie bateko azken banakoa hiltzean gertatzen den prozesuari?",
+          "ERANTZUNA": "Desagerpena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer prezipitazio mota sortzen da atmosferako zenbait kutsatzaileren eraginez azidotasuna handitzean?",
+          "ERANTZUNA": "Euri azidoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer garraio mota erabiltzen dute hainbat bidaiarik zerbitzu partekatu batean?",
+          "ERANTZUNA": "Garraio publikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio baztertu egiten den objektu edo material bati?",
+          "ERANTZUNA": "Hondakina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer izen du giza jarduera batek ingurunean eragindako aldaketak?",
+          "ERANTZUNA": "Ingurumen-inpaktua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein prozesu biologikok eraldatzen ditu hondakin organikoak konpost bihurtzeko?",
+          "ERANTZUNA": "Konpostajea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio lurzoruak bere kalitatea edo funtzioak galtzeari?",
+          "ERANTZUNA": "Lurzoruaren degradazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer izen dute bost milimetro baino txikiagoak diren plastiko partikulek?",
+          "ERANTZUNA": "Mikroplastikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer izen du materia organikoaren deskonposizio kontrolatutik lortutako ongarrizko materialak?",
+          "ERANTZUNA": "Konposta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein gasen molekula osatzen dute hiru oxigeno atomok?",
+          "ERANTZUNA": "Ozonoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer prozesutan eramaten da polena lore baten atal batetik beste batera?",
+          "ERANTZUNA": "Polinizazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer prozesutan askatu eta kentzen dituzte materialak urak, haizeak edo izotzak?",
+          "ERANTZUNA": "Higadura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "DAUKA",
+          "GALDERA": "Nola deitzen zaio toki bateko izaki bizidunek eta ingurune fisikoak osatzen duten sistemari?",
+          "ERANTZUNA": "Ekosistema"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Nola deitzen zaio ingurunean substantzia edo energia kaltegarriak sartzeari?",
+          "ERANTZUNA": "Kutsadura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer kutsadura mota gertatzen da uretara substantzia kaltegarriak heltzen direnean?",
+          "ERANTZUNA": "Ur-kutsadura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen da hondakinak lurrean metatzeko egokitutako instalazioari?",
+          "ERANTZUNA": "Zabortegia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio ur edo lurzoru baten pH-a jaisteari?",
+          "ERANTZUNA": "Azidotzea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein prozesuk eraldatzen ditu erabilitako materialak produktu edo lehengai berrietan?",
+          "ERANTZUNA": "Birziklapena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio ekonomiaren berotegi-efektuko gasen isuriak nabarmen murrizteko prozesuari?",
+          "ERANTZUNA": "Deskarbonizazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein erreakziotan erretzen da erregai bat oxigenoarekin eta energia askatzen da?",
+          "ERANTZUNA": "Errekuntza"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio hondakinak material motaren arabera bereizita jasotzeari?",
+          "ERANTZUNA": "Gaikako bilketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen da espezie batek bizitzeko erabiltzen duen ingurune naturalari?",
+          "ERANTZUNA": "Habitata"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer izen ematen zaio izaki bizidunen eta haien inguruko elementuen multzoari?",
+          "ERANTZUNA": "Ingurumena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer osatzen dute leku bereko espezie desberdinetako populazioek?",
+          "ERANTZUNA": "Komunitatea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer gertatzen da lurzoruan gai toxikoak edo hondakin kaltegarriak metatzen direnean?",
+          "ERANTZUNA": "Lurzoru-kutsadura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Hondakinen prebentzioan, zer da sortutako hondakin kopurua gutxitzea?",
+          "ERANTZUNA": "Murrizketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zein berotegi-efektuko gasen formula da CH₄?",
+          "ERANTZUNA": "Metanoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Atmosferako zein geruzak xurgatzen du Eguzkiaren erradiazio ultramorearen zati handi bat?",
+          "ERANTZUNA": "Ozono-geruza"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen da eremu batean bizi den espezie bereko banakoen multzoa?",
+          "ERANTZUNA": "Populazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Nola deitzen da Lurrean bizia dagoen eremu guztien multzoa?",
+          "ERANTZUNA": "Biosfera"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer izen du substantzia bat airera edo uretara askatzeko ekintzak?",
+          "ERANTZUNA": "Isuria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Nola deitzen zaio ohikoa baino euri gutxiago egiten duen aldi luze bati?",
+          "ERANTZUNA": "Lehortea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio ur zikinak tratatzeari, kutsatzaileak kentzeko?",
+          "ERANTZUNA": "Ura araztea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zein adierazlek estimatzen du kontsumoa eta hondakinak sostengatzeko behar den azalera biologikoa?",
+          "ERANTZUNA": "Aztarna ekologikoa"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Eutrofizazioa",
+          "new": "Zabortegia"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Deforestazioa",
+          "new": "Aztarna ekologikoa"
+        }
+      ]
+    },
+    {
+      "code": "12",
+      "source": "LETREN_ERAZTUNAK_BG12_NATURA_BALIABIDEAK.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da ura gordetzen duen arroka edo sedimentu iragazkorren geruza?",
+          "ERANTZUNA": "Akuiferoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer izen du jatorri biologikoko materia organikoak energia-iturri gisa?",
+          "ERANTZUNA": "Biomasa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da baso baten azalera murriztea, zuhaitzak kentzearen ondorioz?",
+          "ERANTZUNA": "Deforestazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein energiak aprobetxatzen du eguzkiaren erradiazioa?",
+          "ERANTZUNA": "Eguzki-energia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da naturaren baliabideen erabilera eta pertsonen ongizatea bateratzea?",
+          "ERANTZUNA": "Garapen jasangarria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer osagai organikok hobetzen du lurzoruaren emankortasuna?",
+          "ERANTZUNA": "Humusa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein erregai fosil solido erabili izan da zentral termikoetan?",
+          "ERANTZUNA": "Ikatza"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein baliabide mineral erabiltzen da bereziki kable elektrikoetan?",
+          "ERANTZUNA": "Kobrea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer baliabide da landareak hazteko eta elikagaiak ekoizteko funtsezkoa?",
+          "ERANTZUNA": "Lurzorua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer jarduerak ateratzen ditu metalak edo mineralak lurrazpitik?",
+          "ERANTZUNA": "Meatzaritza"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da konpostajearen bidez lortzen den ongarri organikoa?",
+          "ERANTZUNA": "Konposta"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein energiak erabiltzen du itsasoko olatuen mugimendua?",
+          "ERANTZUNA": "Olatu-energia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein erregai fosil likido erabiltzen da petrolio-findegietan erregaiak egiteko?",
+          "ERANTZUNA": "Petrolioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zein metal erabiltzen da askotan eraikuntzan, altzairua ekoizteko?",
+          "ERANTZUNA": "Burdina"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zein erregai fosil gaseoso dago batez ere metanoz osatua?",
+          "ERANTZUNA": "Gas naturala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zein energiak aprobetxatzen du Lurraren barneko beroa?",
+          "ERANTZUNA": "Energia geotermikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein baliabide natural da ezinbestekoa edateko, ureztatzeko eta bizitzarako?",
+          "ERANTZUNA": "Ura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein instalaziok ekoizten du elektrizitatea uraren mugimenduaren bidez?",
+          "ERANTZUNA": "Zentral hidroelektrikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer gailu erabiltzen da haizearen energia elektriko bihurtzeko?",
+          "ERANTZUNA": "Aerosorgailua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer baliabide mota berritu daiteke naturaren erritmoan, erabilera egokia bada?",
+          "ERANTZUNA": "Baliabide berriztagarria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "DAUKA",
+          "GALDERA": "Nola deitzen zaio eremu bateko espezie, gene eta ekosistemen aniztasunari?",
+          "ERANTZUNA": "Biodibertsitatea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein energiak erabiltzen du haizearen mugimendua?",
+          "ERANTZUNA": "Energia eolikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da materialak edukiontzi desberdinetan bereiztea?",
+          "ERANTZUNA": "Gaikako bilketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer izen du material baten bilketa eta tratamendurako kudeaketa osoak?",
+          "ERANTZUNA": "Hondakinen kudeaketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen da ozeanoetako eta itsasoetako ur gaziaren multzoari?",
+          "ERANTZUNA": "Itsas ura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da erabilitako produktu bat konpontzea bizitza erabilgarria luzatzeko?",
+          "ERANTZUNA": "Konponketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio lurpean metatzen den urari?",
+          "ERANTZUNA": "Lurpeko ura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da Lurretik ateratzen den substantzia solido natural eta ez-organikoa?",
+          "ERANTZUNA": "Minerala"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zein baliabide energetiko erabiltzen du zentral nuklear batek fisioan?",
+          "ERANTZUNA": "Uranioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da materia organikoaren deskonposizio kontrolatutik ongarria lortzea?",
+          "ERANTZUNA": "Konpostajea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein gailuk bihurtzen du eguzkiaren argia elektrizitate?",
+          "ERANTZUNA": "Panel fotovoltaikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da produktu baten erabilera luzatzea, bota beharrean?",
+          "ERANTZUNA": "Berrerabilera"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da zuhaitzak landatzea baso bat berreskuratzeko?",
+          "ERANTZUNA": "Baso-berritzea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Nola deitzen da gure jardueretarako behar dugun energia sortzeko baliabideari?",
+          "ERANTZUNA": "Energia-iturria"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer prozesuk kentzen ditu kutsatzaileak hondakin-uretatik?",
+          "ERANTZUNA": "Ur-arazketa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer prozesuk kentzen dizkio gatzak itsas urari, ur geza lortzeko?",
+          "ERANTZUNA": "Gezatzea"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Fisio nuklearra",
+          "new": "Zentral hidroelektrikoa"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Erregai fosilak",
+          "new": "Gezatzea"
+        }
+      ]
+    },
+    {
+      "code": "13",
+      "source": "LETREN_ERAZTUNAK_BG13_EKOSISTEMEN_EGITURA.xlsx",
+      "rows": [
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer prozesutan askatzen dute zelulek elikagaietako energia erabilgarria?",
+          "ERANTZUNA": "Arnasketa zelularra"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio ekosistema bateko izaki bizidun guztien multzoari?",
+          "ERANTZUNA": "Biozenosia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaie materia organiko hila substantzia bakunagoetan deskonposatzen duten organismoei?",
+          "ERANTZUNA": "Deskonposatzaileak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da izaki bizidunen eta ingurune fisikoaren arteko harremanez osatutako sistema?",
+          "ERANTZUNA": "Ekosistema"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "G",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da ingurunearen baldintzak etengabe aldatzen direnean bizidunek duten egokitzeko ahalmena?",
+          "ERANTZUNA": "Egokitzapena"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da organismo bat bizi den leku fisikoa?",
+          "ERANTZUNA": "Habitata"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da organismoen populazio bat kanpotik eremu batera iristea?",
+          "ERANTZUNA": "Immigrazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da toki berean bizi diren espezie desberdinetako populazioen multzoa?",
+          "ERANTZUNA": "Komunitatea"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer gertatzen da organismoek baliabide mugatu bera eskuratu nahi dutenean?",
+          "ERANTZUNA": "Lehia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer izen du organismo batek kate trofikoan betetzen duen mailak?",
+          "ERANTZUNA": "Maila trofikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio espezie batek ekosisteman duen eginkizunari eta baliabideen erabilerari?",
+          "ERANTZUNA": "Nitxo ekologikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "O",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaie landareak eta animaliak jaten dituzten animaliei?",
+          "ERANTZUNA": "Orojaleak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da espezie bereko eta eremu berean bizi diren banakoen multzoa?",
+          "ERANTZUNA": "Populazioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da elkarren artean lotutako elikadura-kateen multzoa?",
+          "ERANTZUNA": "Sare trofikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "S",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer segida mota hasten da aurretik lurzorurik eta komunitaterik ez dagoen lekuan?",
+          "ERANTZUNA": "Segida primarioa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "T",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein faktore abiotikok adierazten du ingurunea zenbat bero edo hotz dagoen?",
+          "ERANTZUNA": "Tenperatura"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da uretan garatzen den organismoen eta ingurunearen sistema?",
+          "ERANTZUNA": "Uretako ekosistema"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 1",
+          "LETRA": "Z",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da elementu kimiko batek izaki bizidunen eta ingurune fisikoaren artean egiten duen ibilbide ziklikoa?",
+          "ERANTZUNA": "Ziklo biogeokimikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "A",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zein faktore abiotiko behar dute landareek fotosintesia egiteko?",
+          "ERANTZUNA": "Argia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "B",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaio ekosistema baten osagai fisiko eta kimikoen multzoari?",
+          "ERANTZUNA": "Biotopoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "D",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer dira materia organiko hilaz elikatzen diren organismoak?",
+          "ERANTZUNA": "Detritiboroak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "E",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaie materia ez-organikotik beren elikagaia ekoizten duten organismoei?",
+          "ERANTZUNA": "Ekoizleak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "G",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da denboran zehar komunitate batek beste bat ordezkatzen duen prozesua?",
+          "ERANTZUNA": "Segida ekologikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "H",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer dira beste animalia batzuez elikatzen diren kontsumitzaileak?",
+          "ERANTZUNA": "Haragijaleak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "I",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da gizakiaren jarduerak ekosistema batean sortutako aldaketa?",
+          "ERANTZUNA": "Ingurumen-inpaktua"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "K",
+          "MOTA": "HASTEN",
+          "GALDERA": "Nola deitzen zaie beste organismo batzuk janez elikatzen diren izaki bizidunei?",
+          "ERANTZUNA": "Kontsumitzaileak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "L",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da elikagaiak lortzeko erlazioa adierazten duen gezidun lotura kate batean?",
+          "ERANTZUNA": "Lotura trofikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "M",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da bi espezieek elkarrekiko onura lortzen duten harremana?",
+          "ERANTZUNA": "Mutualismoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "N",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer ziklok azaltzen du nitrogenoa atmosferaren, lurzoruaren eta bizidunen artean nola mugitzen den?",
+          "ERANTZUNA": "Nitrogenoaren zikloa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "O",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer izen du espezie bereko banakoen arteko lehiak?",
+          "ERANTZUNA": "Espezie barruko lehia"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "P",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer da organismo batek beste baten kontura bizitzean kalte egiten dion erlazioa?",
+          "ERANTZUNA": "Parasitismoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "R",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da ekosistema batek aldaketen ondoren bere funtzionamendua berreskuratzeko duen gaitasuna?",
+          "ERANTZUNA": "Erresilientzia ekologikoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "S",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zein bioma da zuhaitzez nagusiki osatutako landaredi-komunitatea?",
+          "ERANTZUNA": "Basoa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "T",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer izen dute argiak, urak edo tenperaturak bezalako osagai bizigabeek?",
+          "ERANTZUNA": "Faktore abiotikoak"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "U",
+          "MOTA": "HASTEN",
+          "GALDERA": "Zer ziklok deskribatzen du uraren lurrunketa, kondentsazioa eta prezipitazioa?",
+          "ERANTZUNA": "Uraren zikloa"
+        },
+        {
+          "BILDUMA": "ERAZTUNA 2",
+          "LETRA": "Z",
+          "MOTA": "DAUKA",
+          "GALDERA": "Zer da azalera-unitateko dagoen populazioko banako kopurua?",
+          "ERANTZUNA": "Populazio-dentsitatea"
+        }
+      ],
+      "replacements": [
+        {
+          "collection": "ERAZTUNA 1",
+          "previous": "Faktore biotikoak",
+          "new": "Ziklo biogeokimikoa"
+        },
+        {
+          "collection": "ERAZTUNA 2",
+          "previous": "Fotosintesia",
+          "new": "Populazio-dentsitatea"
+        }
+      ]
+    }
+  ]
+}
