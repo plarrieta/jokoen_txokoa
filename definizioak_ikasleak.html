@@ -31,6 +31,7 @@ input{display:block}
 </div>
 </div>
 <iframe id="game" title="DEFINIZIOEN TXAPELKETA" src="sarrerak.html?jokoa=6" loading="eager"></iframe>
+<script src="jt-pantaila-osoa.js"></script>
 <script>
 (()=>{
 'use strict';
@@ -60,17 +61,19 @@ frame.addEventListener('load',()=>{
   if(setup()||++n>35){clearInterval(t);if(!ready)status('Ezin izan da jokoa prestatu. Freskatu orria.',true)}
  },120);
 });
-function submit(){
+async function submit(){
  if(!ready){status('Jokoa ez dago prest. Freskatu orria.',true);return}
  const code=pin.value.trim(),name=nick.value.trim();
  if(!/^\d{6}$/.test(code)||!name){status('Idatzi 6 digituko PINa eta ezizena.',true);return}
  const d=frame.contentDocument,opts=d.getElementById('options');
  const role=opts.querySelector('select'),inp=opts.querySelector('input'),nickname=d.getElementById('jtDefNick');
  if(!role||role.selectedIndex!==1||!inp||!nickname){status('Sarrera berriz prestatu behar da.',true);return}
+ await JTScreenGuard.request();
  inp.value=code;nickname.value=name;
  d.getElementById('begin').click();
  document.getElementById('entry').hidden=true;
  frame.style.display='block';
+ JTScreenGuard.start();
 }
 join.addEventListener('click',submit);
 for(const el of [pin,nick])el.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();submit()}});
