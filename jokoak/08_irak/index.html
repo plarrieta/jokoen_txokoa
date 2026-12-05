@@ -195,4 +195,27 @@ $('sendAnswer').onclick=async()=>{
   $('answerInfo').textContent='ERANTZUNA BIDALITA. ITXARON.';
  }catch(e){$('answerInfo').textContent='Bidaltzean: '+errorText(e);$('sendAnswer').disabled=false;}
 };
-</script></body></html>
+</script><script>
+(()=> {
+ const join=document.getElementById('join');
+ const notice=document.createElement('div');
+ notice.setAttribute('role','status');
+ notice.style.cssText='position:fixed;top:8px;left:50%;transform:translateX(-50%);z-index:2147483647;max-width:92vw;width:max-content;background:#19263c;color:#fff;border:2px solid #ffcf40;border-radius:8px;padding:10px 14px;text-align:center;font: bold 15px system-ui;box-shadow:0 3px 12px #0006';
+ notice.hidden=true;
+ notice.append(document.createTextNode('Erabili pantaila osoa. Ez bilatu informaziorik beste fitxa edo aplikazioetan. '));
+ const btn=document.createElement('button');btn.type='button';btn.textContent='PANTAILA OSOA';btn.style.cssText='margin:5px;padding:6px 10px;cursor:pointer;color:#111;background:#ffcf40;border:0;border-radius:4px;font-weight:bold';
+ const close=document.createElement('button');close.type='button';close.textContent='Ulertuta';close.style.cssText='margin:5px;padding:6px 10px;cursor:pointer';
+ notice.append(btn,close);document.body.append(notice);
+ let active=false;
+ const full=()=>Boolean(document.fullscreenElement);
+ function show(){if(active&&!full())notice.hidden=false;}
+ function request(){try{const p=document.documentElement.requestFullscreen?.();if(p)p.catch(show);else show();}catch(e){show();}}
+ btn.addEventListener('click',request);close.addEventListener('click',()=>notice.hidden=true);
+ function start(){if(active||join.disabled||!/^\d{6}$/.test(document.getElementById('pin').value.trim())||!document.getElementById('nick').value.trim())return;active=true;show();request();}
+ join.addEventListener('click',start,true);
+ for(const id of ['pin','nick'])document.getElementById(id).addEventListener('keydown',e=>{if(e.key==='Enter')start();},true);
+ document.addEventListener('fullscreenchange',()=>{if(full())notice.hidden=true;else show();});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)show();});
+})();
+</script>
+</body></html>
