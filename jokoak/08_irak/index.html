@@ -11,7 +11,7 @@
 <button id="sendSummary" class="primary">BIDALI LABURPENA</button><div class="notice" id="summaryInfo"></div></section>
 <section id="classSummary" class="summary-show" hidden><h2>PARAGRAFOAREN LABURPENA</h2><div id="classSummaryText"></div></section><section id="questionForm" class="summary-form" hidden><h2 id="questionTitle">GALDERA</h2><div id="questionText"></div><div id="questionOptions"></div><input id="shortAnswer" type="text" maxlength="300" hidden placeholder="Idatzi erantzuna"><button id="sendAnswer" class="primary">BIDALI ERANTZUNA</button><div id="answerInfo" class="notice"></div></section>
 <div class="notice">V24 · IRAK. → LABUR. → GALD.</div>
-</div></div><script src="firebase-config.js"></script><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
+</div></div><script src="../../jt-pantaila-osoa.js"></script><script src="firebase-config.js"></script><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
 import {initializeAuth,browserSessionPersistence,signInWithEmailAndPassword,signInAnonymously,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js';
 import {getFirestore,doc,collection,getDoc,setDoc,runTransaction,onSnapshot,query,orderBy,serverTimestamp,updateDoc,writeBatch} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
 const $=id=>document.getElementById(id);
@@ -28,6 +28,7 @@ $('join').onclick=async()=>{if(busy||!userId)return;const pin=$('pin').value.tri
 if(!/^\d{6}$/.test(pin)){message('Sei digituko PINa idatzi.',true);return;}
 if(nick.length<2||nick.length>18){message('Ezizena 2-18 karakterekoa izan behar da.',true);return;}
 busy=true;$('join').disabled=true;
+await JTScreenGuard.request();
 try{
 const sr=doc(db,'irakurketa_saioak',pin),pr=doc(db,'irakurketa_saioak',pin,'partehartzaileak',userId);
 await runTransaction(db,async tx=>{
@@ -39,7 +40,7 @@ await runTransaction(db,async tx=>{
   tx.set(pr,{uid:userId,nick,joinedAt:serverTimestamp()});
 });
 $('pin').disabled=true;$('nick').disabled=true;$('join').hidden=true;
-$('joined').hidden=false;$('greeting').textContent=nick;message('Saioan erregistratuta.');currentPin=pin;watchSummaryStage(pin,nick);watchQuestions(pin);
+$('joined').hidden=false;$('greeting').textContent=nick;message('Saioan erregistratuta.');currentPin=pin;JTScreenGuard.start();watchSummaryStage(pin,nick);watchQuestions(pin);
 // V17.2: entzun lehenik kontrola; irakurgaiak dokumentua hautatutako
 // irakurleak soilik irekitzen du. Horrela saihesten dugu baimenik gabeko
 // irakurketa-harpidetza saioa hasi bezain laster.
@@ -73,8 +74,8 @@ stopControl=onSnapshot(doc(db,'irakurketa_saioak',pin,'kontrola','egoera'),contr
   }
  },err=>{clearReading();message('Testua: '+errorText(err),true);});
 },err=>{clearReading();message('Irakurlearen kontrola: '+errorText(err),true);});
-stopSession=onSnapshot(sr,s=>{if(!s.exists()||!s.data().open){$('joined').hidden=true;message('Irakasleak saioa itxi du.',true);}},e=>message(errorText(e),true));
-}catch(e){message('Ezin da sartu: '+errorText(e),true);$('join').disabled=false;}finally{busy=false;}
+stopSession=onSnapshot(sr,s=>{if(!s.exists()||!s.data().open){JTScreenGuard.stop();$('joined').hidden=true;message('Irakasleak saioa itxi du.',true);}},e=>message(errorText(e),true));
+}catch(e){if(!currentPin&&document.fullscreenElement)document.exitFullscreen().catch(()=>{});message('Ezin da sartu: '+errorText(e),true);$('join').disabled=false;}finally{busy=false;}
 };
 
 // V18: laburpenaren fasea irakasleak irekitzen du.
