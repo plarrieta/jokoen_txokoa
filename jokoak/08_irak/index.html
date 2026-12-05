@@ -11,7 +11,51 @@
 <button id="sendSummary" class="primary">BIDALI LABURPENA</button><div class="notice" id="summaryInfo"></div></section>
 <section id="classSummary" class="summary-show" hidden><h2>PARAGRAFOAREN LABURPENA</h2><div id="classSummaryText"></div></section><section id="questionForm" class="summary-form" hidden><h2 id="questionTitle">GALDERA</h2><div id="questionText"></div><div id="questionOptions"></div><input id="shortAnswer" type="text" maxlength="300" hidden placeholder="Idatzi erantzuna"><button id="sendAnswer" class="primary">BIDALI ERANTZUNA</button><div id="answerInfo" class="notice"></div></section>
 <div class="notice">V24 · IRAK. → LABUR. → GALD.</div>
-</div></div><script src="firebase-config.js"></script><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
+</div></div><script>
+window.JTPantaila=(()=>{
+ let active=false, interrupted=false, count=0, pending=false;
+ const panel=document.createElement('div');
+ panel.id='jtPantailaGuard';
+ panel.style.cssText='position:fixed;inset:0;z-index:2147483647;background:#080c20;color:#fff;display:none;align-items:center;justify-content:center;text-align:center;padding:24px;font:18px system-ui;';
+ panel.innerHTML='<div style="max-width:560px"><h1 style="color:#ffdf72">PANTAILA OSOA</h1><p id="jtPantailaMsg" role="status"></p><button type="button" style="padding:18px 24px;font:bold 20px system-ui;background:#087f99;color:white;border:2px solid white;border-radius:10px">PANTAILA OSORA ITZULI</button><p style="font-size:15px">Irakasleari jakinarazi arazo teknikorik baduzu.</p></div>';
+ document.body.append(panel);
+ const msg=panel.querySelector('p'), button=panel.querySelector('button');
+ function show(s){msg.textContent=s;panel.style.display='flex';button.focus();}
+ function hide(){panel.style.display='none';}
+ function eventCheck(){
+  if(!active)return;
+  if(document.hidden||!document.fullscreenElement){
+   if(!interrupted){count++;interrupted=true;}
+   show('Jokoa eten da. Pantaila osora itzuli jarraitzeko. Etenaldiak: '+count);
+  }else if(!interrupted)hide();
+ }
+ async function start(){
+  if(pending)return false;
+  if(!document.fullscreenElement){
+   pending=true;
+   try{await document.documentElement.requestFullscreen();}
+   catch(e){show('Ezin izan da pantaila osoa aktibatu. Saiatu berriro.');return false;}
+   finally{pending=false;}
+  }
+  if(!document.fullscreenElement)return false;
+  active=true;interrupted=false;hide();return true;
+ }
+ button.addEventListener('click',async()=>{
+  if(pending)return;
+  if(!active){
+   pending=true;
+   try{await document.documentElement.requestFullscreen();if(document.fullscreenElement)hide();}
+   catch(e){show('Nabigatzaileak ez du pantaila osoa baimendu.');}
+   finally{pending=false;}
+   return;
+  }
+  if(await start())hide();
+ });
+ document.addEventListener('fullscreenchange',eventCheck);
+ document.addEventListener('visibilitychange',eventCheck);
+ return {start,stop(){active=false;interrupted=false;hide();}};
+})();
+</script><script src="firebase-config.js"></script><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
 import {initializeAuth,browserSessionPersistence,signInWithEmailAndPassword,signInAnonymously,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js';
 import {getFirestore,doc,collection,getDoc,setDoc,runTransaction,onSnapshot,query,orderBy,serverTimestamp,updateDoc,writeBatch} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
 const $=id=>document.getElementById(id);
@@ -28,6 +72,7 @@ $('join').onclick=async()=>{if(busy||!userId)return;const pin=$('pin').value.tri
 if(!/^\d{6}$/.test(pin)){message('Sei digituko PINa idatzi.',true);return;}
 if(nick.length<2||nick.length>18){message('Ezizena 2-18 karakterekoa izan behar da.',true);return;}
 busy=true;$('join').disabled=true;
+if(!await window.JTPantaila.start()){busy=false;$('join').disabled=false;return;}
 try{
 const sr=doc(db,'irakurketa_saioak',pin),pr=doc(db,'irakurketa_saioak',pin,'partehartzaileak',userId);
 await runTransaction(db,async tx=>{
@@ -73,8 +118,8 @@ stopControl=onSnapshot(doc(db,'irakurketa_saioak',pin,'kontrola','egoera'),contr
   }
  },err=>{clearReading();message('Testua: '+errorText(err),true);});
 },err=>{clearReading();message('Irakurlearen kontrola: '+errorText(err),true);});
-stopSession=onSnapshot(sr,s=>{if(!s.exists()||!s.data().open){$('joined').hidden=true;message('Irakasleak saioa itxi du.',true);}},e=>message(errorText(e),true));
-}catch(e){message('Ezin da sartu: '+errorText(e),true);$('join').disabled=false;}finally{busy=false;}
+stopSession=onSnapshot(sr,s=>{if(!s.exists()||!s.data().open){window.JTPantaila.stop();$('joined').hidden=true;message('Irakasleak saioa itxi du.',true);}},e=>message(errorText(e),true));
+}catch(e){window.JTPantaila.stop();message('Ezin da sartu: '+errorText(e),true);$('join').disabled=false;}finally{busy=false;}
 };
 
 // V18: laburpenaren fasea irakasleak irekitzen du.
