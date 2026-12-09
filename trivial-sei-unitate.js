@@ -133,7 +133,8 @@ function readySelection(){const ids=choices.filter(Boolean);return ids.length===
 function update(){
  if(!db)return;
  loadedSignature='';
- begin.disabled=true;
+ // The shared start button belongs to the currently selected game.
+ if(active() && material.classList.contains('jt-u-bank')) begin.disabled=true;
  wrap.querySelector('#jtSixDownload').disabled=!readySelection();
  const cnt=choices.filter(Boolean).length;
  num.textContent=cnt+' / 6 unitate';
