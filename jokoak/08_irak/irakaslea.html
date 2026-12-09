@@ -1,5 +1,7 @@
 <!doctype html><html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IRAKURKETA PARTEKATUA — V24 EMAITZAK OSOAK</title><link rel="stylesheet" href="estiloa-v19.css"><link rel="stylesheet" href="jt_irak_bateratua.css"><style id="jt-irak-draw-two">
 #questionAnswers[hidden]{display:none!important}
+#pin{font:900 40px/1.1 'Courier New',monospace!important;letter-spacing:2px!important;color:#ffe67a!important;white-space:nowrap!important;flex-shrink:0!important;text-shadow:0 0 7px #ffe67a66!important}
+.controls .inline:has(>#pin){flex-wrap:wrap!important;align-items:center!important}
 #board .student.scanning{background:#00efff!important;color:#071225!important;border:3px solid #fff!important;box-shadow:0 0 15px #00efff,inset 0 0 0 2px #fff!important;opacity:1!important;filter:none!important;transition:none!important}
 #board .student.scanning .bulb{background:#fff!important;box-shadow:0 0 9px #fff!important}
 #board .student.chosen{background:#ffe000!important;color:#09111c!important;border:3px solid #fff6a0!important;box-shadow:0 0 16px #ffdf00!important;opacity:1!important;filter:none!important;transition:none!important}
@@ -257,11 +259,11 @@ function paintDraw(){
 const drawWait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function flash(names,chosen){
  drawWinnerUid=null;drawScanUid=null;paintDraw();
- // Bi bira: konektatutako ikasle bakoitza zehazki bi aldiz pizten da.
- for(let lap=0;lap<2;lap++){
+ // Lau bira: konektatutako ikasle bakoitza zehazki lau aldiz pizten da.
+ for(let lap=0;lap<4;lap++){
    for(const who of shuffled([...new Set(names)])){
-     drawScanUid=who;paintDraw();await drawWait(240);
-     drawScanUid=null;paintDraw();await drawWait(110);
+     drawScanUid=who;paintDraw();await drawWait(120);
+     drawScanUid=null;paintDraw();await drawWait(55);
    }
  }
  drawWinnerUid=chosen;paintDraw();await drawWait(650);
