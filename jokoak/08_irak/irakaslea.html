@@ -1,4 +1,10 @@
-<!doctype html><html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IRAKURKETA PARTEKATUA — V24 EMAITZAK OSOAK</title><link rel="stylesheet" href="estiloa-v19.css"><link rel="stylesheet" href="jt_irak_bateratua.css"></head><body class="setup-active"><section id="setupScreen" class="setup-screen" aria-label="IRAKURKETA PRESTATU">
+<!doctype html><html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IRAKURKETA PARTEKATUA — V24 EMAITZAK OSOAK</title><link rel="stylesheet" href="estiloa-v19.css"><link rel="stylesheet" href="jt_irak_bateratua.css"><style id="jt-irak-draw-four">
+#board .student.scanning{background:#00efff!important;color:#071225!important;border:3px solid #fff!important;box-shadow:0 0 15px #00efff,inset 0 0 0 2px #fff!important;opacity:1!important;filter:none!important;transition:none!important}
+#board .student.scanning .bulb{background:#fff!important;box-shadow:0 0 9px #fff!important}
+#board .student.chosen{background:#ffe000!important;color:#09111c!important;border:3px solid #fff6a0!important;box-shadow:0 0 16px #ffdf00!important;opacity:1!important;filter:none!important;transition:none!important}
+#board .student.chosen .bulb{background:#fff!important;box-shadow:0 0 9px #fff!important}
+#board .student{transition:none!important}
+</style></head><body class="setup-active"><section id="setupScreen" class="setup-screen" aria-label="IRAKURKETA PRESTATU">
  <div class="setup-shell">
   <div class="setup-top"><div class="setup-orb">◉</div><div><div class="setup-kicker">JOKOEN TXOKOA</div><h1>IRAKURKETA PARTEKATUA</h1><p>Irakaslearen prestaketa · XLSX bidez</p></div></div>
   <div class="setup-grid">
@@ -87,26 +93,26 @@ $('loginToggle').onclick=()=>fold('credentialsSection','credentialsBody','loginI
 $('fileToggle').onclick=()=>fold('fileSection','fileBody','fileInfo','fileToggle',!$('fileSection').classList.contains('collapsed'));
 function message(t,bad=false){$('state').textContent=t;$('state').className='notice '+(bad?'error':'');}
 
-let auth,db,uid=null,pin=null,stopSession=null,stopParticipants=null,stopSummary=null,stopSubmissions=null,stopQuestion=null,stopAnswers=null,participants=[],reading=null,paragraphIndex=0,usedReaders=[],round=0,selecting=false,previousReaderUid=null,summaryPhase=null,submissions=[],usedSummarizers=[],questionPhase=null,answers=[],autoPublishing=false,questionBusy=false;
+let auth,db,uid=null,pin=null,stopSession=null,stopParticipants=null,stopSummary=null,stopSubmissions=null,stopQuestion=null,stopAnswers=null,participants=[],reading=null,paragraphIndex=0,usedReaders=[],round=0,selecting=false,previousReaderUid=null,summaryPhase=null,submissions=[],drawScanUid=null,drawWinnerUid=null,historyReady=false,questionPhase=null,answers=[],autoPublishing=false,questionBusy=false;
 // Sesioa fitxan gordetzen da; beste fitxek ez dute irakaslea ordezkatzen.
 
-function render(names=[]){$('board').replaceChildren();for(let i=0;i<25;i++){const el=document.createElement('div');el.className='student '+(names[i]?'on':'');if(names[i] && participants[i]?.uid===previousReaderUid)el.classList.add('reader-current');const bulb=document.createElement('span');bulb.className='bulb';const name=document.createElement('span');name.className='nick';name.textContent=names[i]||'';el.append(bulb,name);$('board').append(el);} $('count').textContent=names.length+' / 25 IKASLE ERREGISTRATUTA';if(summaryPhase?.phase==='show' && (!questionPhase||questionPhase.phase==='done')) $('display').textContent=summaryPhase.selectedText||''; else if(questionPhase && questionPhase.phase!=='done') renderQuestionDisplay(); else if(summaryPhase?.phase==='writing') $('display').textContent='LABURPENA: '+(participants.find(p=>p.uid===summaryPhase.selectedUid)?.nick||'AUKERATUTA'); else if(summaryPhase?.phase==='idle') $('display').textContent='IRAKURLEA: '+(participants.find(p=>p.uid===previousReaderUid)?.nick||''); else $('display').textContent=names.length+' IKASLE SARTUTA';$('status-conn').textContent='IKASLEAK: '+names.length+' / 25';}
+function render(names=[]){$('board').replaceChildren();for(let i=0;i<25;i++){const el=document.createElement('div');el.className='student '+(names[i]?'on connected':'empty');const tileUid=participants[i]?.uid;if(tileUid){el.dataset.uid=tileUid;if(tileUid===drawScanUid)el.classList.add('scanning');else if(tileUid===(drawWinnerUid||(!selecting&&(summaryPhase?.selectedUid||previousReaderUid))))el.classList.add('chosen');}const bulb=document.createElement('span');bulb.className='bulb';const name=document.createElement('span');name.className='nick';name.textContent=names[i]||'';el.append(bulb,name);$('board').append(el);} $('count').textContent=names.length+' / 25 IKASLE ERREGISTRATUTA';if(summaryPhase?.phase==='show' && (!questionPhase||questionPhase.phase==='done')) $('display').textContent=summaryPhase.selectedText||''; else if(questionPhase && questionPhase.phase!=='done') renderQuestionDisplay(); else if(summaryPhase?.phase==='writing') $('display').textContent='LABURPENA: '+(participants.find(p=>p.uid===summaryPhase.selectedUid)?.nick||'AUKERATUTA'); else if(summaryPhase?.phase==='idle') $('display').textContent='IRAKURLEA: '+(participants.find(p=>p.uid===previousReaderUid)?.nick||''); else $('display').textContent=names.length+' IKASLE SARTUTA';$('status-conn').textContent='IKASLEAK: '+names.length+' / 25';}
 function cleanListeners(){if(stopQuestion){stopQuestion();stopQuestion=null;}if(stopAnswers){stopAnswers();stopAnswers=null;}if(stopSummary){stopSummary();stopSummary=null;}if(stopSubmissions){stopSubmissions();stopSubmissions=null;}if(stopSession){stopSession();stopSession=null;}if(stopParticipants){stopParticipants();stopParticipants=null;}}
 function makePin(){let a=new Uint32Array(1);crypto.getRandomValues(a);return String(100000+a[0]%900000);}
 async function observe(newPin){
  cleanListeners();
- pin=newPin;participants=[];summaryPhase=null;questionPhase=null;answers=[];render();submissions=[];autoPublishing=false;watchQuestions(newPin);
+ historyReady=false;pin=newPin;participants=[];summaryPhase=null;questionPhase=null;answers=[];render();submissions=[];autoPublishing=false;watchQuestions(newPin);
  watchSummaries(newPin);
  $('pin').textContent=pin;
  $('copy').disabled=false;$('copyPin').disabled=false;$('closeSession').disabled=false;
- usedReaders=[];usedSummarizers=[];round=0;paragraphIndex=0;previousReaderUid=null;
+ usedReaders=[];round=0;paragraphIndex=0;previousReaderUid=null;drawScanUid=null;drawWinnerUid=null;historyReady=false;
  stopSession=onSnapshot(doc(db,'irakurketa_saioak',pin),s=>{
    if(!s.exists()){message('Saioa ez dago erabilgarri.',true);return;}
    if(!s.data().open)message('Saioa itxita dago.');
  },e=>message('Saioa entzutean: '+errorText(e),true));
  stopParticipants=onSnapshot(query(collection(db,'irakurketa_saioak',pin,'partehartzaileak'),orderBy('joinedAt')),s=>{
    participants=s.docs.slice(0,25).map(x=>({uid:x.id,nick:x.data().nick}));
-   render(participants.map(x=>x.nick));updatePickStatus();renderSummaryChoices();
+   render(participants.map(x=>x.nick));updatePickStatus();renderSummaryChoices();renderQuestionTeacher();
  },e=>message('Ikasleak entzutean: '+errorText(e),true));
  // V16ko arauek oraindik ez dute /kontrola/egoera irakurtzen uzten.
  // Aukerako berreskuratze honek ez du saioaren sorkuntza edo berreskuratzea hondatuko.
@@ -118,6 +124,7 @@ async function observe(newPin){
      paragraphIndex=Number(state.data().paragraphIndex||0);
      previousReaderUid=state.data().readerUid||null;
    }
+   historyReady=true;
  }catch(e){
    if(e.code==='permission-denied'){
      $('readerState').textContent='V17ko irakurle-kontrola ez dago oraindik baimenduta. Saioa erabil daiteke; irakurlea aukeratzeko, V17ko arauak argitaratu eta probatu behar dira.';
@@ -125,7 +132,7 @@ async function observe(newPin){
      $('readerState').textContent='Irakurle-kontrola berreskuratzean: '+errorText(e);
    }
  }
- renderParagraphs();updatePickStatus();
+ render(participants.map(x=>x.nick));renderParagraphs();updatePickStatus();
 }
 render();
 try{if(!cfg?.apiKey||!cfg?.appId||!cfg?.projectId)throw Error('Bete firebase-config.js');
@@ -191,7 +198,7 @@ function currentStep(){
 }
 function renderParagraphs(){
  const area=$('paragraphPicker');area.replaceChildren();if(!reading)return;
- const step=currentStep();const allowed=Boolean(uid&&pin&&participants.length&&!selecting);
+ const step=currentStep();const allowed=Boolean(uid&&pin&&participants.length&&!selecting&&historyReady);
  reading.paragraphs.forEach((t,i)=>{
   const row=document.createElement('div');row.className='phase-row';
   const number=document.createElement('span');number.className='num';number.textContent=String(i+1).padStart(2,'0');row.append(number);
@@ -215,32 +222,58 @@ function renderParagraphs(){
 }
 function updatePickStatus(){
  const step=currentStep();
- $('pickReader').disabled=!(uid&&pin&&reading&&participants.length&&!selecting&&step.action==='read'&&step.index<reading.paragraphs.length);
- $('startSummaries').disabled=!(uid&&pin&&reading&&participants.length&&!selecting&&step.action==='summary'&&Boolean(previousReaderUid));
+ $('pickReader').disabled=!(uid&&pin&&reading&&participants.length&&!selecting&&historyReady&&step.action==='read'&&step.index<reading.paragraphs.length);
+ $('startSummaries').disabled=!(uid&&pin&&reading&&participants.length&&!selecting&&historyReady&&step.action==='summary'&&Boolean(previousReaderUid));
  renderParagraphs();
 }
 $('xlsxFile').addEventListener('change',async(e)=>{const f=e.target.files?.[0];if(!f)return;try{if(f.size>8e6)throw Error('Excel handiegia: 8 MB gehienez.');reading=await window.IP_readWorkbook(f);if(pin)await loadSavedQuestions();$('editQuestions').disabled=false;$('loaded').textContent='✓ '+reading.title+' · '+reading.paragraphs.length+' paragrafo';$('fileInfo').textContent='✓ '+reading.title+' · '+reading.paragraphs.length+' paragrafo';fold('fileSection','fileBody','fileInfo','fileToggle',true);paragraphIndex=summaryPhase?Number(summaryPhase.paragraphIndex||0):paragraphIndex;renderParagraphs();updatePickStatus();}catch(err){reading=null;$('editQuestions').disabled=true;$('loaded').textContent='ERROREA: '+err.message;updatePickStatus();}});
 function shuffled(list){const a=[...list];for(let i=a.length-1;i>0;i--){const n=new Uint32Array(1);crypto.getRandomValues(n);const j=n[0]%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
-function flash(names,chosen){const tiles=[...$('board').children];let i=0;const seq=[...shuffled(names),...shuffled(names),chosen];return new Promise(resolve=>{const next=()=>{tiles.forEach(el=>el.classList.remove('selected-reader'));const who=seq[i++];const idx=participants.findIndex(p=>p.uid===who);if(idx>=0)tiles[idx]?.classList.add('selected-reader');if(i<seq.length)setTimeout(next,140);else{setTimeout(()=>resolve(),250);}};next();});}
+// Zozketa bakarra: irakurleak eta laburtzaileak txanda berean.
+function drawCandidate(){
+ let history=[...new Set(usedReaders)],nextRound=round;
+ let eligible=participants.filter(p=>!history.includes(p.uid));
+ if(!eligible.length){
+   history=[];nextRound++;
+   const last=drawWinnerUid||summaryPhase?.selectedUid||previousReaderUid;
+   eligible=participants.length>1?participants.filter(p=>p.uid!==last):[...participants];
+ }
+ const pick=shuffled(eligible)[0];
+ return {pick,nextUsed:[...history,pick.uid],nextRound};
+}
+function paintDraw(){
+ for(const tile of $('board').children){
+   const id=tile.dataset.uid;
+   tile.classList.toggle('scanning',Boolean(id&&id===drawScanUid));
+   tile.classList.toggle('chosen',Boolean(id&&id===drawWinnerUid));
+ }
+}
+const drawWait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function flash(names,chosen){
+ drawWinnerUid=null;drawScanUid=null;paintDraw();
+ // Lau bira; konektatutako ikasle bakoitza zehazki lau aldiz pizten da.
+ for(let lap=0;lap<4;lap++){
+   for(const who of shuffled([...new Set(names)])){
+     drawScanUid=who;paintDraw();await drawWait(150);
+     drawScanUid=null;paintDraw();await drawWait(55);
+   }
+ }
+ drawWinnerUid=chosen;paintDraw();await drawWait(650);
+}
 $('pickReader').onclick=async()=>{
  const step=currentStep();
- if(selecting||!pin||!reading||!participants.length||step.action!=='read'||step.index!==paragraphIndex||step.index>=reading.paragraphs.length)return;
+ if(selecting||!historyReady||!pin||!reading||!participants.length||step.action!=='read'||step.index!==paragraphIndex||step.index>=reading.paragraphs.length)return;
  selecting=true;updatePickStatus();try{
-  let eligible=participants.filter(p=>!usedReaders.includes(p.uid));
-  if(!eligible.length){usedReaders=[];round++;eligible=[...participants];}
-  // Bi bira ausaz, bakoitzean hautagai guztiak behin; gelditu aukeratutakoan.
-  const pick=shuffled(eligible)[0];
+  const {pick,nextUsed,nextRound}=drawCandidate();
   $('readerState').textContent='IRAKURLEA AUKERATZEN...';
   await flash(participants.map(p=>p.uid),pick.uid);
-  const nextUsed=[...usedReaders,pick.uid];
   const batch=writeBatch(db);const base=['irakurketa_saioak',pin];
   if(previousReaderUid && previousReaderUid!==pick.uid)batch.delete(doc(db,...base,'irakurgaiak',previousReaderUid));
   batch.set(doc(db,...base,'irakurgaiak',pick.uid),{text:reading.paragraphs[paragraphIndex],paragraphIndex,turn:Date.now(),createdAt:serverTimestamp()});
-  batch.set(doc(db,...base,'kontrola','egoera'),{paragraphIndex,readerUid:pick.uid,readerNick:pick.nick,round,usedReaders:nextUsed,updatedAt:serverTimestamp()});
+  batch.set(doc(db,...base,'kontrola','egoera'),{paragraphIndex,readerUid:pick.uid,readerNick:pick.nick,round:nextRound,usedReaders:nextUsed,updatedAt:serverTimestamp()});
   batch.set(doc(db,...base,'laburpen_kontrola','egoera'),{phase:'idle',paragraphIndex,turn:Date.now(),selectedUid:'',selectedText:'',updatedAt:serverTimestamp()});
-  await batch.commit();usedReaders=nextUsed;previousReaderUid=pick.uid;
+  await batch.commit();usedReaders=nextUsed;round=nextRound;previousReaderUid=pick.uid;
   $('readerState').textContent='IRAKURLEA: '+pick.nick+' · '+(paragraphIndex+1)+'. PARAGRAFOA. Testua bere gailuan soilik.';$('status-phase').textContent='FASEA: IRAKURKETA';$('display').textContent=pick.nick.toUpperCase()+' · '+(paragraphIndex+1)+'. PARAGRAFOA';render(participants.map(x=>x.nick));updatePickStatus();
- }catch(e){$('readerState').textContent='ERROREA: '+errorText(e);}finally{selecting=false;updatePickStatus();}
+ }catch(e){drawWinnerUid=null;drawScanUid=null;$('readerState').textContent='ERROREA: '+errorText(e);}finally{selecting=false;render(participants.map(x=>x.nick));updatePickStatus();}
 };
 $('closeSession').onclick=async()=>{if(!pin)return;try{await updateDoc(doc(db,'irakurketa_saioak',pin),{open:false});message('Saioa itxita. Ikasle berriak ezin dira sartu.');$('closeSession').disabled=true;}catch(e){message(errorText(e),true);}};
 
@@ -286,22 +319,22 @@ async function publishSummaryAutomatically(){
 }
 $('startSummaries').onclick=async()=>{
  const step=currentStep();
- if(selecting||!pin||!reading||!previousReaderUid||!participants.length||step.action!=='summary'||step.index!==paragraphIndex)return;
+ if(selecting||!historyReady||!pin||!reading||!previousReaderUid||!participants.length||step.action!=='summary'||step.index!==paragraphIndex)return;
  selecting=true;updatePickStatus();
  try{
-  let eligible=participants.filter(p=>!usedSummarizers.includes(p.uid));
-  if(!eligible.length){usedSummarizers=[];eligible=[...participants];}
-  const pick=shuffled(eligible)[0];
+  const {pick,nextUsed,nextRound}=drawCandidate();
   $('summaryState').textContent='LABURPENA: BIGARREN ZOZKETA...';
   $('display').textContent='LABURPENA · ZOZKETA';
   await flash(participants.map(p=>p.uid),pick.uid);
   const stamp=Date.now();
-  await setDoc(summaryRef(),{phase:'writing',paragraphIndex,turn:stamp,selectedUid:pick.uid,selectedText:'',updatedAt:serverTimestamp()});
-  usedSummarizers.push(pick.uid);
+  const batch=writeBatch(db);
+  batch.set(summaryRef(),{phase:'writing',paragraphIndex,turn:stamp,selectedUid:pick.uid,selectedText:'',updatedAt:serverTimestamp()});
+  batch.update(doc(db,'irakurketa_saioak',pin,'kontrola','egoera'),{usedReaders:nextUsed,round:nextRound,updatedAt:serverTimestamp()});
+  await batch.commit();usedReaders=nextUsed;round=nextRound;
   $('display').textContent='LABURPENA: '+pick.nick.toUpperCase();
   $('summaryState').textContent='LABURPENA: '+pick.nick+' · ikasle horrek bakarrik idatziko du.';
- }catch(e){$('summaryState').textContent='ERROREA: '+errorText(e);}
- finally{selecting=false;updatePickStatus();}
+ }catch(e){drawWinnerUid=null;drawScanUid=null;$('summaryState').textContent='ERROREA: '+errorText(e);}
+ finally{selecting=false;render(participants.map(x=>x.nick));updatePickStatus();}
 };
 
 // V21: galderak irakasleak zuzentzen ditu. Erantzun zuzenak ez dira inoiz ikasleen dokumentura bidaltzen.
@@ -345,6 +378,7 @@ function normalizeAnswer(s){return String(s||'').normalize('NFD').replace(/[\u03
 function questionCorrect(q,a){if(!q||!a)return false;if(q.type==='LABURRA')return q.accepted.some(x=>normalizeAnswer(x)===normalizeAnswer(a.answer));return Number(a.answer)===q.correct;}
 function activeQuestion(){return reading?.questions?.[questionPhase?.paragraphIndex]?.[questionPhase?.questionIndex]||null;}
 function answerList(){return answers.filter(a=>a.paragraphIndex===questionPhase?.paragraphIndex&&a.questionIndex===questionPhase?.questionIndex&&a.turn===questionPhase?.turn);}
+function allAnswersReceived(){const received=new Set(answerList().map(a=>a.uid));return participants.length>0&&participants.every(p=>received.has(p.uid));}
 function showLights(correct,wrong){
  const n=50;
  for(const [id,num,cls] of [['greenlights',correct,'ok'],['redlights',wrong,'no']]){
@@ -375,7 +409,7 @@ function renderQuestionTeacher(){
  showLights(good,bad);
  }
  $('showQuestionResults').hidden=state.phase!=='asking';
- $('showQuestionResults').disabled=!current.length||questionBusy;
+ $('showQuestionResults').disabled=!allAnswersReceived()||questionBusy;
  $('nextQuestion').hidden=state.phase!=='results';
  $('nextQuestion').textContent=state.questionIndex+1<(reading?.questions?.[state.paragraphIndex]?.length||0)?'HURRENGO GALDERA':'GALDERAK AMAITU';
  $('nextQuestion').disabled=questionBusy;
@@ -402,7 +436,7 @@ async function startQuestion(pidx,qidx){
  finally{questionBusy=false;renderQuestionTeacher();}
 }
 $('showQuestionResults').onclick=async()=>{
- if(questionBusy||questionPhase?.phase!=='asking')return;
+ if(questionBusy||questionPhase?.phase!=='asking'||!allAnswersReceived())return;
  const q=activeQuestion();if(!q)return;
  questionBusy=true;
  try{
