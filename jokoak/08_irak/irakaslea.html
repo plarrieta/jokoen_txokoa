@@ -1,4 +1,5 @@
-<!doctype html><html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IRAKURKETA PARTEKATUA — V24 EMAITZAK OSOAK</title><link rel="stylesheet" href="estiloa-v19.css"><link rel="stylesheet" href="jt_irak_bateratua.css"><style id="jt-irak-draw-four">
+<!doctype html><html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IRAKURKETA PARTEKATUA — V24 EMAITZAK OSOAK</title><link rel="stylesheet" href="estiloa-v19.css"><link rel="stylesheet" href="jt_irak_bateratua.css"><style id="jt-irak-draw-two">
+#questionAnswers[hidden]{display:none!important}
 #board .student.scanning{background:#00efff!important;color:#071225!important;border:3px solid #fff!important;box-shadow:0 0 15px #00efff,inset 0 0 0 2px #fff!important;opacity:1!important;filter:none!important;transition:none!important}
 #board .student.scanning .bulb{background:#fff!important;box-shadow:0 0 9px #fff!important}
 #board .student.chosen{background:#ffe000!important;color:#09111c!important;border:3px solid #fff6a0!important;box-shadow:0 0 16px #ffdf00!important;opacity:1!important;filter:none!important;transition:none!important}
@@ -230,14 +231,20 @@ $('xlsxFile').addEventListener('change',async(e)=>{const f=e.target.files?.[0];i
 function shuffled(list){const a=[...list];for(let i=a.length-1;i>0;i--){const n=new Uint32Array(1);crypto.getRandomValues(n);const j=n[0]%(i+1);[a[i],a[j]]=[a[j],a[i]];}return a;}
 // Zozketa bakarra: irakurleak eta laburtzaileak txanda berean.
 function drawCandidate(){
+ // UID historikoa mantendu; ezizen bera duten fitxak ez dira bi ikasle bezala zozketatuko.
+ const key=p=>String(p.nick||p.uid).trim().toLocaleLowerCase().replace(/\s+/g,' ');
+ const unique=[...new Map(participants.map(p=>[key(p),p])).values()];
  let history=[...new Set(usedReaders)],nextRound=round;
- let eligible=participants.filter(p=>!history.includes(p.uid));
+ const usedKeys=new Set(participants.filter(p=>history.includes(p.uid)).map(key));
+ let eligible=unique.filter(p=>!usedKeys.has(key(p)));
  if(!eligible.length){
+   const last=history.at(-1)||drawWinnerUid||summaryPhase?.selectedUid||previousReaderUid;
+   const lastPerson=participants.find(p=>p.uid===last);
    history=[];nextRound++;
-   const last=drawWinnerUid||summaryPhase?.selectedUid||previousReaderUid;
-   eligible=participants.length>1?participants.filter(p=>p.uid!==last):[...participants];
+   eligible=unique.length>1?unique.filter(p=>!lastPerson||key(p)!==key(lastPerson)):[...unique];
  }
  const pick=shuffled(eligible)[0];
+ if(!pick)throw Error('Ez dago zozketarako ikaslerik.');
  return {pick,nextUsed:[...history,pick.uid],nextRound};
 }
 function paintDraw(){
@@ -250,11 +257,11 @@ function paintDraw(){
 const drawWait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function flash(names,chosen){
  drawWinnerUid=null;drawScanUid=null;paintDraw();
- // Lau bira; konektatutako ikasle bakoitza zehazki lau aldiz pizten da.
- for(let lap=0;lap<4;lap++){
+ // Bi bira: konektatutako ikasle bakoitza zehazki bi aldiz pizten da.
+ for(let lap=0;lap<2;lap++){
    for(const who of shuffled([...new Set(names)])){
-     drawScanUid=who;paintDraw();await drawWait(150);
-     drawScanUid=null;paintDraw();await drawWait(55);
+     drawScanUid=who;paintDraw();await drawWait(240);
+     drawScanUid=null;paintDraw();await drawWait(110);
    }
  }
  drawWinnerUid=chosen;paintDraw();await drawWait(650);
@@ -401,6 +408,7 @@ function renderQuestionTeacher(){
  $('questionAnswers').replaceChildren();
  const footer=document.querySelector('.results-footer');
  if(footer)footer.textContent=reveal?'ERANTZUNAK AZTERTUTA':'EMAITZAK EZKUTATUTA';
+ $('questionAnswers').hidden=!reveal;
  if(!reveal||!q){showLights(0,0);$('oks').textContent='—';$('bads').textContent='—';}
  if(!q){$('questionStatus').textContent+=' · KARGATU EXCELA ZUZENTZEKO';$('showQuestionResults').disabled=true;return;}
  if(reveal){
