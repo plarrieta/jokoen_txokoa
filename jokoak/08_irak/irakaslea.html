@@ -362,12 +362,18 @@ function renderQuestionTeacher(){
  const state=questionPhase;
  $('questionTeacher').hidden=!state||state.phase==='done';
  if(!state||state.phase==='done')return;
- const q=activeQuestion(),current=answerList(),good=current.filter(a=>questionCorrect(q,a)).length,bad=current.length-good;
+ const q=activeQuestion(),current=answerList(),reveal=state.phase==='results';
  $('questionStatus').textContent='GALDERA '+(state.questionIndex+1)+' / '+(reading?.questions?.[state.paragraphIndex]?.length||'?')+' · ERANTZUNAK '+current.length+' / '+participants.length;
  $('questionAnswers').replaceChildren();
+ const footer=document.querySelector('.results-footer');
+ if(footer)footer.textContent=reveal?'ERANTZUNAK AZTERTUTA':'EMAITZAK EZKUTATUTA';
+ if(!reveal||!q){showLights(0,0);$('oks').textContent='—';$('bads').textContent='—';}
  if(!q){$('questionStatus').textContent+=' · KARGATU EXCELA ZUZENTZEKO';$('showQuestionResults').disabled=true;return;}
+ if(reveal){
+ const good=current.filter(a=>questionCorrect(q,a)).length,bad=current.length-good;
  for(const a of current){const line=document.createElement('div');line.className='question-answer-line';line.textContent=(questionCorrect(q,a)?'✓ ':'✗ ')+(a.nick||'IKASLEA')+' — '+(q.type==='LABURRA'?String(a.answer):q.options[Number(a.answer)]||'');$('questionAnswers').append(line);}
  showLights(good,bad);
+ }
  $('showQuestionResults').hidden=state.phase!=='asking';
  $('showQuestionResults').disabled=!current.length||questionBusy;
  $('nextQuestion').hidden=state.phase!=='results';
