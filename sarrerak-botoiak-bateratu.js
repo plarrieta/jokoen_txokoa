@@ -110,3 +110,21 @@ observer.observe(title,{childList:true});
 document.querySelector('#nav')?.addEventListener('click',()=>requestAnimationFrame(sync));
 sync();
 })();
+
+
+/* Ninth game: direct access to the existing teacher preparation screen.
+   Keep the eight legacy button indices unchanged. */
+(()=>{
+ const nav=document.getElementById('nav');
+ if(!nav||nav.querySelector('#jtPiezazEntry'))return;
+ const a=document.createElement('a');
+ a.id='jtPiezazEntry';
+ a.href='piezaz_pieza.html?rola=irakaslea';
+ a.setAttribute('aria-label','PIEZAZ PIEZA — Jokoa ireki');
+ const img=document.createElement('img');img.src='irudiak/09_piezaz_pieza.png';img.alt='';
+ const span=document.createElement('span');span.textContent='PIEZAZ PIEZA';
+ a.append(img,span);nav.append(a);
+ const css=document.createElement('style');
+ css.textContent=`#nav #jtPiezazEntry{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;background:#10243d;color:#bed7e8;border:2px solid #47617a;border-radius:7px;padding:8px 5px;min-height:80px;font:800 10px system-ui,Arial,sans-serif;text-align:center;text-decoration:none;box-sizing:border-box}#nav #jtPiezazEntry:hover,#nav #jtPiezazEntry:focus-visible{border-color:#ffd766;background:#1f3257;color:#ffe9a5}#nav #jtPiezazEntry img{flex:none}@media(min-width:821px){#nav{grid-template-columns:repeat(9,minmax(0,1fr))}}@media(max-width:820px){#nav{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:570px){#nav #jtPiezazEntry{min-height:70px;font-size:9px}}`;
+ document.head.append(css);
+})();
