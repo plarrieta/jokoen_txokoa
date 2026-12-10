@@ -17,6 +17,7 @@ const material=document.getElementById('material'),title=document.getElementById
 if(!material||!title)return;
 const style=document.createElement('style');style.id='jtUnifiedButtonsStyle';
 style.textContent=`
+body.jt-argi-share-mode #jtArgiShare{border-color:#24e6ff!important}
 #jtUnifiedButtons[hidden]{display:none!important}\n#jtUnifiedButtons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:6px 0 2px;max-width:100%}
 #jtUnifiedButtons > button,#jtUnifiedButtons > a{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;min-width:0!important;width:100%!important;min-height:54px!important;height:54px!important;margin:0!important;padding:6px 7px!important;text-align:center!important;border:2px solid #65d8ff!important;border-radius:6px!important;background:#123d62!important;color:#fff!important;font:900 clamp(9px,.8vw,11px)/1.25 Consolas,monospace!important;text-decoration:none!important;letter-spacing:0!important;cursor:pointer!important}
 #jtUnifiedButtons > button[aria-expanded="true"]{background:#176c80!important;border-color:#ffe67a!important;box-shadow:0 0 7px #ffe67a88!important}
