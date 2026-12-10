@@ -159,4 +159,45 @@ async function joinNetwork(resumeUid){if(netBusy)return;netBusy=true;try{const p
 async function sendDone(id){try{await netApi.updateDoc(nr('partehartzaileak',netUid),new netApi.FieldPath('done',String(id)),true);status[id]='Amaituta';render()}catch(e){alert(e.message)}}
 async function closeNetwork(){try{await netApi.updateDoc(nr(),{phase:'closed'});clearTeacher();netUnsubs.splice(0).forEach(f=>f());netRole='';netStarted=false;approved=false;phase='setup';render()}catch(e){alert(e.message)}}
 
-if(ENTRY_ROLE==='student'){document.getElementById('menubtn').href='ikasleak.html';document.getElementById('menubtn').textContent='IKASLEEN MENURA ITZULI';document.getElementById('resetbtn').hidden=true;netPanel();restoreStudent()}else{render();restoreTeacher()}</script></html>
+if(ENTRY_ROLE==='student'){document.getElementById('menubtn').href='ikasleak.html';document.getElementById('menubtn').textContent='IKASLEEN MENURA ITZULI';document.getElementById('resetbtn').hidden=true;netPanel();restoreStudent()}else{render();restoreTeacher()}</script><script id="pp-common-entry">
+(()=>{
+ const css=document.createElement('link');css.rel='stylesheet';css.href='estiloa/jokoen_txokoa.css';css.disabled=true;document.head.append(css);
+ const style=document.createElement('style');style.textContent=`
+ body.pp-common > header{display:none}
+ body.pp-common #app.shell{max-width:1290px;width:100%;padding:16px 18px}
+ body.pp-common .nav{grid-template-columns:repeat(9,minmax(0,1fr))}
+ body.pp-common .nav button{margin:0;box-shadow:none;font-family:system-ui,Arial,sans-serif}
+ body.pp-common .nav button.active{box-shadow:0 0 11px #f8b93c55}
+ body.pp-common .frame{margin:0 auto 0;padding:21px}
+ body.pp-common .poster{min-height:280px}
+ body.pp-common .pp-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:6px 0 2px}
+ body.pp-common .pp-buttons button{width:100%;min-width:0;height:54px;margin:0;padding:6px 7px;border:2px solid #65d8ff;border-radius:6px;background:#123d62;color:white;font:900 clamp(9px,.8vw,11px)/1.25 Consolas,monospace}
+ body.pp-common .pp-start{background:#115346;color:#dfffee;box-shadow:0 0 13px #54e6aa55;font:800 16px Consolas,monospace}
+ body.pp-common .pp-box{font-size:13px}
+ body.pp-common .pp-box p{font-size:12px}
+ body.pp-common #ppbank{margin-top:12px}
+ body.pp-common #ppbank select{max-width:100%;font-size:12px}
+ @media(max-width:820px){body.pp-common .nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+ @media(max-width:570px){body.pp-common #app.shell{padding:8px}body.pp-common .frame{padding:10px}body.pp-common .poster{min-height:0}body.pp-common .pp-buttons button{font-size:8px;padding:4px 3px}}
+ `;document.head.append(style);
+ const names=['EZAGUTZAREN DORREA','PANEL EZKUTUAK','NOR DA NOR?','GURE TRIVIAL PURSUIT','KONTZEPTUEN BINGO!','LETREN ERAZTUNAK','DEFINIZIOEN TXAPELKETA','IRAKURKETA PARTEKATUA','PIEZAZ PIEZA'];
+ const icons=['01_argi','02_panel','03_nor','04_trivial','05_kontzeptuen_bingo','06_letren','07_def','08_irak','09_piezaz_pieza'];
+ function sync(){
+  const prep=app.querySelector('.pp-prep');
+  const enabled=!!prep&&ENTRY_ROLE==='teacher';
+  document.body.classList.toggle('pp-common',enabled);app.classList.toggle('shell',enabled);css.disabled=!enabled;
+  if(!enabled||prep.dataset.common)return;
+  prep.dataset.common='1';prep.className='pp-prep frame';
+  const top=document.createElement('div');top.className='top';top.innerHTML='<div class="wordmark">JOKOEN TXOKOA</div><a class="back" href="index.html">← JOKOEN TXOKORA ITZULI</a>';
+  const nav=document.createElement('nav');nav.className='nav';nav.setAttribute('aria-label','Jokoak aukeratu');
+  names.forEach((name,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML='<img alt="" src="irudiak/'+icons[i]+'.png"><span>'+name+'</span>';b.classList.toggle('active',i===8);b.setAttribute('aria-pressed',String(i===8));if(i!==8)b.onclick=()=>location.href='sarrerak.html?jokoa='+i;nav.append(b)});
+  app.prepend(top,nav);
+  const title=prep.querySelector('.pp-title');title.className='frame-head';title.innerHTML='<h1>PIEZAZ PIEZA</h1><p>JOKOA PRESTATU</p>';
+  prep.querySelector('.pp-inner').className='inner';prep.querySelector('.pp-poster').className='poster';prep.querySelector('.pp-config').className='config';
+  prep.querySelectorAll('.pp-box').forEach(el=>el.classList.add('section'));
+  prep.querySelector('.pp-box h2').textContent='1 · MATERIALA KARGATU';
+  prep.querySelector('.pp-start').textContent='▶ SAIOA PRESTATU';
+ }
+ new MutationObserver(sync).observe(app,{childList:true});sync();
+})();
+</script></html>
