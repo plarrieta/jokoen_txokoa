@@ -977,7 +977,7 @@ g.JTPixel={glyphs,svgText,render};})(window);
 </script>
 <script>
 /* PRESTAKETA returns to the unchanged MAKETA02 entrance instead of opening legacy setup */
-window.openSetup=function(){window.parent.postMessage('jt-back-to-entry','*')};
+window.openSetup=function(){if(window.parent!==window){window.parent.postMessage('jt-back-to-entry','*');}else{document.getElementById('setupScreen').hidden=false;}};
 window.returnToTxokoa=function(){window.parent.postMessage('jt-letren-home','*')};
 </script></body>
 </html>
