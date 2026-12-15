@@ -1,7 +1,7 @@
-<!doctype html><html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="estiloa.css"><title>IRAKURKETA PARTEKATUA — V24 IRAK. LABUR. GALD.</title><link rel="stylesheet" href="jt_ikasle_proba37.css"></head><body><div class="shell joinlayout"><header><h1>◉ IRAKURKETA PARTEKATUA</h1><span class="status">FIRESTORE · V24 IRAK. LABUR. GALD.</span></header>
-<div class="panel stack" style="margin-top:12px"><h2>IKASLEAREN SARRERA</h2><label for="pin">SAIOAREN KODEA</label><input id="pin" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="6 digituko kodea">
+<!doctype html><html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="estiloa.css"><title>IRAKURKETA PARTEKATUA — V24 IRAK. LABUR. GALD.</title><link rel="stylesheet" href="jt_ikasle_proba37.css"><link rel="stylesheet" href="../../estiloa/ikasleen_sarrera.css?v=20261215"></head><body class="jt-irak-student"><div class="shell joinlayout"><header><h1>◉ IRAKURKETA PARTEKATUA</h1><span class="status">FIRESTORE · V24 IRAK. LABUR. GALD.</span></header>
+<div class="panel stack jt-student-card" style="margin-top:12px"><div class="jt-student-brand"><div class="jt-wordmark">JOKOEN TXOKOA</div><img src="../../irudiak/08_irak.png" alt=""><h2>IRAKURKETA PARTEKATUA</h2><p>IKASLEEN SARRERA</p></div><div class="jt-student-fields"><label for="pin">SAIOAREN PINa</label><input id="pin" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="6 digituko PINa">
 <label for="nick">EZIZENA</label><input id="nick" maxlength="18" autocomplete="off" placeholder="Zure ezizena">
-<button id="join" class="primary" disabled>SARTU</button><div id="state" class="notice">PIN + ezizena. Google konturik gabe.</div>
+<button id="join" class="primary jt-student-enter" disabled>JOKORA SARTU</button></div><div id="state" class="notice">PIN + ezizena. Google konturik gabe.</div><a class="jt-student-back" href="../../ikasleak.html">← IKASLEEN MENURA ITZULI</a>
 <div id="joined" class="screen" hidden><small>ERREGISTRATUTA</small><div id="greeting"></div><div>ITXARON IRAKASLEAREN AGINDUARI</div></div>
 <section id="readingCard" class="reading-card" hidden><h2>ZURE IRAKURKETA</h2><div id="readingParagraph" class="reading-text"></div></section>
 <section id="summaryWaiting" class="summary-form" hidden><h2>LABURPENA · ZOZKETA</h2><div id="summaryWaitingText">Itxaron aukeratutako ikasleari.</div></section>
@@ -10,7 +10,7 @@
 <textarea id="summaryText" rows="5" maxlength="800" placeholder="Idatzi hemen zure laburpena..."></textarea>
 <button id="sendSummary" class="primary">BIDALI LABURPENA</button><div class="notice" id="summaryInfo"></div></section>
 <section id="classSummary" class="summary-show" hidden><h2>PARAGRAFOAREN LABURPENA</h2><div id="classSummaryText"></div></section><section id="questionForm" class="summary-form" hidden><h2 id="questionTitle">GALDERA</h2><div id="questionText"></div><div id="questionOptions"></div><input id="shortAnswer" type="text" maxlength="300" hidden placeholder="Idatzi erantzuna"><button id="sendAnswer" class="primary">BIDALI ERANTZUNA</button><div id="answerInfo" class="notice"></div></section>
-<div class="notice">V24 · IRAK. → LABUR. → GALD.</div>
+<div class="notice jt-student-version">V24 · IRAK. → LABUR. → GALD.</div>
 </div></div><script src="firebase-config.js"></script><script type="module">import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-app.js';
 import {initializeAuth,browserSessionPersistence,signInWithEmailAndPassword,signInAnonymously,onAuthStateChanged} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-auth.js';
 import {getFirestore,doc,collection,getDoc,setDoc,runTransaction,onSnapshot,query,orderBy,serverTimestamp,updateDoc,writeBatch} from 'https://www.gstatic.com/firebasejs/12.5.0/firebase-firestore.js';
