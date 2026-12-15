@@ -1,0 +1,43 @@
+
+/* Shared student PIN entry. Only the pre-join screens are affected. */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+:is(body.jt-student-entry:not(.jokoa-irekita),body.jt-irak-student:has(#join:not([hidden])),body:has(#app > .jt-student-card #netpin)){
+ margin:0!important;min-height:100vh;min-height:100dvh;height:auto!important;overflow:auto!important;
+ display:grid!important;place-items:center;box-sizing:border-box;padding:20px!important;
+ background:radial-gradient(ellipse at 50% 0%,#233960,#0b1830 52%,#070e22 100%)!important;
+ color:#edfaff;font:15px/1.4 system-ui,Arial,sans-serif;
+}
+body.jt-student-entry:not(.jokoa-irekita)::before,body.jt-student-entry:not(.jokoa-irekita)::after{content:none!important;display:none!important}
+body:has(#app > .jt-student-card #netpin) > header{display:none!important}
+body:has(#app > .jt-student-card #netpin) > #app,
+body.jt-irak-student:has(#join:not([hidden])) > .shell{
+ width:100%!important;max-width:560px!important;margin:0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;
+}
+body.jt-irak-student:has(#join:not([hidden])) > .shell > header{display:none!important}
+:is(body.jt-student-entry:not(.jokoa-irekita),body.jt-irak-student:has(#join:not([hidden])),body:has(#app > .jt-student-card #netpin)) .jt-student-card{
+ position:relative!important;left:auto!important;top:auto!important;transform:none!important;
+ box-sizing:border-box;width:min(560px,100%)!important;max-width:560px!important;max-height:none!important;
+ margin:0!important;padding:clamp(16px,3vw,26px)!important;
+ border:3px solid #24e6ff!important;border-radius:10px!important;
+ background:#0d2138!important;box-shadow:0 0 0 4px #172f50,0 0 24px #24e6ff40!important;
+ color:#edfaff!important;overflow:visible!important;
+}
+.jt-student-brand{display:grid;justify-items:center;gap:8px;text-align:center;margin:0 0 20px}
+.jt-student-brand .jt-wordmark{color:#ffd766!important;font:clamp(11px,2vw,15px)/1.5 'Press Start 2P',Consolas,monospace!important;letter-spacing:.5px}
+.jt-student-brand img{display:block;width:120px;height:110px;object-fit:contain}
+.jt-student-brand h2{color:#24e6ff!important;font:clamp(13px,2.4vw,18px)/1.6 'Press Start 2P',Consolas,monospace!important;margin:0!important;letter-spacing:0!important;text-shadow:0 0 10px #24e6ff50!important;text-align:center}
+.jt-student-brand p{color:#ffd766!important;font:800 12px/1.4 Consolas,monospace!important;letter-spacing:.5px;margin:0!important;text-align:center}
+.jt-student-fields{display:grid;gap:7px}
+.jt-student-fields label{display:block!important;color:#e5f1ff!important;font:700 12px/1.4 system-ui,Arial,sans-serif!important;margin:0!important}
+.jt-student-fields input{box-sizing:border-box;display:block!important;width:100%!important;height:48px!important;min-width:0!important;margin:0 0 5px!important;padding:10px 12px!important;background:#071827!important;color:#f8fcff!important;border:2px solid #458ba4!important;border-radius:5px!important;font:16px/1.3 system-ui,Arial,sans-serif!important}
+.jt-student-fields input::placeholder{color:#9cb5cb!important}
+.jt-student-fields .jt-student-enter:not([hidden]){display:block!important;width:100%!important;min-height:52px!important;margin:5px 0 0!important;padding:12px!important;background:#115346!important;color:#dfffee!important;border:2px solid #54e6aa!important;border-radius:5px!important;box-shadow:0 0 10px #54e6aa55!important;font:800 16px/1.3 Consolas,monospace!important;cursor:pointer}
+.jt-student-fields .jt-student-enter:disabled{opacity:.5!important;cursor:not-allowed!important}
+.jt-student-card .jt-student-back{display:flex;align-items:center;justify-content:center;min-height:44px;width:100%;margin:12px 0 0;padding:9px 12px;box-sizing:border-box;text-decoration:none!important;background:#123d62!important;color:#edfaff!important;border:2px solid #65d8ff!important;border-radius:5px!important;font:800 12px/1.4 Consolas,monospace!important;text-align:center}
+.jt-student-card :is(a,button,input):focus-visible{outline:2px solid #ffd766!important;outline-offset:3px}
+.jt-student-card :is(#v34message,#state,#netmsg){margin:10px 0 0!important;min-height:18px;color:#bed7e8;font:13px/1.4 system-ui,Arial,sans-serif!important;overflow-wrap:anywhere}
+.jt-student-card #state.error{color:#ff9a91!important}
+body.jt-irak-student:not(:has(#join:not([hidden]))) .jt-student-brand{display:none}
+body.jt-irak-student:has(#join:not([hidden])) .jt-student-version{display:none}
+@media(max-height:650px){.jt-student-brand{gap:5px;margin-bottom:12px}.jt-student-brand img{height:74px;width:90px}}
+@media(max-width:420px){.jt-student-brand h2{font-size:12px!important}}
