@@ -302,3 +302,114 @@ sync();
  fetch(new URL('JARDUEREN_BANKUA/katalogoa.json',document.baseURI),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{catalog=Array.isArray(data.jarduerak)?data.jarduerak:[];schedule()}).catch(()=>{});
  decorate();
 })();
+
+
+/* PANEL EZKUTUAK — choose all or select specific panels in the shared entrance.
+   Use the existing engine's selection and start functions, not a new game engine. */
+(()=>{
+ 'use strict';
+ const opts=document.getElementById('options'),title=document.getElementById('title'),begin=document.getElementById('begin'),frame=document.getElementById('jtPanelGame'),file=document.querySelector('#material input[type=file]'),notice=document.getElementById('notice');
+ if(!opts||!title||!begin||!frame||!file||!notice)return;
+ const active=()=>title.textContent.trim()==='PANEL EZKUTUAK';
+ const el=id=>document.getElementById(id);
+ let selection=new Set(),lastSignature='',queued=false;
+ const style=document.createElement('style');style.textContent=
+ '#options.jt-panel-pick-options{grid-template-columns:1fr!important}#jtPanelManual[hidden]{display:none!important}'+
+ '#jtPanelManual{grid-column:1/-1;border:1px solid #458ba4;border-radius:5px;padding:10px;background:#081b32;min-width:0}'+
+ '#jtPanelManual .jt-panel-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}'+
+ '#jtPanelManual .jt-panel-tools button{border:1px solid #65d8ff;border-radius:4px;padding:7px 10px;background:#123d62;color:#fff;font:800 12px Consolas,monospace;cursor:pointer}'+
+ '#jtPanelManualCount{color:#ffd766;font:800 12px Consolas,monospace;margin-left:auto}'+
+ '#jtPanelManualList{display:grid;gap:5px;max-height:300px;overflow:auto;scrollbar-color:#4bc1e6 #082344}'+
+ '#jtPanelManualList label{display:flex;gap:10px;align-items:center;padding:9px;border:1px solid #458ba4;border-radius:4px;background:#0b2440;color:#e5f1ff;font:13px/1.35 system-ui,sans-serif;cursor:pointer;overflow-wrap:anywhere}'+
+ '#jtPanelManualList label:has(input:checked){border-color:#54e6aa;background:#103d39}'+
+ '#jtPanelManualList input[type=checkbox]{appearance:auto;width:20px!important;height:20px!important;flex:none;margin:0!important;accent-color:#54e6aa}'+
+ '#jtPanelManualHint{font:12px/1.4 system-ui,sans-serif;color:#c5d8e9;margin:6px 0 0}';
+ document.head.append(style);
+ function native(){
+  if(!active()||begin.disabled||!file.files.length)return null;
+  try{
+   const w=frame.contentWindow,d=frame.contentDocument,feedback=d?.getElementById('csvFeedback')?.textContent||'';
+   if(!/^✓/.test(feedback)||!feedback.includes('panel kargatu')||typeof w.selectAllUnit!=='function'||typeof w.renderSetup!=='function'||typeof w.clearSelection!=='function'||typeof w.startSession!=='function')return null;
+   // Reset the old internal subject/search filters so all imported rows are available.
+   const a=d.getElementById('areaFilter'),q=d.getElementById('searchPanels');if(a)a.value='';if(q)q.value='';
+   w.renderSetup();
+   const buttons=[...d.querySelectorAll('#allPanels .panelPick')];
+   return buttons.length?{w,d,buttons,signature:feedback+'\n'+buttons.map(b=>b.title+'\t'+b.textContent.replace(/^[✓＋]\s*/, '')).join('\n')}:null;
+  }catch(_){return null}
+ }
+ function updateCount(){
+  const p=el('jtPanelManual');if(!p)return;
+  const boxes=[...p.querySelectorAll('input[type=checkbox]')];
+  for(const b of boxes)b.checked=selection.has(Number(b.value));
+  el('jtPanelManualCount').textContent=selection.size+' / '+boxes.length+' hautatuta';
+  el('jtPanelManualHint').textContent=boxes.length?(selection.size?'Sakatu JOKOA HASI aukeratutako panelekin jolasteko.':'Aukeratu gutxienez panel bat.'):'Lehenik kargatu XLSX materiala.';
+ }
+ function refresh(){
+  const panel=el('jtPanelManual'),mode=el('jtPanelSelectionMode');
+  if(!active()||!panel||!mode)return;
+  panel.hidden=mode.value!=='manual';
+  if(panel.hidden)return;
+  const n=native(),list=el('jtPanelManualList');
+  if(!n){selection.clear();lastSignature='';list.replaceChildren();updateCount();return}
+  if(n.signature!==lastSignature){
+   selection.clear();lastSignature=n.signature;list.replaceChildren();
+   n.buttons.forEach((b,i)=>{
+    const label=document.createElement('label'),check=document.createElement('input'),span=document.createElement('span');
+    check.type='checkbox';check.value=String(i);
+    const clue=b.textContent.replace(/^[✓＋]\s*/, '').trim(),answer=b.title||'';
+    span.textContent=(i+1)+'. '+clue+(answer&&answer!==clue?' — '+answer:'');
+    check.addEventListener('change',()=>{if(check.checked)selection.add(i);else selection.delete(i);updateCount()});
+    label.append(check,span);list.append(label);
+   });
+  }
+  updateCount();
+ }
+ function configure(){
+  if(!active()){opts.classList.remove('jt-panel-pick-options');return}
+  opts.classList.add('jt-panel-pick-options');
+  if(!el('jtPanelSelectionMode')){
+   const labels=[...opts.querySelectorAll('label.field')];
+   if(!labels[0])return;
+   const field=labels[0],mode=field.querySelector('select');
+   if(!mode)return;
+   if(field.firstChild?.nodeType===3)field.firstChild.textContent='PANELAK AUKERATU';
+   mode.id='jtPanelSelectionMode';
+   mode.replaceChildren(new Option('Guztiak aukeratu','all'),new Option('Eskuz aukeratu','manual'));
+   labels.slice(1).forEach(l=>l.remove());
+   const panel=document.createElement('div');panel.id='jtPanelManual';panel.hidden=true;
+   panel.innerHTML='<div class="jt-panel-tools"><button type="button" id="jtPanelAll">GUZTIAK MARKATU</button><button type="button" id="jtPanelNone">GARBITU</button><span id="jtPanelManualCount"></span></div><div id="jtPanelManualList"></div><p id="jtPanelManualHint" role="status"></p>';
+   opts.append(panel);selection.clear();lastSignature='';
+   mode.addEventListener('change',refresh);
+   el('jtPanelAll').addEventListener('click',()=>{selection=new Set([...panel.querySelectorAll('input[type=checkbox]')].map(b=>Number(b.value)));updateCount()});
+   el('jtPanelNone').addEventListener('click',()=>{selection.clear();updateCount()});
+  }
+  refresh();
+ }
+ function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;configure()})}
+ new MutationObserver(schedule).observe(opts,{childList:true});
+ new MutationObserver(schedule).observe(title,{childList:true});
+ new MutationObserver(schedule).observe(notice,{childList:true,subtree:true,characterData:true});
+ new MutationObserver(schedule).observe(begin,{attributes:true,attributeFilter:['disabled']});
+ file.addEventListener('change',()=>{selection.clear();lastSignature='';schedule()});
+ frame.addEventListener('load',schedule);
+ document.addEventListener('click',e=>{
+  if(!active()||!e.target.closest('#begin')||!el('jtPanelSelectionMode'))return;
+  e.preventDefault();e.stopImmediatePropagation();
+  const n=native();if(!n)return;
+  const manual=el('jtPanelSelectionMode').value==='manual';
+  try{
+   if(manual){
+    if(n.signature!==lastSignature){refresh();return}
+    if(!selection.size){el('jtPanelManualHint').textContent='Aukeratu gutxienez panel bat.';return}
+    n.w.clearSelection();
+    // Clicking the original panel controls retains the original index/order logic.
+    for(const i of selection){const b=n.d.querySelectorAll('#allPanels .panelPick')[i];if(!b)throw Error('Panela ez da aurkitu.');b.click();}
+   }else n.w.selectAllUnit();
+   const expected=manual?selection.size:n.buttons.length;
+   if(Number(n.d.getElementById('selectionCount').textContent)!==expected||!expected)throw Error('Panel kopurua ez dator bat.');
+   n.w.startSession();
+   frame.style.display='block';document.documentElement.style.overflow='hidden';
+  }catch(err){notice.classList.add('show');notice.textContent='Jokoa hasteko errorea: '+err.message;notice.style.color='#ff9fac'}
+ },true);
+ configure();
+})();
