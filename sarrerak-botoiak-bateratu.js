@@ -248,3 +248,57 @@ sync();
  frame.addEventListener('load',attach);
  attach();
 })();
+
+
+/* Consistent bank headings, row layout and verified catalogue download links.
+   Native select/load callbacks and filters are preserved. */
+(()=>{
+ 'use strict';
+ const banks=[
+ ['jtBankPilot','PANEL EZKUTUAK','.jt-bank-card','#jtBankCards','#jtBankSource'],
+ ['jtNorBank52','NOR DA NOR?','.tb-card','#tbCards','#tbSource'],
+ ['jtBingoBank48','BINGO!','.bb-card','#bbCards','#bbSource'],
+ ['jtLetrenBank47','LETREN ERAZTUNAK','.lb-card','#lbCards','#lbSource'],
+ ['jtIrakBank53','IRAKURKETA PARTEKATUA','.tb-card','#tbCards','#tbSource'],
+ ['jtTrivialBank50','GURE TRIVIAL PURSUIT','.tb-card','#tbCards','#tbSource']
+ ];
+ const material=document.getElementById('material');
+ if(!material)return;
+ let catalog=[],queued=false;
+ const same=(a,b)=>a===b;
+ function decorate(){
+  for(const [id,game,cardSelector,listSelector,sourceSelector] of banks){
+   const root=document.getElementById(id);if(!root)continue;
+   root.classList.add('jt-common-bank');
+   const head=root.querySelector('h3');
+   if(head&&head.textContent!=='JARDUEREN BANKUA')head.textContent='JARDUEREN BANKUA';
+   const source=root.querySelector(sourceSelector);if(source)source.classList.add('jt-catalog-source');
+   const list=root.querySelector(listSelector);if(list)list.classList.add('jt-common-bank-list');
+   for(const row of root.querySelectorAll(cardSelector)){
+    row.classList.add('jt-common-bank-row');
+    const caption=row.querySelector('strong')?.parentElement;
+    if(caption)caption.classList.add('jt-common-bank-caption');
+    const select=row.querySelector('button');if(select)select.classList.add('jt-common-select');
+    let dl=row.querySelector('a[download],a.tb-download,a.jt-bank-xlsx-download,a.jt-common-download');
+    if(!dl){
+     const title=row.querySelector('strong')?.textContent;
+     const desc=row.querySelector('small')?.textContent;
+     const matches=catalog.filter(e=>e.jokoa===game&&e.egoera==='ARGITARATUA'&&same(e.izenburua,title)&&same([e.arloa,e.maila,e.gaia].filter(Boolean).join(' · '),desc));
+     if(matches.length!==1)continue;
+     const entry=matches[0];
+     if(typeof entry.fitxategia!=='string'||!/^JARDUEREN_BANKUA\/.*\.xlsx$/i.test(entry.fitxategia))continue;
+     const url=new URL(entry.fitxategia,document.baseURI);if(url.origin!==location.origin)continue;
+     dl=document.createElement('a');dl.href=url.href;dl.download=entry.fitxategia.split('/').pop();row.append(dl);
+    }
+    dl.classList.add('jt-common-download');
+    if(dl.textContent!=='↓ XLSX DESKARGATU')dl.textContent='↓ XLSX DESKARGATU';
+   }
+  }
+  const six=document.getElementById('jtSixDownload');
+  if(six){six.classList.add('jt-common-download');if(six.textContent!=='↓ XLSX DESKARGATU')six.textContent='↓ XLSX DESKARGATU';six.title='Hautatutako sei unitateak XLSX bakarrean deskargatu';}
+ }
+ function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;decorate()})}
+ new MutationObserver(schedule).observe(material,{childList:true,subtree:true});
+ fetch(new URL('JARDUEREN_BANKUA/katalogoa.json',document.baseURI),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{catalog=Array.isArray(data.jarduerak)?data.jarduerak:[];schedule()}).catch(()=>{});
+ decorate();
+})();
