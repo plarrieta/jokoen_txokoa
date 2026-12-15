@@ -41,3 +41,9 @@ body.jt-irak-student:not(:has(#join:not([hidden]))) .jt-student-brand{display:no
 body.jt-irak-student:has(#join:not([hidden])) .jt-student-version{display:none}
 @media(max-height:650px){.jt-student-brand{gap:5px;margin-bottom:12px}.jt-student-brand img{height:74px;width:90px}}
 @media(max-width:420px){.jt-student-brand h2{font-size:12px!important}}
+
+/* Equal spacing despite the three legacy container layouts. */
+:is(body.jt-student-entry:not(.jokoa-irekita),body.jt-irak-student:has(#join:not([hidden])),body:has(#app > .jt-student-card #netpin)) .jt-student-card:not(.v34hide){display:block!important}
+.jt-student-card .jt-student-back:hover{filter:brightness(1.2)}
+/* Avoid changing the reading/answer panels once a student has joined. */
+body.jt-irak-student:has(#join[hidden]) .jt-student-fields{display:grid;gap:10px}
