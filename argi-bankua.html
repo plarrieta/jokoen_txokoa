@@ -20,7 +20,7 @@ input,select{width:100%;min-width:0;background:#071827;color:#f8fcff;border:2px 
 .actions{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
 .act{border:2px solid #65d8ff;background:#123d62;color:#fff;cursor:pointer;text-align:center;border-radius:5px;padding:8px 10px;text-decoration:none;font:800 12px/1.3 Consolas,monospace;white-space:nowrap;line-height:1.25}
 .act:hover,.act:focus-visible{background:#207cb1;outline:1px solid #ffdc61}
-.act.dl{background:#0b6252;border-color:#60dfb8}
+.act.dl{background:#0b6252;border-color:#60dfb8;min-height:36px}
 .special{color:#ffdc86;font-size:10px;font-style:italic;max-width:145px;text-align:right}
 #state{min-height:20px;margin-top:10px;color:#ffe87c;font-size:11px;line-height:1.5}
 @media(max-width:650px){.filters{grid-template-columns:1fr}.item{grid-template-columns:1fr}.actions{justify-content:flex-start}.act{flex:1;min-width:95px}.special{max-width:none;text-align:left}}
@@ -28,7 +28,7 @@ input,select{width:100%;min-width:0;background:#071827;color:#f8fcff;border:2px 
 </head>
 <body>
 <main>
-<h1>JARDUEREN BANKUA · ARGI</h1>
+<h1>JARDUEREN BANKUA</h1>
 <p class="small">Hautatu arloa eta unitatea. <strong>JOKATU</strong>: jokoa ireki. <strong>ESTEKA KOPIATU</strong>: Classroomerako. <strong>XLSX DESKARGATU</strong>: edukia editatzeko kopia.</p>
 <div class="filters">
 <label for="subject">ARLOA<select id="subject"><option value="">GUZTIAK · Arlo guztiak</option></select></label>
@@ -38,5 +38,5 @@ input,select{width:100%;min-width:0;background:#071827;color:#f8fcff;border:2px 
 <section id="list" aria-label="ARGIren 50 unitateak"></section>
 <div id="state" role="status">Bankua kargatzen…</div>
 </main>
-<script src="argi-bankua.js" defer></script>
+<script src="argi-bankua.js?v=20261215b" defer></script>
 </body></html>

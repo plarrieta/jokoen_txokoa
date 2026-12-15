@@ -89,3 +89,28 @@ body.pp-common #app.shell > .frame .poster{min-height:280px}
 .shell > #nav > #jtPiezazEntry{padding:7px 4px;min-height:80px;font:800 10px/1.2 system-ui,Arial,sans-serif}
 @media(max-width:570px){.shell > #nav > #jtPiezazEntry{min-height:70px;font-size:9px}}
 @media(min-width:821px) and (max-height:760px){.shell > #nav > #jtPiezazEntry{min-height:68px}}
+
+
+/* Shared resource-bank presentation. The game-specific callbacks stay unchanged. */
+.jt-common-bank{min-width:0!important;margin:10px 0 0!important;padding:12px!important;border:1px solid #458ba4!important;border-radius:4px!important;background:#081b32!important;box-shadow:none!important}
+.jt-common-bank h3{margin:0 0 10px!important;color:#ffd766!important;font:800 13px/1.4 Consolas,monospace!important}
+.jt-common-bank .jt-catalog-source{display:none!important}
+.jt-common-bank :is(.jt-bank-filter-row,.lb-filters,.bb-filters,.tb-filters,.jt-common-bank-filters){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 10px}
+.jt-common-bank :is(.jt-bank-filter-row,.lb-filters,.bb-filters,.tb-filters,.jt-common-bank-filters) label{display:flex!important;flex-direction:column;gap:5px;margin:0!important;color:#e6f4fc!important;font:700 12px/1.3 system-ui,Arial,sans-serif!important}
+.jt-common-bank select:not([hidden]){width:100%;min-width:0;padding:9px 10px!important;border:2px solid #458ba4!important;border-radius:4px!important;background:#071827!important;color:#f8fcff!important;font:13px/1.3 system-ui,Arial,sans-serif!important}
+.jt-common-bank .jt-common-bank-list{display:grid;gap:6px;max-height:350px;overflow-y:auto;scrollbar-color:#4bc1e6 #082344;scrollbar-width:thin;margin:8px 0}
+.jt-common-bank .jt-common-bank-row{display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;gap:8px!important;align-items:center!important;padding:10px!important;margin:0!important;border:1px solid #458ba4!important;border-radius:5px!important;background:#0b2440!important;min-width:0}
+.jt-common-bank .jt-common-bank-row[aria-selected="true"]{border:2px solid #ffd766!important;background:#173a4b!important}
+.jt-common-bank .jt-common-bank-caption{min-width:0!important;overflow-wrap:anywhere;line-height:1.35}
+.jt-common-bank .jt-common-bank-caption strong{display:block;color:#f8fcff!important;font:800 13px/1.35 system-ui,Arial,sans-serif!important}
+.jt-common-bank .jt-common-bank-caption small{display:block;color:#a5c7e5!important;font:11px/1.35 system-ui,Arial,sans-serif!important;margin-top:3px}
+.jt-common-bank .jt-common-select,.jt-common-bank .jt-common-download{box-sizing:border-box;display:inline-flex!important;align-items:center;justify-content:center;min-height:36px;margin:0!important;padding:8px 10px!important;border:2px solid #65d8ff!important;border-radius:5px!important;background:#123d62!important;color:#fff!important;font:800 12px/1.25 Consolas,monospace!important;white-space:nowrap;text-decoration:none!important;cursor:pointer}
+.jt-common-bank .jt-common-download{background:#0b6252!important;border-color:#60dfb8!important}
+.jt-common-bank :is(.jt-common-select,.jt-common-download):hover{filter:brightness(1.2)}
+.jt-common-bank :is(.jt-common-select,.jt-common-download):focus-visible{outline:2px solid #ffd766;outline-offset:2px}
+.jt-common-bank :is(button:disabled,a[aria-disabled=true]){opacity:.5;cursor:not-allowed}
+.jt-common-bank a[aria-disabled=true]{pointer-events:none}
+#ppbank[hidden],#ppbank [hidden]{display:none!important}
+body.pp-common #ppbanktoggle[aria-expanded=true]{background:#176c80!important;border-color:#ffe67a!important;box-shadow:0 0 7px #ffe67a88}
+body.pp-common #ppbankload:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:650px){.jt-common-bank :is(.jt-bank-filter-row,.lb-filters,.bb-filters,.tb-filters,.jt-common-bank-filters){grid-template-columns:1fr}.jt-common-bank .jt-common-bank-row{grid-template-columns:1fr 1fr}.jt-common-bank .jt-common-bank-caption{grid-column:1/-1}.jt-common-bank .jt-common-select,.jt-common-bank .jt-common-download{font-size:10px!important;white-space:normal}}
