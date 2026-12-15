@@ -84,3 +84,8 @@ body.pp-common #app.shell > .frame .poster{min-height:280px}
 @media(max-width:820px){body.pp-common #app.shell > .frame .poster{min-height:230px}}
 @media(max-width:570px){body.pp-common #app.shell > .frame{padding:10px}body.pp-common #app.shell > .frame .poster{min-height:0}}
 @media(min-width:821px) and (max-height:760px){body.pp-common #app.shell{padding-top:10px;padding-bottom:10px}body.pp-common #app.shell > .frame{padding:13px}body.pp-common #app.shell > .frame .poster{min-height:245px}}
+
+/* The ninth navigation tile is an anchor, unlike the other eight. */
+.shell > #nav > #jtPiezazEntry{padding:7px 4px;min-height:80px;font:800 10px/1.2 system-ui,Arial,sans-serif}
+@media(max-width:570px){.shell > #nav > #jtPiezazEntry{min-height:70px;font-size:9px}}
+@media(min-width:821px) and (max-height:760px){.shell > #nav > #jtPiezazEntry{min-height:68px}}
