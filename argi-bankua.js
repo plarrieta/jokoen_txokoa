@@ -110,7 +110,7 @@ function render(){
   const play=document.createElement('a');play.href=entry.url;play.target='_blank';play.rel='noopener';play.className='act play';play.textContent='▶ JOKATU';actions.append(play);
   const cp=document.createElement('button');cp.type='button';cp.className='act';cp.textContent='ESTEKA KOPIATU';cp.addEventListener('click',()=>copy(entry.url));actions.append(cp);
   if(entry.source_format==='standard'){
-   const dl=document.createElement('button');dl.type='button';dl.className='act dl';dl.textContent='XLSX DESKARGATU';dl.addEventListener('click',()=>download(entry));actions.append(dl);
+   const dl=document.createElement('button');dl.type='button';dl.className='act dl';dl.textContent='↓ XLSX DESKARGATU';dl.addEventListener('click',()=>download(entry));actions.append(dl);
   }else{
    const span=document.createElement('span');span.className='special';span.textContent='XLSX egokitzapena egiteke';actions.append(span);
   }
