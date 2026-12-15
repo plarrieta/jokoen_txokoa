@@ -1,0 +1,54 @@
+// Gehitu BLOKE HAU lehendik dagoen service cloud.firestore / match /databases/{database}/documents barruan.
+// Ez ordezkatu gainerako jokoen arauak. Ez da fitxategi osoa.
+match /hitz_gurutzatuak_saioak/{pin} {
+  function signed() { return request.auth != null; }
+  function teacher() { return signed() && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1'; }
+  function session() { return get(/databases/$(database)/documents/hitz_gurutzatuak_saioak/$(pin)).data; }
+  function sessionAfter() { return getAfter(/databases/$(database)/documents/hitz_gurutzatuak_saioak/$(pin)).data; }
+  function owner() { return teacher() && session().ownerUid == request.auth.uid; }
+  function ownerAfter() { return teacher() && sessionAfter().ownerUid == request.auth.uid; }
+  function own(u) { return signed() && request.auth.uid == u; }
+  function member(u) { return get(/databases/$(database)/documents/hitz_gurutzatuak_saioak/$(pin)/members/$(u)).data; }
+  allow get: if signed();
+  allow list: if false;
+  allow create: if teacher() && pin.matches('[0-9]{6}') && request.resource.data.ownerUid == request.auth.uid && request.resource.data.phase == 'join';
+  allow update: if owner() && request.resource.data.ownerUid == resource.data.ownerUid;
+  allow delete: if false;
+  match /private/{doc} {
+    allow read: if owner();
+    allow create, update: if doc == 'state' && ownerAfter();
+    allow delete: if false;
+  }
+  match /members/{u} {
+    allow get: if own(u) || owner();
+    allow list: if owner();
+    allow create, update: if ownerAfter();
+    allow delete: if false;
+  }
+  match /joins/{u} {
+    allow get: if own(u) || owner();
+    allow list: if owner();
+    allow create: if own(u) && session().phase == 'join'
+      && request.resource.data.keys().hasOnly(['name'])
+      && request.resource.data.name is string
+      && request.resource.data.name.size() > 0
+      && request.resource.data.name.size() <= 40;
+    allow update, delete: if false;
+  }
+  match /commands/{u} {
+    allow read, delete: if owner();
+    allow create, update: if own(u)
+      && session().phase == 'play'
+      && member(u).idx == session().turn
+      && member(u).idx >= 0
+      && request.resource.data.keys().hasAll(['id','action','cell','idx','rev'])
+      && request.resource.data.keys().hasOnly(['id','action','cell','idx','rev'])
+      && request.resource.data.id is string
+      && request.resource.data.id.size() <= 40
+      && request.resource.data.action in ['place','clear','submit','pass','exchange']
+      && request.resource.data.cell is int
+      && request.resource.data.idx is int
+      && request.resource.data.rev is int
+      && request.resource.data.rev == session().rev;
+  }
+}
