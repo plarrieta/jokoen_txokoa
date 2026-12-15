@@ -129,3 +129,122 @@ sync();
  css.textContent=`#nav #jtPiezazEntry{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;background:#10243d;color:#bed7e8;border:2px solid #47617a;border-radius:7px;padding:8px 5px;min-height:80px;font:800 10px system-ui,Arial,sans-serif;text-align:center;text-decoration:none;box-sizing:border-box}#nav #jtPiezazEntry:hover,#nav #jtPiezazEntry:focus-visible{border-color:#ffd766;background:#1f3257;color:#ffe9a5}#nav #jtPiezazEntry img{flex:none}@media(min-width:821px){#nav{grid-template-columns:repeat(9,minmax(0,1fr))}}@media(max-width:820px){#nav{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:570px){#nav #jtPiezazEntry{min-height:70px;font-size:9px}}`;
  document.head.append(css);
 })();
+
+
+/* DEFINIZIOEN TXAPELKETA — teacher-only presentation adapter.
+   Original controls remain in place; proxy buttons call their existing click handlers.
+   No changes to session state, Firebase, voting rules or student screens. */
+(()=>{
+ 'use strict';
+ const frame=document.getElementById('jtDefGame');
+ if(!frame)return;
+ function attach(){
+  const d=frame.contentDocument;
+  if(!d||!d.head||d.getElementById('jtDefNextPanel'))return;
+  const nav=d.querySelector('.stage>nav.side'),scene=d.getElementById('scene');
+  if(!nav||!scene)return;
+  const el=id=>d.getElementById(id);
+  const ids=['v38open','v39start','v39reveal','v39close','v40start','v40reveal','v40close','v41start','v41reveal','v41close','v42start','v42reveal','v43start','v43reveal','v43close','v44download'];
+  if(ids.some(id=>!el(id))||!el('v38teacherbox')||!el('v39controls')||!el('v44reportbox'))return;
+  const css=d.createElement('style');css.id='jtDefNextStyle';
+  css.textContent=
+  'body.jt-def-guided .projection-mode .stage>nav.side{display:flex!important;flex-direction:column!important;gap:8px!important;justify-content:flex-start!important;overflow-y:auto!important;scrollbar-width:thin}'+
+  'body.jt-def-guided .projection-mode .stage>nav.side>[data-p],body.jt-def-guided .projection-mode #rounds,body.jt-def-guided .projection-mode .jt-def-original-action,body.jt-def-guided .projection-mode #v38teacherbox,body.jt-def-guided .projection-mode .stage>nav.side>.statusline{display:none!important}'+
+  'body.jt-def-guided .projection-mode .stage>nav.side>h2{font-size:13px!important;flex:none!important;margin:0!important;padding:5px 0!important}'+
+  'body.jt-def-guided .projection-mode .stage>nav.side>.teacher-only{flex:none!important;min-height:0!important;margin:2px 0 0!important;padding:0!important}'+
+  'body.jt-def-guided .projection-mode #v34requests{background:#0b2038!important;color:#dcecff!important;border:0!important;font:12px/1.35 system-ui,sans-serif!important;overflow-wrap:anywhere}'+
+  'body.jt-def-guided .projection-mode #v34requests p,body.jt-def-guided .projection-mode #v34requests span,body.jt-def-guided .projection-mode #v34requests b{color:#dcecff!important}'+
+  '#jtDefNextPanel[hidden],#jtDefProgress[hidden],#jtDefNextPanel button[hidden]{display:none!important}'+
+  '#jtDefNextPanel{position:sticky;top:0;z-index:3;flex:none;min-width:0;background:#091b30;border:2px solid #ffd766;border-radius:4px;padding:8px;box-shadow:0 3px 9px #0007}'+
+  '#jtDefNextPanel .jt-def-heading{font:900 13px/1.3 Consolas,monospace;color:#ffd766;text-align:center;margin:0 0 8px}'+
+  'body.jokoa-irekita .projection-mode #jtDefNextPanel #jtDefNextAction{display:block;width:100%;margin:0!important;min-height:52px;padding:9px 5px!important;border:2px solid #fff4aa!important;border-radius:4px!important;color:#071225!important;background:#ffe000!important;box-shadow:0 0 8px #ffd70066!important;text-shadow:none!important;font:900 clamp(12px,1.05vw,16px)/1.25 Consolas,monospace!important;white-space:normal!important;cursor:pointer}'+
+  'body.jokoa-irekita .projection-mode #jtDefNextPanel #jtDefNextAction:disabled{background:#344a5d!important;color:#e0e9f4!important;border-color:#7890a6!important;opacity:1!important;cursor:not-allowed!important;box-shadow:none!important}'+
+  'body.jokoa-irekita .projection-mode #jtDefNextPanel #jtDefSecondaryAction{width:100%;min-height:32px;margin:6px 0 0!important;padding:5px!important;font:800 11px/1.3 Consolas,monospace!important;white-space:normal!important;border-color:#5ac2ff!important;background:#123d62!important;color:#edfaff!important;box-shadow:none!important}'+
+  '#jtDefNextHint{color:#d4e4f3!important;font:12px/1.4 system-ui,sans-serif!important;margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}'+
+  '#jtDefProgress{flex:none;display:grid;gap:3px;margin:0;padding:0;list-style:none}'+
+  '#jtDefProgress li{display:flex;align-items:center;gap:7px;min-height:23px;border-left:3px solid #38536a;padding:3px 7px;font:12px/1.25 system-ui,sans-serif;color:#9eb3c9;background:transparent}'+
+  '#jtDefProgress li[data-state="done"]{color:#8ce4b5;border-color:#54e6aa}'+
+  '#jtDefProgress li[data-state="current"]{color:#ffd766;border-color:#ffd766;background:#2c2b21;font-weight:800}'+
+  '#jtDefProgress .jt-def-symbol{width:16px;flex:none;text-align:center}'+
+  '#jtDefNextPanel button:focus-visible{outline:2px solid #fff!important;outline-offset:3px}';
+  d.head.append(css);
+  const box=d.createElement('section');box.id='jtDefNextPanel';box.hidden=true;
+  box.setAttribute('aria-label','Hurrengo pausoa');
+  box.innerHTML='<div class="jt-def-heading">HURRENGO PAUSOA</div><button id="jtDefNextAction" type="button" disabled></button><button id="jtDefSecondaryAction" type="button" hidden></button><p id="jtDefNextHint" role="status" aria-live="polite"></p>';
+  nav.prepend(box);
+  const list=d.createElement('ol');list.id='jtDefProgress';list.hidden=true;
+  list.setAttribute('aria-label','Jokoaren faseak');
+  const labels=['Hasiera','Definizioak','1. bozketa · 4','2. bozketa · 2','3. bozketa · 1','Hobekuntzak','Azken bozketa','Amaiera'];
+  labels.forEach(label=>{
+   const li=d.createElement('li'),symbol=d.createElement('span'),name=d.createElement('span');
+   symbol.className='jt-def-symbol';symbol.setAttribute('aria-hidden','true');name.textContent=label;
+   li.append(symbol,name);list.append(li);
+  });
+  const title=nav.querySelector('h2');title.after(list);
+  ids.forEach(id=>el(id).classList.add('jt-def-original-action'));
+  const otherTitle=nav.querySelector('.teacher-only h3');
+  const main=el('jtDefNextAction'),secondary=el('jtDefSecondaryAction'),hint=el('jtDefNextHint');
+  let activeMain='',activeSecondary='',queued=false,enabled=false;
+  const text=(node,value)=>{if(node.textContent!==value)node.textContent=value};
+  const shown=id=>el(id).style.display!=='none'&&!el(id).hidden;
+  const voting=(reveal,close,stage)=>el(close).disabled?{main:reveal,stage}:{main:close,secondary:reveal,stage};
+  function current(){
+   if(!el('v44reportbox').classList.contains('v34hide'))return {main:'v44download',stage:7};
+   if(el('v39controls').classList.contains('v34hide'))return {main:'v38open',stage:0};
+   if(shown('v39start'))return {main:'v39start',stage:1};
+   if(shown('v39reveal'))return voting('v39reveal','v39close',2);
+   if(shown('v40start'))return {main:'v40start',stage:3};
+   if(shown('v40reveal'))return voting('v40reveal','v40close',3);
+   if(shown('v41start'))return {main:'v41start',stage:4};
+   if(shown('v41reveal'))return voting('v41reveal','v41close',4);
+   if(shown('v42start'))return {main:'v42start',stage:5};
+   if(shown('v43start'))return {main:'v43start',secondary:shown('v42reveal')?'v42reveal':'',stage:5};
+   if(shown('v43reveal'))return voting('v43reveal','v43close',6);
+   return {main:'',stage:-1};
+  }
+  function sync(){
+   const live=scene.classList.contains('projection-mode')&&d.body.classList.contains('jokoa-irekita')&&el('v38open').parentElement===nav&&!el('v38teacherbox').classList.contains('v34hide');
+   const state=live?current():null;
+   enabled=!!(state&&state.main);
+   d.body.classList.toggle('jt-def-guided',enabled);
+   box.hidden=!enabled;list.hidden=!enabled;
+   if(!enabled)return;
+   if(otherTitle&&otherTitle.firstChild?.nodeType===3&&otherTitle.firstChild.textContent.trim()!=='BESTE KONTROLAK')otherTitle.firstChild.textContent='BESTE KONTROLAK ';
+   activeMain=state.main;activeSecondary=state.secondary||'';
+   const source=el(activeMain),extra=activeSecondary?el(activeSecondary):null;
+   text(main,source.textContent.trim());main.disabled=source.disabled;
+   secondary.hidden=!extra;
+   if(extra){text(secondary,extra.textContent.trim());secondary.disabled=extra.disabled;}
+   const writeHint=el('v38teacherhint').textContent.trim(),roundHint=el('v39hint')?.textContent.trim()||'';
+   const message=el('v34message')?.textContent.trim()||'';
+   let note=state.stage===0?writeHint:state.stage===1?[writeHint,roundHint].filter(Boolean).join('\n'):roundHint;
+   if(state.stage===7)note=[roundHint,el('v44status')?.textContent.trim()].filter(Boolean).join('\n');
+   if(/^Errorea:/i.test(message)&&!note.includes(message))note=[note,message].filter(Boolean).join('\n');
+   text(hint,note);
+   [...list.children].forEach((li,i)=>{
+    const status=i<state.stage||state.stage===7?'done':i===state.stage?'current':'pending';
+    if(li.dataset.state!==status)li.dataset.state=status;
+    if(i===state.stage)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current');
+    text(li.firstElementChild,status==='done'?'✓':status==='current'?'●':'○');
+   });
+  }
+  function forward(id){
+   if(!enabled||!id)return;
+   const source=el(id);
+   if(source&&!source.disabled&&source.isConnected)source.click();
+  }
+  main.addEventListener('click',()=>forward(activeMain));
+  secondary.addEventListener('click',()=>forward(activeSecondary));
+  function queue(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;sync()});}
+  const ob=new MutationObserver(records=>{
+   if(records.some(r=>!box.contains(r.target)&&!list.contains(r.target)))queue();
+  });
+  ob.observe(nav,{childList:true,subtree:true,attributes:true,attributeFilter:['class','style','disabled','hidden'],characterData:true});
+  ob.observe(scene,{attributes:true,attributeFilter:['class']});
+  ob.observe(d.body,{attributes:true,attributeFilter:['class']});
+  const message=el('v34message');if(message)ob.observe(message,{childList:true,characterData:true,subtree:true});
+  sync();
+ }
+ frame.addEventListener('load',attach);
+ attach();
+})();
