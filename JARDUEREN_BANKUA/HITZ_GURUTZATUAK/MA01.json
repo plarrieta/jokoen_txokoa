@@ -1,0 +1,526 @@
+{
+  "unitCode": "MA01",
+  "unitTitle": "ZENBAKI ARRUNTAK, OSOAK ETA HAMARTARRAK",
+  "rows": [
+    [
+      "ABAKOA",
+      "Kontuak egiteko ale mugikorrak dituen tresna."
+    ],
+    [
+      "ABSOLUTUA",
+      "Zenbaki baten zerorainoko distantzia adierazten duen balioaren izenondoa."
+    ],
+    [
+      "ALDAGAIA",
+      "Balio desberdinak har ditzakeen sinbolo edo magnitudea."
+    ],
+    [
+      "ALDERANTZIZKOA",
+      "Zenbaki ez-nulu batekin biderkatuta bat ematen duen zenbakia."
+    ],
+    [
+      "ALTUERA",
+      "Erreferentzia-maila batekiko distantzia bertikala."
+    ],
+    [
+      "ARRAZIONALA",
+      "Bi zenbaki osoren zatidura moduan adieraz daitekeen zenbakia, izendatzailea zero ez bada."
+    ],
+    [
+      "ARRAZOIA",
+      "Bi kantitateen arteko zatidura."
+    ],
+    [
+      "ARRUNTA",
+      "Zenbatzeko erabiltzen den zenbaki naturala."
+    ],
+    [
+      "AURKAKOA",
+      "Beste zenbaki baten balio absolutu bera baina kontrako zeinua duen zenbakia; zeroaren kasuan, zero bera."
+    ],
+    [
+      "AURREKOA",
+      "Zenbaki oso bati bat kentzean lortzen den zenbakia."
+    ],
+    [
+      "AURREPERIODOA",
+      "Hamartar periodiko nahasi batean koma eta periodoaren arteko zifra multzoa."
+    ],
+    [
+      "BAKOITIA",
+      "Bi zenbakiaz hondarrik gabe zatitu ezin den zenbaki osoa."
+    ],
+    [
+      "BALIOA",
+      "Zenbaki edo adierazpen baten zenbakizko emaitza."
+    ],
+    [
+      "BALIOKIDEA",
+      "Beste adierazpen edo zenbaki baten balio bera duena."
+    ],
+    [
+      "BANAKETA",
+      "Kantitate bat zatitan edo multzotan bereizteko ekintza."
+    ],
+    [
+      "BANAKORTASUNA",
+      "Biderketa batuketaren edo kenketaren gainean banatzeko propietatea."
+    ],
+    [
+      "BATUGAIA",
+      "Batuketa batean batzen diren zenbakietako bakoitza."
+    ],
+    [
+      "BATUKETA",
+      "Bi zenbaki edo gehiago batu eta guztizkoa kalkulatzeko eragiketa."
+    ],
+    [
+      "BATURA",
+      "Batuketa baten emaitza."
+    ],
+    [
+      "BEHERAKORRA",
+      "Balioak handitik txikira antolatuta dituen zerrendari dagokiona."
+    ],
+    [
+      "BERDINTASUNA",
+      "Bi adierazpenek balio bera dutela adierazten duen erlazioa."
+    ],
+    [
+      "BERREKETA",
+      "Zenbaki baten berretura kalkulatzeko eragiketa."
+    ],
+    [
+      "BERRETURA",
+      "Berreketa baten emaitza."
+    ],
+    [
+      "BIDERKADURA",
+      "Biderketaren emaitza."
+    ],
+    [
+      "BIDERKAGAIA",
+      "Biderketa bateko eragigaiari ematen zaion izena."
+    ],
+    [
+      "BIDERKETA",
+      "Bi faktore edo gehiagoren biderkadura kalkulatzeko eragiketa."
+    ],
+    [
+      "BIKOITASUNA",
+      "Zenbaki oso bat bikoitia izateko propietatea."
+    ],
+    [
+      "BIKOITIA",
+      "Bi zenbakiaz hondarrik gabe zatitu daitekeen zenbaki osoa."
+    ],
+    [
+      "BILIOIA",
+      "Milioi bat milioi, eskala luzean."
+    ],
+    [
+      "BIRIBILTZEA",
+      "Zenbaki bat eskatutako posizioko balio hurbilenera ordezkatzea."
+    ],
+    [
+      "BITARRA",
+      "Zeroa eta bata erabiliz zenbakiak adierazten dituen sistemari dagokiona."
+    ],
+    [
+      "DATUA",
+      "Problema batean ematen den informazio edo balioa."
+    ],
+    [
+      "DESBERDINTASUNA",
+      "Bi balioren arteko handiago edo txikiago izatearen erlazioa."
+    ],
+    [
+      "DESKONPOSIZIOA",
+      "Zenbaki konposatu bat faktore lehenen biderkadura gisa adieraztea."
+    ],
+    [
+      "EHUN",
+      "Hamar bider hamar."
+    ],
+    [
+      "EHUNEKOA",
+      "Zenbaki oso baten eskuinetik hirugarren posizioa, ehun unitate adierazten dituena."
+    ],
+    [
+      "EHUNENA",
+      "Unitate baten ehun zati berdinetako bakoitza."
+    ],
+    [
+      "ELEMENTUA",
+      "Multzo bateko kideetako bakoitza."
+    ],
+    [
+      "ELKARKORTASUNA",
+      "Eragigaiak modu desberdinetan taldekatuta emaitza bera mantentzeko propietatea."
+    ],
+    [
+      "EMAITZA",
+      "Kalkulu edo eragiketa bat egin ondoren lortutako balioa."
+    ],
+    [
+      "ERAGIKETA",
+      "Zenbaki bat edo gehiago erabiliz emaitza lortzeko kalkulu-araua."
+    ],
+    [
+      "EREDUA",
+      "Zenbakien edo eragiketen antolaketa arautua."
+    ],
+    [
+      "ERRENKADA",
+      "Taulako datuen antolaketa horizontala."
+    ],
+    [
+      "ERREPIKAPENA",
+      "Eragiketa edo elementu bat berriro agertzea edo egitea."
+    ],
+    [
+      "ERROMATARRA",
+      "I, V, X, L, C, D eta M ikurrak erabiltzen dituen zenbaki-sistemari dagokiona."
+    ],
+    [
+      "ERROREA",
+      "Balio zehatzaren eta hurbilduaren arteko aldea."
+    ],
+    [
+      "ESTIMAZIOA",
+      "Emaitza baten gutxi gorabeherako kalkulua."
+    ],
+    [
+      "EUROA",
+      "Espainian eta euroguneko herrialdeetan erabiltzen den diru-unitatea."
+    ],
+    [
+      "FAKTOREA",
+      "Biderketa baten osagaia, bereziki zenbaki bat faktore lehenetan deskonposatzean erabiltzen den izena."
+    ],
+    [
+      "FINITUA",
+      "Hamartar-zifra kopuru mugatua duen zenbakiari dagokiona."
+    ],
+    [
+      "FORMULA",
+      "Magnitude edo zenbakien arteko erlazioa adierazten duen adierazpen matematikoa."
+    ],
+    [
+      "GORAKORRA",
+      "Balioak txikitik handira antolatuta dituen zerrendari dagokiona."
+    ],
+    [
+      "GRAFIKOA",
+      "Zenbakizko datuak edo erlazioak irudi bidez adierazteko modua."
+    ],
+    [
+      "HAMAR",
+      "Posizio-sistema hamartarraren oinarria."
+    ],
+    [
+      "HAMARREKOA",
+      "Zenbaki oso baten eskuinetik bigarren posizioa, hamar unitate adierazten dituena."
+    ],
+    [
+      "HAMARRENA",
+      "Unitate bat hamar zati berdinetan banatzean lortzen den zatia."
+    ],
+    [
+      "HAMARTARRA",
+      "Koma bidez zati osoa eta hamartar-zatia bereiziz adieraz daitekeen zenbakia."
+    ],
+    [
+      "HONDARRA",
+      "Zatiketa euklidearrean zatitu gabe geratzen den kantitatea."
+    ],
+    [
+      "HURBILKETA",
+      "Balio zehatz baten ordez nahikoa hurbil dagoen balioa erabiltzea."
+    ],
+    [
+      "INFINITUA",
+      "Amaierarik ez duen zenbaki edo prozesu multzoari dagokiona."
+    ],
+    [
+      "IRABAZIA",
+      "Sarrerak gastuak baino handiagoak direnean geratzen den diru kopurua."
+    ],
+    [
+      "KALKULAGAILUA",
+      "Zenbakizko kalkuluak egiteko tresna."
+    ],
+    [
+      "KALKULUA",
+      "Zenbakizko emaitza lortzeko egiten den prozesua."
+    ],
+    [
+      "KARDINALA",
+      "Multzo bateko elementu kopurua adierazten duen zenbakia."
+    ],
+    [
+      "KARRATUA",
+      "Zenbaki bat bere buruaz biderkatuta lortzen den balioa."
+    ],
+    [
+      "KENDURA",
+      "Kenketa baten emaitza."
+    ],
+    [
+      "KENKETA",
+      "Zenbaki bati beste bat kentzeko eragiketa."
+    ],
+    [
+      "KENKIZUNA",
+      "Kenketa batean beste zenbakia kentzen zaion zenbakia."
+    ],
+    [
+      "KENTZAILEA",
+      "Kenketa batean kenkizunari kentzen zaion zenbakia."
+    ],
+    [
+      "KOMA",
+      "Zenbaki hamartar baten zati osoa eta hamartar-zatia bereizten dituen ikurra."
+    ],
+    [
+      "KOMUNA",
+      "Zenbaki batzuek partekatzen duten zatitzaile edo multiploari dagokiona."
+    ],
+    [
+      "KONPARAZIOA",
+      "Zenbakien arteko berdintasuna edo ordena aztertzea."
+    ],
+    [
+      "KONPOSATUA",
+      "Bi zatitzaile positibo baino gehiago dituen zenbaki naturala."
+    ],
+    [
+      "KONSTANTEA",
+      "Aztertutako egoeran balioa aldatzen ez duen kantitatea."
+    ],
+    [
+      "KOPURUA",
+      "Zenbat elementu edo unitate dauden adierazten duen kantitatea."
+    ],
+    [
+      "KUBOA",
+      "Zenbaki bat hirugarren berreturara jasotzean lortzen den balioa."
+    ],
+    [
+      "LEHENA",
+      "Bat baino handiagoa den eta bi zatitzaile positibo baino ez dituen zenbaki naturala."
+    ],
+    [
+      "LEHENTASUNA",
+      "Eragiketa konbinatuetan zein kalkulu lehenago egin behar den ezartzen duen ordena."
+    ],
+    [
+      "MAXIMOA",
+      "Multzo bateko baliorik handiena."
+    ],
+    [
+      "MILA",
+      "Hamar bider ehun."
+    ],
+    [
+      "MILAKOA",
+      "Zenbaki oso baten eskuinetik laugarren posizioa, mila unitate adierazten dituena."
+    ],
+    [
+      "MILARENA",
+      "Unitate baten mila zati berdinetako bakoitza."
+    ],
+    [
+      "MILIOIA",
+      "Mila bider mila unitate, 10 ber 6."
+    ],
+    [
+      "MINIMOA",
+      "Multzo bateko baliorik txikiena."
+    ],
+    [
+      "MOZKETA",
+      "Zehaztutako posizioaren ondorengo zifrak kentzea, aurrekoak aldatu gabe."
+    ],
+    [
+      "MULTIPLOA",
+      "Zenbaki bat oso batez biderkatuta lortzen den zenbakia."
+    ],
+    [
+      "MULTZOA",
+      "Ezaugarri jakin batez bildutako elementuen bilduma."
+    ],
+    [
+      "MUTURRA",
+      "Tarte edo segmentu baten hasierako edo amaierako puntua."
+    ],
+    [
+      "NAHASIA",
+      "Periodoaren aurretik errepikatzen ez diren hamartar-zifrak dituen zenbakiari dagokiona."
+    ],
+    [
+      "NEGATIBOA",
+      "Zero baino txikiagoa den zenbakia."
+    ],
+    [
+      "NEUTROA",
+      "Eragiketa batean beste eragigaiaren balioa aldatzen ez duen elementua."
+    ],
+    [
+      "ONDOKOA",
+      "Zenbaki oso bati bat gehitzean lortzen den zenbakia."
+    ],
+    [
+      "ORDENA",
+      "Zenbakiak txikienetik handienera edo alderantziz antolatzeko erlazioa."
+    ],
+    [
+      "ORDINALA",
+      "Elementu batek ordena batean duen tokia adierazten duen zenbakia."
+    ],
+    [
+      "OSOA",
+      "Z multzoko zenbakia, zati hamartarrik gabea."
+    ],
+    [
+      "OSOTASUNA",
+      "Zatiek osatzen duten guztia."
+    ],
+    [
+      "PARENTESIA",
+      "Eragiketa edo adierazpen bat taldekatzen duen ikurra."
+    ],
+    [
+      "PERIODIKOA",
+      "Zifra-segida bat amaierarik gabe errepikatzen duen hamartarrari dagokiona."
+    ],
+    [
+      "PERIODOA",
+      "Hamartar periodiko batean etengabe errepikatzen den zifra multzo laburrena."
+    ],
+    [
+      "POSITIBOA",
+      "Zero baino handiagoa den zenbakia."
+    ],
+    [
+      "POSIZIOA",
+      "Zifra batek zenbakiaren idazkeran duen lekua."
+    ],
+    [
+      "PROBLEMA",
+      "Datuak erabiliz eta arrazoituz ebatzi beharreko galdera."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi arrazoiren arteko berdintza."
+    ],
+    [
+      "PURUA",
+      "Koma ondoko lehen zifratik periodoa hasten duen hamartarrari dagokiona."
+    ],
+    [
+      "SAKONERA",
+      "Erreferentzia-maila batetik beherako distantzia."
+    ],
+    [
+      "SALDOA",
+      "Diru-sarreren eta irteeren arteko diferentzia."
+    ],
+    [
+      "SINPLIFIKAZIOA",
+      "Adierazpen bat forma baliokide errazagoan ematea."
+    ],
+    [
+      "SOLUZIOA",
+      "Problema bateko baldintzak betetzen dituen emaitza."
+    ],
+    [
+      "TARTEA",
+      "Bi mugaren arteko zenbakien multzoa, muturrak barne edo kanpo utzita."
+    ],
+    [
+      "TAULA",
+      "Datuak errenkada eta zutabeetan antolatzeko egitura."
+    ],
+    [
+      "TENPERATURA",
+      "Balio positiboak eta negatiboak izan ditzakeen magnitude fisikoa."
+    ],
+    [
+      "TRUKAKORTASUNA",
+      "Eragigaiak ordenaz aldatuta emaitza bera mantentzen duen propietatea."
+    ],
+    [
+      "UNITATEA",
+      "Zenbaki oso baten eskuineko lehen posizioari dagokion balioa."
+    ],
+    [
+      "ZATIDURA",
+      "Zatiketaren emaitza."
+    ],
+    [
+      "ZATIGARRIA",
+      "Beste zenbaki ez-nulu batez hondarrik gabe zatitu daitekeen zenbakia."
+    ],
+    [
+      "ZATIGARRITASUNA",
+      "Zenbaki oso bat beste oso ez-nulu batez hondarrik gabe zatitzeko propietatea."
+    ],
+    [
+      "ZATIKETA",
+      "Zenbaki bat beste zenbaki ez-nulu batez zatitzeko eragiketa."
+    ],
+    [
+      "ZATIKIZUNA",
+      "Zatiketa batean zatitu beharreko zenbakia."
+    ],
+    [
+      "ZATITZAILEA",
+      "Zatiketa batean zatikizuna zatitzeko erabiltzen den zenbakia."
+    ],
+    [
+      "ZEHAZTASUNA",
+      "Kalkulu edo neurketa bat balio zehatzera hurbiltzeko maila."
+    ],
+    [
+      "ZEINUA",
+      "Zenbaki baten positibotasuna edo negatibotasuna adierazten duen ikurra."
+    ],
+    [
+      "ZENBAKETA",
+      "Multzo bateko elementuen kopurua zehazteko prozesua."
+    ],
+    [
+      "ZENBAKIA",
+      "Kantitatea, ordena edo balioa adierazteko erabiltzen den objektu matematikoa."
+    ],
+    [
+      "ZENBAKIKUNTZA",
+      "Zenbakiak ikur eta arauen bidez adierazteko sistema."
+    ],
+    [
+      "ZENTIMOA",
+      "Euro baten ehunena."
+    ],
+    [
+      "ZEROA",
+      "Kantitaterik eza adierazten duen eta positiboa ez negatiboa ez den zenbakia."
+    ],
+    [
+      "ZIFRA",
+      "Zenbakiak idazteko erabiltzen diren 0tik 9ra bitarteko ikurretako bakoitza."
+    ],
+    [
+      "ZORRA",
+      "Beste norbaiti itzuli beharreko diru kopurua."
+    ],
+    [
+      "ZUTABEA",
+      "Taulako datuen antolaketa bertikala."
+    ],
+    [
+      "ZUZENA",
+      "Zenbakiak ordenan kokatzeko erabiltzen den lerro geometrikoa."
+    ]
+  ]
+}
