@@ -1,0 +1,462 @@
+{
+  "unitCode": "FK01",
+  "unitTitle": "MATERIAREN PROPIETATEAK",
+  "rows": [
+    [
+      "AIREA",
+      "Atmosferan dagoen gas-nahastea, masa duena eta espazioa hartzen duena."
+    ],
+    [
+      "ALDAGAIA",
+      "Balio desberdinak har ditzakeen magnitudea."
+    ],
+    [
+      "ALTUERA",
+      "Oinarritik goiko muturrerainoko distantzia."
+    ],
+    [
+      "ALUMINIOA",
+      "Dentsitate nahiko txikiko metal arina, latetan maiz erabiltzen dena."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "AZALERA",
+      "Gainazal baten hedadura neurtzen duen magnitudea."
+    ],
+    [
+      "BALANTZA",
+      "Gorputz baten masa neurtzeko tresna."
+    ],
+    [
+      "BEHAKETA",
+      "Fenomeno baten ezaugarriak arretaz jasotzea."
+    ],
+    [
+      "BEIRA",
+      "Material solido amorfoa, sarritan gardena."
+    ],
+    [
+      "BIHURKETA",
+      "Magnitude bat beste unitate baliokide batean adieraztea."
+    ],
+    [
+      "BISKOSITATEA",
+      "Fluido batek isurtzeari egiten dion erresistentzia."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputz batek espazioan hartzen duen lekua."
+    ],
+    [
+      "BULTZADA",
+      "Fluidoak murgildutako gorputz bati gorantz egiten dion indarra."
+    ],
+    [
+      "BURDINA",
+      "Fe ikurra duen metala."
+    ],
+    [
+      "BURETA",
+      "Likidoaren bolumen aldakorra zehaztasunez emateko tresna graduatua."
+    ],
+    [
+      "DATUA",
+      "Neurketa edo behaketa baten emaitza."
+    ],
+    [
+      "DENBORA",
+      "Gertaeren iraupena neurtzeko magnitudea."
+    ],
+    [
+      "DENTSITATEA",
+      "Masaren eta bolumenaren arteko zatidura."
+    ],
+    [
+      "DEZILITROA",
+      "Litro baten hamarrena."
+    ],
+    [
+      "DEZIMETROA",
+      "Metro baten hamarrena."
+    ],
+    [
+      "DINAMOMETROA",
+      "Indarra neurtzeko tresna."
+    ],
+    [
+      "DISOLBAGARRIA",
+      "Disolbatzaile jakin batean disolba daitekeena."
+    ],
+    [
+      "DISTIRA",
+      "Gainazal batek argia islatzeko duen ezaugarria."
+    ],
+    [
+      "DUKTILITATEA",
+      "Material bat hautsi gabe hari bihurtzeko gaitasuna."
+    ],
+    [
+      "EGURRA",
+      "Zuhaitzen enborretik lortutako material naturala."
+    ],
+    [
+      "ELASTIKOTASUNA",
+      "Deformatu ondoren hasierako forma berreskuratzeko gaitasuna."
+    ],
+    [
+      "EROANKORTASUNA",
+      "Material batek beroa edo korronte elektrikoa transmititzeko duen gaitasuna."
+    ],
+    [
+      "ERREFERENTZIA",
+      "Neurketa bat alderatzeko erabiltzen den balioa."
+    ],
+    [
+      "ERREGELA",
+      "Luzerak neurtzeko eskala duen tresna zuzena."
+    ],
+    [
+      "ERREGULARRA",
+      "Neurri geometrikoen bidez bolumena erraz kalkula daitekeen forma duena."
+    ],
+    [
+      "ERREPIKAPENA",
+      "Neurketa bera berriz egitea, emaitzen aldakortasuna aztertzeko."
+    ],
+    [
+      "ERROREA",
+      "Neurtutako balioaren eta erreferentziazko balioaren arteko aldea."
+    ],
+    [
+      "ESFERA",
+      "Puntu guztiek zentrotik distantzia bera duten gainazalak mugatutako gorputza."
+    ],
+    [
+      "ESKALA",
+      "Neurketa-tresnako marken sistema ordenatua."
+    ],
+    [
+      "ESPERIMENTUA",
+      "Hipotesia baldintza kontrolatuetan egiaztatzeko prozedura."
+    ],
+    [
+      "ESTIMAZIOA",
+      "Balio baten gutxi gorabeherako kalkulua."
+    ],
+    [
+      "FLOTATZEA",
+      "Gorputz bat fluido baten gainazalean mantentzea."
+    ],
+    [
+      "FLUIDOA",
+      "Isur daitekeen substantzia, likidoa edo gasa."
+    ],
+    [
+      "FORMA",
+      "Gorputz baten kanpoko geometria."
+    ],
+    [
+      "GARDENTASUNA",
+      "Argia zeharkatzen uzteko gaitasuna."
+    ],
+    [
+      "GASA",
+      "Forma eta bolumen finkorik gabeko egoera."
+    ],
+    [
+      "GOGORTASUNA",
+      "Material batek urradurari aurre egiteko duen erresistentzia."
+    ],
+    [
+      "GOMA",
+      "Elastikotasun handiko materiala."
+    ],
+    [
+      "GORPUTZA",
+      "Materiaren zati mugatua."
+    ],
+    [
+      "GRABITATEA",
+      "Masa duten gorputzen arteko erakarpen-interakzioa."
+    ],
+    [
+      "GRAFIKOA",
+      "Datuak irudi bidez adierazteko modua."
+    ],
+    [
+      "GRAMOA",
+      "Kilogramo baten milarena den masa-unitatea."
+    ],
+    [
+      "HARRIA",
+      "Masa eta bolumena dituen material natural solidoaren adibidea."
+    ],
+    [
+      "HAUSKORTASUNA",
+      "Materiala deformazio plastiko handirik gabe hausteko joera."
+    ],
+    [
+      "HIPOTESIA",
+      "Esperimentuaren bidez egiazta daitekeen behin-behineko azalpena."
+    ],
+    [
+      "HONDORATZEA",
+      "Gorputz bat fluido baten barruan beherantz joatea."
+    ],
+    [
+      "IRREGULARTASUNA",
+      "Gorputz baten formak geometria erregularrik ez izatearen ezaugarria."
+    ],
+    [
+      "ISOLAMENDUA",
+      "Beroaren edo elektrizitatearen transmisioa oztopatzeko ekintza."
+    ],
+    [
+      "ISOLATZAILEA",
+      "Beroaren edo elektrizitatearen transmisioa zailtzen duen materiala."
+    ],
+    [
+      "KALIBRAZIOA",
+      "Tresna baten adierazpena erreferentziazko balioekin alderatzea."
+    ],
+    [
+      "KELVINA",
+      "Tenperatura termodinamikoaren SIko unitatea."
+    ],
+    [
+      "KILOGRAMOA",
+      "Nazioarteko Sistemako masa-unitatea."
+    ],
+    [
+      "KILOMETROA",
+      "Mila metroren baliokidea den luzera-unitatea."
+    ],
+    [
+      "KOBREA",
+      "Cu ikurra duen metal eroale ona."
+    ],
+    [
+      "KOLOREA",
+      "Argiaren xurgapenarekin eta islapenarekin lotutako propietate optikoa."
+    ],
+    [
+      "KRONOMETROA",
+      "Denbora-tarteak neurtzeko tresna."
+    ],
+    [
+      "KUBOA",
+      "Sei aurpegi karratu berdin dituen gorputz geometrikoa."
+    ],
+    [
+      "LIKIDOA",
+      "Bolumen propioa duen eta ontziaren forma hartzen duen materiaren egoera."
+    ],
+    [
+      "LITROA",
+      "Dezimetro kubiko baten baliokidea den bolumen-unitatea."
+    ],
+    [
+      "LUZERA",
+      "Bi punturen arteko distantzia neurtzen duen magnitudea."
+    ],
+    [
+      "MAGNETISMOA",
+      "Imanek eta korronteek eragindako fenomenoen multzoa."
+    ],
+    [
+      "MAGNITUDE",
+      "Neurtu eta zenbakiz adieraz daitekeen propietatea."
+    ],
+    [
+      "MALGUTASUNA",
+      "Material bat hautsi gabe tolesteko gaitasuna."
+    ],
+    [
+      "MASA",
+      "Gorputz batek duen materia-kantitatearen neurria."
+    ],
+    [
+      "MATERIA",
+      "Masa duen eta espazioa hartzen duen guztia."
+    ],
+    [
+      "MATERIALA",
+      "Objektuak osatzeko erabiltzen den materia mota."
+    ],
+    [
+      "MATRAZEA",
+      "Laborategiko ontzia, disoluzioak prestatzeko edo gordetzeko erabilia."
+    ],
+    [
+      "MENISKOA",
+      "Ontzi batean dagoen likidoaren gainazal kurbatua."
+    ],
+    [
+      "METALA",
+      "Beroa eta elektrizitatea oro har ondo eroaten dituen materiala."
+    ],
+    [
+      "METROA",
+      "Luzeraren SIko unitatea."
+    ],
+    [
+      "MILIGRAMOA",
+      "Gramo baten milarena."
+    ],
+    [
+      "MILILITROA",
+      "Litro baten milarena."
+    ],
+    [
+      "MILIMETROA",
+      "Metro baten milarena."
+    ],
+    [
+      "MOLEKULA",
+      "Lotura kimikoz elkartutako atomo multzoa."
+    ],
+    [
+      "NEURKETA",
+      "Magnitude baten balioa unitate batekin alderatuz zehazteko prozesua."
+    ],
+    [
+      "NEWTONA",
+      "Nazioarteko Sistemako indar-unitatea."
+    ],
+    [
+      "ONTZIA",
+      "Likido bat gordetzeko erabiltzen den edukiontzia."
+    ],
+    [
+      "OPAKUTASUNA",
+      "Argia zeharkatzen ez uzteko ezaugarria."
+    ],
+    [
+      "OXIGENOA",
+      "Airearen osagaietako bat den gas-elementua, O ikurra duena."
+    ],
+    [
+      "PARTIKULA",
+      "Materia osatzen duen unitate mikroskopikoa."
+    ],
+    [
+      "PERIMETROA",
+      "Irudi lau baten mugaren luzera."
+    ],
+    [
+      "PIPETA",
+      "Likido-bolumen txikiak neurtu eta transferitzeko tresna."
+    ],
+    [
+      "PISUA",
+      "Grabitateak gorputz bati eragiten dion indarra."
+    ],
+    [
+      "PLASTIKOA",
+      "Polimeroetan oinarritutako material mota."
+    ],
+    [
+      "PLASTIKOTASUNA",
+      "Deformatu ondoren forma berria mantentzeko gaitasuna."
+    ],
+    [
+      "POROSITATEA",
+      "Material batek hutsuneak edo poroak edukitzeko ezaugarria."
+    ],
+    [
+      "PRISMA",
+      "Bi oinarri poligonal paralelo eta berdin dituen gorputza."
+    ],
+    [
+      "PROBETA",
+      "Likidoen bolumena neurtzeko eskala graduatua duen tresna zilindrikoa."
+    ],
+    [
+      "PROPIETATEA",
+      "Materia edo material bat deskribatzeko erabil daitekeen ezaugarria."
+    ],
+    [
+      "SEGUNDOA",
+      "Denboraren SIko unitatea."
+    ],
+    [
+      "SISTEMA",
+      "Aztergai hautatutako materiaren zatia edo unitateen multzo antolatua."
+    ],
+    [
+      "SOLIDOA",
+      "Forma eta bolumen propioak mantentzen dituen materiaren egoera."
+    ],
+    [
+      "SUBSTANTZIA",
+      "Osaera kimiko jakina duen materia mota."
+    ],
+    [
+      "TARA",
+      "Edukia kenduta, ontzi hutsaren masa."
+    ],
+    [
+      "TAULA",
+      "Datuak errenkada eta zutabeetan antolatzeko modua."
+    ],
+    [
+      "TENPERATURA",
+      "Gorputz baten egoera termikoa adierazten duen magnitudea."
+    ],
+    [
+      "TERMOMETROA",
+      "Tenperatura neurtzeko tresna."
+    ],
+    [
+      "TONA",
+      "Mila kilogramoren baliokidea den masa-unitatea."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude bera neurtzeko erreferentzia gisa erabiltzen den kantitate estandarra."
+    ],
+    [
+      "URA",
+      "Dentsitatea gutxi gorabehera 1 g/cm³ duen likido arrunta, baldintza jakinetan."
+    ],
+    [
+      "URPERATZEA",
+      "Gorputz bat likido baten barruan sartzea."
+    ],
+    [
+      "XAFLAKORTASUNA",
+      "Material bat xafla mehe bihurtzeko gaitasuna."
+    ],
+    [
+      "XURGAPENA",
+      "Material batek beste substantzia bat bere barnean hartzea."
+    ],
+    [
+      "ZABALERA",
+      "Objektu baten zeharkako neurria."
+    ],
+    [
+      "ZATIDURA",
+      "Zatiketa baten emaitza; masa bolumenarekin zatitzean dentsitatea lortzen da."
+    ],
+    [
+      "ZEHAZTASUNA",
+      "Neurketaren emaitza erreferentziazko baliora hurbiltzeko ezaugarria."
+    ],
+    [
+      "ZENTIMETROA",
+      "Metro baten ehunena."
+    ],
+    [
+      "ZILINDROA",
+      "Bi oinarri zirkular paralelo dituen gorputz geometrikoa."
+    ],
+    [
+      "ZURRUNTASUNA",
+      "Deformazioari aurre egiteko gaitasuna."
+    ]
+  ]
+}
