@@ -1,0 +1,410 @@
+{
+  "unitCode": "BG07",
+  "unitTitle": "GIZA UGALKETA",
+  "rows": [
+    [
+      "AMNIOIA",
+      "Enbrioia eta fetua inguratzen dituen mintza."
+    ],
+    [
+      "ANIZTASUNA",
+      "Pertsonen ezaugarri eta bizipen desberdinen multzoa."
+    ],
+    [
+      "ANTISORGAILUA",
+      "Haurdunaldia saihesteko erabiltzen den metodo edo gailua."
+    ],
+    [
+      "ANTZUTASUNA",
+      "Ugalketa biologikoa lortzeko ezintasunarekin lotutako egoera."
+    ],
+    [
+      "BAGINA",
+      "Umetoki-lepoa kanpoko genitalekin lotzen duen hodi elastikoa."
+    ],
+    [
+      "BAIMENA",
+      "Sexu-harreman batean pertsona guztiek askatasunez adierazitako adostasuna."
+    ],
+    [
+      "BAKTERIOA",
+      "Nukleo mugaturik gabeko mikroorganismo zelulabakarra."
+    ],
+    [
+      "BARRABILA",
+      "Espermatozoideak eta sexu-hormonak sortzen dituen organoa."
+    ],
+    [
+      "BASEKTOMIA",
+      "Espermatozoideen garraioa eteteko antisorgailu-prozedura kirurgikoa."
+    ],
+    [
+      "BIKIA",
+      "Haurdunaldi berean garatzen diren bi haurretako bakoitza."
+    ],
+    [
+      "BIOTEKNOLOGIA",
+      "Organismoak edo haien osagaiak erabiltzen dituzten tekniken multzoa."
+    ],
+    [
+      "BIRUSA",
+      "Zelula ostalari baten barruan ugaltzen den agente infekziosoa."
+    ],
+    [
+      "BLASTOZISTOA",
+      "Inplantatu aurretik sortzen den enbrioi-egitura hutsa."
+    ],
+    [
+      "BULBA",
+      "Emakumezko kanpoko genitalen multzoa."
+    ],
+    [
+      "DILATAZIOA",
+      "Erditzean umetoki-lepoaren irekidura handitzea."
+    ],
+    [
+      "DIPLOIDEA",
+      "Bi kromosoma multzo dituen zelulari dagokiona."
+    ],
+    [
+      "DIU",
+      "Umetokian kokatzen den antisorgailu mota."
+    ],
+    [
+      "DNA",
+      "Informazio genetikoa gordetzen duen molekula."
+    ],
+    [
+      "EDOSKITZEA",
+      "Haurra bularreko esnearekin elikatzeko prozesua."
+    ],
+    [
+      "EIAKULAZIOA",
+      "Semena ugaltze-hodietatik kanporatzeko prozesua."
+    ],
+    [
+      "EKOGRAFIA",
+      "Ultrasoinuen bidez barne-egiturak irudikatzeko teknika."
+    ],
+    [
+      "ENBRIOIA",
+      "Garapenaren hasierako aldian dagoen organismoa."
+    ],
+    [
+      "ENDOMETRIOA",
+      "Umetokiaren barneko estaldura, hilekoaren zikloan aldatzen dena."
+    ],
+    [
+      "EPIDIDIMOA",
+      "Espermatozoideak heltzen eta aldi baterako metatzen diren hodia."
+    ],
+    [
+      "ERDITZEA",
+      "Haurra umetokitik kanpora jaiotzeko prozesua."
+    ],
+    [
+      "EREKZIOA",
+      "Ehun batean odola pilatzean haren zurruntasuna handitzea."
+    ],
+    [
+      "ERNALKETA",
+      "Bi gametoen elkarketaren bidez zigotoa sortzeko prozesua."
+    ],
+    [
+      "ERRESPETUA",
+      "Beste pertsonen mugak, erabakiak eta duintasuna aintzat hartzea."
+    ],
+    [
+      "ESKROTOA",
+      "Barrabilak inguratzen eta babesten dituen azal-zakua."
+    ],
+    [
+      "ESPERMATOZOIDEA",
+      "Gizonezko gametoa, normalean flagelo baten bidez mugitzen dena."
+    ],
+    [
+      "ESTROGENOA",
+      "Emakumezko sexu-garapenean eta ugalketa-zikloan parte hartzen duen hormona mota."
+    ],
+    [
+      "FETUA",
+      "Giza garapenaren bederatzigarren astetik jaiotzara arteko organismoa, ernalketatik zenbatuta."
+    ],
+    [
+      "FOLIKULUA",
+      "Obulutegian obozito bat inguratzen eta haren garapenean parte hartzen duen egitura."
+    ],
+    [
+      "FSH",
+      "Folikuluen heltzea eta espermatozoideen ekoizpena estimulatzen dituen hormona."
+    ],
+    [
+      "GAMETOA",
+      "Ernalketan parte hartzen duen zelula sexuala."
+    ],
+    [
+      "GAMETOGENESIA",
+      "Gametoak sortzeko eta heltzeko prozesua."
+    ],
+    [
+      "GENEA",
+      "Produktu funtzional bat egiteko informazioa duen DNAren zatia."
+    ],
+    [
+      "GIB",
+      "Giza immunoeskasiaren birusa adierazten duen sigla."
+    ],
+    [
+      "GONADA",
+      "Gametoak eta sexu-hormonak sortzen dituen organoa."
+    ],
+    [
+      "GONORREA",
+      "Bakterio batek eragindako sexu-transmisiozko infekzioa."
+    ],
+    [
+      "HAPLOIDEA",
+      "Kromosoma multzo bakarra duen zelulari dagokiona."
+    ],
+    [
+      "HAURDUNALDIA",
+      "Enbrioia eta fetua umetokian garatzen diren aldia."
+    ],
+    [
+      "HELDUTASUNA",
+      "Ugaltze-funtzioak betetzeko beharrezko garapen-maila."
+    ],
+    [
+      "HERPESA",
+      "Herpes simplex birusek eragindako infekzioa."
+    ],
+    [
+      "HIESA",
+      "Tratatu gabeko GIB infekzioaren fase aurreratuarekin lotutako sindromea."
+    ],
+    [
+      "HIGIENEA",
+      "Osasuna mantentzeko garbitasun-ohituren multzoa."
+    ],
+    [
+      "HILEKOA",
+      "Haurdunaldirik ez dagoenean endometrioaren zati bat kanporatzeko prozesu ziklikoa."
+    ],
+    [
+      "HIPOFISIA",
+      "Ugaltze-guruinen jarduera erregulatzen duten hormonak ekoizten dituen guruina."
+    ],
+    [
+      "HIPOTALAMOA",
+      "Hipofisiaren jarduera hormonalaren zati bat erregulatzen duen garun-eskualdea."
+    ],
+    [
+      "HORMONA",
+      "Zelula edo organo jakinen jarduera erregulatzen duen mezulari kimikoa."
+    ],
+    [
+      "INFEKZIOA",
+      "Mikroorganismo edo agente infekzioso batek organismoa kolonizatu edo inbaditzea."
+    ],
+    [
+      "INPLANTAZIOA",
+      "Enbrioi goiztiarra umetokiaren endometrioari atxikitzeko prozesua."
+    ],
+    [
+      "INTSEMINAZIOA",
+      "Espermatozoideak emakumezko ugaltze-aparatuan sartzeko prozedura."
+    ],
+    [
+      "JAIOBERRIA",
+      "Jaio berri den haurra."
+    ],
+    [
+      "KALOSTROA",
+      "Erditzearen inguruko lehen egunetan sortzen den bularreko jariakina."
+    ],
+    [
+      "KLAMIDIA",
+      "Chlamydia trachomatis bakterioarekin lotutako sexu-transmisiozko infekzioa."
+    ],
+    [
+      "KLITORIA",
+      "Nerbio-hartzaile ugari dituen kanpoko genitaletako organoa."
+    ],
+    [
+      "KONTRAKZIOA",
+      "Umetokiko muskuluaren uzkurdura, erditzean garrantzitsua dena."
+    ],
+    [
+      "KORIOIA",
+      "Plazentaren eraketan parte hartzen duen kanpoko enbrioi-mintza."
+    ],
+    [
+      "KROMOSOMA",
+      "DNAz eta proteinez osatutako informazio genetikoaren egitura."
+    ],
+    [
+      "LH",
+      "Obulazioa eta gonaden hormona-ekoizpena erregulatzen dituen hormona."
+    ],
+    [
+      "MEIOSIA",
+      "Kromosoma kopurua erdira murrizten duen zelula-zatiketa mota."
+    ],
+    [
+      "MENARKIA",
+      "Pertsona baten lehen hilekoa."
+    ],
+    [
+      "MENOPAUSIA",
+      "Hilekoaren zikloen amaiera iraunkorra."
+    ],
+    [
+      "MIOMETRIOA",
+      "Umetokiaren hormako muskulu-geruza."
+    ],
+    [
+      "MITOSIA",
+      "Nukleo bat bi nukleo genetiko baliokidetan banatzeko prozesua."
+    ],
+    [
+      "MORULA",
+      "Zigotoaren lehen zatiketen ondoriozko zelula multzo trinkoa."
+    ],
+    [
+      "NERABEZAROA",
+      "Haurtzaroaren eta helduaroaren arteko garapen-aldia."
+    ],
+    [
+      "OBIDUKTUA",
+      "Obulua umetokirantz garraiatzen duen hodia."
+    ],
+    [
+      "OBOZITOA",
+      "Emakumezko gametoa sortzeko prozesuan dagoen zelula."
+    ],
+    [
+      "OBULAZIOA",
+      "Obulutegitik obozito heldua askatzeko prozesua."
+    ],
+    [
+      "OBULUA",
+      "Emakumezko gametoa."
+    ],
+    [
+      "OBULUTEGIA",
+      "Obuluak eta sexu-hormonak ekoizten dituen organoa."
+    ],
+    [
+      "OOGENESIA",
+      "Emakumezko gametoak sortu eta garatzeko prozesua."
+    ],
+    [
+      "OXITOZINA",
+      "Umetokiaren uzkurduran eta esnearen askapenean parte hartzen duen hormona."
+    ],
+    [
+      "PILULA",
+      "Hormonen bidez haurdunaldia saihesteko erabiltzen den ahozko antisorgailua."
+    ],
+    [
+      "PLAZENTA",
+      "Ama eta fetuaren artean substantzien trukea ahalbidetzen duen organoa."
+    ],
+    [
+      "PREBENTZIOA",
+      "Gaixotasun edo arriskuen agerpena murrizteko neurrien multzoa."
+    ],
+    [
+      "PRESERBATIBOA",
+      "Haurdunaldia eta sexu-transmisiozko infekzio batzuen arriskua murrizteko hesi-metodoa."
+    ],
+    [
+      "PROGESTERONA",
+      "Endometrioa haurdunaldirako prestatzen laguntzen duen hormona."
+    ],
+    [
+      "PROLAKTINA",
+      "Bularreko esnearen ekoizpena estimulatzen duen hormona."
+    ],
+    [
+      "PROSTATA",
+      "Semenaren osagaietako jariakina ekoizten duen guruina."
+    ],
+    [
+      "PUBERTAROA",
+      "Sexu-heldutasunerako aldaketa fisiko eta hormonalak gertatzen diren aldia."
+    ],
+    [
+      "SEMENA",
+      "Espermatozoideek eta guruinen jariakinek osatutako likidoa."
+    ],
+    [
+      "SEXUALA",
+      "Gametoen elkarketarekin lotutako ugalketa motari dagokiona."
+    ],
+    [
+      "SEXUALITATEA",
+      "Sexuarekin, afektibitatearekin, identitatearekin eta harremanekin lotutako giza dimentsioa."
+    ],
+    [
+      "SIFILISA",
+      "Treponema pallidum bakterioak eragindako infekzioa."
+    ],
+    [
+      "TESTOSTERONA",
+      "Barrabilek nagusiki ekoizten duten hormona, sexu-garapenean parte hartzen duena."
+    ],
+    [
+      "TRIMESTREA",
+      "Haurdunaldiaren hiru hilabete inguruko aldietako bakoitza."
+    ],
+    [
+      "TRONPA",
+      "Obulutegiaren ingurutik umetokira doan ugaltze-hodia."
+    ],
+    [
+      "TXERTOA",
+      "Infekzio jakin batzuen aurkako erantzun immunitarioa prestatzen duen produktua."
+    ],
+    [
+      "UGALKETA",
+      "Izaki bizidunek ondorengoak sortzeko duten bizi-funtzioa."
+    ],
+    [
+      "UGALKORTASUNA",
+      "Ondorengo biologikoak sortzeko gaitasuna."
+    ],
+    [
+      "ULTRASOINUA",
+      "Giza entzumenaren goiko mugatik gorako maiztasuneko soinua."
+    ],
+    [
+      "UMETOKIA",
+      "Haurdunaldian enbrioia eta fetua garatzen diren organo gihartsua."
+    ],
+    [
+      "URETRA",
+      "Gernua kanporatzen duen hodia; gizonezkoengan semena ere garraia dezake."
+    ],
+    [
+      "ZAKILA",
+      "Gizonezko kanpoko organoa, uretra barruan duena."
+    ],
+    [
+      "ZESAREA",
+      "Haurra ebakuntza kirurgikoaren bidez jaiotzeko prozedura."
+    ],
+    [
+      "ZIGOTOA",
+      "Bi gameto elkartu ondoren sortzen den lehen zelula."
+    ],
+    [
+      "ZIKLOA",
+      "Denboran zehar errepikatzen diren faseen segida."
+    ],
+    [
+      "ZILBORRA",
+      "Zilbor-hestea lotuta zegoen sabelaldeko orbaina."
+    ]
+  ]
+}
