@@ -60,6 +60,36 @@
       "title": "INDARRAK ETA HAIEN ERAGINAK",
       "count": 117,
       "file": "FK10.json"
+    },
+    {
+      "code": "MA01",
+      "title": "ZENBAKI ARRUNTAK, OSOAK ETA HAMARTARRAK",
+      "count": 130,
+      "file": "MA01.json"
+    },
+    {
+      "code": "MA02",
+      "title": "ZATIKIAK",
+      "count": 107,
+      "file": "MA02.json"
+    },
+    {
+      "code": "MA03",
+      "title": "BERREKETAK ETA ERROAK",
+      "count": 110,
+      "file": "MA03.json"
+    },
+    {
+      "code": "MA04",
+      "title": "PROPORTZIONALTASUN-PROBLEMAK ETA EHUNEKOENAK",
+      "count": 121,
+      "file": "MA04.json"
+    },
+    {
+      "code": "MA05",
+      "title": "ZENBAKI-SEGIDAK",
+      "count": 106,
+      "file": "MA05.json"
     }
   ]
 }
