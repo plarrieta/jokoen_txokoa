@@ -1,0 +1,430 @@
+{
+  "unitCode": "BG12",
+  "unitTitle": "NATURA BALIABIDEAK",
+  "rows": [
+    [
+      "ABELTZAINTZA",
+      "Animaliak produktu edo zerbitzuak lortzeko haztea."
+    ],
+    [
+      "AEROSORGAILUA",
+      "Haizearen energia mekanikoa energia elektriko bihurtzen duen gailua."
+    ],
+    [
+      "AGORTEZINA",
+      "Erabilera arruntaren ondorioz giza denbora-eskalan agortzen ez den iturriari dagokiona."
+    ],
+    [
+      "AGORTZEA",
+      "Baliabide erabilgarri baten kantitatea amaitzea."
+    ],
+    [
+      "AKUIFEROA",
+      "Ura metatu eta garraiatu dezakeen lurpeko formazioa."
+    ],
+    [
+      "AKUIKULTURA",
+      "Uretako organismoak baldintza kontrolatuetan haztea."
+    ],
+    [
+      "ALUMINIOA",
+      "Al ikurra duen metal arina."
+    ],
+    [
+      "ARAZKETA",
+      "Uretatik kutsatzaileak kentzeko tratamendua."
+    ],
+    [
+      "ARRANTZA",
+      "Uretako animaliak harrapatzeko jarduera."
+    ],
+    [
+      "ARROKA",
+      "Mineral batez edo gehiagoz osatutako material naturala."
+    ],
+    [
+      "AURREZPENA",
+      "Emaitza bera lortzeko baliabide gutxiago erabiltzea."
+    ],
+    [
+      "BABESA",
+      "Naturako eremu edo espezie bat kalteetatik zaintzeko neurriak."
+    ],
+    [
+      "BALIABIDEA",
+      "Giza beharrak asetzeko erabil daitekeen naturako elementu edo materiala."
+    ],
+    [
+      "BASOA",
+      "Zuhaitzak eta beste bizidun ugari dituen ekosistema."
+    ],
+    [
+      "BASOBERRITZEA",
+      "Baso-estaldura leheneratzeko zuhaitzak landatzea."
+    ],
+    [
+      "BASOGINTZA",
+      "Basoak kudeatu eta haien baliabideak erabiltzeko jarduera."
+    ],
+    [
+      "BAUXITA",
+      "Aluminioa lortzeko mineral-nahaste nagusia."
+    ],
+    [
+      "BERRERABILERA",
+      "Objektu edo material bat berriro erabiltzea."
+    ],
+    [
+      "BERRIZTAGARRIA",
+      "Giza denbora-eskalan modu naturalean berriz sor daitekeen baliabideari dagokiona."
+    ],
+    [
+      "BIODIBERTSITATE",
+      "Bizidunen, geneen eta ekosistemen aniztasuna."
+    ],
+    [
+      "BIOERREGAIA",
+      "Jatorri biologikoko materiatik lortutako erregaia."
+    ],
+    [
+      "BIOGASA",
+      "Materia organikoaren deskonposizio anaerobioan sortutako gas-nahaste erregaia."
+    ],
+    [
+      "BIOMASA",
+      "Energia edo materialak lortzeko erabil daitekeen jatorri biologikoko materia."
+    ],
+    [
+      "BIRZIKLAPENA",
+      "Hondakinetatik lehengai edo produktu berriak lortzea."
+    ],
+    [
+      "BURDINA",
+      "Fe ikurra duen metala, altzairua ekoizteko lehengaia."
+    ],
+    [
+      "BUZTINA",
+      "Oso ale fineko materiala, zeramika egiteko erabilia."
+    ],
+    [
+      "DEFORESTAZIOA",
+      "Baso-estaldura beste erabilera batzuetarako kentzea."
+    ],
+    [
+      "EDANGARRIA",
+      "Giza kontsumorako baldintzak betetzen dituen urari dagokiona."
+    ],
+    [
+      "EGURRA",
+      "Zuhaitzen enborretik eta adarretatik lortutako materiala."
+    ],
+    [
+      "EGUZKIA",
+      "Lurrera argi eta bero energia helarazten duen izarra."
+    ],
+    [
+      "EKOSISTEMA",
+      "Bizidunek eta ingurune fisikoak osatzen duten sistema."
+    ],
+    [
+      "ELIKAGAIA",
+      "Organismoari mantenugaiak ematen dizkion produktua."
+    ],
+    [
+      "EMANKORTASUNA",
+      "Lurzoruak landareen hazkundea ahalbidetzeko duen gaitasuna."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitude fisikoa."
+    ],
+    [
+      "EOLIKOA",
+      "Haizearen energia aprobetxatzen duen teknologiari dagokiona."
+    ],
+    [
+      "ERAGINKORTASUNA",
+      "Baliabideak erabiliz emaitza erabilgarria lortzeko maila."
+    ],
+    [
+      "ERAUZKETA",
+      "Material bat naturako gordailutik ateratzeko prozesua."
+    ],
+    [
+      "ERREGAIA",
+      "Energia lortzeko erretzen edo eraldatzen den substantzia."
+    ],
+    [
+      "ERRESERBA",
+      "Ezagutzen den eta baldintza jakinetan ustia daitekeen baliabide kantitatea."
+    ],
+    [
+      "FINTZEA",
+      "Petrolioaren osagaiak bereizi eta tratatzeko prozesua."
+    ],
+    [
+      "FISIOA",
+      "Nukleo atomiko astun bat nukleo arinagoetan zatitzeko prozesua."
+    ],
+    [
+      "FOSILA",
+      "Antzinako materia organikotik eratutako erregaiari dagokiona."
+    ],
+    [
+      "FOTOVOLTAIKOA",
+      "Argia zuzenean energia elektriko bihurtzen duen teknologiari dagokiona."
+    ],
+    [
+      "GASOLINA",
+      "Petroliotik lortutako hidrokarburoen nahaste erregaia."
+    ],
+    [
+      "GASOLIOA",
+      "Diesel motorretan erabiltzen den erregai likidoa."
+    ],
+    [
+      "GATZA",
+      "Sodio kloruroz osatutako mineral edo produktu arrunta."
+    ],
+    [
+      "GATZGABETZEA",
+      "Ur gazitik gatz disolbatuak kentzeko prozesua."
+    ],
+    [
+      "GEOTERMIA",
+      "Lurraren barneko beroaren aprobetxamendua."
+    ],
+    [
+      "GRANITOA",
+      "Eraikuntzan ere erabiltzen den arroka magmatiko plutonikoa."
+    ],
+    [
+      "HABITATA",
+      "Espezie bat bizi den ingurunea."
+    ],
+    [
+      "HAIZEA",
+      "Airearen mugimendua, energia eolikoa lortzeko erabil daitekeena."
+    ],
+    [
+      "HAREA",
+      "Beira eta eraikuntza-materialak egiteko erabil daitekeen sedimentua."
+    ],
+    [
+      "HARROBIA",
+      "Arrokak edo agregakinak erauzteko ustiategia."
+    ],
+    [
+      "HEMATITEA",
+      "Burdin oxidoz osatutako mineral garrantzitsua."
+    ],
+    [
+      "HIDRAULIKOA",
+      "Uraren mugimenduaren edo altuera-aldearen energia baliatzen duen teknologiari dagokiona."
+    ],
+    [
+      "HIDROSFERA",
+      "Lurreko ur guztien multzoa."
+    ],
+    [
+      "HIGADURA",
+      "Lurrazaleko materialak askatu eta kentzeko prozesua."
+    ],
+    [
+      "HOBIA",
+      "Material geologiko baliotsua metatuta dagoen formazioa."
+    ],
+    [
+      "HUMUSA",
+      "Materia organikoa deskonposatzean lurzoruan sortzen den materiala."
+    ],
+    [
+      "IBAIA",
+      "Ibilgu batean zehar doan ur-korrontea."
+    ],
+    [
+      "IKATZA",
+      "Karbonoz aberatsa den jatorri fosileko erregai solidoa."
+    ],
+    [
+      "INFILTRAZIOA",
+      "Ura lurzoruaren edo arroketako poroen barrura sartzea."
+    ],
+    [
+      "INPAKTUA",
+      "Jarduera batek ingurunean eragindako aldaketa."
+    ],
+    [
+      "ISURKETA",
+      "Urak lurrazalean zehar egiten duen mugimendua."
+    ],
+    [
+      "ITURBURUA",
+      "Ibai edo erreka baten sorrera-puntua."
+    ],
+    [
+      "JASANGARRIA",
+      "Etorkizuneko beharrak asetzeko aukerak arriskuan jartzen ez dituen erabilerari dagokiona."
+    ],
+    [
+      "KAREHARRIA",
+      "Batez ere kaltzio karbonatoz osatutako arroka."
+    ],
+    [
+      "KEROSENOA",
+      "Petrolioa fintzean lortzen den erregai likidoa."
+    ],
+    [
+      "KOBREA",
+      "Cu ikurra duen metal eroale ona."
+    ],
+    [
+      "KONTSERBAZIOA",
+      "Natura-baliabideak eta ekosistemak babesteko jarduera."
+    ],
+    [
+      "KONTSUMOA",
+      "Produktu edo baliabide bat erabiltzea."
+    ],
+    [
+      "KUARTZOA",
+      "Silizio dioxidoz osatutako minerala."
+    ],
+    [
+      "KUDEAKETA",
+      "Baliabideen erabilera planifikatu, kontrolatu eta antolatzea."
+    ],
+    [
+      "KUOTA",
+      "Baliabide bat ustiatzeko baimendutako gehieneko kantitatea."
+    ],
+    [
+      "KUTSADURA",
+      "Ingurunean agente kaltegarriak sartzea."
+    ],
+    [
+      "LABOREA",
+      "Nekazaritzan hazten den landarea."
+    ],
+    [
+      "LEHENERATZEA",
+      "Degradatutako ingurune baten funtzioak berreskuratzeko prozesua."
+    ],
+    [
+      "LEHENGAIA",
+      "Produktu bat egiteko erabiltzen den hasierako materiala."
+    ],
+    [
+      "LEHORTEA",
+      "Prezipitazio eskasia denboran luzatzen den egoera."
+    ],
+    [
+      "LURZORUA",
+      "Landareak hazteko eta beste jarduera batzuetarako oinarrizko azaleko geruza."
+    ],
+    [
+      "MAGNETITA",
+      "Burdin oxido magnetikoz osatutako minerala."
+    ],
+    [
+      "MAREA",
+      "Itsas mailaren igoera eta jaitsiera periodikoa, energia lortzeko erabil daitekeena."
+    ],
+    [
+      "MEATZARITZA",
+      "Mineralak eta bestelako baliabide geologikoak erauzteko jarduera."
+    ],
+    [
+      "MEATZEA",
+      "Mineralak lurretik erauzteko ustiategia."
+    ],
+    [
+      "METAGAILUA",
+      "Energia biltegiratu eta berriro eman dezakeen gailua."
+    ],
+    [
+      "METALA",
+      "Beroa eta elektrizitatea oro har ondo eroaten dituen material mota."
+    ],
+    [
+      "METANOA",
+      "Gas naturalaren osagai nagusia den hidrokarburoa."
+    ],
+    [
+      "MINERALA",
+      "Osaera kimiko eta egitura jakinak dituen substantzia natural solidoa."
+    ],
+    [
+      "MURRIZKETA",
+      "Baliabideen kontsumoa edo hondakinen kopurua txikitzea."
+    ],
+    [
+      "NEKAZARITZA",
+      "Landareak elikagai edo beste produktu batzuk lortzeko haztea."
+    ],
+    [
+      "OLATUA",
+      "Itsas gainazalean energia garraiatzen duen perturbazioa."
+    ],
+    [
+      "ONGARRIA",
+      "Landareen hazkunderako mantenugaiak ematen dituen produktua."
+    ],
+    [
+      "PETROLIOA",
+      "Hidrokarburoen nahaste naturala, erregaiak eta lehengaiak lortzeko erabilia."
+    ],
+    [
+      "PRESA",
+      "Uraren igarotzea oztopatzen eta ura metatzen duen egitura."
+    ],
+    [
+      "PUTZUA",
+      "Lurpeko ura eskuratzeko egin daitekeen zulaketa."
+    ],
+    [
+      "SORGAILUA",
+      "Energia mekanikoa energia elektriko bihurtzen duen gailua."
+    ],
+    [
+      "TURBINA",
+      "Fluido baten energia biraketa mekaniko bihurtzen duen makina."
+    ],
+    [
+      "TXANDAKETA",
+      "Lur-eremu berean denboran zehar labore mota desberdinak haztea."
+    ],
+    [
+      "URA",
+      "Bizitzarako eta giza jardueretarako funtsezkoa den H2O formulako substantzia."
+    ],
+    [
+      "URANIOA",
+      "Zentral nuklearretako erregaietan erabiltzen den elementua."
+    ],
+    [
+      "UREZTAPENA",
+      "Laboreei behar duten ura emateko prozesua."
+    ],
+    [
+      "URTEGIA",
+      "Ura metatzeko erabiltzen den eremua."
+    ],
+    [
+      "USTIAPENA",
+      "Natura-baliabideak erauzteko edo erabiltzeko jarduera."
+    ],
+    [
+      "UZTA",
+      "Landutako eremutik jasotako produktuen multzoa."
+    ],
+    [
+      "ZELULOSA",
+      "Landareen zelula-paretan ugaria den polisakaridoa."
+    ],
+    [
+      "ZENTRALA",
+      "Energia elektrikoa ekoizteko instalazioa."
+    ]
+  ]
+}
