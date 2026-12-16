@@ -184,7 +184,7 @@
     ],
     [
       "HISTOGRAMA",
-      "Tartetan bildutako datuak elkarren ondoko laukizuzenen bidez erakusten dituen grafikoa."
+      "Tarteka taldekatutako datuak elkarren ondoko laukizuzenen bidez erakusten dituen grafikoa; laukizuzenen azalerak maiztasunekiko proportzionalak dira."
     ],
     [
       "HORIZONTALA",
@@ -296,11 +296,11 @@
     ],
     [
       "MEDIANA",
-      "Ordenatutako datuen erdiko balioa edo erdiko bien batezbestekoa."
+      "Ordenatutako datuen erdiko balioa, kopurua bakoitia bada; bikoitia bada, erdiko bi balioen batezbesteko aritmetikoa."
     ],
     [
       "METATUA",
-      "Balio edo tarte bateraino bildutako maiztasunen batura adierazten duen maiztasun mota."
+      "Ordenatutako balio edo tarte jakin bateraino bildutako maiztasunen batura adierazten duen maiztasun mota."
     ],
     [
       "MINIMOA",
@@ -308,7 +308,7 @@
     ],
     [
       "MODA",
-      "Maiztasun handiena duen datu-balioa."
+      "Maiztasun handiena duen datu-balioa edo kategoria; bat baino gehiago egon daitezke."
     ],
     [
       "MUGA",
@@ -348,7 +348,7 @@
     ],
     [
       "PARAMETROA",
-      "Banaketa baten ezaugarri bat laburbiltzen duen zenbakizko neurria."
+      "Populazio edo banaketa baten ezaugarri bat laburbiltzen duen zenbakizko neurria."
     ],
     [
       "PIKTOGRAMA",
@@ -388,7 +388,7 @@
     ],
     [
       "SIMETRIA",
-      "Banaketa batek erdigunearekiko antzeko forma izateko propietatea."
+      "Banaketa baten bi aldeek erdigunearekiko ispilu-forma bera izateko propietatea."
     ],
     [
       "TALDEKATZEA",
