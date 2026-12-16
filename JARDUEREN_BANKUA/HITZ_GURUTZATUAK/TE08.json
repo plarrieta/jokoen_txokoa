@@ -20,7 +20,7 @@
     ],
     [
       "ANPLITUDEA",
-      "Uhineko puntu baten oreka-posizioarekiko desplazamendu maximoa."
+      "Uhin edo oszilazio batean magnitude aldakorrak oreka-balioarekiko duen gehieneko desbideratzea."
     ],
     [
       "ANTENA",
@@ -124,7 +124,7 @@
     ],
     [
       "ERREFRAKZIOA",
-      "Uhinaren hedapen-abiadura aldatzean haren norabidea aldatzeko fenomenoa."
+      "Uhin bat hedapen-abiadura desberdineko ingurune batera igarotzean gertatzen den fenomenoa; zeiharka sartuz gero, norabidea ere alda daiteke."
     ],
     [
       "ERREPIKAGAILUA",
@@ -148,7 +148,7 @@
     ],
     [
       "ETHERNET",
-      "Kable bidezko sare lokaletan erabiltzen diren teknologien multzoa."
+      "Kable bidezko sare lokaletan datuak trukatzeko erabiltzen diren estandarren multzoa."
     ],
     [
       "GAILURRA",
@@ -240,7 +240,7 @@
     ],
     [
       "LATENTZIA",
-      "Datuak bidali eta erantzuna jaso artean igarotzen den atzerapena."
+      "Datuak igortzen direnetik helmugara iritsi arteko atzerapena; joan-etorriko atzerapena ere neur daiteke."
     ],
     [
       "LUZETARAKOA",
@@ -268,7 +268,7 @@
     ],
     [
       "MODEMA",
-      "Komunikazio-seinaleak egokitu edo bihurtzen dituen gailua."
+      "Komunikazio-kanal batean datuak transmititzeko seinaleak modulatu eta demodulatzen dituen gailua."
     ],
     [
       "MODULAZIOA",
@@ -416,7 +416,7 @@
     ],
     [
       "ZIFRATZEA",
-      "Informazioa baimendutako pertsonek soilik irakur dezaketen forma bihurtzea."
+      "Informazioa algoritmo eta gako baten bidez eraldatzea, dagokion gakorik gabe ulergaitz bihurtzeko."
     ],
     [
       "ZIKLOA",
