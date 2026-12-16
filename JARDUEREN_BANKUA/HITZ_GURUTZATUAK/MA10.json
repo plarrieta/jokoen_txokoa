@@ -72,7 +72,7 @@
     ],
     [
       "BAKOITIA",
-      "f(-x) = -f(x) betetzen duen funtzioari dagokiona."
+      "Domeinua zeroarekiko simetrikoa duen eta f(−x) = −f(x) betetzen duen funtzioari dagokiona."
     ],
     [
       "BALIOKIDEA",
@@ -148,7 +148,7 @@
     ],
     [
       "DISKRIMINANTEA",
-      "Bigarren mailako ekuazioko b²−4ac adierazpena, erro errealen kopurua zehazteko erabiltzen dena."
+      "ax² + bx + c = 0 ekuazioan, a ≠ 0 izanik, b² − 4ac adierazpena; haren zeinuak erro erreal desberdinen kopurua zehazten du."
     ],
     [
       "DISTANTZIA",
@@ -348,7 +348,7 @@
     ],
     [
       "KOADRATIKOA",
-      "Bigarren mailako polinomio batez adierazten den funtzioaren izenondoa."
+      "f(x) = ax² + bx + c motako funtzioari dagokiona, a ≠ 0 izanik."
     ],
     [
       "KOEFIZIENTEA",
@@ -396,7 +396,7 @@
     ],
     [
       "MALDA",
-      "Zuzen batean ordenatuaren aldakuntza abszisaren aldakuntzaz zatitzean lortzen den zenbakia."
+      "Zuzen ez-bertikal batean ordenatuaren aldaketa abszisaren aldaketaz zatitzean lortzen den zenbakia."
     ],
     [
       "MAXIMOA",
@@ -548,7 +548,7 @@
     ],
     [
       "UKITZAILEA",
-      "Kurba batekin puntu batean norabide bera partekatzen duen zuzena."
+      "Kurba baten puntu batean kurbaren norabide lokala duen zuzena, existitzen denean."
     ],
     [
       "UNITATEA",
@@ -572,7 +572,7 @@
     ],
     [
       "ZUZENA",
-      "Malda konstantea duen funtzio afin ez-konstantearen grafikoaren forma."
+      "Funtzio afin baten grafikoa; funtzio konstantearena ere zuzena da, horizontala."
     ],
     [
       "ZUZENEKOA",
