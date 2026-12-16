@@ -1,0 +1,426 @@
+{
+  "unitCode": "BG01",
+  "unitTitle": "GIZA GORPUTZAREN ANTOLAKUNTZA",
+  "rows": [
+    [
+      "ADIPOZITOA",
+      "Gantzak metatzen dituen zelula."
+    ],
+    [
+      "AMINOAZIDOA",
+      "Proteinak osatzen dituzten egitura-unitateetako bakoitza."
+    ],
+    [
+      "ANTOLAKUNTZA",
+      "Gorputzeko osagaiak konplexutasun-maila desberdinetan egituratzea."
+    ],
+    [
+      "APARATUA",
+      "Funtzio komun bat betetzeko elkarlanean aritzen diren organo desberdinen multzoa."
+    ],
+    [
+      "ARNASKETA",
+      "Zelulek mantenugaien energia erabilgarri bihurtzeko egiten duten prozesua, zelula-mailan."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "ATP",
+      "Zeluletan energia transferitzeko funtsezko molekula."
+    ],
+    [
+      "BESIKULA",
+      "Substantziak garraiatu edo gordetzen dituen mintzezko zakutxoa."
+    ],
+    [
+      "BIHOTZA",
+      "Odola zirkulazioan bultzatzen duen muskulu-organoa."
+    ],
+    [
+      "BIOELEMENTUA",
+      "Izaki bizidunen osagai den elementu kimikoa."
+    ],
+    [
+      "BIOMOLEKULA",
+      "Izaki bizidunen egitura edo funtzioetan parte hartzen duen molekula."
+    ],
+    [
+      "BIRIKA",
+      "Gas-trukea egiten duen arnas organoa."
+    ],
+    [
+      "BULKADA",
+      "Nerbio-zelula batean zehar hedatzen den seinale elektrikoa."
+    ],
+    [
+      "DERMISA",
+      "Epidermisaren azpian dagoen ehun konektiboko geruza."
+    ],
+    [
+      "DIFERENTZIAZIOA",
+      "Zelulek egitura eta funtzio espezializatuak garatzeko prozesua."
+    ],
+    [
+      "DIFUSIOA",
+      "Partikulen mugimenduaren ondorioz kontzentrazio-aldeak txikitzeko prozesua."
+    ],
+    [
+      "DNA",
+      "Informazio genetikoa gordetzen duen azido nukleikoa."
+    ],
+    [
+      "EHUNA",
+      "Funtzio komun bat betetzen duten zelulen eta haien matrizearen multzoa."
+    ],
+    [
+      "ENERGIA",
+      "Zelulen jarduerak eta bizi-funtzioak ahalbidetzen dituen magnitude fisikoa."
+    ],
+    [
+      "ENTZIMA",
+      "Erreakzio biokimikoak katalizatzen dituen molekula biologikoa."
+    ],
+    [
+      "EPIDERMISA",
+      "Larruazalaren kanpoko geruza."
+    ],
+    [
+      "EPITELIOA",
+      "Gorputzaren gainazalak estaltzen edo guruinak osatzen dituen ehuna."
+    ],
+    [
+      "ERANTZUNA",
+      "Estimulu baten aurrean organismoak egiten duen jarduera."
+    ],
+    [
+      "ERRIBOSOMA",
+      "Proteinak sintetizatzen dituen zelula-egitura."
+    ],
+    [
+      "ESKELETOA",
+      "Gorputzari eutsi eta organoak babesten dituen hezur multzoa."
+    ],
+    [
+      "ESPEZIALIZAZIOA",
+      "Zelula batek zeregin jakin baterako ezaugarriak garatzea."
+    ],
+    [
+      "ESTIMULUA",
+      "Organismoak hauteman dezakeen barneko edo kanpoko aldaketa."
+    ],
+    [
+      "EUKARIOTOA",
+      "Nukleo mugatua duen zelula edo organismoa."
+    ],
+    [
+      "FIBROBLASTOA",
+      "Ehun konektiboaren matrizeko osagaiak ekoizten dituen zelula."
+    ],
+    [
+      "FOSFOLIPIDOA",
+      "Zelula-mintzen geruza bikoitza eratzen duen lipido mota."
+    ],
+    [
+      "FOSFOROA",
+      "ATP, azido nukleiko eta fosfolipidoen osagaia."
+    ],
+    [
+      "GANTZA",
+      "Energia metatu eta isolamendu termikoa eman dezakeen lipido multzoa."
+    ],
+    [
+      "GARUNA",
+      "Informazioa prozesatzen duen entzefaloaren atal nagusia."
+    ],
+    [
+      "GENEA",
+      "Produktu funtzional bat egiteko informazioa duen DNAren zatia."
+    ],
+    [
+      "GIBELA",
+      "Metabolismoan, biltegiratzean eta behazunaren ekoizpenean parte hartzen duen organoa."
+    ],
+    [
+      "GIHARRA",
+      "Uzkurtuz mugimendua eragiten duen organoa."
+    ],
+    [
+      "GILTZURRUNA",
+      "Odola iragazi eta gernua sortzen duen organoa."
+    ],
+    [
+      "GLIA",
+      "Neuronei euskarria eta babesa ematen dieten zelulen multzoa."
+    ],
+    [
+      "GLUKOSA",
+      "Zelulen energia-metabolismoan funtsezkoa den azukre sinplea."
+    ],
+    [
+      "GLUZIDOA",
+      "Energia emateko edo egiturak osatzeko erabil daitekeen biomolekula mota."
+    ],
+    [
+      "GOLGI",
+      "Proteinak eta lipidoak moldatu eta banatzen dituen aparatuaren izena."
+    ],
+    [
+      "GURUINA",
+      "Substantziak ekoizten eta jariatzen dituen organoa edo zelula multzoa."
+    ],
+    [
+      "HARREMANA",
+      "Estimuluak hauteman eta erantzunak sortzeko bizi-funtzioa."
+    ],
+    [
+      "HEZURRA",
+      "Gatz mineraletan aberatsa den ehuna duen eskeletoaren organoa."
+    ],
+    [
+      "HIDROGENOA",
+      "Uraren eta biomolekula organiko askoren osagaia."
+    ],
+    [
+      "HOMEOSTASIA",
+      "Organismoak barne-inguruneko baldintzak muga egokietan mantentzeko gaitasuna."
+    ],
+    [
+      "HONDAKINA",
+      "Metabolismoaren ondorioz sortzen den eta kanporatu beharreko substantzia."
+    ],
+    [
+      "HORMONA",
+      "Zelula edo organo jakinen jarduera erregulatzen duen mezulari kimikoa."
+    ],
+    [
+      "ILDASKATUA",
+      "Mikroskopioz banda bereizgarriak dituen muskulu-ehunari dagokiona."
+    ],
+    [
+      "JARIAKETA",
+      "Zelulek edo guruinek substantzia bat askatzeko prozesua."
+    ],
+    [
+      "KALTZIOA",
+      "Hezurretan, muskuluen uzkurduran eta zelula-seinaleetan garrantzitsua den elementua."
+    ],
+    [
+      "KARBONOA",
+      "Biomolekula organikoen egitura osatzeko funtsezko elementua."
+    ],
+    [
+      "KARTILAGOA",
+      "Matrize sendo baina malgua duen ehun konektiboa."
+    ],
+    [
+      "KOLAGENOA",
+      "Ehun konektiboetan erresistentzia ematen duen proteina."
+    ],
+    [
+      "KONDROZITOA",
+      "Kartilagoaren matrizea mantentzen duen zelula."
+    ],
+    [
+      "KONEKTIBOA",
+      "Beste ehunak lotu, babestu edo eusten dituen ehunari dagokiona."
+    ],
+    [
+      "KROMATINA",
+      "Nukleoan DNAk eta lotutako proteinek osatzen duten materiala."
+    ],
+    [
+      "KROMOSOMA",
+      "DNAz eta proteinez osatutako informazio genetikoaren egitura."
+    ],
+    [
+      "LARRUAZALA",
+      "Gorputzaren kanpoko gainazala estaltzen eta babesten duen organoa."
+    ],
+    [
+      "LEUNA",
+      "Ildaskarik gabeko eta oro har borondatez kontrolatzen ez den muskulu-ehunari dagokiona."
+    ],
+    [
+      "LIPIDOA",
+      "Uretan oro har disolbatzen ez den biomolekula mota."
+    ],
+    [
+      "LISOSOMA",
+      "Makromolekulak degradatzeko entzimak dituen organulua."
+    ],
+    [
+      "LOKOMOZIOA",
+      "Organismoak leku batetik bestera mugitzeko duen gaitasuna."
+    ],
+    [
+      "MANTENUGAIA",
+      "Organismoak funtzionatzeko erabiltzen duen elikagaien osagaia."
+    ],
+    [
+      "MATRIZEA",
+      "Ehun batean zelulen artean dagoen substantzia."
+    ],
+    [
+      "METABOLISMOA",
+      "Zeluletan gertatzen diren erreakzio kimiko guztien multzoa."
+    ],
+    [
+      "MIKROTUBULUA",
+      "Zitoeskeletoa osatzen duen hodi-formako proteina-egitura."
+    ],
+    [
+      "MINERALA",
+      "Organismoak behar duen jatorri ez-organikoko osagaia."
+    ],
+    [
+      "MINTZA",
+      "Zelula edo konpartimentu biologiko bat mugatzen duen egitura."
+    ],
+    [
+      "MITOKONDRIOA",
+      "Arnasketa zelularrean ATP ugari ekoizten duen organulua."
+    ],
+    [
+      "MITOSIA",
+      "Nukleo zelularra bi nukleo genetiko baliokidetan banatzeko prozesua."
+    ],
+    [
+      "MOLEKULA",
+      "Lotura kimikoen bidez elkartutako atomo multzoa."
+    ],
+    [
+      "NERBIOA",
+      "Nerbio-zuntzen multzoa."
+    ],
+    [
+      "NEURONA",
+      "Nerbio-seinaleak jaso eta transmititzen dituen zelula."
+    ],
+    [
+      "NITROGENOA",
+      "Aminoazidoen eta azido nukleikoen osagaia."
+    ],
+    [
+      "NUKLEOA",
+      "Zelula eukariotoaren material genetikoaren zati nagusia gordetzen duen organulua."
+    ],
+    [
+      "NUKLEOLOA",
+      "Nukleo barruan erribosomen osagaiak eratzen laguntzen duen eskualdea."
+    ],
+    [
+      "NUKLEOTIDOA",
+      "DNA eta RNA osatzen duten egitura-unitateetako bakoitza."
+    ],
+    [
+      "NUTRIZIOA",
+      "Organismoak materia eta energia eskuratzeko eta erabiltzeko egiten dituen prozesuen multzoa."
+    ],
+    [
+      "ODOLA",
+      "Substantziak garraiatzen eta gorputzaren defentsan laguntzen duen ehun likidoa."
+    ],
+    [
+      "ORGANISMOA",
+      "Bizi-funtzioak betetzen dituen izaki biziduna."
+    ],
+    [
+      "ORGANOA",
+      "Funtzio jakin bat betetzen duten hainbat ehunez osatutako egitura."
+    ],
+    [
+      "ORGANULUA",
+      "Zelularen barruan funtzio espezifikoa duen egitura."
+    ],
+    [
+      "OSASUNA",
+      "Ongizate fisiko, mental eta sozialarekin lotutako egoera."
+    ],
+    [
+      "OSMOSIA",
+      "Uraren mugimendua mintz erdiiragazkor baten bidez."
+    ],
+    [
+      "OSTEOZITOA",
+      "Hezur-ehun helduaren zelula."
+    ],
+    [
+      "OXIGENOA",
+      "Arnasketa zelular aerobikoan erabiltzen den elementua."
+    ],
+    [
+      "POTASIOA",
+      "Zelulen funtzionamenduan eta muskuluen jardueran garrantzitsua den elementua."
+    ],
+    [
+      "PROKARIOTOA",
+      "Mintzez inguratutako nukleorik ez duen zelula edo organismoa."
+    ],
+    [
+      "PROTEINA",
+      "Aminoazidoen kateez osatutako biomolekula."
+    ],
+    [
+      "RNA",
+      "Informazio genetikoa adierazteko eta beste funtzio batzuk betetzeko azido nukleikoa."
+    ],
+    [
+      "SISTEMA",
+      "Funtzio komun bat betetzeko elkarlanean aritzen diren organoen multzoa."
+    ],
+    [
+      "SODIOA",
+      "Likidoen orekan eta nerbio-bulkadetan parte hartzen duen elementua."
+    ],
+    [
+      "SUFREA",
+      "Proteina batzuetako aminoazidoetan agertzen den elementua."
+    ],
+    [
+      "UGALKETA",
+      "Izaki bizidunek ondorengoak sortzeko duten bizi-funtzioa."
+    ],
+    [
+      "URA",
+      "H2O formulako substantzia, organismoaren osagai nagusietakoa."
+    ],
+    [
+      "UZKURDURA",
+      "Muskuluak tentsioa sortzeko duen jarduera."
+    ],
+    [
+      "ZATIKETA",
+      "Zelula bat zelula alaba berrietan banatzeko prozesua."
+    ],
+    [
+      "ZELULA",
+      "Izaki bizidunen oinarrizko egitura eta funtzio-unitatea."
+    ],
+    [
+      "ZELULABAKARRA",
+      "Zelula bakarraz osatutako organismoari dagokiona."
+    ],
+    [
+      "ZELULANIZTUNA",
+      "Zelula ugariz osatutako organismoari dagokiona."
+    ],
+    [
+      "ZENTRIOLOA",
+      "Animalia-zelulen mikrotubuluen antolaketan parte hartzen duen egitura."
+    ],
+    [
+      "ZITOESKELETOA",
+      "Zelularen forma eta barne-antolaketa mantentzen dituen zuntz-sarea."
+    ],
+    [
+      "ZITOPLASMA",
+      "Mintz plasmatikoaren eta nukleoaren arteko zelularen edukia."
+    ],
+    [
+      "ZITOSOLA",
+      "Zitoplasmako ingurune likidoa."
+    ]
+  ]
+}
