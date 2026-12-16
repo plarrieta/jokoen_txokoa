@@ -4,7 +4,7 @@
   "rows": [
     [
       "ABIADURA",
-      "Egindako distantzia eta denbora erlazionatzeko erabil daitekeen magnitudea."
+      "Egindako distantzia denboraz zatituz kalkula daitekeen batez besteko lastertasuna."
     ],
     [
       "ABSOLUTUA",
@@ -20,7 +20,7 @@
     ],
     [
       "ALDERANTZIZKOA",
-      "Bi magnitudeen arteko proportzionaltasun mota, bata bikoiztean bestea erdira jaisten denean."
+      "Bi magnitudeen balioen biderkadura konstantea den proportzionaltasun motari dagokiona."
     ],
     [
       "ANTZEKOTASUNA",
@@ -152,7 +152,7 @@
     ],
     [
       "ERLATIBOA",
-      "Hasierako balioarekiko zatidura bidez adierazten den aldaketari dagokiona."
+      "Amaierako eta hasierako balioen arteko diferentzia hasierako balio ez-nuluaz zatituz lortzen den aldaketari dagokiona."
     ],
     [
       "ERLAZIOA",
@@ -316,11 +316,11 @@
     ],
     [
       "LAUGARRENA",
-      "Proportzio bateko hiru gai ezagunekin kalkula daitekeen gaia."
+      "Proportzio batean beste hiru gai ezagunekin kalkula daitekeen laugarren gaiari dagokiona."
     ],
     [
       "LINEALA",
-      "Zuzen baten bidez adieraz daitekeen erlazioari dagokiona."
+      "y = mx motako funtzioari dagokiona; grafikoa jatorritik igarotzen den zuzena da."
     ],
     [
       "LITROA",
@@ -484,7 +484,7 @@
     ],
     [
       "ZUZENEKOA",
-      "Bi magnitudeen arteko proportzionaltasun mota, bata bikoiztean bestea ere bikoizten denean."
+      "Bi magnituderen artean y = kx erlazioa betetzen den proportzionaltasun motari dagokiona."
     ]
   ]
 }
