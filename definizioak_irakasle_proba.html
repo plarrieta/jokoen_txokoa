@@ -446,7 +446,16 @@ body.jt-student-entry:not(.jokoa-irekita) .scene{display:none!important}
 .book .v39-tag {color:#17283b!important;}
 .book .v38-number {color:#8edcff!important;}
 </style>
-<link rel="stylesheet" href="estiloa/ikasleen_sarrera.css?v=20261215"><style>body.jt-teacher-test:not(.jokoa-irekita) .scene{display:none!important}body.jt-teacher-test:not(.jokoa-irekita){min-height:100vh;display:grid;place-items:center;background:#0b1830}body.jt-teacher-test #v34panel:not(.v34hide){max-width:560px}body.jt-teacher-test #v34login:not(.v34hide){display:grid;gap:10px}body.jt-teacher-test #v34back1,body.jt-teacher-test #v34choose{display:none!important}</style></head><body class="jt-student-entry"><script>if(new URLSearchParams(location.search).get("role")!=="student")document.body.className="jt-teacher-test";</script><div class="scene student-mode" id="scene"><div class="library-decor" aria-hidden="true"><div class="pixel-shelf left"></div><div class="pixel-shelf right"></div><div class="pixel-window left"><i class="curtain"></i></div><div class="pixel-window right"><i class="curtain"></i></div><div class="pixel-plant left"></div><div class="pixel-plant right"></div></div><header class="top"><span class="lamp left" aria-hidden="true"></span><h1>DEFINIZIOEN TXAPELKETA</h1></header><div class="viewbar"><button id="jtPrep" type="button">⚙ PRESTAKETA</button><button id="jtFullscreen" type="button">⛶ PANTAILA OSOA</button><button id="projectionBtn" class="active" type="button" hidden>PROIEKZIOA</button><button id="studentBtn" type="button" hidden>IKASLEA</button></div><div class="stage"><nav class="side"><h2>JOKOAREN FASEAK</h2><button class="phase" data-p="start">Hasiera</button><button class="phase" data-p="write">Definizioak</button><button class="phase active" data-p="vote0">Bozketak</button><div class="sub show" id="rounds"><button data-p="vote0" class="active">1. bozketa · 4</button><button data-p="vote1">2. bozketa · 2</button><button data-p="vote2">3. bozketa · 1</button></div><button class="phase" data-p="improve">Hobekuntza</button><button class="phase" data-p="finalvote">Azken bozketa</button><button class="phase" data-p="end">Amaiera</button><div class="rightbox teacher-only"><h3>Irakaslearen kontrolak <button id="unlock" style="background:#ffdd56;border:0;border-radius:6px;padding:3px;cursor:pointer">▾</button></h3><div id="controls" class="controlbody" style="padding:7px"><label class="switch"><input type="checkbox" id="showResults"> Emaitzak erakutsi</label><label class="switch"><input type="checkbox" id="showNames"> Izenak erakutsi</label><label class="switch"><input type="checkbox" id="showDefinitions"> Definizioak erakutsi</label><div class="demo-controls"><button id="demoMinus" title="Ikasle bat gutxiago">−</button><output id="demoCount">0 / 25</output><button id="demoPlus" title="Ikasle bat gehiago">+</button></div><button class="action" id="closeVote">✓ Fasea amaitu</button><button class="action" id="previous">◀ Aurreko fasera itzuli</button><button class="action" id="next">▶ Hurrengo fasea</button><button class="action" id="reset">↺ Hasierara</button><p class="compact" id="controlHint">Emaitzak ezkutatuta daude.</p></div><div id="v34requests" class="v34hide" style="background:#fff0c9;color:#25314e;padding:6px;font-size:11px;max-height:180px;overflow:auto"></div><div id="v38teacherbox" class="v34hide" style="background:#fff0cf;border:3px solid #e3b878;color:#263253;padding:7px;margin:8px 0;font-size:12px">
+<link rel="stylesheet" href="estiloa/ikasleen_sarrera.css?v=20261215"><style>body.jt-teacher-test:not(.jokoa-irekita) .scene{display:none!important}body.jt-teacher-test:not(.jokoa-irekita){min-height:100vh;display:grid;place-items:center;background:#0b1830}body.jt-teacher-test #v34panel:not(.v34hide){max-width:560px}body.jt-teacher-test #v34login:not(.v34hide){display:grid;gap:10px}body.jt-teacher-test #v34back1,body.jt-teacher-test #v34choose{display:none!important}</style><style id="jt-def-final-contrast">
+body.jt-teacher-test:not(.jokoa-irekita) #v34panel:not(.v34hide){background:#0d2138!important;color:#edfaff!important;border:3px solid #24e6ff!important;border-radius:10px!important;box-shadow:0 0 24px #24e6ff40!important}
+body.jt-teacher-test #v34panel h2{color:#24e6ff!important}body.jt-teacher-test #v34panel b,body.jt-teacher-test #v34panel .v34-small,body.jt-teacher-test #v34message{color:#e5f1ff!important}
+body.jt-teacher-test #v34panel button{background:#123d62!important;border:2px solid #65d8ff!important;color:#fff!important}body.jt-teacher-test #v34signIn,body.jt-teacher-test #v34make{background:#115346!important;border-color:#54e6aa!important}
+body.jt-teacher-test #v34message:not(:empty){color:#ffd766!important}
+body.jt-teacher-test:not(.jokoa-irekita)::before,body.jt-teacher-test:not(.jokoa-irekita)::after{display:none!important}
+#v34requests,#v38teacherbox,#v39controls,#v44reportbox{background:#0b2038!important;color:#dcecff!important;border-color:#65d8ff!important}
+#v34requests p,#v34requests b,#v38teacherbox p,#v38teacherbox b,#v44reportbox p,#v44reportbox b{color:#dcecff!important}
+#v38teacherbox button:disabled{opacity:1!important;background:#344a5d!important;color:#dcecff!important}
+</style></head><body class="jt-student-entry"><script>if(new URLSearchParams(location.search).get("role")!=="student")document.body.className="jt-teacher-test";</script><div class="scene student-mode" id="scene"><div class="library-decor" aria-hidden="true"><div class="pixel-shelf left"></div><div class="pixel-shelf right"></div><div class="pixel-window left"><i class="curtain"></i></div><div class="pixel-window right"><i class="curtain"></i></div><div class="pixel-plant left"></div><div class="pixel-plant right"></div></div><header class="top"><span class="lamp left" aria-hidden="true"></span><h1>DEFINIZIOEN TXAPELKETA</h1></header><div class="viewbar"><button id="jtPrep" type="button">⚙ PRESTAKETA</button><button id="jtFullscreen" type="button">⛶ PANTAILA OSOA</button><button id="projectionBtn" class="active" type="button" hidden>PROIEKZIOA</button><button id="studentBtn" type="button" hidden>IKASLEA</button></div><div class="stage"><nav class="side"><h2>JOKOAREN FASEAK</h2><button class="phase" data-p="start">Hasiera</button><button class="phase" data-p="write">Definizioak</button><button class="phase active" data-p="vote0">Bozketak</button><div class="sub show" id="rounds"><button data-p="vote0" class="active">1. bozketa · 4</button><button data-p="vote1">2. bozketa · 2</button><button data-p="vote2">3. bozketa · 1</button></div><button class="phase" data-p="improve">Hobekuntza</button><button class="phase" data-p="finalvote">Azken bozketa</button><button class="phase" data-p="end">Amaiera</button><div class="rightbox teacher-only"><h3>Irakaslearen kontrolak <button id="unlock" style="background:#ffdd56;border:0;border-radius:6px;padding:3px;cursor:pointer">▾</button></h3><div id="controls" class="controlbody" style="padding:7px"><label class="switch"><input type="checkbox" id="showResults"> Emaitzak erakutsi</label><label class="switch"><input type="checkbox" id="showNames"> Izenak erakutsi</label><label class="switch"><input type="checkbox" id="showDefinitions"> Definizioak erakutsi</label><div class="demo-controls"><button id="demoMinus" title="Ikasle bat gutxiago">−</button><output id="demoCount">0 / 25</output><button id="demoPlus" title="Ikasle bat gehiago">+</button></div><button class="action" id="closeVote">✓ Fasea amaitu</button><button class="action" id="previous">◀ Aurreko fasera itzuli</button><button class="action" id="next">▶ Hurrengo fasea</button><button class="action" id="reset">↺ Hasierara</button><p class="compact" id="controlHint">Emaitzak ezkutatuta daude.</p></div><div id="v34requests" class="v34hide" style="background:#fff0c9;color:#25314e;padding:6px;font-size:11px;max-height:180px;overflow:auto"></div><div id="v38teacherbox" class="v34hide" style="background:#fff0cf;border:3px solid #e3b878;color:#263253;padding:7px;margin:8px 0;font-size:12px">
 <b>✏️ DEFINIZIOAK · BENETAKO FASEA</b>
 <button class="v34-livebtn" id="v38open" style="width:100%;margin:7px 0 2px">HASI DEFINIZIOAK IDAZTEN</button>
 <p id="v38teacherhint" style="margin:5px 0">Lehenik sortu saio bat.</p>
@@ -632,7 +641,7 @@ el('v34asStudent').onclick=()=>{mode='student';sessionPin=null;document.querySel
 el('v34back1').onclick=el('v34back2').onclick=()=>section('v34choose');
 el('v34signIn').onclick=async()=>{lock(true);msg('Saioa hasten...');try{await signInWithEmailAndPassword(auth,el('v34email').value.trim(),el('v34password').value);try{await requireApprovedTeacher()}catch(e){await signOut(auth);throw e}setRole('projection');section('v34create');}catch(e){err(e)}finally{lock(false)}};
 el('v34signOut').onclick=async()=>{closeWatches();await signOut(auth);section('v34choose');};
-el('v34make').onclick=async()=>{const term=el('v34term').value.trim();if(!term)return msg('Idatzi kontzeptua.');lock(true);msg('Saioa sortzen...');try{const approvedTeacher=await requireApprovedTeacher();let pin,ref;for(let i=0;i<12;i++){pin=String(Math.floor(100000+Math.random()*900000));ref=doc(db,'definizioak_baimen_proba_saioak',pin);const old=await getDoc(ref);if(!old.exists())break;ref=null;}if(!ref)throw Error('Ezin izan da PIN librerik sortu.');await setDoc(ref,{pin,term,ownerUid:approvedTeacher.uid,phase:'join',createdAt:serverTimestamp()});setPin(pin);el('activeTerm').textContent=term;joined=0;setRole('projection');teacherWatch(pin);connected('SAIOA SORTUTA','PIN: '+pin+' · Kontzeptua: '+term+'. Ireki PROBA orri bera beste gailu batean IKASLEA aukeratzeko.');}catch(e){err(e)}finally{lock(false)}};
+el('v34make').onclick=async()=>{const term=el('v34term').value.trim();if(!term)return msg('Idatzi kontzeptua.');lock(true);msg('Saioa sortzen...');try{const approvedTeacher=await requireApprovedTeacher();let pin,ref;for(let i=0;i<12;i++){pin=String(Math.floor(100000+Math.random()*900000));ref=doc(db,'definizioak_baimen_proba_saioak',pin);const old=await getDoc(ref);if(!old.exists())break;ref=null;}if(!ref)throw Error('Ezin izan da PIN librerik sortu.');await setDoc(ref,{pin,term,ownerUid:approvedTeacher.uid,phase:'join',createdAt:serverTimestamp()});setPin(pin);el('activeTerm').textContent=term;joined=0;setRole('projection');teacherWatch(pin);connected('SAIOA SORTUTA','PIN: '+pin+' · Kontzeptua: '+term+'. Ikasleek JOKOEN TXOKOAko ikasleen sarreratik PINa erabiliz sartu behar dute.');}catch(e){err(e)}finally{lock(false)}};
 el('v34enter').onclick=async()=>{
  const pin=el('v34pin').value.trim(),nick=el('v34nick').value.trim();
  if(!/^\d{6}$/.test(pin))return msg('Idatzi 6 digituko PINa.');
@@ -1107,7 +1116,7 @@ el('studentBtn').onclick=()=>{if(mode==='student'&&sessionPin){setRole('student'
 onAuthStateChanged(auth,async u=>{if(u&&!u.isAnonymous&&mode==='teacher'&&!sessionPin){try{await requireApprovedTeacher();if(auth.currentUser?.uid===u.uid)section('v34create')}catch(e){err(e)}}});
 const testStudent=new URLSearchParams(location.search).get('role')==='student';
 if(testStudent){mode='student';setRole('student');section('v34join');el('v34enter').disabled=false;msg('Idatzi PINa eta ezizena.');}
-else{document.body.classList.remove('jt-student-entry');mode='teacher';setRole('projection');section('v34login');document.querySelector('.jt-student-brand p').textContent='IRAKASLEEN SARRERA · PROBA';document.querySelector('.jt-student-back').href='index.html';document.querySelector('.jt-student-back').textContent='← MENU NAGUSIRA ITZULI';}
+else{document.body.classList.remove('jt-student-entry');mode='teacher';setRole('projection');section('v34login');document.querySelector('.jt-student-brand p').textContent='IRAKASLEEN SARRERA';document.querySelector('.jt-student-back').href='index.html';document.querySelector('.jt-student-back').textContent='← MENU NAGUSIRA ITZULI';}
 
 for(const id of ['v34pin','v34nick'])el(id).addEventListener('keydown',e=>{if(e.key==='Enter'&&!el('v34enter').disabled){e.preventDefault();el('v34enter').click();}});
 </script>
@@ -1115,7 +1124,7 @@ for(const id of ['v34pin','v34nick'])el(id).addEventListener('keydown',e=>{if(e.
 (function(){
  const prep=document.getElementById('jtPrep');
  const fullscreen=document.getElementById('jtFullscreen');
- if(prep)prep.onclick=()=>{parent.postMessage({type:'jt-def-back'},'*')};
+ if(prep)prep.onclick=()=>{if(confirm('Saioa utzi eta menu nagusira itzuli?'))location.href='index.html'};
  if(fullscreen)fullscreen.onclick=()=>{
    try{
      if(document.fullscreenElement){document.exitFullscreen().catch(()=>{});return;}
@@ -1160,4 +1169,118 @@ for(const id of ['v34pin','v34nick'])el(id).addEventListener('keydown',e=>{if(e.
  document.addEventListener('fullscreenchange',()=>{if(full())notice.hidden=true;else show();});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)show();});
 })();
-</script></body></html>
+</script><script>/* DEFINIZIOEN TXAPELKETA — teacher-only presentation adapter.
+   Original controls remain in place; proxy buttons call their existing click handlers.
+   No changes to session state, Firebase, voting rules or student screens. */
+(()=>{
+ 'use strict';
+ if(new URLSearchParams(location.search).get('role')==='student')return;
+ function attach(){
+  const d=document;
+  if(!d||!d.head||d.getElementById('jtDefNextPanel'))return;
+  const nav=d.querySelector('.stage>nav.side'),scene=d.getElementById('scene');
+  if(!nav||!scene)return;
+  const el=id=>d.getElementById(id);
+  const ids=['v38open','v39start','v39reveal','v39close','v40start','v40reveal','v40close','v41start','v41reveal','v41close','v42start','v42reveal','v43start','v43reveal','v43close','v44download'];
+  if(ids.some(id=>!el(id))||!el('v38teacherbox')||!el('v39controls')||!el('v44reportbox'))return;
+  const css=d.createElement('style');css.id='jtDefNextStyle';
+  css.textContent=
+  'body.jt-def-guided .projection-mode .stage>nav.side{display:flex!important;flex-direction:column!important;gap:8px!important;justify-content:flex-start!important;overflow-y:auto!important;scrollbar-width:thin}'+
+  'body.jt-def-guided .projection-mode .stage>nav.side>[data-p],body.jt-def-guided .projection-mode #rounds,body.jt-def-guided .projection-mode .jt-def-original-action,body.jt-def-guided .projection-mode #v38teacherbox,body.jt-def-guided .projection-mode .stage>nav.side>.statusline{display:none!important}'+
+  'body.jt-def-guided .projection-mode .stage>nav.side>h2{font-size:13px!important;flex:none!important;margin:0!important;padding:5px 0!important}'+
+  'body.jt-def-guided .projection-mode .stage>nav.side>.teacher-only{flex:none!important;min-height:0!important;margin:2px 0 0!important;padding:0!important}'+
+  'body.jt-def-guided .projection-mode #v34requests{background:#0b2038!important;color:#dcecff!important;border:0!important;font:12px/1.35 system-ui,sans-serif!important;overflow-wrap:anywhere}'+
+  'body.jt-def-guided .projection-mode #v34requests p,body.jt-def-guided .projection-mode #v34requests span,body.jt-def-guided .projection-mode #v34requests b{color:#dcecff!important}'+
+  '#jtDefNextPanel[hidden],#jtDefProgress[hidden],#jtDefNextPanel button[hidden]{display:none!important}'+
+  '#jtDefNextPanel{position:sticky;top:0;z-index:3;flex:none;min-width:0;background:#091b30;border:2px solid #ffd766;border-radius:4px;padding:8px;box-shadow:0 3px 9px #0007}'+
+  '#jtDefNextPanel .jt-def-heading{font:900 13px/1.3 Consolas,monospace;color:#ffd766;text-align:center;margin:0 0 8px}'+
+  'body.jokoa-irekita .projection-mode #jtDefNextPanel #jtDefNextAction{display:block;width:100%;margin:0!important;min-height:52px;padding:9px 5px!important;border:2px solid #fff4aa!important;border-radius:4px!important;color:#071225!important;background:#ffe000!important;box-shadow:0 0 8px #ffd70066!important;text-shadow:none!important;font:900 clamp(12px,1.05vw,16px)/1.25 Consolas,monospace!important;white-space:normal!important;cursor:pointer}'+
+  'body.jokoa-irekita .projection-mode #jtDefNextPanel #jtDefNextAction:disabled{background:#344a5d!important;color:#e0e9f4!important;border-color:#7890a6!important;opacity:1!important;cursor:not-allowed!important;box-shadow:none!important}'+
+  'body.jokoa-irekita .projection-mode #jtDefNextPanel #jtDefSecondaryAction{width:100%;min-height:32px;margin:6px 0 0!important;padding:5px!important;font:800 11px/1.3 Consolas,monospace!important;white-space:normal!important;border-color:#5ac2ff!important;background:#123d62!important;color:#edfaff!important;box-shadow:none!important}'+
+  '#jtDefNextHint{color:#d4e4f3!important;font:12px/1.4 system-ui,sans-serif!important;margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}'+
+  '#jtDefProgress{flex:none;display:grid;gap:3px;margin:0;padding:0;list-style:none}'+
+  '#jtDefProgress li{display:flex;align-items:center;gap:7px;min-height:23px;border-left:3px solid #38536a;padding:3px 7px;font:12px/1.25 system-ui,sans-serif;color:#9eb3c9;background:transparent}'+
+  '#jtDefProgress li[data-state="done"]{color:#8ce4b5;border-color:#54e6aa}'+
+  '#jtDefProgress li[data-state="current"]{color:#ffd766;border-color:#ffd766;background:#2c2b21;font-weight:800}'+
+  '#jtDefProgress .jt-def-symbol{width:16px;flex:none;text-align:center}'+
+  '#jtDefNextPanel button:focus-visible{outline:2px solid #fff!important;outline-offset:3px}';
+  d.head.append(css);
+  const box=d.createElement('section');box.id='jtDefNextPanel';box.hidden=true;
+  box.setAttribute('aria-label','Hurrengo pausoa');
+  box.innerHTML='<div class="jt-def-heading">HURRENGO PAUSOA</div><button id="jtDefNextAction" type="button" disabled></button><button id="jtDefSecondaryAction" type="button" hidden></button><p id="jtDefNextHint" role="status" aria-live="polite"></p>';
+  nav.prepend(box);
+  const list=d.createElement('ol');list.id='jtDefProgress';list.hidden=true;
+  list.setAttribute('aria-label','Jokoaren faseak');
+  const labels=['Hasiera','Definizioak','1. bozketa · 4','2. bozketa · 2','3. bozketa · 1','Hobekuntzak','Azken bozketa','Amaiera'];
+  labels.forEach(label=>{
+   const li=d.createElement('li'),symbol=d.createElement('span'),name=d.createElement('span');
+   symbol.className='jt-def-symbol';symbol.setAttribute('aria-hidden','true');name.textContent=label;
+   li.append(symbol,name);list.append(li);
+  });
+  const title=nav.querySelector('h2');title.after(list);
+  ids.forEach(id=>el(id).classList.add('jt-def-original-action'));
+  const otherTitle=nav.querySelector('.teacher-only h3');
+  const main=el('jtDefNextAction'),secondary=el('jtDefSecondaryAction'),hint=el('jtDefNextHint');
+  let activeMain='',activeSecondary='',queued=false,enabled=false;
+  const text=(node,value)=>{if(node.textContent!==value)node.textContent=value};
+  const shown=id=>el(id).style.display!=='none'&&!el(id).hidden;
+  const voting=(reveal,close,stage)=>el(close).disabled?{main:reveal,stage}:{main:close,secondary:reveal,stage};
+  function current(){
+   if(!el('v44reportbox').classList.contains('v34hide'))return {main:'v44download',stage:7};
+   if(el('v39controls').classList.contains('v34hide'))return {main:'v38open',stage:0};
+   if(shown('v39start'))return {main:'v39start',stage:1};
+   if(shown('v39reveal'))return voting('v39reveal','v39close',2);
+   if(shown('v40start'))return {main:'v40start',stage:3};
+   if(shown('v40reveal'))return voting('v40reveal','v40close',3);
+   if(shown('v41start'))return {main:'v41start',stage:4};
+   if(shown('v41reveal'))return voting('v41reveal','v41close',4);
+   if(shown('v42start'))return {main:'v42start',stage:5};
+   if(shown('v43start'))return {main:'v43start',secondary:shown('v42reveal')?'v42reveal':'',stage:5};
+   if(shown('v43reveal'))return voting('v43reveal','v43close',6);
+   return {main:'',stage:-1};
+  }
+  function sync(){
+   const live=scene.classList.contains('projection-mode')&&d.body.classList.contains('jokoa-irekita')&&!el('v38teacherbox').classList.contains('v34hide');
+   const state=live?current():null;
+   enabled=!!(state&&state.main);
+   d.body.classList.toggle('jt-def-guided',enabled);
+   box.hidden=!enabled;list.hidden=!enabled;
+   if(!enabled)return;
+   if(otherTitle&&otherTitle.firstChild?.nodeType===3&&otherTitle.firstChild.textContent.trim()!=='BESTE KONTROLAK')otherTitle.firstChild.textContent='BESTE KONTROLAK ';
+   activeMain=state.main;activeSecondary=state.secondary||'';
+   const source=el(activeMain),extra=activeSecondary?el(activeSecondary):null;
+   text(main,source.textContent.trim());main.disabled=source.disabled;
+   secondary.hidden=!extra;
+   if(extra){text(secondary,extra.textContent.trim());secondary.disabled=extra.disabled;}
+   const writeHint=el('v38teacherhint').textContent.trim(),roundHint=el('v39hint')?.textContent.trim()||'';
+   const message=el('v34message')?.textContent.trim()||'';
+   let note=state.stage===0?writeHint:state.stage===1?[writeHint,roundHint].filter(Boolean).join('\n'):roundHint;
+   if(state.stage===7)note=[roundHint,el('v44status')?.textContent.trim()].filter(Boolean).join('\n');
+   if(/^Errorea:/i.test(message)&&!note.includes(message))note=[note,message].filter(Boolean).join('\n');
+   text(hint,note);
+   [...list.children].forEach((li,i)=>{
+    const status=i<state.stage||state.stage===7?'done':i===state.stage?'current':'pending';
+    if(li.dataset.state!==status)li.dataset.state=status;
+    if(i===state.stage)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current');
+    text(li.firstElementChild,status==='done'?'✓':status==='current'?'●':'○');
+   });
+  }
+  function forward(id){
+   if(!enabled||!id)return;
+   const source=el(id);
+   if(source&&!source.disabled&&source.isConnected)source.click();
+  }
+  main.addEventListener('click',()=>forward(activeMain));
+  secondary.addEventListener('click',()=>forward(activeSecondary));
+  function queue(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;sync()});}
+  const ob=new MutationObserver(records=>{
+   if(records.some(r=>!box.contains(r.target)&&!list.contains(r.target)))queue();
+  });
+  ob.observe(nav,{childList:true,subtree:true,attributes:true,attributeFilter:['class','style','disabled','hidden'],characterData:true});
+  ob.observe(scene,{attributes:true,attributeFilter:['class']});
+  ob.observe(d.body,{attributes:true,attributeFilter:['class']});
+  const message=el('v34message');if(message)ob.observe(message,{childList:true,characterData:true,subtree:true});
+  sync();
+ }
+ attach();
+})();</script></body></html>
