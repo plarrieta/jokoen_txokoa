@@ -50,6 +50,18 @@
       "file": "BG08.json"
     },
     {
+      "code": "BG09",
+      "title": "PAISAIA ETA ERLIEBEA. KANPO-GEOLOGIA",
+      "count": 105,
+      "file": "BG09.json"
+    },
+    {
+      "code": "BG10",
+      "title": "LURRAREN BARRUKO DINAMIKA",
+      "count": 109,
+      "file": "BG10.json"
+    },
+    {
       "code": "FK01",
       "title": "MATERIAREN PROPIETATEAK",
       "count": 114,
