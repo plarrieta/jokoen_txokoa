@@ -1,0 +1,490 @@
+{
+  "unitCode": "MA04",
+  "unitTitle": "PROPORTZIONALTASUN-PROBLEMAK ETA EHUNEKOENAK",
+  "rows": [
+    [
+      "ABIADURA",
+      "Egindako distantzia eta denbora erlazionatzeko erabil daitekeen magnitudea."
+    ],
+    [
+      "ABSOLUTUA",
+      "Bi balioen diferentzia zuzenez adierazten den aldaketari dagokiona."
+    ],
+    [
+      "ALDAGAIA",
+      "Balio desberdinak har ditzakeen sinbolo edo magnitudea."
+    ],
+    [
+      "ALDAKETA",
+      "Hasierako eta amaierako balioen arteko diferentzia."
+    ],
+    [
+      "ALDERANTZIZKOA",
+      "Bi magnitudeen arteko proportzionaltasun mota, bata bikoiztean bestea erdira jaisten denean."
+    ],
+    [
+      "ANTZEKOTASUNA",
+      "Irudi geometrikoen alde homologoen proportzionaltasunean eta angeluen berdintasunean oinarritutako erlazioa."
+    ],
+    [
+      "ARDATZA",
+      "Koordenatu-planoan balioak kokatzeko erabiltzen den erreferentzia-zuzena."
+    ],
+    [
+      "ARRAZIONALA",
+      "Bi zenbaki osoren zatidura moduan adieraz daitekeen zenbakia, izendatzailea zero ez bada."
+    ],
+    [
+      "ARRAZOIA",
+      "Bi magnituderen balioen arteko zatidura."
+    ],
+    [
+      "AURREKONTUA",
+      "Aurreikusitako diru-sarrera eta gastuen kalkulua."
+    ],
+    [
+      "AURREZKIA",
+      "Kontsumitu ordez gordetako diru kopurua."
+    ],
+    [
+      "BALIOA",
+      "Zenbaki edo adierazpen baten zenbakizko emaitza."
+    ],
+    [
+      "BALIOKIDEA",
+      "Beste arrazoi batek duen zatidura bera ematen duen arrazoiaren ezaugarria."
+    ],
+    [
+      "BANAKETA",
+      "Kantitate bat zatitan edo multzotan bereizteko ekintza."
+    ],
+    [
+      "BATUKETA",
+      "Bi kantitate edo gehiago elkartzeko eragiketa aritmetikoa."
+    ],
+    [
+      "BATURA",
+      "Batuketa baten emaitza."
+    ],
+    [
+      "BEHERAPENA",
+      "Prezio baten murrizketa."
+    ],
+    [
+      "BERDINTASUNA",
+      "Bi adierazpenek balio bera dutela adierazten duen erlazioa."
+    ],
+    [
+      "BEZA",
+      "Balio erantsiaren gaineko zerga adierazten duen sigla."
+    ],
+    [
+      "BIDERKADURA",
+      "Biderketa baten emaitza."
+    ],
+    [
+      "BIDERKAGAIA",
+      "Biderketa batean parte hartzen duen zenbakietako bakoitza."
+    ],
+    [
+      "BIDERKETA",
+      "Bi faktore edo gehiagoren biderkadura kalkulatzeko eragiketa."
+    ],
+    [
+      "BIKOITZA",
+      "Kantitate bat biz biderkatzean lortutako balioa."
+    ],
+    [
+      "BIRIBILTZEA",
+      "Zenbaki bat eskatutako posizioko balio hurbilenaz ordezkatzea."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputz batek hartzen duen espazioaren neurria."
+    ],
+    [
+      "DATUA",
+      "Problema batean ematen den informazio edo balioa."
+    ],
+    [
+      "DENBORA",
+      "Gertaeren iraupena neurtzeko magnitudea."
+    ],
+    [
+      "DENTSITATEA",
+      "Masaren eta bolumenaren arteko zatidura."
+    ],
+    [
+      "DESBERDINTASUNA",
+      "Bi balioren arteko handiago edo txikiago izatearen erlazioa."
+    ],
+    [
+      "DESKONTUA",
+      "Hasierako prezioari kentzen zaion zenbatekoa."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi kokapenen arteko tartearen luzera."
+    ],
+    [
+      "EHUNEKOA",
+      "Kantitate baten ehun zatitik zenbat hartzen diren adierazten duen balioa."
+    ],
+    [
+      "EHUNENA",
+      "Unitate baten ehun zati berdinetako bakoitza."
+    ],
+    [
+      "EKOIZPENA",
+      "Denbora-tarte batean fabrikatutako unitate kopurua."
+    ],
+    [
+      "EMAITZA",
+      "Kalkulu edo eragiketa bat egin ondoren lortutako balioa."
+    ],
+    [
+      "ERAGIKETA",
+      "Zenbakietatik emaitza bat lortzeko kalkulu-araua."
+    ],
+    [
+      "ERDIA",
+      "Kantitate bat bi zati berdinetan banatzean zati bakoitzaren balioa."
+    ],
+    [
+      "ERLATIBOA",
+      "Hasierako balioarekiko zatidura bidez adierazten den aldaketari dagokiona."
+    ],
+    [
+      "ERLAZIOA",
+      "Bi magnitudeen artean ezartzen den lotura matematikoa."
+    ],
+    [
+      "ERREFERENTZIA",
+      "Aldaketa erlatibo bat kalkulatzeko abiapuntu gisa hartzen den kantitatea."
+    ],
+    [
+      "ERRENKADA",
+      "Taulako datuen antolaketa horizontala."
+    ],
+    [
+      "ERREZETA",
+      "Osagai kopuruak proportzioan egokitzeko erabil daitekeen prestaketa-jarraibidea."
+    ],
+    [
+      "ESKALA",
+      "Irudikapen bateko luzeraren eta benetako luzeraren arteko arrazoia."
+    ],
+    [
+      "ESTIMAZIOA",
+      "Emaitza baten gutxi gorabeherako kalkulua."
+    ],
+    [
+      "EUROA",
+      "Euroguneko diru-unitatea."
+    ],
+    [
+      "FAKTOREA",
+      "Biderketa batean parte hartzen duen kantitatea."
+    ],
+    [
+      "FORMULA",
+      "Magnitude edo zenbakien arteko erlazioa adierazten duen adierazpen matematikoa."
+    ],
+    [
+      "FUNTZIOA",
+      "Sarrera bakoitzari irteera bakarra esleitzen dion erlazioa."
+    ],
+    [
+      "GALERA",
+      "Kostuak diru-sarrerak baino handiagoak direnean dagoen diferentzia."
+    ],
+    [
+      "GASTUA",
+      "Ondasun edo zerbitzu baten truke ordaindutako dirua."
+    ],
+    [
+      "GEHIKUNTZA",
+      "Amaierako balioa hasierakoa baino handiagoa denean bien arteko diferentzia."
+    ],
+    [
+      "GRAFIKOA",
+      "Zenbakizko datuak edo erlazioak irudi bidez adierazteko modua."
+    ],
+    [
+      "HAMARRENA",
+      "Unitate baten hamar zati berdinetako bakoitza."
+    ],
+    [
+      "HAMARTARRA",
+      "Koma bidez zati osoa eta hamartar-zatia bereiziz adieraz daitekeen zenbakia."
+    ],
+    [
+      "HANDITZEA",
+      "Irudiaren luzerak faktore bat baino handiagoaz biderkatzea."
+    ],
+    [
+      "HIPERBOLA",
+      "x·y = k erlazioaren grafikoa, k ez-nulua denean."
+    ],
+    [
+      "HIRUKOITZA",
+      "Kantitate bat hiruz biderkatzean lortutako balioa."
+    ],
+    [
+      "HOMOLOGOA",
+      "Antzeko bi iruditan posizio baliokidea duen alde edo erpina."
+    ],
+    [
+      "HURBILKETA",
+      "Balio zehatzaren ordez balio hurbil bat erabiltzea."
+    ],
+    [
+      "IGOERA",
+      "Hasierako balioa handitzean gertatzen den aldaketa."
+    ],
+    [
+      "INTERESA",
+      "Mailegu edo aurrezki bati aplikatutako kapitalaren gaineko etekina edo kostua."
+    ],
+    [
+      "IRABAZIA",
+      "Diru-sarreren eta kostuen arteko diferentzia positiboa."
+    ],
+    [
+      "JATORRIA",
+      "Koordenatu-planoaren (0,0) puntua, zuzeneko proportzionaltasunaren grafikoa bertatik igarotzen dena."
+    ],
+    [
+      "KALKULUA",
+      "Zenbakizko emaitza lortzeko egiten den prozesua."
+    ],
+    [
+      "KANTITATEA",
+      "Zenbakiz adierazitako magnitude baten balioa."
+    ],
+    [
+      "KAPITALA",
+      "Interesak kalkulatzeko erabiltzen den hasierako diru kopurua."
+    ],
+    [
+      "KENDURA",
+      "Kenketa baten emaitza."
+    ],
+    [
+      "KENKETA",
+      "Zenbaki bati beste bat kentzeko eragiketa."
+    ],
+    [
+      "KILOGRAMOA",
+      "Masaren SIko unitatea."
+    ],
+    [
+      "KILOMETROA",
+      "Mila metroren baliokidea den luzera-unitatea."
+    ],
+    [
+      "KOEFIZIENTEA",
+      "Magnitude baten balioa beste balio proportzionalaz erlazionatzen duen faktore konstantea."
+    ],
+    [
+      "KOMISIOA",
+      "Zerbitzu baten truke ordaintzen den zenbatekoa, batzuetan ehunekotan kalkulatua."
+    ],
+    [
+      "KONPARAZIOA",
+      "Zenbakien arteko berdintasuna edo ordena aztertzea."
+    ],
+    [
+      "KONSTANTEA",
+      "Erlazio batean aldatzen ez den balioa."
+    ],
+    [
+      "KONTSUMOA",
+      "Denbora edo distantzia jakin batean erabilitako baliabide kopurua."
+    ],
+    [
+      "KOORDENATUA",
+      "Puntu baten kokapena adierazten duen zenbakia."
+    ],
+    [
+      "KOPURUA",
+      "Zenbat elementu edo unitate dauden adierazten duen kantitatea."
+    ],
+    [
+      "KOSTUA",
+      "Produktu edo zerbitzu bat lortzeko behar den gastua."
+    ],
+    [
+      "LAUGARRENA",
+      "Proportzio bateko hiru gai ezagunekin kalkula daitekeen gaia."
+    ],
+    [
+      "LINEALA",
+      "Zuzen baten bidez adieraz daitekeen erlazioari dagokiona."
+    ],
+    [
+      "LITROA",
+      "Dezimetro kubiko baten baliokidea den bolumen-unitatea."
+    ],
+    [
+      "LUZERA",
+      "Bi punturen arteko distantzia neurtzen duen magnitudea."
+    ],
+    [
+      "MAGNITUDEA",
+      "Neurtu eta zenbakiz adieraz daitekeen ezaugarria."
+    ],
+    [
+      "MAILEGUA",
+      "Baldintza jakinetan itzuli beharreko diru kopurua."
+    ],
+    [
+      "MALDA",
+      "Zuzen batean aldaketa bertikalaren eta horizontalaren arteko arrazoia."
+    ],
+    [
+      "MAPA",
+      "Lurralde bat eskala jakin batean irudikatzen duen dokumentua."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertzia neurtzen duen magnitudea."
+    ],
+    [
+      "METATUA",
+      "Aldaketa batzuen ondorio bateratuari dagokiona."
+    ],
+    [
+      "MINUTUA",
+      "Hirurogei segundoko denbora-unitatea."
+    ],
+    [
+      "MONETA",
+      "Ordainketak egiteko erabiltzen den diru-unitatea."
+    ],
+    [
+      "MULTIPLOA",
+      "Zenbaki bat zenbaki oso batez biderkatuz lortutako zenbakia."
+    ],
+    [
+      "MURRIZKETA",
+      "Amaierako balioa hasierakoa baino txikiagoa denean bien arteko diferentzia positiboa."
+    ],
+    [
+      "NAHASTEA",
+      "Bi osagai edo gehiago proportzio jakinetan elkartuz lortutako multzoa."
+    ],
+    [
+      "NEGATIBOA",
+      "Zero baino txikiagoa den zenbakia."
+    ],
+    [
+      "OINARRIA",
+      "Ehuneko edo zerga bat kalkulatzeko hartzen den hasierako kantitatea."
+    ],
+    [
+      "ORDUA",
+      "Hirurogei minutuko denbora-unitatea."
+    ],
+    [
+      "OSOTASUNA",
+      "Zati bat ehunekotan adierazteko ehuneko ehuntzat hartzen den kantitatea."
+    ],
+    [
+      "PLANOA",
+      "Espazio edo objektu baten irudikapen eskalatu laua."
+    ],
+    [
+      "POSITIBOA",
+      "Zero baino handiagoa den zenbakia."
+    ],
+    [
+      "PREZIOA",
+      "Produktu edo zerbitzu baten truke ordaindu beharreko diru kopurua."
+    ],
+    [
+      "PROBLEMA",
+      "Datuak erabiliz eta arrazoituz ebatzi beharreko galdera."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi arrazoiren arteko berdintza."
+    ],
+    [
+      "PROPORTZIONALA",
+      "Bi magnitudeen arteko arrazoia edo biderkadura konstantea duen erlazioari dagokiona."
+    ],
+    [
+      "PUNTUA",
+      "Grafikoan bi magnituderen balioak adierazten dituen kokapena."
+    ],
+    [
+      "SARRERA",
+      "Jasotako diru kopurua."
+    ],
+    [
+      "SINPLIFIKAZIOA",
+      "Adierazpen bat forma baliokide errazagoan ematea."
+    ],
+    [
+      "SOLUZIOA",
+      "Problema bateko baldintzak betetzen dituen emaitza."
+    ],
+    [
+      "TASA",
+      "Bi magnitudeen arteko erlazioa, maiz denbora-unitate edo ehuneko bakoitzeko."
+    ],
+    [
+      "TAULA",
+      "Datuak errenkada eta zutabeetan antolatzeko egitura."
+    ],
+    [
+      "TXIKITZEA",
+      "Irudiaren luzerak zero eta bat arteko faktoreaz biderkatzea."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude bera neurtzeko erreferentzia gisa hartzen den kantitatea."
+    ],
+    [
+      "ZATIA",
+      "Osotasun baten proportzio jakin bat."
+    ],
+    [
+      "ZATIDURA",
+      "Zatiketa baten emaitza."
+    ],
+    [
+      "ZATIKETA",
+      "Zenbaki bat beste zenbaki ez-nulu batez zatitzeko eragiketa."
+    ],
+    [
+      "ZENBAKIA",
+      "Kantitatea, ordena edo balioa adierazteko erabiltzen den objektu matematikoa."
+    ],
+    [
+      "ZENTIMOA",
+      "Euro baten ehunena."
+    ],
+    [
+      "ZERGA",
+      "Administrazio publikoak ezarritako nahitaezko ordainketa."
+    ],
+    [
+      "ZEROA",
+      "Positiboa eta negatiboa ez den zenbakia, batuketaren elementu neutroa."
+    ],
+    [
+      "ZUTABEA",
+      "Taulako datuen antolaketa bertikala."
+    ],
+    [
+      "ZUZENA",
+      "Zuzeneko proportzionaltasunaren irudikapen grafikoaren forma."
+    ],
+    [
+      "ZUZENEKOA",
+      "Bi magnitudeen arteko proportzionaltasun mota, bata bikoiztean bestea ere bikoizten denean."
+    ]
+  ]
+}
