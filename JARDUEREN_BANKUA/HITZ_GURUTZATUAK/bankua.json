@@ -62,6 +62,18 @@
       "file": "BG10.json"
     },
     {
+      "code": "BG11",
+      "title": "INGURUMENAREN GAINEKO ERAGINAK",
+      "count": 98,
+      "file": "BG11.json"
+    },
+    {
+      "code": "BG12",
+      "title": "NATURA BALIABIDEAK",
+      "count": 106,
+      "file": "BG12.json"
+    },
+    {
       "code": "FK01",
       "title": "MATERIAREN PROPIETATEAK",
       "count": 114,
