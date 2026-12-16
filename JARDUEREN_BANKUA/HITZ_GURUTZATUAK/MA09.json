@@ -52,7 +52,7 @@
     ],
     [
       "BAKOITIA",
-      "f(-x) = -f(x) betetzen duen funtzioari dagokiona."
+      "Domeinua zeroarekiko simetrikoa duen eta f(−x) = −f(x) betetzen duen funtzioari dagokiona."
     ],
     [
       "BEHERAKADA",
@@ -140,7 +140,7 @@
     ],
     [
       "ERROA",
-      "Berretura ezagun bat ematen duen zenbakia, dagokion mailan."
+      "Funtzioaren irudia zero bihurtzen duen domeinuko balioa."
     ],
     [
       "ESKALA",
@@ -156,7 +156,7 @@
     ],
     [
       "ETENA",
-      "Funtzio baten jarraitutasuna galtzen den puntu edo egoera."
+      "Funtzioa puntu batean jarraitua ez izatearekin lotutako ezaugarria."
     ],
     [
       "FORMULA",
@@ -268,7 +268,7 @@
     ],
     [
       "KOEFIZIENTEA",
-      "Adierazpen aljebraiko baten gaia biderkatzen duen zenbakia."
+      "Gai aljebraiko baten letrazko zatia biderkatzen duen zenbakizko faktorea."
     ],
     [
       "KOINTZIDENTEA",
@@ -308,7 +308,7 @@
     ],
     [
       "MALDA",
-      "Zuzen batean ordenatuaren aldaketa abszisaren aldaketaz zatitzean lortzen den balioa."
+      "Zuzen ez-bertikal batean ordenatuaren aldaketa abszisaren aldaketaz zatitzean lortzen den balioa."
     ],
     [
       "MASA",
@@ -468,7 +468,7 @@
     ],
     [
       "ZUZENEKOA",
-      "Bi magnituderen zatidura konstantea duen proportzionaltasunari dagokiona."
+      "y = kx erlazioa betetzen duten bi magnituderen proportzionaltasunari dagokiona."
     ]
   ]
 }
