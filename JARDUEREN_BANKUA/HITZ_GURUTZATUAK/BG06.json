@@ -1,0 +1,426 @@
+{
+  "unitCode": "BG06",
+  "unitTitle": "HARREMANA II: ZENTZUMENAK ETA LOKOMOZIO-APARATUA",
+  "rows": [
+    [
+      "ABDUKZIOA",
+      "Gorputzaren erdiko lerrotik urruntzeko mugimendua."
+    ],
+    [
+      "ADUKZIOA",
+      "Gorputzaren erdiko lerrora hurbiltzeko mugimendua."
+    ],
+    [
+      "AGONISTA",
+      "Mugimendu jakin baten eragile nagusia den giharra."
+    ],
+    [
+      "AKTINA",
+      "Muskulu-zuntzen uzkurduran parte hartzen duen proteina."
+    ],
+    [
+      "ANTAGONISTA",
+      "Beste gihar baten ekintzaren aurkako mugimendua egiten duen giharra."
+    ],
+    [
+      "ARTIKULAZIOA",
+      "Bi hezur edo gehiagoren arteko lotura."
+    ],
+    [
+      "ARTRITISA",
+      "Artikulazio baten edo gehiagoren hantura."
+    ],
+    [
+      "ASTIGMATISMOA",
+      "Begiaren errefrakzio-azaleren kurbadura desberdinagatik ikusmena lausotzen duen akatsa."
+    ],
+    [
+      "BEGIA",
+      "Argia hautemateko organoa."
+    ],
+    [
+      "BEGININIA",
+      "Irisean argia sartzen uzten duen irekidura."
+    ],
+    [
+      "BELARRIA",
+      "Soinua eta gorputzaren oreka hautemateko organoa."
+    ],
+    [
+      "BIBRAZIOA",
+      "Oreka-posizio baten inguruko mugimendu oszilakorra."
+    ],
+    [
+      "BIHURRITUA",
+      "Artikulazio bateko lotailu baten luzapen edo lesioa."
+    ],
+    [
+      "BIRAKETA",
+      "Ardatz baten inguruko mugimendua."
+    ],
+    [
+      "BIZEPSA",
+      "Ukondoa flexionatzen laguntzen duen besoko giharra."
+    ],
+    [
+      "BIZKARREZURRA",
+      "Ornoek osatutako gorputzaren euste-ardatza."
+    ],
+    [
+      "DASTAMENA",
+      "Listuan disolbatutako substantzia kimikoak hautemateko zentzumena."
+    ],
+    [
+      "DELTOIDEA",
+      "Besoa altxatzen laguntzen duen sorbaldako giharra."
+    ],
+    [
+      "DERMISA",
+      "Epidermisaren azpiko geruza, hainbat zentzumen-hartzaile dituena."
+    ],
+    [
+      "DEZIBELIOA",
+      "Soinu-maila adierazteko erabiltzen den unitate logaritmikoa."
+    ],
+    [
+      "DIAFRAGMA",
+      "Arnasketan parte hartzen duen toraxaren azpiko giharra."
+    ],
+    [
+      "ENTZUMENA",
+      "Soinuak hautemateko zentzumena."
+    ],
+    [
+      "EPIDERMISA",
+      "Larruazalaren kanpoko geruza."
+    ],
+    [
+      "ERGONOMIA",
+      "Jarduerak eta ingurunea gorputzaren beharretara egokitzea."
+    ],
+    [
+      "ERLAXAZIOA",
+      "Gihar baten tentsioa murriztea."
+    ],
+    [
+      "ERRADIOA",
+      "Besaurreko bi hezurretako bat, erpuruaren aldekoa."
+    ],
+    [
+      "ERRETINA",
+      "Argia nerbio-seinale bihurtzen duten zelulak dituen begiko geruza."
+    ],
+    [
+      "ERREZEPTOREA",
+      "Estimulu bat hautematen duen zelula edo egitura."
+    ],
+    [
+      "ERROTULA",
+      "Belaunaren aurrealdeko hezurra."
+    ],
+    [
+      "ESKAPULA",
+      "Sorbalda-gerrikoaren atzealdeko hezur laua."
+    ],
+    [
+      "ESKELETOA",
+      "Gorputzari eutsi eta organoak babesten dituen hezur multzoa."
+    ],
+    [
+      "ESTERNOIA",
+      "Toraxaren aurrealdeko erdian dagoen hezurra."
+    ],
+    [
+      "ESTIMULUA",
+      "Hartzaile batek hauteman dezakeen inguruko edo barneko aldaketa."
+    ],
+    [
+      "ESTRIBOA",
+      "Erdiko belarritik barneko belarrira bibrazioak transmititzen dituen hezurtxoa."
+    ],
+    [
+      "EXTENTSIOA",
+      "Artikulazio bateko angelua handitzeko mugimendua."
+    ],
+    [
+      "FALANGEA",
+      "Eskuetako edo oinetako hatzen hezurretako bakoitza."
+    ],
+    [
+      "FEMURRA",
+      "Izterreko hezurra."
+    ],
+    [
+      "FLEXIOA",
+      "Artikulazio bateko angelua txikitzeko mugimendua."
+    ],
+    [
+      "GAREZURRA",
+      "Entzefaloa babesten duen hezur-egitura."
+    ],
+    [
+      "GARRATZA",
+      "Azidoekin lotutako oinarrizko zaporea."
+    ],
+    [
+      "GARUNA",
+      "Zentzumenetatik jasotako informazioa prozesatzen duen organoa."
+    ],
+    [
+      "GAZIA",
+      "Gatz disolbatuekin lotutako oinarrizko zaporea."
+    ],
+    [
+      "GIHARRA",
+      "Uzkurtuz indarra sortzen duen organoa."
+    ],
+    [
+      "GLUTEOA",
+      "Aldakaren mugimenduan parte hartzen duen ipurmasaileko giharra."
+    ],
+    [
+      "GORRERIA",
+      "Entzuteko gaitasunaren galera osoa edo nabarmena."
+    ],
+    [
+      "GOZOA",
+      "Azukre askorekin lotutako oinarrizko zaporea."
+    ],
+    [
+      "HARTZAILEA",
+      "Estimulu bat hautematen duen zelula edo egitura."
+    ],
+    [
+      "HAUSTURA",
+      "Hezur baten jarraitutasuna galtzea."
+    ],
+    [
+      "HEZURRA",
+      "Eskeletoa osatzen duen organo sendoa."
+    ],
+    [
+      "HIPERMETROPIA",
+      "Bereziki gertuko objektuak fokuratzeko zailtasuna eragin dezakeen errefrakzio-akatsa."
+    ],
+    [
+      "HUMEROA",
+      "Besoaren goiko ataleko hezurra."
+    ],
+    [
+      "IKUSMENA",
+      "Argia eta irudiak hautemateko zentzumena."
+    ],
+    [
+      "INGUDEA",
+      "Erdiko belarriko mailuaren eta estriboaren arteko hezurtxoa."
+    ],
+    [
+      "IRISA",
+      "Begiko kolorea duen eta begi-niniaren tamaina erregulatzen duen egitura."
+    ],
+    [
+      "JARRERA",
+      "Gorputzaren atalen kokapen eta antolaketa."
+    ],
+    [
+      "KALTZIOA",
+      "Hezurretan eta gihar-uzkurduran garrantzitsua den elementua."
+    ],
+    [
+      "KARPOA",
+      "Eskumuturreko hezurren multzoa."
+    ],
+    [
+      "KARTILAGOA",
+      "Artikulazioetan eta beste egituretan agertzen den ehun sendo baina malgua."
+    ],
+    [
+      "KATARATA",
+      "Kristalinoaren gardentasuna galtzea."
+    ],
+    [
+      "KLAVIKULA",
+      "Esternoia eta sorbalda lotzen dituen hezurra."
+    ],
+    [
+      "KOKLEA",
+      "Soinu-bibrazioak nerbio-seinale bihurtzeko zelulak dituen egitura kiribila."
+    ],
+    [
+      "KONOA",
+      "Argitasun handiko baldintzetan koloreak bereizten dituen fotohartzailea."
+    ],
+    [
+      "KORNEA",
+      "Begiaren aurreko geruza garden kurbatua."
+    ],
+    [
+      "KRISTALINOA",
+      "Argia erretinan fokuratzen laguntzen duen begiko lentea."
+    ],
+    [
+      "KUADRIZEPSA",
+      "Belauna luzatzen laguntzen duen izterraren aurrealdeko gihar multzoa."
+    ],
+    [
+      "KUBITUA",
+      "Besaurreko bi hezurretako bat, hatz txikiaren aldekoa."
+    ],
+    [
+      "LARRUAZALA",
+      "Gorputza estaltzen eta ukimen-estimuluak jasotzen dituen organoa."
+    ],
+    [
+      "LOKOMOZIOA",
+      "Organismoak lekuz aldatzeko duen gaitasuna."
+    ],
+    [
+      "LOTAILUA",
+      "Artikulazio batean hezurrak lotzen dituen ehun konektiboko egitura."
+    ],
+    [
+      "LUXAZIOA",
+      "Artikulazio baten gainazalak beren ohiko posiziotik ateratzea."
+    ],
+    [
+      "MAILUA",
+      "Erdiko belarriko hezurtxoetako bat, tinpanoarekin lotua."
+    ],
+    [
+      "MAIZTASUNA",
+      "Denbora-unitateko bibrazio kopurua."
+    ],
+    [
+      "MAKILA",
+      "Argitasun txikiko baldintzetan bereziki funtzionatzen duen erretinako fotohartzailea."
+    ],
+    [
+      "MIHIA",
+      "Dastamenaren eta elikagaien manipulazioaren organoa."
+    ],
+    [
+      "MIKATZA",
+      "Substantzia askok eragiten duten oinarrizko zaporea."
+    ],
+    [
+      "MINA",
+      "Benetako edo balizko ehun-kaltearekin lotutako esperientzia sentsoriala."
+    ],
+    [
+      "MIOPIA",
+      "Urruneko objektuak lausotuta ikustea eragiten duen errefrakzio-akatsa."
+    ],
+    [
+      "MIOSINA",
+      "Aktinarekin batera uzkurduran parte hartzen duen proteina."
+    ],
+    [
+      "MUKIA",
+      "Sudurreko gainazala hezetu eta partikulak harrapatzen dituen jariakina."
+    ],
+    [
+      "NERBIOA",
+      "Nerbio-zuntzen multzoa."
+    ],
+    [
+      "NEURONA",
+      "Nerbio-seinaleak jaso eta transmititzen dituen zelula."
+    ],
+    [
+      "OREKA",
+      "Gorputzaren jarrera eta mugimenduak egonkortasunez kontrolatzeko gaitasuna."
+    ],
+    [
+      "ORNOA",
+      "Bizkarrezurra osatzen duen hezurretako bakoitza."
+    ],
+    [
+      "OSTEOPOROSIA",
+      "Hezur-masa eta erresistentzia murrizten dituen gaixotasuna."
+    ],
+    [
+      "OTITISA",
+      "Belarriko atal baten hantura."
+    ],
+    [
+      "PAPILA",
+      "Mihiko gainazaleko egitura txikia, mota batzuetan dastamen-hartzaileak dituena."
+    ],
+    [
+      "PELBISA",
+      "Gorputz-enborra beheko gorputz-adarrekin lotzen duen hezur-egitura."
+    ],
+    [
+      "PERONEA",
+      "Tibiaren alboan dagoen zangoko hezurra."
+    ],
+    [
+      "PRESBIOPIA",
+      "Adinarekin gertuko objektuak fokuratzeko gaitasuna murriztea."
+    ],
+    [
+      "PRESIOA",
+      "Azalera-unitateko indarraren neurria."
+    ],
+    [
+      "SAIHETSA",
+      "Toraxeko organoak babesten laguntzen duen hezur kurbatua."
+    ],
+    [
+      "SOINUA",
+      "Ingurune material batean hedatzen den uhin mekanikoa."
+    ],
+    [
+      "SUDURRA",
+      "Airea eta usainak hautemateko substantziak sartzen diren organoa."
+    ],
+    [
+      "TARTSOA",
+      "Oinaren atzealdeko hezurren multzoa."
+    ],
+    [
+      "TENDOIA",
+      "Giharraren indarra hezurrari transmititzen dion ehun konektiboko egitura."
+    ],
+    [
+      "TENPERATURA",
+      "Gorputzaren egoera termikoa adierazten duen magnitudea."
+    ],
+    [
+      "TERMOHARTZAILEA",
+      "Tenperatura-aldaketak hautematen dituen hartzailea."
+    ],
+    [
+      "TIBIA",
+      "Zangoko hezur luze eta nagusia."
+    ],
+    [
+      "TINPANOA",
+      "Soinu-uhinekin bibratzen duen belarriko mintza."
+    ],
+    [
+      "TRIZEPSA",
+      "Ukondoa luzatzen laguntzen duen besoko giharra."
+    ],
+    [
+      "UKIMENA",
+      "Larruazalaren bidez presioa eta bestelako estimuluak hautemateko zentzumena."
+    ],
+    [
+      "UMAMIA",
+      "Glutamatoarekin lotutako oinarrizko zaporea."
+    ],
+    [
+      "USAIMENA",
+      "Airean dauden substantzia kimikoak hautemateko zentzumena."
+    ],
+    [
+      "UZKURDURA",
+      "Gihar batek tentsioa sortzeko duen jarduera."
+    ],
+    [
+      "ZENTZUMENA",
+      "Inguruko edo gorputzeko estimuluak hautemateko gaitasuna."
+    ]
+  ]
+}
