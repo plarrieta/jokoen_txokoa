@@ -96,7 +96,7 @@
     ],
     [
       "DUKTILITATEA",
-      "Material bat hautsi gabe hari bihurtzeko gaitasuna."
+      "Material batek trakzioz hautsi gabe deformazio plastikoa jasateko duen gaitasuna."
     ],
     [
       "EGURRA",
@@ -160,7 +160,7 @@
     ],
     [
       "GARDENTASUNA",
-      "Argia zeharkatzen uzteko gaitasuna."
+      "Argia igarotzen uzteko eta beste aldeko objektuak argi ikusteko aukera ematen duen propietatea."
     ],
     [
       "GASA",
@@ -200,7 +200,7 @@
     ],
     [
       "HIPOTESIA",
-      "Esperimentuaren bidez egiazta daitekeen behin-behineko azalpena."
+      "Behaketen edo esperimentuen bidez probatu daitekeen behin-behineko azalpena."
     ],
     [
       "HONDORATZEA",
@@ -267,7 +267,7 @@
       "Imanek eta korronteek eragindako fenomenoen multzoa."
     ],
     [
-      "MAGNITUDE",
+      "MAGNITUDEA",
       "Neurtu eta zenbakiz adieraz daitekeen propietatea."
     ],
     [
@@ -276,7 +276,7 @@
     ],
     [
       "MASA",
-      "Gorputz batek duen materia-kantitatearen neurria."
+      "Gorputz baten inertzia kuantifikatzen duen magnitude fisikoa; SIko unitatea kilogramoa da."
     ],
     [
       "MATERIA",
@@ -440,7 +440,7 @@
     ],
     [
       "ZATIDURA",
-      "Zatiketa baten emaitza; masa bolumenarekin zatitzean dentsitatea lortzen da."
+      "Zatiketa baten emaitza; dentsitatea masa bolumenaz zatituz kalkulatzen da."
     ],
     [
       "ZEHAZTASUNA",
