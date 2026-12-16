@@ -1,0 +1,406 @@
+{
+  "unitCode": "TE03",
+  "unitTitle": "ELEKTRIZITATEA 1",
+  "rows": [
+    [
+      "ADARRA",
+      "Zirkuituko bi nodo lotzen dituen bidea."
+    ],
+    [
+      "ALDARAPENA",
+      "Zeinua berdina duten kargak elkarrengandik urruntzeko joera."
+    ],
+    [
+      "ALTERNOKOA",
+      "Noranzkoa aldizka aldatzen duen korronteari dagokiona."
+    ],
+    [
+      "ALUMINIOA",
+      "Energia elektrikoa garraiatzeko erabiltzen den metal arina."
+    ],
+    [
+      "AMPEREA",
+      "Korronte elektrikoaren intentsitatea neurtzeko SI unitatea."
+    ],
+    [
+      "AMPEREMETROA",
+      "Korrontearen intentsitatea neurtzen duen tresna, seriean konektatzen dena."
+    ],
+    [
+      "ARGIA",
+      "Bonbillak edo LEDak igor dezakeen erradiazio elektromagnetiko ikusgaia."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "BATERIA",
+      "Energia kimikoa energia elektriko bihurtzen duten zelula elektrokimikoen multzoa."
+    ],
+    [
+      "BEIRA",
+      "Elektrizitatearen eroale txarra den materiala."
+    ],
+    [
+      "BEROA",
+      "Tenperatura-aldearen ondorioz transferitutako energia."
+    ],
+    [
+      "BONBILLA",
+      "Energia elektrikoa argi eta bero bihurtzen duen hargailua."
+    ],
+    [
+      "BURRUNBAGAILUA",
+      "Energia elektrikoaren bidez soinua sortzen duen hargailua."
+    ],
+    [
+      "COULOMBA",
+      "Karga elektrikoaren SIko unitatea."
+    ],
+    [
+      "DESKARGA",
+      "Karga elektrikoaren bat-bateko transferentzia."
+    ],
+    [
+      "DIODOA",
+      "Korrontea nagusiki noranzko bakarrean igarotzen uzten duen osagaia."
+    ],
+    [
+      "ELEKTRIZITATEA",
+      "Karga elektrikoekin eta haien mugimenduarekin lotutako fenomenoen multzoa."
+    ],
+    [
+      "ELEKTROIA",
+      "Karga elektriko negatiboa duen partikula."
+    ],
+    [
+      "ELEKTROSTATIKA",
+      "Atsedeneko karga elektrikoak aztertzen dituen fisikaren atala."
+    ],
+    [
+      "ELIKADURA",
+      "Zirkuituak funtzionatzeko energia elektrikoaren hornidura."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitudea."
+    ],
+    [
+      "ENTXUFEA",
+      "Gailu bat sare elektrikora konektatzeko osagaia."
+    ],
+    [
+      "ERAKARPENA",
+      "Kontrako zeinuko kargak elkarrengana hurbiltzeko joera."
+    ],
+    [
+      "EROALEA",
+      "Karga elektrikoen mugimendua errazten duen materiala."
+    ],
+    [
+      "EROANKORTASUNA",
+      "Material batek korronte elektrikoa garraiatzeko duen gaitasunarekin lotutako propietatea."
+    ],
+    [
+      "ERRESISTENTZIA",
+      "Korronte elektrikoaren igarotzearen aurkako magnitudea, ohmetan neurtua."
+    ],
+    [
+      "ERRESISTOREA",
+      "Zirkuitu bati erresistentzia elektriko jakin bat ematen dion osagaia."
+    ],
+    [
+      "ESKALA",
+      "Neurketa-tresnako marken sistema ordenatua."
+    ],
+    [
+      "ESKEMA",
+      "Zirkuituko osagaiak ikurren eta konexioen bidez irudikatzen dituen marrazkia."
+    ],
+    [
+      "ETENGAILUA",
+      "Zirkuitua ireki edo ixteko gailua."
+    ],
+    [
+      "FORMULA",
+      "Magnitude elektrikoen arteko erlazioa adierazten duen idazkera."
+    ],
+    [
+      "FUSIBLEA",
+      "Gehiegizko korrontearen ondorioz urtu eta zirkuitua irekitzen duen babes-osagaia."
+    ],
+    [
+      "GAINKARGA",
+      "Zirkuituaren diseinuko korronte-muga gainditzen duen egoera."
+    ],
+    [
+      "GOMA",
+      "Isolamendu elektrikorako erabil daitekeen material elastikoa."
+    ],
+    [
+      "HARGAILUA",
+      "Energia elektrikoa beste energia mota batean bihurtzen duen osagaia."
+    ],
+    [
+      "HARIA",
+      "Osagai elektrikoak konektatzeko erabiltzen den eroale mehea."
+    ],
+    [
+      "HIGIDURA",
+      "Gorputz baten posizioaren aldaketa, motor elektriko batek sor dezakeena."
+    ],
+    [
+      "INTENTSITATEA",
+      "Denbora-unitateko eroale baten sekziotik igarotzen den karga elektrikoa."
+    ],
+    [
+      "IOIA",
+      "Karga elektriko garbia duen atomoa edo atomo multzoa."
+    ],
+    [
+      "IREKIA",
+      "Korrontearen bidea etenda duen zirkuituari dagokiona."
+    ],
+    [
+      "ISOLAMENDUA",
+      "Nahi gabeko korrontearen igarotzea oztopatzen duen babesa."
+    ],
+    [
+      "ISOLATZAILEA",
+      "Karga elektrikoen mugimendua asko oztopatzen duen materiala."
+    ],
+    [
+      "ITXIA",
+      "Korronteak zirkulatzeko bide jarraitua duen zirkuituari dagokiona."
+    ],
+    [
+      "JOULE",
+      "Korronteak erresistentzia batean beroa sortzearekin lotutako legeari izena eman zion fisikaria."
+    ],
+    [
+      "JOULEA",
+      "Energiaren SIko unitatea."
+    ],
+    [
+      "KABLEA",
+      "Korrontea garraiatzeko eroale isolatua."
+    ],
+    [
+      "KALKULUA",
+      "Magnitude elektriko baten zenbakizko balioa lortzeko prozesua."
+    ],
+    [
+      "KARGA",
+      "Interakzio elektrikoak zehazten dituen materiaren propietatea."
+    ],
+    [
+      "KARGAGAILUA",
+      "Bateria kargatzeko energia elektrikoa egokitzen duen gailua."
+    ],
+    [
+      "KILOWATTA",
+      "Mila watten baliokidea den potentzia-unitatea."
+    ],
+    [
+      "KOBREA",
+      "Kable elektrikoetan maiz erabiltzen den metal eroalea."
+    ],
+    [
+      "KONEXIOA",
+      "Osagai elektrikoak elkartzeko lotura."
+    ],
+    [
+      "KONMUTADOREA",
+      "Korrontearen bidea bi konexio edo gehiagoren artean aldatzen duen gailua."
+    ],
+    [
+      "KONTAGAILUA",
+      "Kontsumitutako energia elektrikoa neurtzen duen gailua."
+    ],
+    [
+      "KONTAKTUA",
+      "Bi eroaleren artean korrontea igarotzea ahalbidetzen duen ukipena."
+    ],
+    [
+      "KONTSUMOA",
+      "Denbora-tarte batean erabilitako energia kopurua."
+    ],
+    [
+      "KORRONTEA",
+      "Karga elektrikoen mugimendu ordenatua."
+    ],
+    [
+      "LEDA",
+      "Korrontea igarotzean argia igortzen duen diodo mota."
+    ],
+    [
+      "LURRERATZEA",
+      "Instalazioaren zati eroale bat lurrarekin elektrikoki lotzea."
+    ],
+    [
+      "MAGNITUDEA",
+      "Neur daitekeen propietatea, adibidez tentsioa."
+    ],
+    [
+      "MARRUSKADURA",
+      "Gainazalen arteko igurztea, kargak transferi ditzakeena."
+    ],
+    [
+      "METAGAILUA",
+      "Energia elektrikoa geroago erabiltzeko gorde dezakeen gailua."
+    ],
+    [
+      "METALA",
+      "Oro har elektrizitatea ondo eroaten duen elementu mota."
+    ],
+    [
+      "MOTORRA",
+      "Energia elektrikoa mugimendu bihurtzen duen hargailua."
+    ],
+    [
+      "MULTIMETROA",
+      "Tentsioa, korrontea eta erresistentzia neurtzeko tresna."
+    ],
+    [
+      "NEGATIBOA",
+      "Elektroiaren karga elektrikoaren zeinua."
+    ],
+    [
+      "NEURKETA",
+      "Magnitude baten balioa unitate batekin alderatuz zehaztea."
+    ],
+    [
+      "NEUTROA",
+      "Karga elektriko garbia zero duen gorputza."
+    ],
+    [
+      "NEUTROIA",
+      "Karga elektriko garbirik gabeko partikula atomikoa."
+    ],
+    [
+      "NODOA",
+      "Zirkuitu batean bi adar edo gehiago elkartzen diren puntua."
+    ],
+    [
+      "NORANZKOA",
+      "Korrontea zein aldetara doan adierazten duen ezaugarria."
+    ],
+    [
+      "OHM",
+      "Tentsioa, korrontea eta erresistentzia erlazionatzen dituen legeari izena eman zion fisikaria."
+    ],
+    [
+      "OHMA",
+      "Erresistentzia elektrikoaren SI unitatea."
+    ],
+    [
+      "OHMETROA",
+      "Erresistentzia elektrikoa neurtzeko tresna."
+    ],
+    [
+      "PARALELOA",
+      "Osagaiak bi nodo komunen artean adar desberdinetan lotzeko antolaketa."
+    ],
+    [
+      "PILA",
+      "Energia kimikoa energia elektriko bihurtzen duen sorgailua."
+    ],
+    [
+      "PLASTIKOA",
+      "Kableak isolatzeko erabiltzen den material polimerikoa."
+    ],
+    [
+      "POLOA",
+      "Pila edo bateria baten bi terminal elektrikoetako bakoitza."
+    ],
+    [
+      "POSITIBOA",
+      "Protoiaren karga elektrikoaren zeinua."
+    ],
+    [
+      "POTENTZIA",
+      "Denbora-unitateko transferitutako energiaren neurria."
+    ],
+    [
+      "POTENTZIOMETROA",
+      "Erresistentzia aldakorreko osagaia."
+    ],
+    [
+      "PROTOIA",
+      "Karga elektriko positiboa duen partikula atomikoa."
+    ],
+    [
+      "SAKAGAILUA",
+      "Sakatuta dagoen bitartean zirkuituaren egoera aldatzen duen kontrol-osagaia."
+    ],
+    [
+      "SAREA",
+      "Energia elektrikoa garraiatu eta banatzeko instalazioen multzoa."
+    ],
+    [
+      "SEGURTASUNA",
+      "Arrisku elektrikoak kontrolatuta mantentzeko baldintza."
+    ],
+    [
+      "SERIEA",
+      "Osagaiak korrontearen bide bakarrean elkarren segidan lotzeko antolaketa."
+    ],
+    [
+      "SINBOLOA",
+      "Eskema elektrikoan osagai bat adierazten duen ikurra."
+    ],
+    [
+      "SOINUA",
+      "Burrunbagailuak sor dezakeen uhin mekanikoa."
+    ],
+    [
+      "SORGAILUA",
+      "Zirkuituari energia elektrikoa ematen dion osagaia."
+    ],
+    [
+      "TENTSIOA",
+      "Bi punturen arteko potentzial elektrikoaren diferentzia."
+    ],
+    [
+      "TERMINALA",
+      "Osagai elektriko bat zirkuituarekin lotzeko kontaktua."
+    ],
+    [
+      "TXINPARTA",
+      "Gasaren ionizazioak eragindako deskarga elektriko laburra."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude bat neurtzeko hartzen den erreferentzia."
+    ],
+    [
+      "VOLTA",
+      "Tentsio elektrikoaren SIko unitatea."
+    ],
+    [
+      "VOLTIMETROA",
+      "Tentsio elektrikoa neurtzeko tresna."
+    ],
+    [
+      "WATTA",
+      "Potentziaren SIko unitatea."
+    ],
+    [
+      "WATTMETROA",
+      "Potentzia elektrikoa neurtzeko tresna."
+    ],
+    [
+      "ZIRKUITUA",
+      "Korrontea igarotzeko osagai elektrikoen multzo konektatua."
+    ],
+    [
+      "ZIRKUITULABURRA",
+      "Bi puntu tentsio desberdinekoen arteko erresistentzia oso txikiko nahi gabeko konexioa."
+    ],
+    [
+      "ZUZENA",
+      "Noranzko berean dabilen korronteari dagokiona."
+    ]
+  ]
+}
