@@ -234,6 +234,36 @@
       "title": "PARAMETRO ESTATISTIKOAK",
       "count": 112,
       "file": "MA15.json"
+    },
+    {
+      "code": "TE01",
+      "title": "ARDUINO",
+      "count": 105,
+      "file": "TE01.json"
+    },
+    {
+      "code": "TE02",
+      "title": "EGITURAK",
+      "count": 104,
+      "file": "TE02.json"
+    },
+    {
+      "code": "TE03",
+      "title": "ELEKTRIZITATEA 1",
+      "count": 100,
+      "file": "TE03.json"
+    },
+    {
+      "code": "TE04",
+      "title": "ELEKTRIZITATEA 2",
+      "count": 105,
+      "file": "TE04.json"
+    },
+    {
+      "code": "TE05",
+      "title": "PROZESU TEKNOLOGIKOA",
+      "count": 112,
+      "file": "TE05.json"
     }
   ]
 }
