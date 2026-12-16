@@ -44,7 +44,7 @@
     ],
     [
       "BEKTOREA",
-      "Modulua, norabidea eta noranzkoa dituen magnitudea adierazteko elementua."
+      "Modulua, norabidea eta noranzkoa dituen objektu matematikoa, indarra bezalako magnitudeak adierazteko erabilia."
     ],
     [
       "BESOA",
@@ -156,7 +156,7 @@
     ],
     [
       "FLUXUA",
-      "Denbora-unitateko sekzio bat zeharkatzen duen fluido kantitatearen neurria."
+      "Denbora-unitateko sekzio bat zeharkatzen duen fluido kantitatearen neurria, masa edo bolumen gisa adieraz daitekeena."
     ],
     [
       "GALILEO",
@@ -196,7 +196,7 @@
     ],
     [
       "HIGIDURA",
-      "Gorputz baten posizioa erreferentzia-sistema batekiko aldatzea."
+      "Gorputz baten posizioa erreferentzia-sistema batekiko denboran zehar aldatzea."
     ],
     [
       "HIGIKARIA",
@@ -224,7 +224,7 @@
     ],
     [
       "INERTZIA",
-      "Gorputzek beren pausagune edo higidura zuzen uniformeko egoera mantentzeko duten joera."
+      "Gorputz batek bere pausagune edo higidura zuzen uniformeko egoeraren aldaketari aurre egiteko duen propietatea."
     ],
     [
       "INPULTSUA",
@@ -320,7 +320,7 @@
     ],
     [
       "NEWTONA",
-      "Indarraren SI unitatea, kilogramo metro segundoko karratu baten baliokidea."
+      "Indarraren SIko unitatea; 1 N = 1 kg·m/s²."
     ],
     [
       "NORABIDEA",
@@ -340,7 +340,7 @@
     ],
     [
       "OREKA",
-      "Indar erresultantea zero den egoera mekanikoa, eta biraketarik ez aldatzeko momentu garbia ere zero dena."
+      "Gorputz bati eragiten dioten indarren batura eta indar-momentuen batura zero diren egoera mekanikoa."
     ],
     [
       "OSZILAZIOA",
@@ -460,7 +460,7 @@
     ],
     [
       "ZENTRIPETUA",
-      "Ibilbide kurbatuaren kurbadura-zentrorantz zuzentzen den azelerazioari edo indarrari dagokiona."
+      "Ibilbide kurbatu baten kurbadura-zentrorantz zuzentzen den azelerazioari edo indar erresultantearen osagaiari dagokiona."
     ],
     [
       "ZILINDROA",
