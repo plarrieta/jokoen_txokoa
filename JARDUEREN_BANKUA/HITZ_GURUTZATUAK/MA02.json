@@ -176,7 +176,7 @@
     ],
     [
       "HAMARTARRA",
-      "Koma bidez zati osoa eta hamartar-zatia bereiziz adieraz daitekeen zenbakia."
+      "Hamar oinarriko posizio-sisteman zati hamartarra komaren eskuinaldean adierazten duen zenbakia."
     ],
     [
       "HERENA",
@@ -200,7 +200,7 @@
     ],
     [
       "IZENDATZAILEA",
-      "Zatikiaren marraren azpiko zenbaki ez-nulua, unitatea zenbat zati berdinetan banatu den adierazten duena."
+      "Zatikiaren marraren azpian idazten den zenbaki ez-nulua; zati berdinen ereduan, osotasuna zenbat zatitan banatzen den adierazten du."
     ],
     [
       "KALKULUA",
@@ -380,7 +380,7 @@
     ],
     [
       "ZATIGARRITASUNA",
-      "Zenbaki oso bat beste batez hondarrik gabe zatitzeko propietatea."
+      "Zenbaki oso bat beste zenbaki oso ez-nulu batez hondarrik gabe zatitzeko propietatea."
     ],
     [
       "ZATIKETA",
@@ -396,7 +396,7 @@
     ],
     [
       "ZATITZAILEA",
-      "Beste zenbaki oso bat hondarrik gabe zatitzen duen zenbaki ez-nulua."
+      "Zatiketa batean zatikizuna zatitzeko erabiltzen den zenbaki ez-nulua; zatigarritasunean, hondarrik gabe zatitzen duena."
     ],
     [
       "ZAZPIGARRENA",
@@ -412,7 +412,7 @@
     ],
     [
       "ZENBAKITZAILEA",
-      "Zatikiaren marraren gainean idazten den zenbakia, hartutako zati kopurua adierazten duena."
+      "Zatikiaren marraren gainean idazten den zenbakia; zati berdinen ereduan, hartutako zati kopurua adierazten du."
     ],
     [
       "ZEROA",
