@@ -36,7 +36,7 @@
     ],
     [
       "BAKOITIA",
-      "Biz hondarrik gabe zatitu ezin den zenbaki osoa."
+      "Bi zenbakiaz hondarrik gabe zatitu ezin den zenbaki osoa."
     ],
     [
       "BALIOA",
@@ -68,7 +68,7 @@
     ],
     [
       "BERREKIZUNA",
-      "Berreketan errepikatzen den biderkagaia."
+      "Berretzaileak adierazitako berreketa aplikatzen zaion oinarrizko zenbakia edo adierazpena."
     ],
     [
       "BERRETURA",
@@ -92,7 +92,7 @@
     ],
     [
       "BIKOITIA",
-      "Biz hondarrik gabe zatitu daitekeen zenbaki osoa."
+      "Bi zenbakiaz hondarrik gabe zatitu daitekeen zenbaki osoa."
     ],
     [
       "BILIOIA",
@@ -144,7 +144,7 @@
     ],
     [
       "ERROA",
-      "Berretura ezagun bat ematen duen zenbakia, dagokion mailan."
+      "Maila jakin batera jasotzean errokiaren balioa ematen duen zenbakia; erro bikoiti nagusia ez-negatiboa da."
     ],
     [
       "ERROKETA",
@@ -208,7 +208,7 @@
     ],
     [
       "HIPOTENUSA",
-      "Triangelu zuzeneko angelu zuzenaren aurkako aldea."
+      "Triangelu angeluzuzeneko angelu zuzenaren aurkako aldea."
     ],
     [
       "HURBILKETA",
@@ -232,7 +232,7 @@
     ],
     [
       "KATETOA",
-      "Triangelu zuzeneko angelu zuzena osatzen duten bi aldeetako bakoitza."
+      "Triangelu angeluzuzeneko angelu zuzena osatzen duten bi aldeetako bakoitza."
     ],
     [
       "KENDURA",
@@ -276,7 +276,7 @@
     ],
     [
       "LOGARITMOA",
-      "Oinarri jakin batek zenbaki positibo bat emateko behar duen berretzailea."
+      "Oinarri positibo eta bat ez den bat zenbaki positibo jakin bat lortzeko jaso behar den berretzailea."
     ],
     [
       "LUZERA",
