@@ -1,0 +1,434 @@
+{
+  "unitCode": "FK03",
+  "unitTitle": "MATERIA: NOLA AGERI DEN",
+  "rows": [
+    [
+      "AEROSOLA",
+      "Partikula solidoak edo likido-tantak gas batean barreiatuta dituen sistema."
+    ],
+    [
+      "AIREA",
+      "Nitrogenoa eta oxigenoa nagusi dituen gas-nahaste homogeneoa."
+    ],
+    [
+      "ALEAZIOA",
+      "Gutxienez metal bat duen material metalikoa."
+    ],
+    [
+      "ALTZAIRUA",
+      "Burdinaren eta karbonoaren aleazioa."
+    ],
+    [
+      "APARRA",
+      "Gas-burbuilak likidoan edo solidoan barreiatuta dituen sistema."
+    ],
+    [
+      "ASEA",
+      "Baldintza jakinetan solutu gehiago disolbatu ezin duen disoluzioa."
+    ],
+    [
+      "ASETASUNA",
+      "Baldintza jakinetan disolbatzaileak solutu gehiago disolbatu ezin duen egoera."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "AZUKREA",
+      "Uretan disolbagarria den karbohidrato arrunta."
+    ],
+    [
+      "BAHEA",
+      "Tamaina desberdineko partikula solidoak bereizteko sareta."
+    ],
+    [
+      "BAHEKETA",
+      "Partikulak tamainaren arabera bahearen bidez bereiztea."
+    ],
+    [
+      "BALANTZA",
+      "Masa neurtzeko tresna."
+    ],
+    [
+      "BEREIZKETA",
+      "Nahaste baten osagaiak isolatzeko prozesu fisikoa."
+    ],
+    [
+      "BOLUMENA",
+      "Disoluzio batek hartzen duen espazioa, g/L-ko kontzentrazioa kalkulatzeko beharrezkoa."
+    ],
+    [
+      "BOLUMETRIA",
+      "Bolumenak neurtzean oinarritutako analisi-metodoa."
+    ],
+    [
+      "BRONTZEA",
+      "Batez ere kobrez eta eztainuz osatutako aleazioa."
+    ],
+    [
+      "BURDINA",
+      "Imanak erakar dezakeen Fe ikurreko metala."
+    ],
+    [
+      "DEKANTAZIOA",
+      "Dentsitate desberdineko faseak pausatzen utzi eta bereizteko metodoa."
+    ],
+    [
+      "DENTSITATEA",
+      "Masaren eta bolumenaren arteko zatidura."
+    ],
+    [
+      "DESTILATUA",
+      "Distilazioan kondentsatuz jasotzen den likidoa."
+    ],
+    [
+      "DIFUSIOA",
+      "Partikulen mugimenduaren ondoriozko hedapen espontaneoa."
+    ],
+    [
+      "DILUITUA",
+      "Solutu-proportzio txikia duen disoluzioa."
+    ],
+    [
+      "DILUZIOA",
+      "Disoluzioaren kontzentrazioa disolbatzailea gehituz txikitzea."
+    ],
+    [
+      "DISOLBAEZINA",
+      "Disolbatzaile jakin batean ia disolbatzen ez dena."
+    ],
+    [
+      "DISOLBAGARRIA",
+      "Disolbatzaile jakin batean disolba daitekeena."
+    ],
+    [
+      "DISOLBATZAILEA",
+      "Disoluzioan solutua disolbatzen duen osagaia."
+    ],
+    [
+      "DISOLBATZEA",
+      "Solutua disolbatzailean banatzeko prozesua."
+    ],
+    [
+      "DISOLUZIOA",
+      "Solutuak eta disolbatzaileak osatzen duten nahaste homogeneoa."
+    ],
+    [
+      "DISTILAZIOA",
+      "Osagaiak irakite-tenperaturaren aldeaz baliatuz bereiztea."
+    ],
+    [
+      "EHUNEKOA",
+      "Ehun zatiko proportzioa adierazten duen zenbakizko neurria."
+    ],
+    [
+      "ELEMENTUA",
+      "Zenbaki atomiko bera duten atomoz osatutako substantzia purua."
+    ],
+    [
+      "EMULTSIOA",
+      "Elkarrekin nahasten ez diren likidoen tanta-banaketa."
+    ],
+    [
+      "ERAKARPENA",
+      "Imanak material ferromagnetikoari eragiten dion indarraren efektua."
+    ],
+    [
+      "ERLENMEYERRA",
+      "Oinarri zabala eta lepo estua dituen laborategiko matrazea."
+    ],
+    [
+      "ERREAKTIBOA",
+      "Saiakuntza kimiko batean erabiltzen den substantzia."
+    ],
+    [
+      "ERRETILUA",
+      "Disolbatzailea lurruntzeko lagina zabal daitekeen ontzi laua."
+    ],
+    [
+      "ESEKIDURA",
+      "Partikula solidoak fluidoan barreiatuta dituen nahaste heterogeneoa."
+    ],
+    [
+      "ESNEA",
+      "Ura, gantzak, proteinak eta beste osagai batzuk dituen nahaste koloidala."
+    ],
+    [
+      "FASEA",
+      "Nahaste baten zati fisikoki uniformea."
+    ],
+    [
+      "GARDENTASUNA",
+      "Argia zeharkatzen uzteko propietatea, disoluzio askotan ikus daitekeena."
+    ],
+    [
+      "GASA",
+      "Forma eta bolumen finkorik gabeko egoera fisikoa."
+    ],
+    [
+      "GATZA",
+      "Uretan disolbagarria den sodio kloruroaren eguneroko izena."
+    ],
+    [
+      "GRAMOA",
+      "Masaren unitatea, kilogramoaren milarena."
+    ],
+    [
+      "GRANITOA",
+      "Mineral desberdinez osatutako harri igneoa."
+    ],
+    [
+      "HAREA",
+      "Haitz eta mineralen ale txikiz osatutako materiala."
+    ],
+    [
+      "HAUSPEAKINA",
+      "Disoluzioan eratzen den solido disolbaezina."
+    ],
+    [
+      "HETEROGENEOA",
+      "Osaera uniformea ez duen nahastea."
+    ],
+    [
+      "HOMOGENEOA",
+      "Laginaren edozein zatitan osaera uniformea duen nahastea."
+    ],
+    [
+      "HONDARRA",
+      "Bereizketa edo tratamenduaren ondoren geratzen den materiala."
+    ],
+    [
+      "IMANA",
+      "Burdina bezalako material ferromagnetikoak erakartzen dituen objektua."
+    ],
+    [
+      "IMANTAZIOA",
+      "Material bati propietate magnetikoak emateko prozesua."
+    ],
+    [
+      "INBUTUA",
+      "Likidoak ontzi batera bideratzeko tresna konikoa."
+    ],
+    [
+      "IRAGAZKETA",
+      "Likido batetik solido disolbaezina hesi porotsu baten bidez bereizteko teknika."
+    ],
+    [
+      "IRAGAZKIA",
+      "Partikula solidoak atxiki eta fluidoa igarotzen uzten duen materiala."
+    ],
+    [
+      "IRAGAZKINA",
+      "Iragazkia zeharkatu duen fluidoa."
+    ],
+    [
+      "IRAKITEA",
+      "Likidoaren lurrun-presioa kanpoko presioaren berdina denean masa osoan gertatzen den lurruntzea."
+    ],
+    [
+      "ITSASOA",
+      "Ura eta disolbatutako gatz ugari dituen ur-masa handia."
+    ],
+    [
+      "KOLOIDEA",
+      "Partikula oso txikiak beste fase batean barreiatuta dituen sistema."
+    ],
+    [
+      "KONDENTSAZIOA",
+      "Gasetik likidora igarotzeko prozesua."
+    ],
+    [
+      "KONPOSATUA",
+      "Bi elementu kimiko edo gehiago proportzio finkoan elkartuz eratutako substantzia purua."
+    ],
+    [
+      "KONPOSIZIOA",
+      "Material baten osagaien eta proportzioen multzoa."
+    ],
+    [
+      "KONTZENTRATUA",
+      "Solutu-proportzio handia duen disoluzioa."
+    ],
+    [
+      "KONTZENTRAZIOA",
+      "Disoluzioan dagoen solutu kantitatea adierazten duen neurria."
+    ],
+    [
+      "KRISTALA",
+      "Partikulak antolaketa ordenatuan dituen solidoa."
+    ],
+    [
+      "KRISTALIZAZIOA",
+      "Disoluzio batetik solido kristalinoak eratzeko prozesua."
+    ],
+    [
+      "KROMATOGRAFIA",
+      "Osagaiak bi faserekiko afinitatearen arabera bereiztea."
+    ],
+    [
+      "LAGINA",
+      "Azterketa egiteko hautatutako materialaren zati bat."
+    ],
+    [
+      "LETOIA",
+      "Batez ere kobrez eta zinkez osatutako aleazioa."
+    ],
+    [
+      "LIKIDOA",
+      "Bolumen propioa baina ontziaren araberako forma duen materiaren egoera."
+    ],
+    [
+      "LITROA",
+      "Dezimetro kubiko baten baliokidea."
+    ],
+    [
+      "LOKATZA",
+      "Ura eta lur-partikulak nahastean sortutako materiala."
+    ],
+    [
+      "LURRUNA",
+      "Substantzia baten gas-fasea, kondentsatu daitekeena."
+    ],
+    [
+      "LURRUNGAILUA",
+      "Disolbatzailea lurruntzeko erabiltzen den gailua."
+    ],
+    [
+      "LURRUNKETA",
+      "Likidoa gainazaletik gas bihurtzea, solutu ez-lurrunkorra berreskuratzeko erabil daitekeena."
+    ],
+    [
+      "MAGNETISMOA",
+      "Imanek zenbait material erakartzea ahalbidetzen duen fenomenoa."
+    ],
+    [
+      "MASA",
+      "Masa-ehunekoa kalkulatzean solutuaren eta disoluzioaren artean alderatzen den magnitudea."
+    ],
+    [
+      "MATERIA",
+      "Masa duen eta espazioa hartzen duen guztia."
+    ],
+    [
+      "MATRAZEA",
+      "Disoluzioak prestatzeko edo gordetzeko laborategiko ontzia."
+    ],
+    [
+      "MINTZA",
+      "Bi ingurune edo fase bereizten dituen geruza mehea."
+    ],
+    [
+      "MOLEKULA",
+      "Lotura kimikoen bidez elkartutako atomo multzoa."
+    ],
+    [
+      "NAHASTEA",
+      "Proportzio aldakorretan elkartutako bi substantzia edo gehiagoko sistema."
+    ],
+    [
+      "NITROGENOA",
+      "Aire lehorraren bolumenaren % 78 inguru osatzen duen gas-elementua."
+    ],
+    [
+      "OLIOA",
+      "Urarekin normalean nahasten ez den likido koipetsua."
+    ],
+    [
+      "OSAERA",
+      "Lagin bat osatzen duten substantzien eta haien proportzioen multzoa."
+    ],
+    [
+      "OSAGAIA",
+      "Nahastea osatzen duen substantzietako bat."
+    ],
+    [
+      "OSMOSIA",
+      "Disolbatzailearen igarotzea mintz erdiiragazkor baten bidez."
+    ],
+    [
+      "OXIGENOA",
+      "Aire lehorraren bolumenaren % 21 inguru osatzen duen gas-elementua."
+    ],
+    [
+      "OZPINA",
+      "Azido azetikoaren ur-disoluzioa."
+    ],
+    [
+      "PARTIKULA",
+      "Materia osatzen duen unitate mikroskopikoa."
+    ],
+    [
+      "PIPETA",
+      "Likido-bolumen jakin bat transferitzeko tresna."
+    ],
+    [
+      "PREZIPITATUA",
+      "Disoluzio baten barruan eratu eta bereizten den solidoa."
+    ],
+    [
+      "PROBETA",
+      "Likidoen bolumena neurtzeko ontzi graduatua."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi kantitateren arteko erlazioa."
+    ],
+    [
+      "PURUTASUNA",
+      "Lagin batean substantzia jakin baten proportzioa adierazten duen ezaugarria."
+    ],
+    [
+      "SEDIMENTAZIOA",
+      "Partikula esekiek grabitatearen ondorioz hondoa hartzea."
+    ],
+    [
+      "SISTEMA",
+      "Aztergai hautatutako materia zatia."
+    ],
+    [
+      "SOLIDOA",
+      "Forma eta bolumen finkoa dituen egoera fisikoa."
+    ],
+    [
+      "SOLUTUA",
+      "Disoluzio batean disolbatzaileak disolbatzen duen osagaia."
+    ],
+    [
+      "SUBSTANTZIA",
+      "Osaera kimiko zehatza duen materia mota, purua denean."
+    ],
+    [
+      "TANTAK",
+      "Likido baten zati txikiak, kondentsazioan sor daitezkeenak."
+    ],
+    [
+      "TENPERATURA",
+      "Disolbagarritasunean eragina izan dezakeen magnitude termikoa."
+    ],
+    [
+      "TERMOMETROA",
+      "Tenperatura neurtzeko tresna."
+    ],
+    [
+      "UNIFORMEA",
+      "Puntu guztietan ezaugarri bera duena."
+    ],
+    [
+      "URA",
+      "H₂O formulako substantzia, disolbatzaile gisa maiz erabiltzen dena."
+    ],
+    [
+      "URTZEA",
+      "Solido bat likido bihurtzeko egoera-aldaketa; ez da disolbatzearekin nahasi behar."
+    ],
+    [
+      "ZATIKIA",
+      "Osotasun baten proportzioa adierazten duen zenbakizko adierazpena."
+    ],
+    [
+      "ZENTRIFUGAZIOA",
+      "Biraketa azkarraren bidez dentsitate desberdineko osagaiak bereizteko teknika."
+    ]
+  ]
+}
