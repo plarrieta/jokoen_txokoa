@@ -236,7 +236,7 @@
     ],
     [
       "GRAFIKOA",
-      "Bi zuzenen ebaki-puntua irudikatuz sistema ebazteko metodoa; metodo ..."
+      "Ekuazio-sistema zuzenak irudikatuz eta haien puntu komunak bilatuz ebazteko metodoari dagokiona."
     ],
     [
       "HAMARTARRA",
@@ -260,7 +260,7 @@
     ],
     [
       "INDEPENDENTEA",
-      "Beste ekuazioaren multiplo ez den ekuazio linealari dagokiona, bi ekuazioko kasuan."
+      "Beste ekuazioaren koefizienteen proportzionala ez den koefiziente-bektorea duen ekuazio linealari dagokiona, bi ekuazioko sisteman."
     ],
     [
       "INDETERMINATUA",
@@ -356,7 +356,7 @@
     ],
     [
       "LINEALA",
-      "Bi ezezaguneko ax + by = c motako ekuazioaren izenondoa."
+      "Bi ezezaguneko ax + by = c motako ekuazioari dagokiona, a eta b aldi berean zero ez direnean."
     ],
     [
       "MAILA",
@@ -372,7 +372,7 @@
     ],
     [
       "MENDEKOA",
-      "Beste ekuazio baten multiplo gisa lor daitekeen ekuazio linealari dagokiona, testuinguru honetan."
+      "Beste ekuazio baten konbinazio lineal gisa lor daitekeen ekuazioari dagokiona, sistema linealaren testuinguruan."
     ],
     [
       "MODELIZAZIOA",
@@ -472,7 +472,7 @@
     ],
     [
       "SOLUZIOA",
-      "Sistemako ekuazio guztiak betetzen dituen balio multzoa."
+      "Sistemako ekuazio guztiak aldi berean betetzen dituen ezezagunen balioen multzo ordenatua."
     ],
     [
       "TAULA",
