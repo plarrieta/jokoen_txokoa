@@ -52,7 +52,7 @@
     ],
     [
       "AXONOMETRIKOA",
-      "Espazioko ardatzak plano batean proiektatzen dituen perspektibari dagokiona."
+      "Hiru dimentsioko objektua eta haren koordenatu-ardatzak plano batean proiekzio paraleloz irudikatzen dituen perspektibari dagokiona."
     ],
     [
       "AZALERA",
@@ -132,7 +132,7 @@
     ],
     [
       "ESKALA",
-      "Marrazkiko neurriaren eta benetako neurriaren arteko erlazioa."
+      "Marrazkiko luzera baten eta dagokion benetako luzeraren arteko zatidura."
     ],
     [
       "ESKUAIRA",
@@ -216,7 +216,7 @@
     ],
     [
       "ISOMETRIKOA",
-      "Hiru ardatzetan eskala bera erabiltzen duen perspektibari dagokiona."
+      "Hiru ardatz nagusien norabideetan laburtze-faktore bera erabiltzen duen perspektibari dagokiona."
     ],
     [
       "JARRAITUA",
@@ -244,7 +244,7 @@
     ],
     [
       "KONIKOA",
-      "Ihes-puntuak erabiltzen dituen perspektibari dagokiona."
+      "Proiekzio-izpiak behaketa-puntu bakar batetik abiatzen diren perspektibari dagokiona."
     ],
     [
       "KONOA",
@@ -396,7 +396,7 @@
     ],
     [
       "PROFILA",
-      "Objektua albotik begiratuta lortzen den bista."
+      "Objektua albotik begiratuta lortzen den proiekzio ortogonala."
     ],
     [
       "PROIEKZIOA",
@@ -440,7 +440,7 @@
     ],
     [
       "UKITZAILEA",
-      "Kurba bat puntu batean ukitzen duen zuzena."
+      "Kurba baten puntu batean haren norabide lokala duen zuzena, existitzen denean."
     ],
     [
       "UNITATEA",
