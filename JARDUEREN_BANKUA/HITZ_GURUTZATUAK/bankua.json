@@ -138,6 +138,18 @@
       "title": "MUGIMENDUAK PLANOAN. FRISOAK ETA MOSAIKOAK",
       "count": 90,
       "file": "MA13.json"
+    },
+    {
+      "code": "MA14",
+      "title": "TAULA ETA GRAFIKO ESTATISTIKOAK",
+      "count": 112,
+      "file": "MA14.json"
+    },
+    {
+      "code": "MA15",
+      "title": "PARAMETRO ESTATISTIKOAK",
+      "count": 112,
+      "file": "MA15.json"
     }
   ]
 }
