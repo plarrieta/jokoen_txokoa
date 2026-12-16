@@ -2,6 +2,36 @@
   "version": 1,
   "units": [
     {
+      "code": "FK01",
+      "title": "MATERIAREN PROPIETATEAK",
+      "count": 114,
+      "file": "FK01.json"
+    },
+    {
+      "code": "FK02",
+      "title": "MATERIA: EGOERA FISIKOAK",
+      "count": 103,
+      "file": "FK02.json"
+    },
+    {
+      "code": "FK03",
+      "title": "MATERIA: NOLA AGERI DEN",
+      "count": 107,
+      "file": "FK03.json"
+    },
+    {
+      "code": "FK04",
+      "title": "MATERIA: PROPIETATE ELEKTRIKOAK ETA ATOMOA",
+      "count": 109,
+      "file": "FK04.json"
+    },
+    {
+      "code": "FK05",
+      "title": "ELEMENTU ETA KONPOSATU KIMIKOAK",
+      "count": 128,
+      "file": "FK05.json"
+    },
+    {
       "code": "FK06",
       "title": "ALDAKETA KIMIKOAK",
       "count": 138,
