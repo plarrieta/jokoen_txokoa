@@ -1,0 +1,474 @@
+{
+  "unitCode": "FK10",
+  "unitTitle": "INDARRAK ETA HAIEN ERAGINAK",
+  "rows": [
+    [
+      "ABIADURA",
+      "Posizioaren denborarekiko aldaketa adierazten duen magnitude bektoriala."
+    ],
+    [
+      "ALDARAPENA",
+      "Bi gorputz elkarrengandik urruntzeko joera eragiten duen elkarrekintza."
+    ],
+    [
+      "ARDATZA",
+      "Gorputz batek inguruan biratzen duen lerroa."
+    ],
+    [
+      "ARKIMEDES",
+      "Fluido batean murgildutako gorputzaren bultzadari buruzko printzipioari izena eman zion zientzialaria."
+    ],
+    [
+      "ATMOSFERA",
+      "101325 pascalen baliokidea den presio-unitatea."
+    ],
+    [
+      "AZALERA",
+      "Gainazal baten hedadura neurtzen duen magnitudea."
+    ],
+    [
+      "AZELERAZIOA",
+      "Abiaduraren denborarekiko aldaketa."
+    ],
+    [
+      "BALBULA",
+      "Fluidoaren igarotzea kontrolatzen duen osagaia."
+    ],
+    [
+      "BAROMETROA",
+      "Presio atmosferikoa neurtzeko tresna."
+    ],
+    [
+      "BARRA",
+      "100000 pascalen baliokidea den presio-unitatea."
+    ],
+    [
+      "BEKTOREA",
+      "Modulua, norabidea eta noranzkoa dituen magnitudea adierazteko elementua."
+    ],
+    [
+      "BESOA",
+      "Biraketa-ardatzetik indarraren ekintza-lerrorainoko distantzia perpendikularra."
+    ],
+    [
+      "BIRAKETA",
+      "Gorputz baten orientazioa ardatz baten inguruan aldatzea."
+    ],
+    [
+      "BISKOSITATEA",
+      "Fluidoak deformazio eta isurpenari egiten dion erresistentzia."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputz batek hartzen duen espazioaren neurria."
+    ],
+    [
+      "BULTZADA",
+      "Fluido batek murgildutako gorputzari egiten dion goranzko indar erresultantea."
+    ],
+    [
+      "DEFORMAZIOA",
+      "Gorputz baten forma edo neurrien aldaketa."
+    ],
+    [
+      "DENBORA",
+      "Gertaeren iraupena neurtzeko magnitudea."
+    ],
+    [
+      "DENTSITATEA",
+      "Masaren eta bolumenaren arteko zatidura."
+    ],
+    [
+      "DESPLAZAMENDUA",
+      "Hasierako posiziotik amaierako posiziora doan bektorea."
+    ],
+    [
+      "DINAMOMETROA",
+      "Indarraren modulua neurtzeko tresna."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi punturen arteko tartearen luzera."
+    ],
+    [
+      "EBAKIDURA",
+      "Gorputz baten sekzioak elkarrekiko irristarazteko joera duen esfortzua."
+    ],
+    [
+      "ELASTIKOA",
+      "Indarra kenduta hasierako forma berreskura dezakeen gorputzari dagokiona."
+    ],
+    [
+      "ELASTIKOTASUNA",
+      "Kanpoko eragilea kentzean jatorrizko forma berreskuratzeko gaitasuna."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitude fisikoa."
+    ],
+    [
+      "ENGRANAJEA",
+      "Hortzdun gurpilen bidez mugimendua eta indarra transmititzen dituen mekanismoa."
+    ],
+    [
+      "ERAKARPENA",
+      "Bi gorputz elkarrengana hurbiltzeko joera eragiten duen elkarrekintza."
+    ],
+    [
+      "EREMUA",
+      "Espazioko puntuetan indar bat eragin dezakeen magnitude fisikoaren banaketa."
+    ],
+    [
+      "ERREFERENTZIA",
+      "Higidura deskribatzeko hartzen den kokapen edo sistema."
+    ],
+    [
+      "ERRESISTENTZIA",
+      "Material batek hautsi aurretik esfortzuak jasateko duen gaitasuna."
+    ],
+    [
+      "ERRESULTANTEA",
+      "Gorputz bati eragiten dioten indarren batura bektoriala."
+    ],
+    [
+      "ERRODAMENDUA",
+      "Biratzen diren piezen arteko marruskadura murrizten duen osagaia."
+    ],
+    [
+      "ESFORTZUA",
+      "Kanpoko kargen eraginez gorputz baten barruan sortzen den erantzun mekanikoa."
+    ],
+    [
+      "EUSKARRIA",
+      "Gorputz bati eusten dion edo mugimendua mugatzen dion elementua."
+    ],
+    [
+      "FLEXIOA",
+      "Gorputz bat tolesteko joera duen esfortzua."
+    ],
+    [
+      "FLOTAZIOA",
+      "Gorputz bat fluido baten gainazalean orekan mantentzeko fenomenoa."
+    ],
+    [
+      "FLUIDOA",
+      "Isuri eta ontziaren formara molda daitekeen substantzia."
+    ],
+    [
+      "FLUXUA",
+      "Denbora-unitateko sekzio bat zeharkatzen duen fluido kantitatearen neurria."
+    ],
+    [
+      "GALILEO",
+      "Erorketa eta higiduraren ikerketan funtsezkoa izan zen zientzialaria."
+    ],
+    [
+      "GASA",
+      "Ontziaren bolumen guztia betetzeko hedatzen den fluidoa."
+    ],
+    [
+      "GOGORTASUNA",
+      "Materialak urradurari edo barneratzeari aurre egiteko gaitasuna."
+    ],
+    [
+      "GRABITATEA",
+      "Masa duten gorputzen arteko erakarpenarekin lotutako elkarrekintza."
+    ],
+    [
+      "GURPILA",
+      "Ardatz baten inguruan biratzen duen elementu zirkularra."
+    ],
+    [
+      "HAUSKORTASUNA",
+      "Materiala deformazio plastiko handirik gabe hausteko joera."
+    ],
+    [
+      "HAUSTURA",
+      "Material baten jarraitutasuna galtzea, esaterako gehiegizko esfortzuaren ondorioz."
+    ],
+    [
+      "HIDRAULIKA",
+      "Likidoen portaera eta aplikazioak aztertzen dituen arloa."
+    ],
+    [
+      "HIDROSTATIKA",
+      "Atsedeneko fluidoak aztertzen dituen mekanikaren atala."
+    ],
+    [
+      "HIGIDURA",
+      "Gorputz baten posizioa erreferentzia-sistema batekiko aldatzea."
+    ],
+    [
+      "HIGIKARIA",
+      "Erreferentzia-sistema batekiko posizioa aldatzen duen gorputza."
+    ],
+    [
+      "HONDORATZEA",
+      "Gorputz bat fluido batean beherantz higitzea."
+    ],
+    [
+      "HOOKE",
+      "Malguki baten deformazioa indarrarekin erlazionatzen duen legeari izena eman zion fisikaria."
+    ],
+    [
+      "IBILBIDEA",
+      "Gorputzak mugitzean jarraitzen duen lerroa."
+    ],
+    [
+      "IMANA",
+      "Eremu magnetikoa sortzen duen gorputza."
+    ],
+    [
+      "INDARRA",
+      "Gorputz baten mugimendua edo forma alda dezakeen elkarrekintza."
+    ],
+    [
+      "INERTZIA",
+      "Gorputzek beren pausagune edo higidura zuzen uniformeko egoera mantentzeko duten joera."
+    ],
+    [
+      "INPULTSUA",
+      "Indarraren denborarekiko integralak adierazten duen higidura-kantitatearen aldaketa."
+    ],
+    [
+      "JOULEA",
+      "Lanaren eta energiaren SIko unitatea."
+    ],
+    [
+      "KARGA",
+      "Egitura edo gorputz bati aplikatutako indarra."
+    ],
+    [
+      "KILOGRAMOA",
+      "Masaren SI unitatea."
+    ],
+    [
+      "KONPRESIOA",
+      "Gorputza laburtzeko edo zanpatzeko joera duen esfortzua."
+    ],
+    [
+      "LANA",
+      "Indar batek desplazamendu baten bidez transferitutako energia."
+    ],
+    [
+      "LIKIDOA",
+      "Bolumen ia konstantea baina forma aldakorra duen fluidoa."
+    ],
+    [
+      "LUZAPENA",
+      "Gorputz baten hasierako luzerarekiko handitzea."
+    ],
+    [
+      "MAGNETISMOA",
+      "Imanek eta korronte elektrikoek eragindako fenomenoen multzoa."
+    ],
+    [
+      "MAIZTASUNA",
+      "Denbora-unitateko ziklo edo oszilazio kopurua."
+    ],
+    [
+      "MAKINA",
+      "Indarra, mugimendua edo energia eraldatzeko gailua."
+    ],
+    [
+      "MALDA",
+      "Plano inklinatu baten inklinazioa."
+    ],
+    [
+      "MALGUKIA",
+      "Deformatzean indar elastikoa eragiten duen osagaia."
+    ],
+    [
+      "MALGUTASUNA",
+      "Material bat hautsi gabe tolesteko gaitasuna."
+    ],
+    [
+      "MANOMETROA",
+      "Fluido baten presioa neurtzeko tresna."
+    ],
+    [
+      "MARRUSKADURA",
+      "Ukipeneko gainazalen mugimendu erlatiboari edo horren joerari aurka egiten dion indarra."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertzia kuantifikatzen duen magnitude fisikoa."
+    ],
+    [
+      "MEKANISMOA",
+      "Mugimendua edo indarra transmititu eta eraldatzen duten piezen multzoa."
+    ],
+    [
+      "METROA",
+      "Luzeraren SIko unitatea."
+    ],
+    [
+      "MODULUA",
+      "Bektore baten balio absolutua edo luzera."
+    ],
+    [
+      "MOMENTUA",
+      "Indar batek ardatz baten inguruan biraketa eragiteko duen ahalmena neurtzen duen magnitudea."
+    ],
+    [
+      "MURGILTZEA",
+      "Gorputz bat fluido baten barruan sartzea."
+    ],
+    [
+      "NEWTON",
+      "Higiduraren hiru legeak formulatu zituen fisikaria."
+    ],
+    [
+      "NEWTONA",
+      "Indarraren SI unitatea, kilogramo metro segundoko karratu baten baliokidea."
+    ],
+    [
+      "NORABIDEA",
+      "Bektorearen ekintza-lerroaren orientazioa."
+    ],
+    [
+      "NORANZKOA",
+      "Norabide jakin bateko bi aukera kontrajarrietako bat."
+    ],
+    [
+      "NORMALA",
+      "Ukipen-gainazalarekiko perpendikularki eragiten duen indarra."
+    ],
+    [
+      "ORBITA",
+      "Grabitatearen eraginez gorputz batek beste baten inguruan jarraitzen duen ibilbidea."
+    ],
+    [
+      "OREKA",
+      "Indar erresultantea zero den egoera mekanikoa, eta biraketarik ez aldatzeko momentu garbia ere zero dena."
+    ],
+    [
+      "OSZILAZIOA",
+      "Oreka-posizio baten inguruko mugimendu errepikakorra."
+    ],
+    [
+      "PALANKA",
+      "Euste-puntu baten inguruan biratuz indarra transmititzen duen barra."
+    ],
+    [
+      "PASCAL",
+      "Fluido itxi batean presio-aldaketaren transmisioari buruzko printzipioari izena eman zion zientzialaria."
+    ],
+    [
+      "PASCALA",
+      "Presioaren SI unitatea, metro karratuko newton baten baliokidea."
+    ],
+    [
+      "PAUSAGUNEA",
+      "Erreferentzia-sistema batekiko posizioa aldatzen ez den egoera."
+    ],
+    [
+      "PENDULUA",
+      "Euste-puntu batetik zintzilik eta grabitatearen eraginez oszilatzen duen gorputza."
+    ],
+    [
+      "PERIODOA",
+      "Oszilazio oso bat egiteko behar den denbora."
+    ],
+    [
+      "PISTOIA",
+      "Zilindro baten barruan higitzen den pieza."
+    ],
+    [
+      "PISUA",
+      "Grabitate-eremuak gorputz bati eragiten dion indarra."
+    ],
+    [
+      "PLASTIKOA",
+      "Indarra kendu ondoren deformazioa mantentzen duen portaerari dagokiona."
+    ],
+    [
+      "PLASTIKOTASUNA",
+      "Deformazio iraunkorra izateko gaitasuna."
+    ],
+    [
+      "PNEUMATIKA",
+      "Gas konprimituaren bidez indarra eta mugimendua transmititzeko teknologia."
+    ],
+    [
+      "PONPA",
+      "Fluido bat mugitu edo haren presioa handitzen duen gailua."
+    ],
+    [
+      "POSIZIOA",
+      "Gorputz baten kokapena erreferentzia-sistema batean."
+    ],
+    [
+      "POTENTZIA",
+      "Denbora-unitateko egindako lana edo transferitutako energia."
+    ],
+    [
+      "PRESIOA",
+      "Gainazalarekiko indar normalaren eta azaleraren arteko zatidura."
+    ],
+    [
+      "PUNTUA",
+      "Indarra aplikatzen den kokapen geometrikoa."
+    ],
+    [
+      "SAKONERA",
+      "Gainazal libre batetik beherako distantzia bertikala."
+    ],
+    [
+      "SATELITEA",
+      "Beste gorputz baten inguruan orbitatzen duen gorputza."
+    ],
+    [
+      "SEGUNDOA",
+      "Denboraren SIko unitatea."
+    ],
+    [
+      "TALKA",
+      "Bi gorputzen arteko elkarrekintza laburra."
+    ],
+    [
+      "TENTSIOA",
+      "Soka edo kable tenkatu batek transmititzen duen trakzio-indarra."
+    ],
+    [
+      "TORLOJUA",
+      "Biraketa mugimendu lineal bihur dezakeen hari helikoidaldun pieza."
+    ],
+    [
+      "TORTSIOA",
+      "Gorputz bat bere ardatzaren inguruan bihurritzeko joera duen esfortzua."
+    ],
+    [
+      "TRAKZIOA",
+      "Gorputza luzatzeko joera duen esfortzua."
+    ],
+    [
+      "TXIRRIKA",
+      "Soka bidez indarra transmititu edo norabidez aldatzen duen gurpil ildaskatua."
+    ],
+    [
+      "UKIPENA",
+      "Bi gainazalek elkar ukitzen duten egoera."
+    ],
+    [
+      "URPERATZEA",
+      "Gorputz bat uraren barruan sartzea."
+    ],
+    [
+      "WATTA",
+      "Potentziaren SIko unitatea."
+    ],
+    [
+      "ZENTRIPETUA",
+      "Ibilbide kurbatuaren kurbadura-zentrorantz zuzentzen den azelerazioari edo indarrari dagokiona."
+    ],
+    [
+      "ZILINDROA",
+      "Pistoi bat gidatzeko erabil daitekeen hodi edo ganbera."
+    ],
+    [
+      "ZURRUNTASUNA",
+      "Gorputz edo osagai batek deformazioari aurre egiteko duen gaitasuna."
+    ]
+  ]
+}
