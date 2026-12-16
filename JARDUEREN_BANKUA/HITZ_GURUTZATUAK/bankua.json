@@ -20,6 +20,18 @@
       "file": "BG03.json"
     },
     {
+      "code": "BG04",
+      "title": "NUTRIZIOA II: ZIRKULAZIO- ETA IRAITZ-APARATUAK",
+      "count": 113,
+      "file": "BG04.json"
+    },
+    {
+      "code": "BG05",
+      "title": "HARREMANA I: NERBIO-SISTEMA ETA SISTEMA ENDOKRINOA",
+      "count": 105,
+      "file": "BG05.json"
+    },
+    {
       "code": "FK01",
       "title": "MATERIAREN PROPIETATEAK",
       "count": 114,
