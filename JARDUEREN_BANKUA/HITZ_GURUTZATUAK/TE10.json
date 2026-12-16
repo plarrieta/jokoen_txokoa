@@ -1,0 +1,454 @@
+{
+  "unitCode": "TE10",
+  "unitTitle": "MEKANIKA 1",
+  "rows": [
+    [
+      "ABIADURA",
+      "Posizioaren denborarekiko aldaketa adierazten duen magnitudea."
+    ],
+    [
+      "AHOKADURA",
+      "Bi piezaren formak elkarri egokitzeko lotura."
+    ],
+    [
+      "ANGELUA",
+      "Biraketa baten irekidura adierazteko magnitude geometrikoa."
+    ],
+    [
+      "ARDATZA",
+      "Gurpil edo polea baten biraketa-lerroa edo hura eusten duen pieza."
+    ],
+    [
+      "ARRAPALA",
+      "Kargak altuera jakin batera igotzeko erabiltzen den plano inklinatua."
+    ],
+    [
+      "AZELERAZIOA",
+      "Abiaduraren denborarekiko aldaketa."
+    ],
+    [
+      "BEKTOREA",
+      "Modulua, norabidea eta noranzkoa dituen magnitudea adierazteko elementua."
+    ],
+    [
+      "BERMAPUNTUA",
+      "Palankak biratzeko erabiltzen duen euskarri-puntua."
+    ],
+    [
+      "BEROA",
+      "Marruskaduraren ondorioz ingurura transferi daitekeen energia."
+    ],
+    [
+      "BESOA",
+      "Biraketa-ardatzetik indarraren ekintza-lerrorainoko distantzia perpendikularra."
+    ],
+    [
+      "BIDERKATZAILEA",
+      "Irteerako biraketa-abiadura handitzen duen transmisioari dagokiona."
+    ],
+    [
+      "BIRA",
+      "Ardatz baten inguruan egindako itzuli osoa."
+    ],
+    [
+      "BIRADERA",
+      "Ardatz bati eskuz biraketa eragiteko erabiltzen den heldulekua."
+    ],
+    [
+      "BIRAKARIA",
+      "Ardatz baten inguruan egiten den mugimenduari dagokiona."
+    ],
+    [
+      "BIRAKETA",
+      "Gorputz baten orientazioa ardatz baten inguruan aldatzea."
+    ],
+    [
+      "BIZIKLETA",
+      "Pedalen bidez mugitzen den bi gurpileko ibilgailua."
+    ],
+    [
+      "DENBORA",
+      "Gertaeren iraupena neurtzeko magnitudea."
+    ],
+    [
+      "DESPLAZAMENDUA",
+      "Karga baten hasierako eta amaierako posizioen arteko aldaketa."
+    ],
+    [
+      "DIAMETROA",
+      "Gurpil baten zentrotik igarotzen den eta bi muturrak ertzean dituen segmentuaren luzera."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi punturen arteko tartearen luzera."
+    ],
+    [
+      "EFIZIENTZIA",
+      "Energia erabilgarriaren eta sarrerako energiaren arteko erlazioa."
+    ],
+    [
+      "ELASTIKOTASUNA",
+      "Kanpoko eragilea kentzean jatorrizko forma berreskuratzeko gaitasuna."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitude fisikoa."
+    ],
+    [
+      "ENGRANAJEA",
+      "Hortzen bidez biraketa transmititzen duen gurpil-mekanismoa."
+    ],
+    [
+      "ERAGILEA",
+      "Mugimendua edo indarra mekanismora sartzen duen elementua."
+    ],
+    [
+      "ERAGINDAKOA",
+      "Mekanismoko beste elementu batetik mugimendua jasotzen duen piezari dagokiona."
+    ],
+    [
+      "ERLAZIOA",
+      "Transmisio batean sarrerako eta irteerako abiadurak alderatzeko erabiltzen den zatidura."
+    ],
+    [
+      "ERRADIOA",
+      "Gurpil baten zentrotik ertzerainoko distantzia."
+    ],
+    [
+      "ERREDUKTOREA",
+      "Irteerako biraketa-abiadura murrizten duen mekanismoa."
+    ],
+    [
+      "ERRESISTENTZIA",
+      "Palankak gainditu behar duen kargak eragindako indarra."
+    ],
+    [
+      "ERRESULTANTEA",
+      "Gorputz bati eragiten dioten indarren batura bektoriala."
+    ],
+    [
+      "ERRODADURA",
+      "Gurpil batek gainazal batean biratuz aurrera egitea."
+    ],
+    [
+      "ERRODAMENDUA",
+      "Biratzen diren piezen arteko marruskadura murrizten duen osagaia."
+    ],
+    [
+      "ESFORTZUA",
+      "Kanpoko kargen eraginez gorputz baten barruan sortzen den erantzun mekanikoa."
+    ],
+    [
+      "ESKEMA",
+      "Mekanismoaren osagaiak eta loturak modu sinplifikatuan erakusten dituen irudikapena."
+    ],
+    [
+      "EUSKARRIA",
+      "Gorputz bati eusten dion edo mugimendua mugatzen dion elementua."
+    ],
+    [
+      "FINKOA",
+      "Kargarekin batera lekuz aldatzen ez den poleari dagokiona."
+    ],
+    [
+      "FLEXIOA",
+      "Gorputz bat tolesteko joera duen esfortzua."
+    ],
+    [
+      "FRENOA",
+      "Mugimendua moteldu edo geldiarazteko gailua."
+    ],
+    [
+      "GAKOA",
+      "Karga bat eusteko edo altxatzeko erabiltzen den pieza kurbatua."
+    ],
+    [
+      "GALERA",
+      "Mekanismo batean erabilgarri bihurtzen ez den energia zatia."
+    ],
+    [
+      "GARABIA",
+      "Karga astunak altxatu eta lekualdatzeko makina."
+    ],
+    [
+      "GRABITATEA",
+      "Masa duten gorputzen arteko erakarpenarekin lotutako elkarrekintza."
+    ],
+    [
+      "GRADUA",
+      "Biraketa osoaren 360 zati berdinetako bakoitza."
+    ],
+    [
+      "GURPILA",
+      "Ardatz baten inguruan bira dezakeen pieza zirkularra."
+    ],
+    [
+      "HIGADURA",
+      "Pieza baten gainazalak erabileraren ondorioz materiala galtzea."
+    ],
+    [
+      "HIGIDURA",
+      "Gorputz baten posizioa denboran zehar aldatzea."
+    ],
+    [
+      "HIGIKORRA",
+      "Kargarekin batera lekualdatzen den polearen ezaugarria."
+    ],
+    [
+      "HORTZA",
+      "Engranaje baten ertzeko irtengunea, beste gurpil batekin ahokatzeko balio duena."
+    ],
+    [
+      "IBILBIDEA",
+      "Gorputzak higitzean jarraitzen duen lerroa."
+    ],
+    [
+      "IGOGAILUA",
+      "Pertsonak edo salgaiak maila desberdinen artean bertikalki garraiatzeko makina."
+    ],
+    [
+      "ILDASKA",
+      "Polearen ertzean soka edo uhala gidatzeko egindako kanala."
+    ],
+    [
+      "INDARRA",
+      "Karga mugitzeko edo palanka eragiteko aplikatzen den magnitudea, newtonetan neurtua."
+    ],
+    [
+      "INERTZIA",
+      "Gorputz batek bere higidura-egoeraren aldaketari aurre egiteko duen propietatea."
+    ],
+    [
+      "IRRISTATZEA",
+      "Uhalak polearen gainazalean trakzioa galdu eta erlatiboki labaintzea."
+    ],
+    [
+      "IRTEERA",
+      "Mekanismoak amaieran ematen duen mugimendua edo potentzia."
+    ],
+    [
+      "JOULEA",
+      "Lanaren eta energiaren SIko unitatea."
+    ],
+    [
+      "KABLEA",
+      "Trakzio-indarrak transmititzeko erabil daitekeen hari metalikoen multzoa."
+    ],
+    [
+      "KARGA",
+      "Mekanismo baten bidez mugitu edo altxatu behar den objektua edo pisua."
+    ],
+    [
+      "KATEA",
+      "Bizikletako plateraren eta pinoiaren artean mugimendua transmititzen duten katebegien multzoa."
+    ],
+    [
+      "KATEBEGIA",
+      "Kate bat osatzen duten artikulatutako piezetako bakoitza."
+    ],
+    [
+      "KONPRESIOA",
+      "Gorputza laburtzeko edo zanpatzeko joera duen esfortzua."
+    ],
+    [
+      "KONTAKTUA",
+      "Bi mekanismo-elementuk elkar ukitzen duten egoera."
+    ],
+    [
+      "KONTRAPISUA",
+      "Beste karga edo momentu bat orekatzeko erabiltzen den masa."
+    ],
+    [
+      "KOROA",
+      "Engranaje-bikote batean hortzdun gurpil handia."
+    ],
+    [
+      "LANA",
+      "Indar batek desplazamendu baten bidez transferitutako energia."
+    ],
+    [
+      "LINEALA",
+      "Ibilbide zuzen batean egiten den mugimenduari dagokiona."
+    ],
+    [
+      "LUBRIKATZAILEA",
+      "Pieza mugikorren arteko marruskadura murrizteko erabiltzen den substantzia."
+    ],
+    [
+      "LUBRIKAZIOA",
+      "Pieza mugikorren arteko marruskadura eta higadura murrizteko jarduera."
+    ],
+    [
+      "MAIZTASUNA",
+      "Denbora-unitateko biraketa edo ziklo osoen kopurua."
+    ],
+    [
+      "MAKINA",
+      "Indarra, mugimendua edo energia eraldatzeko gailua."
+    ],
+    [
+      "MALDA",
+      "Plano inklinatu baten inklinazioa."
+    ],
+    [
+      "MALGUKIA",
+      "Deformatzean indar elastikoa eragiten duen osagaia."
+    ],
+    [
+      "MARRUSKADURA",
+      "Ukipeneko gainazalen mugimendu erlatiboari edo horren joerari aurka egiten dion indarra."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertzia kuantifikatzen duen magnitude fisikoa."
+    ],
+    [
+      "MEKANIKA",
+      "Gorputzen higidura, oreka eta indarren eragina aztertzen dituen fisikaren atala."
+    ],
+    [
+      "MEKANISMOA",
+      "Indarra edo mugimendua transmititu edo eraldatzen duten elementuen multzoa."
+    ],
+    [
+      "METROA",
+      "Luzeraren SIko unitatea."
+    ],
+    [
+      "MODULUA",
+      "Bektore baten balio absolutua edo luzera."
+    ],
+    [
+      "MOMENTUA",
+      "Indarrak biraketa eragiteko duen ahalmena; indarraren eta beso perpendikularraren biderkadura."
+    ],
+    [
+      "MOTORRA",
+      "Energia mugimendu mekaniko bihurtzen duen makina."
+    ],
+    [
+      "NEWTONA",
+      "Indarraren SI sistemako unitatea."
+    ],
+    [
+      "NORABIDEA",
+      "Bektorearen ekintza-lerroaren orientazioa."
+    ],
+    [
+      "NORANZKOA",
+      "Gurpilaren biraketa erlojuaren orratzen aldekoa edo kontrakoa den adierazten duen ezaugarria."
+    ],
+    [
+      "OREKA",
+      "Indar erresultantea zero den egoera mekanikoa, eta biraketarik ez aldatzeko momentu garbia ere zero dena."
+    ],
+    [
+      "PALANKA",
+      "Bermapuntu baten inguruan biratzen den barra zurruna."
+    ],
+    [
+      "PEDALA",
+      "Oinarekin indarra aplikatzeko mekanismoko pieza."
+    ],
+    [
+      "PERIODOA",
+      "Biraketa oso bat egiteko behar den denbora."
+    ],
+    [
+      "PINOIA",
+      "Engranaje edo kate-transmisio bateko hortzdun gurpil txikia."
+    ],
+    [
+      "PISUA",
+      "Grabitate-eremuak gorputz bati eragiten dion indarra."
+    ],
+    [
+      "PLATERA",
+      "Bizikletako pedalei lotutako hortzdun gurpila."
+    ],
+    [
+      "POLEA",
+      "Ardatz baten inguruan biratzen den gurpil ildaskatua, soka edo uhalarekin erabiltzen dena."
+    ],
+    [
+      "POLIPASTOA",
+      "Karga altxatzeko polea finkoak eta higikorrak konbinatzen dituen sistema."
+    ],
+    [
+      "POSIZIOA",
+      "Gorputz baten kokapena erreferentzia-sistema batean."
+    ],
+    [
+      "POTENTZIA",
+      "Denbora-unitateko egindako lana edo transferitutako energia."
+    ],
+    [
+      "RPM",
+      "Minutuko bira kopurua adierazten duen sigla."
+    ],
+    [
+      "SARRERA",
+      "Mekanismoari hasieran aplikatzen zaion mugimendua edo potentzia."
+    ],
+    [
+      "SEGUNDOA",
+      "Denboraren SIko unitatea."
+    ],
+    [
+      "SEGURTASUNA",
+      "Mekanismoen erabileran arriskuak kontrolatuta mantentzeko baldintza."
+    ],
+    [
+      "SOKA",
+      "Trakzioa transmititzeko erabiltzen den elementu malgu luzanga."
+    ],
+    [
+      "TENKAGAILUA",
+      "Kate edo uhal baten tentsioa egokitzeko gailua."
+    ],
+    [
+      "TENTSIOA",
+      "Soka, kate edo uhal baten luzetarako trakzio-indarra."
+    ],
+    [
+      "TORLOJUA",
+      "Biraketa mugimendu lineal bihur dezakeen hari helikoidaldun pieza."
+    ],
+    [
+      "TORNUA",
+      "Soka zilindro birakari batean bilduz karga altxatzeko mekanismoa."
+    ],
+    [
+      "TORSIOA",
+      "Elementu bat bere luzetarako ardatzaren inguruan bihurritzeko joera duen esfortzua."
+    ],
+    [
+      "TRAKZIOA",
+      "Gorputza luzatzeko joera duen esfortzua."
+    ],
+    [
+      "TRANSMISIOA",
+      "Mugimendua edo potentzia elementu eragiletik beste elementu batera igarotzea."
+    ],
+    [
+      "UHALA",
+      "Bi polearen artean biraketa transmititzen duen zinta malgua."
+    ],
+    [
+      "WATTA",
+      "Potentziaren SIko unitatea."
+    ],
+    [
+      "ZENTROA",
+      "Gurpil baten ardatza kokatzeko erreferentzia-puntua."
+    ],
+    [
+      "ZIRIA",
+      "Bi plano inklinaturen bidez indarra kontzentratzeko pieza."
+    ],
+    [
+      "ZIZAILADURA",
+      "Elementu baten bi atal elkarren aurka irristarazteko joera duen esfortzua."
+    ]
+  ]
+}
