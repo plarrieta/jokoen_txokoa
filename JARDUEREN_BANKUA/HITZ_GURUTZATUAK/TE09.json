@@ -48,7 +48,7 @@
     ],
     [
       "AUTOMATIZAZIOA",
-      "Prozesuak etengabeko giza esku-hartzerik gabe kontrolatzeko sistemak ezartzea."
+      "Prozesu edo makina baten jarduera kontrol-sistemen bidez zuzentzea, etengabeko giza esku-hartzerik gabe."
     ],
     [
       "AZPIEGITURA",
@@ -284,7 +284,7 @@
     ],
     [
       "IRISGARRITASUNA",
-      "Pertsona guztiek produktu edo zerbitzu bat erabiltzeko duten aukera."
+      "Pertsona guztiek produktu, ingurune edo zerbitzu bat ahalik eta modu autonomo eta seguruan erabili ahal izateko baldintza."
     ],
     [
       "JASANGARRIA",
@@ -384,7 +384,7 @@
     ],
     [
       "MEKANIZAZIOA",
-      "Eskuzko lanak egiteko makinen erabilera zabaltzea."
+      "Lehen eskuz egiten ziren lanetan makinak erabiltzea, ekoizpen-prozesuak errazteko edo bizkortzeko."
     ],
     [
       "MERKATARITZA",
@@ -428,7 +428,7 @@
     ],
     [
       "PATENTEA",
-      "Asmakuntza jakin bat ustiatzeko denbora mugatuko eskubide juridikoa."
+      "Asmakuntza jakin bat hirugarrenek baimenik gabe ustiatzea eragozteko ematen den denbora mugatuko eskubidea."
     ],
     [
       "PETROLIOA",
@@ -500,7 +500,7 @@
     ],
     [
       "ZAHARKITZEA",
-      "Produktu edo teknologia bat denborarekin erabilgarritasuna galtzea."
+      "Produktu edo teknologia batek denborarekin egokitasuna edo erabilgarritasuna galtzeko prozesua."
     ],
     [
       "ZERBITZUA",
@@ -512,7 +512,7 @@
     ],
     [
       "ZIRKULARRA",
-      "Materialak ahalik eta denbora gehien berrerabili eta zirkulazioan mantentzen dituen ekonomiari dagokiona."
+      "Hondakinak gutxitu eta produktuen zein materialen balioa ahalik eta denbora gehien mantentzea helburu duen ekonomiari dagokiona."
     ]
   ]
 }
