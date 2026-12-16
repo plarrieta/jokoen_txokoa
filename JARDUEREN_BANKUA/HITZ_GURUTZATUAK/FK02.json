@@ -4,7 +4,7 @@
   "rows": [
     [
       "ABIADURA",
-      "Kokapenaren aldaketa denbora-unitateko."
+      "Gorputz baten posizioa denborarekiko aldatzeko erritmoa eta norabidea."
     ],
     [
       "ADHESIOA",
@@ -28,7 +28,7 @@
     ],
     [
       "ASETASUNA",
-      "Tenperatura jakin batean lurrunak orekan izan dezakeen gehieneko edukia."
+      "Lurruna bere fase likido edo solidoarekin orekan dagoen egoera, tenperatura jakin batean."
     ],
     [
       "ATMOSFERA",
@@ -56,7 +56,7 @@
     ],
     [
       "BEROTZEA",
-      "Sistema bati energia emanez haren tenperatura igotzeko prozesua, egoera-aldaketarik ez badago."
+      "Sistema baten tenperatura igotzeko prozesua."
     ],
     [
       "BIBRAZIOA",
@@ -84,7 +84,7 @@
     ],
     [
       "DEPOSIZIOA",
-      "Gasetik solidora zuzenean igarotzea."
+      "Gas-egoeratik solido-egoerara zuzenean igarotzea; alderantzizko sublimazioa ere esaten zaio."
     ],
     [
       "DIFUSIOA",
@@ -200,7 +200,7 @@
     ],
     [
       "IRAKITEA",
-      "Likidoaren masa osoan burbuilak sortuz gertatzen den baporizazioa."
+      "Likidoaren lurrun-presioa kanpoko presioaren berdina denean, likidoaren masa osoan gertatzen den baporizazioa."
     ],
     [
       "ISOBAROA",
@@ -400,7 +400,7 @@
     ],
     [
       "ZEROA",
-      "Kelvin eskalako beheko mugaren zenbakizko balioa."
+      "Kelvin eskalako beheko mugaren zenbakizko balioa; zero absolutuaren izenaren zatia."
     ],
     [
       "ZINETIKOA",
