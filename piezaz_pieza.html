@@ -169,7 +169,7 @@ if(ENTRY_ROLE==='student'){document.getElementById('menubtn').href='ikasleak.htm
  const style=document.createElement('style');style.textContent=`
  body.pp-common > header{display:none}
  body.pp-common #app.shell{max-width:1290px;width:100%;padding:16px 18px}
- body.pp-common .nav{grid-template-columns:repeat(9,minmax(0,1fr))}
+ body.pp-common .nav{grid-template-columns:repeat(10,minmax(0,1fr))}
  body.pp-common .nav button{margin:0;box-shadow:none;font-family:system-ui,Arial,sans-serif}
  body.pp-common .nav button.active{box-shadow:0 0 11px #f8b93c55}
  body.pp-common .frame{margin:0 auto 0;padding:21px}
@@ -184,8 +184,8 @@ if(ENTRY_ROLE==='student'){document.getElementById('menubtn').href='ikasleak.htm
  @media(max-width:820px){body.pp-common .nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
  @media(max-width:570px){body.pp-common #app.shell{padding:8px}body.pp-common .frame{padding:10px}body.pp-common .poster{min-height:0}body.pp-common .pp-buttons button{font-size:8px;padding:4px 3px}}
  `;document.head.append(style);
- const names=['EZAGUTZAREN DORREA','PANEL EZKUTUAK','NOR DA NOR?','GURE TRIVIAL PURSUIT','KONTZEPTUEN BINGO!','LETREN ERAZTUNAK','DEFINIZIOEN TXAPELKETA','IRAKURKETA PARTEKATUA','PIEZAZ PIEZA'];
- const icons=['01_argi','02_panel','03_nor','04_trivial','05_kontzeptuen_bingo','06_letren','07_def','08_irak','09_piezaz_pieza'];
+ const names=['EZAGUTZAREN DORREA','PANEL EZKUTUAK','NOR DA NOR?','GURE TRIVIAL PURSUIT','KONTZEPTUEN BINGO!','LETREN ERAZTUNAK','DEFINIZIOEN TXAPELKETA','IRAKURKETA PARTEKATUA','PIEZAZ PIEZA','HITZ GURUTZATUAK'];
+ const icons=['01_argi','02_panel','03_nor','04_trivial','05_kontzeptuen_bingo','06_letren','07_def','08_irak','09_piezaz_pieza','10_hitz_gurutzatuak'];
  function sync(){
   const prep=app.querySelector('.pp-prep');
   const enabled=!!prep&&ENTRY_ROLE==='teacher';
@@ -194,7 +194,7 @@ if(ENTRY_ROLE==='student'){document.getElementById('menubtn').href='ikasleak.htm
   prep.dataset.common='1';prep.className='pp-prep frame';
   const top=document.createElement('div');top.className='top';top.innerHTML='<div class="wordmark">JOKOEN TXOKOA</div><a class="back" href="index.html">← JOKOEN TXOKORA ITZULI</a>';
   const nav=document.createElement('nav');nav.className='nav';nav.setAttribute('aria-label','Jokoak aukeratu');
-  names.forEach((name,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML='<img alt="" src="irudiak/'+icons[i]+'.png"><span>'+name+'</span>';b.classList.toggle('active',i===8);b.setAttribute('aria-pressed',String(i===8));if(i!==8)b.onclick=()=>location.href='sarrerak.html?jokoa='+i;nav.append(b)});
+  names.forEach((name,i)=>{const b=document.createElement('button');b.type='button';b.innerHTML='<img alt="" src="irudiak/'+icons[i]+(i===9?'.svg':'.png')+'"><span>'+name+'</span>';b.classList.toggle('active',i===8);b.setAttribute('aria-pressed',String(i===8));if(i!==8)b.onclick=()=>location.href=i===9?'hitz_gurutzatuak_maketa13.html':i===2?'V02_JOKOAK/NOR_DA_NOR_12_GALDERA_PROBA.html':'sarrerak.html?jokoa='+i;nav.append(b)});
   app.prepend(top,nav);
   const title=prep.querySelector('.pp-title');title.className='frame-head';title.innerHTML='<h1>PIEZAZ PIEZA</h1><p>JOKOA PRESTATU</p>';
   prep.querySelector('.pp-inner').className='inner';prep.querySelector('.pp-poster').className='poster';prep.querySelector('.pp-config').className='config';
