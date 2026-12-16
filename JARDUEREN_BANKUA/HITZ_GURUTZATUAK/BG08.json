@@ -83,6 +83,10 @@
       "Patogeno bat ostalari batetik bestera transmititzen duen organismoa."
     ],
     [
+      "BERROGEIALDIA",
+      "Infekzio baten eraginpean egon diren pertsonak aldi batez bereizteko neurria, transmisioa murrizteko."
+    ],
+    [
       "BIRGAITZEA",
       "Lesio edo gaixotasunaren ondoren funtzioak berreskuratzen laguntzeko prozesua."
     ],
@@ -144,7 +148,7 @@
     ],
     [
       "ESTERILIZAZIOA",
-      "Mikroorganismo bideragarriak ezabatzeko prozesua."
+      "Mikroorganismo bideragarri guztiak, bakterioen esporak barne, ezabatzeko prozesua."
     ],
     [
       "ESTRESA",
@@ -212,15 +216,11 @@
     ],
     [
       "INKUBAZIOA",
-      "Infekzioa gertatzen denetik sintomak agertu arteko aldia."
+      "Agente infekzioso batek organismoa infektatzen duenetik sintomak agertu arteko aldia."
     ],
     [
       "ISOLAMENDUA",
       "Infekzioa duten pertsonak besteengandik bereiztea, transmisioa murrizteko."
-    ],
-    [
-      "KARANTENA",
-      "Agente infekzioso baten eraginpean egon diren pertsonen mugimendua aldi baterako mugatzea."
     ],
     [
       "KUTSADURA",
