@@ -39,6 +39,10 @@
       "Proteinak, lipidoak eta beste mantenugai batzuk dituen elikagaia."
     ],
     [
+      "ASEA",
+      "Karbono-katean karbonoen arteko lotura bikoitzik ez duen gantz-azidoari dagokiona."
+    ],
+    [
       "ASEGABEA",
       "Karbono-katean lotura bikoitz bat edo gehiago dituen gantz-azidoari dagokiona."
     ],
@@ -72,7 +76,7 @@
     ],
     [
       "DESHIDRATAZIOA",
-      "Gorputzak behar baino ur gehiago galtzen duen egoera."
+      "Gorputzeko ur-galera ur-ekarpena baino handiagoa denean eta behar adina ur ez dagoenean sortzen den egoera."
     ],
     [
       "DESNUTRIZIOA",
@@ -296,7 +300,7 @@
     ],
     [
       "MALNUTRIZIOA",
-      "Mantenugaien edo energiaren ekarpen desegokiaren ondoriozko egoera."
+      "Energia edo mantenugaien gabeziak, gehiegikeriak edo desorekak eragindako nutrizio-egoera."
     ],
     [
       "MALTOSA",
@@ -381,10 +385,6 @@
     [
       "SALMONELLA",
       "Elikagai kutsatuen bidez infekzioak eragin ditzakeen bakterio-generoa."
-    ],
-    [
-      "SATURATUA",
-      "Karbono-katean lotura bikoitzik ez duen gantz-azidoari dagokiona."
     ],
     [
       "SODIOA",
