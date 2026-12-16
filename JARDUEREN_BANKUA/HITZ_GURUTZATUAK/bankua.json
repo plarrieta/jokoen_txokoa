@@ -32,6 +32,24 @@
       "file": "BG05.json"
     },
     {
+      "code": "BG06",
+      "title": "HARREMANA II: ZENTZUMENAK ETA LOKOMOZIO-APARATUA",
+      "count": 105,
+      "file": "BG06.json"
+    },
+    {
+      "code": "BG07",
+      "title": "GIZA UGALKETA",
+      "count": 101,
+      "file": "BG07.json"
+    },
+    {
+      "code": "BG08",
+      "title": "OSASUNA ETA GAIXOTASUNA",
+      "count": 102,
+      "file": "BG08.json"
+    },
+    {
       "code": "FK01",
       "title": "MATERIAREN PROPIETATEAK",
       "count": 114,
