@@ -1,5 +1,5 @@
 {
-  "version": 63,
+  "version": 64,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -3031,6 +3031,61 @@
       "unitatea": "TE11",
       "egilea": "Jokoen Txokoa",
       "fitxategia": "JARDUEREN_BANKUA/09_PIEZAZ_PIEZA/UNITATEAK_50/TE11_PIEZAZ_PIEZA.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk01",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "MATERIAREN PROPIETATEAK",
+      "izenburua": "FK01 · MATERIAREN PROPIETATEAK",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK01.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk02",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "MATERIA: EGOERA FISIKOAK",
+      "izenburua": "FK02 · MATERIA: EGOERA FISIKOAK",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK02.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk03",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "MATERIA: NOLA AGERI DEN",
+      "izenburua": "FK03 · MATERIA: NOLA AGERI DEN",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK03.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk04",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "MATERIA: PROPIETATE ELEKTRIKOAK ETA ATOMOA",
+      "izenburua": "FK04 · MATERIA: PROPIETATE ELEKTRIKOAK ETA ATOMOA",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK04.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk05",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "ELEMENTU ETA KONPOSATU KIMIKOAK",
+      "izenburua": "FK05 · ELEMENTU ETA KONPOSATU KIMIKOAK",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK05.xlsx",
       "egoera": "ARGITARATUA"
     }
   ]
