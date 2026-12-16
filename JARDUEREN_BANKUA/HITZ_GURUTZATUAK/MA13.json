@@ -1,0 +1,366 @@
+{
+  "unitCode": "MA13",
+  "unitTitle": "MUGIMENDUAK PLANOAN. FRISOAK ETA MOSAIKOAK",
+  "rows": [
+    [
+      "ABSZISA",
+      "Puntu baten koordenatu horizontala."
+    ],
+    [
+      "ALDEA",
+      "Poligono baten muga osatzen duten segmentuetako bakoitza."
+    ],
+    [
+      "ALDEKIDEA",
+      "Hiru alde berdin dituen triangeluari dagokiona."
+    ],
+    [
+      "ALDERANTZIZKOA",
+      "Hasierako irudia berreskuratzeko aplikatzen den mugimendua."
+    ],
+    [
+      "ALTERNANTEA",
+      "Bi elementu edo antolaketa txandaka agertzen diren patroiari dagokiona."
+    ],
+    [
+      "ALTUERA",
+      "Oinarritik neurtutako distantzia perpendikularra."
+    ],
+    [
+      "ANGELUA",
+      "Biraketa batean irudiak zenbat biratzen duen adierazten duen magnitudea."
+    ],
+    [
+      "ANGELUZUZENA",
+      "Lau angelu zuzen dituen laukia."
+    ],
+    [
+      "ANTZEKOTASUNA",
+      "Dagozkien angeluak berdinak eta aldeak proportzionalak dituzten irudien arteko erlazioa."
+    ],
+    [
+      "APAINDURA",
+      "Irudiak errepikatuz edo konbinatuz sortutako elementu dekoratiboa."
+    ],
+    [
+      "ARDATZA",
+      "Islapen batean irudiaren eta haren irudi simetrikoaren arteko erreferentzia-zuzena."
+    ],
+    [
+      "AXIALA",
+      "Ardatz baten inguruko islapenari dagokion simetria mota."
+    ],
+    [
+      "AZALERA",
+      "Gainazal baten hedadura neurtzen duen magnitudea."
+    ],
+    [
+      "BEKTOREA",
+      "Translazioaren modulua, norabidea eta noranzkoa adierazten dituen gezi orientatua."
+    ],
+    [
+      "BIRAKETA",
+      "Puntu guztiak zentro finko baten inguruan angelu jakin batez mugitzen dituen transformazioa."
+    ],
+    [
+      "DESPLAZAMENDUA",
+      "Puntu baten hasierako kokapenetik amaierakora egindako lekualdaketa."
+    ],
+    [
+      "DIAGONALA",
+      "Poligono bateko elkarren segidakoak ez diren bi erpin lotzen dituen segmentua."
+    ],
+    [
+      "DIAMETROA",
+      "Zentrotik igarotzen den eta zirkunferentziako bi puntu lotzen dituen segmentua."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi punturen arteko luzera, mugimendu zurrunetan mantentzen dena."
+    ],
+    [
+      "EBAKITZAILEA",
+      "Beste zuzen bat puntu batean ebakitzen duen zuzena."
+    ],
+    [
+      "ERDIBITZAILEA",
+      "Segmentu baten erditik igarotzen den zuzen perpendikularra."
+    ],
+    [
+      "ERDIKARIA",
+      "Angelu bat neurri bereko bi zatitan banatzen duen zuzenerdia."
+    ],
+    [
+      "ERPINA",
+      "Bi alde edo hainbat ertz elkartzen diren puntua."
+    ],
+    [
+      "ERRADIOA",
+      "Zentrotik zirkunferentziako puntu baterainoko segmentua."
+    ],
+    [
+      "ERREGULARRA",
+      "Poligono erregular mota bakarrarekin osatutako mosaikoaren ezaugarria."
+    ],
+    [
+      "ERREPIKAPENA",
+      "Irudi edo motibo bera hainbat aldiz agertzea."
+    ],
+    [
+      "ERRONBOA",
+      "Lau alde berdin dituen paralelogramoa."
+    ],
+    [
+      "ERROSETA",
+      "Zentro baten inguruko biraketaz errepikatzen den apaindura."
+    ],
+    [
+      "ESKALA",
+      "Irudikapeneko eta benetako luzeren arteko arrazoia."
+    ],
+    [
+      "ESTALDURA",
+      "Planoaren eremu bat piezez betetzean lortzen den antolaketa."
+    ],
+    [
+      "FINKOA",
+      "Transformazio batean kokapena mantentzen duen puntuari dagokiona."
+    ],
+    [
+      "FORMA",
+      "Irudi baten itxura geometrikoa, isometrian aldatzen ez dena."
+    ],
+    [
+      "FRISOA",
+      "Norabide batean translazioz errepikatzen den apaindura."
+    ],
+    [
+      "GEOMETRIA",
+      "Irudien forma, tamaina eta espazioko erlazioak aztertzen dituen matematikaren atala."
+    ],
+    [
+      "GRADUA",
+      "Angelu osoaren 360 zati berdinetako bakoitza."
+    ],
+    [
+      "HANDITZEA",
+      "Irudi baten luzerak bat baino handiagoko faktoreaz biderkatzea."
+    ],
+    [
+      "HEXAGONOA",
+      "Sei aldeko poligonoa."
+    ],
+    [
+      "HOMOLOGOA",
+      "Bi iruditan posizio baliokidea duen elementua."
+    ],
+    [
+      "HOMOTEZIA",
+      "Zentro finko batetik distantzia guztiak faktore beraz biderkatzen dituen transformazioa."
+    ],
+    [
+      "IRREGULARRA",
+      "Alde edo angelu guztiak berdinak ez dituen poligonoari dagokiona."
+    ],
+    [
+      "IRUDIA",
+      "Transformazio bat aplikatu ondoren lortutako irudia edo puntu multzoa."
+    ],
+    [
+      "ISLAPENA",
+      "Zuzen baten beste aldean ispilu-irudia sortzen duen transformazioa."
+    ],
+    [
+      "ISOMETRIA",
+      "Puntuen arteko distantziak mantentzen dituen transformazio geometrikoa."
+    ],
+    [
+      "ISPILUA",
+      "Irudi simetriko bat ulertzeko erabiltzen den gainazal islatzailea."
+    ],
+    [
+      "JATORRIA",
+      "Koordenatu-ardatzak elkartzen diren puntua."
+    ],
+    [
+      "JATORRIZKOA",
+      "Transformazioa aplikatu aurreko irudiari dagokiona."
+    ],
+    [
+      "KARRATUA",
+      "Mosaiko erregular bat osatzeko erabil daitekeen lau alde berdineko poligono angeluzuzen erregularra."
+    ],
+    [
+      "KOADRANTEA",
+      "Koordenatu-ardatzek planoa banatzen duten lau eremuetako bakoitza."
+    ],
+    [
+      "KONPOSIZIOA",
+      "Bi transformazio edo gehiago bata bestearen ondoren aplikatzea."
+    ],
+    [
+      "KOORDENATUA",
+      "Puntu baten kokapena ardatz kartesiar batean zehazten duen zenbakia."
+    ],
+    [
+      "LAUKIA",
+      "Lau aldeko poligonoa."
+    ],
+    [
+      "LUZERA",
+      "Segmentu baten hedadura lineala."
+    ],
+    [
+      "MODULUA",
+      "Bektore baten luzera."
+    ],
+    [
+      "MOSAIKOA",
+      "Hutsunerik eta gainjartzerik gabe planoa estaltzen duten irudien multzoa."
+    ],
+    [
+      "MOTIBOA",
+      "Friso edo mosaiko batean errepikatzen den oinarrizko irudia."
+    ],
+    [
+      "MUGIMENDUA",
+      "Irudi geometriko baten puntuen kokapena aldatzen duen transformazioa."
+    ],
+    [
+      "MUTURRA",
+      "Segmentua mugatzen duten bi puntuetako bakoitza."
+    ],
+    [
+      "NORABIDEA",
+      "Bektorea kokatzen den zuzenaren orientazioa, noranzkoa kontuan hartu gabe."
+    ],
+    [
+      "NORANZKOA",
+      "Bektorearen norabideko bi aukera kontrajarrietako bakoitza."
+    ],
+    [
+      "OINARRIA",
+      "Irudi baten neurriak kalkulatzeko erreferentziatzat hartutako aldea edo aurpegia."
+    ],
+    [
+      "ORDENATUA",
+      "Puntu baten koordenatu bertikala."
+    ],
+    [
+      "ORIENTAZIOA",
+      "Irudiaren puntuen ordena edo norabide geometrikoaren antolaketa."
+    ],
+    [
+      "OSAGAIA",
+      "Bektore baten proiekzioa koordenatu-ardatz jakin batean."
+    ],
+    [
+      "PARALELOA",
+      "Planoan beste zuzen desberdin batekin ebakidurarik ez duen zuzena."
+    ],
+    [
+      "PATROIA",
+      "Irudiak antolatzeko behin eta berriro agertzen den araua."
+    ],
+    [
+      "PENTAGONOA",
+      "Bost aldeko poligonoa."
+    ],
+    [
+      "PERIMETROA",
+      "Irudi lau baten mugaren luzera."
+    ],
+    [
+      "PERIODOA",
+      "Friso batean motiboa errepikatzeko behar den desplazamendu erregularra."
+    ],
+    [
+      "PERPENDIKULARRA",
+      "Beste zuzen batekin angelu zuzena osatzen duen zuzena."
+    ],
+    [
+      "PLANOA",
+      "Bi dimentsioko espazio geometriko laua."
+    ],
+    [
+      "POLIGONOA",
+      "Segmentuz osatutako lerro itxi batek mugatzen duen irudi laua."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi arrazoiren arteko berdintza."
+    ],
+    [
+      "PUNTUA",
+      "Kokapen zehatza adierazten duen dimentsiorik gabeko objektu geometrikoa."
+    ],
+    [
+      "SARETA",
+      "Puntu edo laukien antolaketa erregularra."
+    ],
+    [
+      "SEGMENTUA",
+      "Bi muturrek mugatutako zuzenaren zatia."
+    ],
+    [
+      "SIMETRIA",
+      "Ardatz edo zentro baten arabera irudi baten eta haren irudi eraldatuaren arteko erlazioa."
+    ],
+    [
+      "TAMAINA",
+      "Irudi baten hedadura edo neurria."
+    ],
+    [
+      "TESELA",
+      "Mosaiko bat osatzen duen piezetako bakoitza."
+    ],
+    [
+      "TESELAZIOA",
+      "Plano bat hutsunerik eta gainjartzerik gabe piezez estaltzea."
+    ],
+    [
+      "TRANSFORMAZIOA",
+      "Irudi geometriko bateko puntuak beste puntu batzuetara eramaten dituen aplikazioa."
+    ],
+    [
+      "TRANSLAZIOA",
+      "Puntu guztiak bektore beraren arabera lekualdatzen dituen mugimendua."
+    ],
+    [
+      "TRIANGELUA",
+      "Hiru aldeko poligonoa; aldekidea mosaiko erregularrak egiteko erabil daiteke."
+    ],
+    [
+      "TXIKITZEA",
+      "Irudi baten luzerak zero eta bat arteko faktoreaz biderkatzea."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude bat neurtzeko hartzen den erreferentzia."
+    ],
+    [
+      "ZABALERA",
+      "Irudi edo gorputz baten zeharkako neurria."
+    ],
+    [
+      "ZENTRALA",
+      "Zentro baten inguruko 180 graduko biraketaren baliokidea den simetriari dagokiona."
+    ],
+    [
+      "ZENTROA",
+      "Biraketa batean bere kokapena mantentzen duen puntu finkoa."
+    ],
+    [
+      "ZIRKULUA",
+      "Zirkunferentziak mugatzen duen planoaren zatia."
+    ],
+    [
+      "ZIRKUNFERENTZIA",
+      "Zentrotik distantzia berera dauden planoko puntuen multzoa."
+    ],
+    [
+      "ZUZENA",
+      "Bi noranzkoetan mugagabe hedatzen den lerro geometrikoa."
+    ]
+  ]
+}
