@@ -1,0 +1,442 @@
+{
+  "unitCode": "FK04",
+  "unitTitle": "MATERIA: PROPIETATE ELEKTRIKOAK ETA ATOMOA",
+  "rows": [
+    [
+      "ALDARAPENA",
+      "Zeinu bereko karga elektrikoen arteko urruntzeko joera."
+    ],
+    [
+      "ALFA",
+      "Bi protoi eta bi neutroi dituen erradiazio-partikularen izena."
+    ],
+    [
+      "ALUMINIOA",
+      "Hamahiru protoi dituen elementua."
+    ],
+    [
+      "ANIOIA",
+      "Elektroiak irabazi eta karga negatiboa duen ioia."
+    ],
+    [
+      "ARGONA",
+      "Hemezortzi protoi dituen elementua."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "AZALA",
+      "Atomoaren nukleoaren inguruko elektroiak dauden eskualdea."
+    ],
+    [
+      "BALENTZIA",
+      "Atomo batek lotura kimikoak eratzeko duen ahalmenarekin lotutako kontzeptua."
+    ],
+    [
+      "BEIRA",
+      "Elektrizitatearen eroale txarra den material arrunta."
+    ],
+    [
+      "BERILIOA",
+      "Lau protoi dituen elementua."
+    ],
+    [
+      "BETA",
+      "Desintegrazio nuklearrean elektroi edo positroi moduan igor daitekeen erradiazio mota."
+    ],
+    [
+      "BOHR",
+      "Elektroiak energia-maila jakinetan kokatzen dituen eredu atomikoa proposatu zuen zientzialaria."
+    ],
+    [
+      "BOROA",
+      "Bost protoi dituen elementua."
+    ],
+    [
+      "CHADWICK",
+      "Neutroia aurkitu zuen fisikaria."
+    ],
+    [
+      "COULOMB",
+      "Karga puntualen arteko indarra deskribatzen duen legeari izena eman zion zientzialaria."
+    ],
+    [
+      "COULOMBA",
+      "Karga elektrikoaren SIko unitatea."
+    ],
+    [
+      "CURIE",
+      "Erradioaktibitatea ikertu zuen Marie Curie zientzialariaren abizena."
+    ],
+    [
+      "DALTON",
+      "XIX. mendearen hasieran teoria atomiko modernoa formulatu zuen zientzialaria."
+    ],
+    [
+      "DEMOKRITO",
+      "Materia atomo zatiezinez osatuta zegoela proposatu zuen antzinako filosofoa."
+    ],
+    [
+      "DESINTEGRAZIOA",
+      "Nukleo ezegonkor bat berez beste egoera nuklear batera eraldatzeko prozesua."
+    ],
+    [
+      "DESKARGA",
+      "Karga elektrikoa gorputz batetik bestera bat-batean igarotzea."
+    ],
+    [
+      "DETEKTAGAILUA",
+      "Partikulak edo erradiazioa hautemateko tresna."
+    ],
+    [
+      "DEUTERIOA",
+      "Protoi bat eta neutroi bat dituen hidrogenoaren isotopoa."
+    ],
+    [
+      "DOSIMETROA",
+      "Erradiazio ionizatzailearen dosia neurtzeko tresna."
+    ],
+    [
+      "EBIDENTZIA",
+      "Azalpen edo hipotesi bat ebaluatzeko datu edo behaketa."
+    ],
+    [
+      "EGONKORTASUNA",
+      "Nukleo batek berez ez desintegratzeko duen ezaugarria."
+    ],
+    [
+      "ELEKTRIZAZIOA",
+      "Gorputz baten karga elektriko garbia aldatzeko prozesua."
+    ],
+    [
+      "ELEKTRIZITATEA",
+      "Karga elektrikoen presentziarekin eta mugimenduarekin lotutako fenomenoak."
+    ],
+    [
+      "ELEKTROIA",
+      "Karga elektriko negatiboa duen partikula subatomikoa."
+    ],
+    [
+      "ELEKTROSKOPIOA",
+      "Gorputz batek karga elektrikoa duen hautemateko tresna."
+    ],
+    [
+      "ELEKTROSTATIKA",
+      "Atsedeneko karga elektrikoak aztertzen dituen fisikaren atala."
+    ],
+    [
+      "ELEMENTUA",
+      "Protoi kopuru bera duten atomoen mota."
+    ],
+    [
+      "ENERGIA",
+      "Sistema baten lana egiteko edo aldaketak eragiteko ahalmena."
+    ],
+    [
+      "ERAKARPENA",
+      "Kontrako zeinuko kargak elkarrengana hurbiltzeko joera."
+    ],
+    [
+      "EREDUA",
+      "Fenomeno edo egitura baten irudikapen sinplifikatua."
+    ],
+    [
+      "EROALEA",
+      "Karga elektrikoen mugimendua errazten duen materiala."
+    ],
+    [
+      "ERRADIAZIOA",
+      "Energia partikulen edo uhinen bidez igortzea."
+    ],
+    [
+      "ESPEKTROA",
+      "Erradiazioaren uhin-luzeren edo maiztasunen banaketa."
+    ],
+    [
+      "ESPERIMENTUA",
+      "Hipotesi bat baldintza kontrolatuetan aztertzeko prozedura."
+    ],
+    [
+      "FISIOA",
+      "Nukleo astun bat nukleo arinagoetan zatitzeko prozesua."
+    ],
+    [
+      "FLUORRA",
+      "Bederatzi protoi dituen elementua."
+    ],
+    [
+      "FOSFOROA",
+      "Hamabost protoi dituen elementua."
+    ],
+    [
+      "FOTOIA",
+      "Erradiazio elektromagnetikoaren energia-kuantua."
+    ],
+    [
+      "FUSIOA",
+      "Bi nukleo arin elkartuz nukleo astunagoa eratzeko prozesua."
+    ],
+    [
+      "GAMMA",
+      "Nukleo ezegonkor batek igor dezakeen energia handiko erradiazio elektromagnetikoaren izena."
+    ],
+    [
+      "GEIGER",
+      "Erradiazio ionizatzailea hautemateko kontagailu mota bati izena ematen dion abizena."
+    ],
+    [
+      "GERUZA",
+      "Energia-maila berean antolatutako elektroien multzoa, eredu sinplifikatuan."
+    ],
+    [
+      "GRABITATEA",
+      "Masa duten gorputzen arteko erakarpen-interakzioa."
+    ],
+    [
+      "HELIOA",
+      "Bi protoi dituen elementu kimikoa."
+    ],
+    [
+      "HIDROGENOA",
+      "Zenbaki atomikoa 1 duen elementua."
+    ],
+    [
+      "HIPOTESIA",
+      "Ebidentziaren bidez egiazta daitekeen behin-behineko azalpena."
+    ],
+    [
+      "INDARRA",
+      "Gorputz baten mugimendua edo forma alda dezakeen elkarrekintza."
+    ],
+    [
+      "INDUKZIOA",
+      "Gertuko karga baten eraginez kargak berrantolatzea, kontakturik gabe."
+    ],
+    [
+      "IOIA",
+      "Karga elektriko garbia duen atomo edo atomo multzoa."
+    ],
+    [
+      "IONIZAZIOA",
+      "Atomo edo molekula batek elektroiak galdu edo irabaziz ioi bihurtzea."
+    ],
+    [
+      "ISOBAROA",
+      "Masa-zenbaki bera baina protoi kopuru desberdina duen nuklidoa."
+    ],
+    [
+      "ISOLATZAILEA",
+      "Karga elektrikoen mugimenduari erresistentzia handia egiten dion materiala."
+    ],
+    [
+      "ISOTONOA",
+      "Neutroi kopuru bera baina protoi kopuru desberdina duen nuklidoa."
+    ],
+    [
+      "ISOTOPOA",
+      "Elementu bereko beste atomo baten protoi kopuru bera baina neutroi kopuru desberdina duen atomoa."
+    ],
+    [
+      "KALTZIOA",
+      "Hogei protoi dituen elementua."
+    ],
+    [
+      "KARBONOA",
+      "Sei protoi dituen elementua."
+    ],
+    [
+      "KARGA",
+      "Interakzio elektrikoak zehazten dituen materiaren propietate fisikoa."
+    ],
+    [
+      "KATIOIA",
+      "Elektroiak galdu eta karga positiboa duen ioia."
+    ],
+    [
+      "KLOROA",
+      "Hamazazpi protoi dituen elementua."
+    ],
+    [
+      "KOBREA",
+      "Karga elektrikoak ondo eroaten dituen metala."
+    ],
+    [
+      "KONFIGURAZIOA",
+      "Elektroiak energia-maila eta orbitaletan banatzeko modua."
+    ],
+    [
+      "KONTAKTUA",
+      "Bi gorputz ukitzean kargak transferitzeko modua."
+    ],
+    [
+      "KUANTIKOA",
+      "Eskala atomikoko fenomenoen deskribapen fisikoari dagokiona."
+    ],
+    [
+      "KUANTUA",
+      "Magnitude baten unitate diskretua testuinguru kuantikoan."
+    ],
+    [
+      "LITIOA",
+      "Hiru protoi dituen elementu kimikoa."
+    ],
+    [
+      "LURRERATZEA",
+      "Gorputz eroale bat lurrarekin elektrikoki konektatzea."
+    ],
+    [
+      "MAGNESIOA",
+      "Hamabi protoi dituen elementua."
+    ],
+    [
+      "MAILA",
+      "Elektroi batek izan dezakeen energia-balio baimendua."
+    ],
+    [
+      "MARRUSKADURA",
+      "Gainazalen arteko igurztea; elektroi-transferentzia eragin dezake."
+    ],
+    [
+      "MASA",
+      "Gorputzaren inertzia neurtzen duen magnitude fisikoa."
+    ],
+    [
+      "MATERIA",
+      "Masa duen eta espazioa hartzen duen guztia."
+    ],
+    [
+      "MENDELEIEV",
+      "Elementuen taula periodikoaren garapenean funtsezkoa izan zen kimikaria."
+    ],
+    [
+      "MILLIKAN",
+      "Elektroiaren karga neurtu zuen olio-tanten esperimentuaren egilea."
+    ],
+    [
+      "MUGIMENDUA",
+      "Partikula baten kokapenaren aldaketa."
+    ],
+    [
+      "NEGATIBOA",
+      "Elektroiaren karga elektrikoaren zeinua."
+    ],
+    [
+      "NEONA",
+      "Hamar protoi dituen elementua."
+    ],
+    [
+      "NEUTROA",
+      "Karga elektriko garbia zero duen gorputza edo atomoa."
+    ],
+    [
+      "NEUTROIA",
+      "Nukleo atomikoan egon ohi den karga elektrikorik gabeko partikula."
+    ],
+    [
+      "NITROGENOA",
+      "Zazpi protoi dituen elementua."
+    ],
+    [
+      "NUKLEOA",
+      "Atomoaren erdialdeko eskualdea, ia masa guztia biltzen duena."
+    ],
+    [
+      "NUKLEOIA",
+      "Nukleoa osatzen duten protoi eta neutroietako bakoitza."
+    ],
+    [
+      "NUKLIDOA",
+      "Protoi eta neutroi kopuru jakinak dituen nukleo mota."
+    ],
+    [
+      "ORBITA",
+      "Bohr ereduan elektroiak jarrai dezakeen ibilbide baimendua."
+    ],
+    [
+      "ORBITALA",
+      "Elektroi bat aurkitzeko probabilitatearekin lotutako espazio-eremua."
+    ],
+    [
+      "OXIGENOA",
+      "Zortzi protoi dituen elementu kimikoa."
+    ],
+    [
+      "PARTIKULA",
+      "Materia osatzen duen unitate mikroskopikoa."
+    ],
+    [
+      "PLASTIKOA",
+      "Oro har isolatzaile elektrikoa den polimero-materiala."
+    ],
+    [
+      "POLARIZAZIOA",
+      "Material baten karga positiboen eta negatiboen banaketa aldatzea."
+    ],
+    [
+      "POSITIBOA",
+      "Protoiaren karga elektrikoaren zeinua."
+    ],
+    [
+      "POSITROIA",
+      "Elektroiaren antipartikula, karga positiboa duena."
+    ],
+    [
+      "POTASIOA",
+      "Hemeretzi protoi dituen elementua."
+    ],
+    [
+      "PROTIOA",
+      "Protoi bakarra eta neutroirik ez duen hidrogenoaren isotopoa."
+    ],
+    [
+      "PROTOIA",
+      "Karga positiboa duen nukleoko partikula."
+    ],
+    [
+      "RUTHERFORD",
+      "Urrezko xaflaren esperimentutik nukleo atomiko txiki eta positiboa proposatu zuen zientzialaria."
+    ],
+    [
+      "SILIZIOA",
+      "Hamalau protoi dituen elementua."
+    ],
+    [
+      "SODIOA",
+      "Hamaika protoi dituen elementu kimikoa, Na ikurrez adierazten dena."
+    ],
+    [
+      "SUFREA",
+      "Hamasei protoi dituen elementua."
+    ],
+    [
+      "THOMSON",
+      "Elektroia identifikatu eta karga positibo banatuko eredu atomikoa proposatu zuen zientzialaria."
+    ],
+    [
+      "TRITIOA",
+      "Protoi bat eta bi neutroi dituen hidrogenoaren isotopoa."
+    ],
+    [
+      "TXIMISTA",
+      "Atmosferan gertatzen den deskarga elektriko handia."
+    ],
+    [
+      "TXINPARTA",
+      "Gasaren ionizazioaren ondoriozko deskarga elektriko laburra."
+    ],
+    [
+      "URANIOA",
+      "92 protoi dituen elementu erradioaktiboa."
+    ],
+    [
+      "ZENBAKIA",
+      "Atomo baten protoi edo nukleoi kopurua adierazteko erabiltzen den balioa."
+    ],
+    [
+      "ZIRKONIOA",
+      "40 protoi dituen elementu kimikoa."
+    ]
+  ]
+}
