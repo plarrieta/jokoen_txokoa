@@ -48,7 +48,7 @@
     ],
     [
       "BATERIA",
-      "Energia kimikoa biltegiratu eta elektrizitate gisa eman dezakeen gailua."
+      "Energia kimikoa energia elektriko bihurtzen duen zelula elektrokimiko bat edo gehiagoko gailua."
     ],
     [
       "BEROA",
@@ -92,7 +92,7 @@
     ],
     [
       "DISIPAZIOA",
-      "Energia erabilgarria ingurunean sakabanatzea, maiz bero gisa."
+      "Energia erabilgarria ingurunean sakabanatzea, maiz bero gisa, energia osoa kontserbatuz."
     ],
     [
       "EGUZKIA",
@@ -156,7 +156,7 @@
     ],
     [
       "ERRENDIMENDUA",
-      "Irteerako energia erabilgarriaren eta sarrerako energiaren arteko zatidura."
+      "Irteerako energia erabilgarriaren eta sarrerako energiaren arteko zatidura, ehunekotan ere adieraz daitekeena."
     ],
     [
       "FISIOA",
@@ -180,7 +180,7 @@
     ],
     [
       "GALERA",
-      "Prozesu batean erabilgarri izateari uzten dion energia zatia."
+      "Sarrerako energiaren zati bat nahi den emaitzarako erabilgarri ez den energia mota bihurtzea; energia osoa ez da desagertzen."
     ],
     [
       "GASOLINA",
@@ -304,7 +304,7 @@
     ],
     [
       "LANA",
-      "Indarraren eta desplazamenduaren bidez energia transferitzeko modua."
+      "Indar batek gorputz bat desplazatzean transferitzen duen energia; indarraren eta desplazamenduaren norabideak kontuan hartzen dira."
     ],
     [
       "LED",
@@ -328,7 +328,7 @@
     ],
     [
       "MARRUSKADURA",
-      "Mugimendu mekanikoaren energia termiko bihurtzen lagun dezakeen indarra."
+      "Ukipeneko gainazalen mugimendu erlatiboari edo horren joerari aurka egiten dion indarra."
     ],
     [
       "MASA",
