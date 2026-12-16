@@ -1,0 +1,558 @@
+{
+  "unitCode": "FK06",
+  "unitTitle": "ALDAKETA KIMIKOAK",
+  "rows": [
+    [
+      "ABIADURA",
+      "Erreaktibo edo produktuen kantitatea denbora-unitateko aldatzen den neurria."
+    ],
+    [
+      "ADIERAZLEA",
+      "Ingurunearen ezaugarri bat erakusten duen substantzia, adibidez kolorez aldatuz pH-a adierazten duena."
+    ],
+    [
+      "AKTIBAZIOA",
+      "Erreakzioa gertatzeko gainditu beharreko energia-hesiarekin lotutako kontzeptua."
+    ],
+    [
+      "ALDAKETA",
+      "Materia edo sistema baten hasierako egoeratik beste egoera batera igarotzea."
+    ],
+    [
+      "ALKALINOA",
+      "Ingurune basikoaren ezaugarria; pH-a 7tik gorakoa da 25 °C-an."
+    ],
+    [
+      "ANIOIA",
+      "Karga elektriko negatiboa duen ioia."
+    ],
+    [
+      "ARNASKETA",
+      "Zelulek mantenugaien energia erabilgarri bihurtzeko egiten duten prozesu metabolikoa."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "AVOGADRO",
+      "Mol bateko entitate kopuruari izena ematen dion zientzialariaren abizena."
+    ],
+    [
+      "AZALERA",
+      "Erreaktibo baten ingurunearekin kontaktuan dagoen gainazala; erreakzioaren abiaduran eragina izan dezake."
+    ],
+    [
+      "AZIDOA",
+      "Protoiak eman ditzakeen substantzia."
+    ],
+    [
+      "AZIDOTASUNA",
+      "Ingurune batek duen izaera azidoaren neurria."
+    ],
+    [
+      "AZPIINDIZEA",
+      "Formula kimikoan elementu baten atomo kopurua adierazten duen beheko zenbakia."
+    ],
+    [
+      "BABESA",
+      "Laborategiko arriskuak murrizteko erabiltzen diren neurri edo baliabideen multzoa."
+    ],
+    [
+      "BALANTZA",
+      "Masa neurtzeko erabiltzen den tresna."
+    ],
+    [
+      "BALENTZIA",
+      "Elementu batek beste atomo batzuekin loturak eratzeko duen ahalmena adierazten duen balioa."
+    ],
+    [
+      "BASEA",
+      "Protoiak har ditzakeen edo uretan hidroxido ioiak eman ditzakeen substantzia."
+    ],
+    [
+      "BASIKOTASUNA",
+      "Ingurune batek duen izaera basikoaren neurria."
+    ],
+    [
+      "BEHAKETA",
+      "Fenomeno baten ezaugarriak zentzumenen edo tresnen bidez sistematikoki jasotzea."
+    ],
+    [
+      "BEROA",
+      "Tenperatura-diferentziaren ondorioz transferitzen den energia."
+    ],
+    [
+      "BERRANTOLAKETA",
+      "Erreakzio kimikoan atomoak beste modu batean antolatzea."
+    ],
+    [
+      "BETAURREKOAK",
+      "Laborategian begiak zipriztinetatik eta partikula arriskutsuetatik babesteko tresna."
+    ],
+    [
+      "BIKARBONATOA",
+      "HCO₃⁻ ioia duen konposatua; azidoekin karbono dioxidoa askatu dezake."
+    ],
+    [
+      "BIRRINTZEA",
+      "Solidoa zati txikiagotan banatzea; kontaktu-azalera handitu dezake."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputz edo substantzia batek espazioan hartzen duen lekua."
+    ],
+    [
+      "BURDINA",
+      "Fe ikurra duen metala; oxigenoarekin eta hezetasunarekin korroditu daiteke."
+    ],
+    [
+      "BURETA",
+      "Likido bolumenak zehaztasunez emateko hodi graduatua, titulazioetan erabilia."
+    ],
+    [
+      "DEKANTAZIOA",
+      "Dentsitate desberdineko faseak bereizteko metodoa."
+    ],
+    [
+      "DENTSITATEA",
+      "Bolumen-unitateko masa."
+    ],
+    [
+      "DESKONPOSIZIOA",
+      "Erreaktibo bakar batetik bi produktu edo gehiago sortzen dituen erreakzioa."
+    ],
+    [
+      "DESTILAZIOA",
+      "Irakite-tenperatura desberdinak aprobetxatuz nahastearen osagaiak bereizteko metodoa."
+    ],
+    [
+      "DISOLBAGAITZA",
+      "Disolbatzaile jakin batean oso gutxi disolbatzen den substantziaren ezaugarria."
+    ],
+    [
+      "DISOLBAGARRIA",
+      "Disolbatzaile jakin batean disolba daitekeen substantziaren ezaugarria."
+    ],
+    [
+      "DISOLBATZAILEA",
+      "Beste substantzia bat disolbatzen duen osagaia."
+    ],
+    [
+      "DISOLUZIOA",
+      "Bi osagai edo gehiago uniformeki nahastuta dituen sistema homogeneoa."
+    ],
+    [
+      "DOIKUNTZA",
+      "Ekuazio kimikoko koefizienteak ezartzea, elementu bakoitzeko atomoak kontserbatzeko."
+    ],
+    [
+      "EKUAZIOA",
+      "Erreakzio kimikoa erreaktiboen eta produktuen formulen bidez adierazteko modua."
+    ],
+    [
+      "ELEKTROIA",
+      "Karga elektriko negatiboa duen partikula subatomikoa."
+    ],
+    [
+      "ELEMENTUA",
+      "Protoi kopuru bera duten atomoz osatutako substantzia mota."
+    ],
+    [
+      "ENDOTERMIKOA",
+      "Ingurunetik beroa xurgatzen duen prozesua."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitudea."
+    ],
+    [
+      "ENTZIMA",
+      "Erreakzio biokimikoak katalizatzen dituen biomolekula."
+    ],
+    [
+      "ERAGINKORRA",
+      "Erreakzioa sortzeko behar adinako energia eta orientazioa duen talkaren ezaugarria."
+    ],
+    [
+      "ERREAKTIBOA",
+      "Erreakzio kimikoaren hasieran dagoen eta eraldatzen den substantzia."
+    ],
+    [
+      "ERREAKZIOA",
+      "Hasierako substantziak beste substantzia batzuetan eraldatzen dituen prozesu kimikoa."
+    ],
+    [
+      "ERREDUKTZAILEA",
+      "Beste espezie bat erreduzitzen duen eta bera oxidatzen den substantzia."
+    ],
+    [
+      "ERREDUKZIOA",
+      "Espezie kimiko batek elektroiak irabazten dituen prozesua."
+    ],
+    [
+      "ERREGAIA",
+      "Erretzean energia askatzen duen substantzia."
+    ],
+    [
+      "ERREKUNTZA",
+      "Erregaiak oxidatzailearekin erreakzionatzen duen prozesua, energia askatzen duena."
+    ],
+    [
+      "ESKULARRUAK",
+      "Eskuak substantzien edo bestelako arriskuen aurrean babesteko ekipamendua."
+    ],
+    [
+      "ESPERIMENTUA",
+      "Hipotesi bat egiaztatzeko baldintza kontrolatuetan egindako proba."
+    ],
+    [
+      "ESTEKIOMETRIA",
+      "Erreaktiboen eta produktuen kantitateen arteko erlazio kuantitatiboen azterketa."
+    ],
+    [
+      "ETANOLA",
+      "C₂H₅OH formula duen alkohola; hartziduran sor daiteke eta erregaia ere bada."
+    ],
+    [
+      "EXOTERMIKOA",
+      "Ingurunera beroa askatzen duen prozesua."
+    ],
+    [
+      "FISIKOA",
+      "Substantziaren izaera kimikoa aldatzen ez duen aldaketa mota."
+    ],
+    [
+      "FORMULA",
+      "Substantzia baten osaera elementuen ikur kimikoen bidez adierazteko modua."
+    ],
+    [
+      "FOTOSINTESIA",
+      "Argiaren energia erabiliz karbono dioxidotik eta uretatik materia organikoa sortzeko prozesua."
+    ],
+    [
+      "GASA",
+      "Forma eta bolumen finkorik ez duen materia-egoera."
+    ],
+    [
+      "GATZA",
+      "Katioiz eta anioiz osatutako konposatu ionikoa."
+    ],
+    [
+      "GLUKOSA",
+      "C₆H₁₂O₆ formula duen azukrea; fotosintesiaren eta arnasketa zelularraren prozesuekin lotua."
+    ],
+    [
+      "HARTZIDURA",
+      "Mikroorganismoek edo haien entzimek azukreak eraldatzen dituzten prozesua."
+    ],
+    [
+      "HAUSPEAKINA",
+      "Disoluzio batean erreakzio baten ondorioz sortzen den solido disolbaezina."
+    ],
+    [
+      "HERDOILA",
+      "Burdinaren korrosioan sortzen diren oxido eta oxihidroxido hidratatuen multzoa."
+    ],
+    [
+      "HIDROGENOA",
+      "Zenbaki atomikoa 1 duen elementua; oxigenoarekin erreakzionatzean ura sor dezake."
+    ],
+    [
+      "HIDROXIDOA",
+      "OH⁻ ioia duen konposatu mota, hala nola sodio hidroxidoa."
+    ],
+    [
+      "HIPOTESIA",
+      "Fenomeno bati buruz esperimentalki egiazta daitekeen azalpen-proposamena."
+    ],
+    [
+      "IKATZA",
+      "Karbonoan aberatsa den erregai solidoa."
+    ],
+    [
+      "IKURRA",
+      "Elementu kimiko bat adierazteko erabiltzen den letra edo letra multzoa."
+    ],
+    [
+      "INHIBITZAILEA",
+      "Erreakzio kimiko baten abiadura murrizten duen substantzia."
+    ],
+    [
+      "IOIA",
+      "Karga elektriko garbia duen atomo edo atomo multzoa."
+    ],
+    [
+      "IONIKOA",
+      "Aurkako kargadun ioien arteko erakarpen elektrostatikoan oinarritutako lotura mota."
+    ],
+    [
+      "IRAGAZKETA",
+      "Nahaste bateko osagaiak iragazki baten bidez bereizteko metodoa."
+    ],
+    [
+      "IRAKITEA",
+      "Likidoaren barne osoan lurruna sortuz gertatzen den egoera-aldaketa."
+    ],
+    [
+      "ITZULGARRIA",
+      "Bi noranzkoetan gerta daitekeen erreakzioaren ezaugarria."
+    ],
+    [
+      "KARBONATOA",
+      "CO₃²⁻ ioia duen gatza, azidoarekin erreakzionatzean karbono dioxidoa sor dezakeena."
+    ],
+    [
+      "KARBONOA",
+      "Zenbaki atomikoa 6 duen elementua; erregai organiko askoren osagaia."
+    ],
+    [
+      "KATALIZATZAILEA",
+      "Erreakzioa azkartzen duen eta prozesuan guztiz kontsumitzen ez den substantzia."
+    ],
+    [
+      "KATIOIA",
+      "Karga elektriko positiboa duen ioia."
+    ],
+    [
+      "KIMIKA",
+      "Materia, haren propietateak eta aldaketak aztertzen dituen zientzia."
+    ],
+    [
+      "KIMIKOA",
+      "Hasierako substantzietatik substantzia berriak sortzen dituen aldaketa mota."
+    ],
+    [
+      "KLORUROA",
+      "Cl⁻ ioia edo kloroaren konposatu mota jakin bat."
+    ],
+    [
+      "KOBALENTEA",
+      "Atomoek elektroi bikoteak partekatzen dituzten lotura mota."
+    ],
+    [
+      "KOEFIZIENTEA",
+      "Ekuazio kimikoan formula baten aurrean jartzen den zenbakia, proportzioa adierazteko."
+    ],
+    [
+      "KONDENTSAZIOA",
+      "Gas egoeratik likido egoerara igarotzea."
+    ],
+    [
+      "KONPOSATUA",
+      "Bi elementu kimiko edo gehiago proportzio finkoan elkartuz eratutako substantzia."
+    ],
+    [
+      "KONTSERBAZIOA",
+      "Sistema itxian erreakzioaren aurreko eta ondorengo masa osoa berdina izatea, adibidez."
+    ],
+    [
+      "KONTZENTRAZIOA",
+      "Disoluzioan dagoen solutu kantitatea bolumen edo masa jakin batekiko."
+    ],
+    [
+      "KORROSIOA",
+      "Material batek inguruko substantziekin erreakzionatzean jasaten duen degradazioa."
+    ],
+    [
+      "KRISTALIZAZIOA",
+      "Disoluzio edo urtutako material batetik kristalak eratzea."
+    ],
+    [
+      "LAVOISIER",
+      "Masaren kontserbazioaren legea sendotu zuen kimikari frantziarra."
+    ],
+    [
+      "LIKIDOA",
+      "Bolumen finkoa eta ontziaren araberako forma dituen materia-egoera."
+    ],
+    [
+      "LOTURA",
+      "Atomoak edo ioiak elkarrekin mantentzen dituen elkarreragina."
+    ],
+    [
+      "LURRUNTZEA",
+      "Likidoaren gainazaletik gas egoerara igarotzea."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertziaren neurria; erreakzio kimiko arruntetan sistema itxian kontserbatzen da."
+    ],
+    [
+      "MATERIA",
+      "Masa duen eta espazioa betetzen duen guztia."
+    ],
+    [
+      "MATRAZEA",
+      "Laborategian disoluzioak prestatzeko edo erreakzioak egiteko erabiltzen den ontzia."
+    ],
+    [
+      "METALIKOA",
+      "Metaletan katioien eta elektroi deslokalizatuen arteko erakarpenari lotutako lotura mota."
+    ],
+    [
+      "METANOA",
+      "CH₄ formula duen hidrokarburoa; gas naturalaren osagai nagusia."
+    ],
+    [
+      "MOL",
+      "Substantzia kantitatearen SIko unitatea; 6,02214076 × 10²³ entitate ditu."
+    ],
+    [
+      "MOLARITATEA",
+      "Disoluzio litro bakoitzeko solutuaren mol kopurua."
+    ],
+    [
+      "MOLEKULA",
+      "Lotura kimikoen bidez elkartutako atomo multzo diskretua."
+    ],
+    [
+      "NAHASTEA",
+      "Proportzio aldakorretan elkartutako bi substantzia edo gehiagoren multzoa."
+    ],
+    [
+      "NEUTRALIZAZIOA",
+      "Azido baten eta base baten arteko erreakzioa."
+    ],
+    [
+      "NEUTROA",
+      "Ur-disoluzioetan, hidronio eta hidroxido ioien kontzentrazioak berdinak diren egoera."
+    ],
+    [
+      "NEUTROIA",
+      "Atomoaren nukleoan dagoen karga elektrikorik gabeko partikula."
+    ],
+    [
+      "NITRATOA",
+      "NO₃⁻ ioia duen gatza edo ioia bera."
+    ],
+    [
+      "NITROGENOA",
+      "Zenbaki atomikoa 7 duen elementua; airearen osagai nagusia."
+    ],
+    [
+      "NUKLEOA",
+      "Protoiak eta neutroiak biltzen dituen atomoaren erdigunea."
+    ],
+    [
+      "OREKA",
+      "Alderantzizko eta zuzeneko erreakzioen abiadurak berdinak diren egoera dinamikoa."
+    ],
+    [
+      "OXIDATZAILEA",
+      "Beste espezie bat oxidatzen duen eta bera erreduzitzen den substantzia."
+    ],
+    [
+      "OXIDAZIOA",
+      "Espezie kimiko batek elektroiak galtzen dituen prozesua."
+    ],
+    [
+      "OXIDOA",
+      "Oxigenoa eta beste elementu bat konbinatuz eratzen den konposatua."
+    ],
+    [
+      "OXIGENOA",
+      "O₂ gasa eratzen duen elementua; ohiko errekuntzetan parte hartzen du."
+    ],
+    [
+      "PAPERA",
+      "Adierazle batez bustita disoluzio baten azidotasuna aztertzeko erabil daitekeen materiala."
+    ],
+    [
+      "PARTIKULA",
+      "Materia osatzen duen unitate mikroskopikoa, adibidez atomoa edo molekula."
+    ],
+    [
+      "PIPETA",
+      "Likido bolumen txikiak neurtu eta transferitzeko tresna."
+    ],
+    [
+      "PRESIOA",
+      "Azalera-unitateko indarra; gasen erreakzioetan eragina izan dezake."
+    ],
+    [
+      "PROBETA",
+      "Likidoen bolumena neurtzeko ontzi graduatua."
+    ],
+    [
+      "PRODUKTUA",
+      "Erreakzio kimiko batean sortzen den substantzia."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi kantitateren arteko erlazio kuantitatiboa."
+    ],
+    [
+      "PROTOIA",
+      "Atomoaren nukleoan dagoen karga positiboko partikula."
+    ],
+    [
+      "REDOX",
+      "Elektroi-transferentziaz gertatzen den oxidazio eta erredukzio erreakzioa."
+    ],
+    [
+      "SINTESIA",
+      "Bi erreaktibotik edo gehiagotik produktu bakarra sortzen duen erreakzio mota."
+    ],
+    [
+      "SISTEMA",
+      "Aztertzeko hautatutako materia-zatia edo espazio-eremua."
+    ],
+    [
+      "SOLIDOA",
+      "Forma eta bolumen finkoak dituen materia-egoera."
+    ],
+    [
+      "SOLIDOTZEA",
+      "Likidotik solidora igarotzea."
+    ],
+    [
+      "SOLUTUA",
+      "Disolbatzailean disolbatzen den osagaia."
+    ],
+    [
+      "SUBLIMAZIOA",
+      "Solido egoeratik zuzenean gas egoerara igarotzea."
+    ],
+    [
+      "SUBSTANTZIA",
+      "Osaera eta propietate bereizgarriak dituen materia mota."
+    ],
+    [
+      "SULFATOA",
+      "SO₄²⁻ ioia duen gatza edo ioia bera."
+    ],
+    [
+      "TALKAK",
+      "Erreakzioa eragin dezaketen partikulen arteko topo egiteak."
+    ],
+    [
+      "TENPERATURA",
+      "Partikulen batez besteko energia zinetikoarekin lotutako magnitudea."
+    ],
+    [
+      "TERMOMETROA",
+      "Tenperatura neurtzeko erabiltzen den tresna."
+    ],
+    [
+      "TITULAZIOA",
+      "Kontzentrazio ezaguneko disoluzio batekin beste baten kontzentrazioa neurtzeko metodoa."
+    ],
+    [
+      "URA",
+      "H₂O formula duen konposatua; hidrogenoaren errekuntzaren produktua da."
+    ],
+    [
+      "URTZEA",
+      "Solidoa likido bihurtzeko aldaketa fisikoa."
+    ],
+    [
+      "ZANTZUA",
+      "Erreakzio kimiko bat gertatu dela iradokitzen duen behaketa."
+    ],
+    [
+      "ZENBAKETA",
+      "Ekuazioaren bi aldeetan elementu bakoitzeko atomo kopurua egiaztatzeko eragiketa."
+    ]
+  ]
+}
