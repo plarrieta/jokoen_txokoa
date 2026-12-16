@@ -90,6 +90,36 @@
       "title": "ZENBAKI-SEGIDAK",
       "count": 106,
       "file": "MA05.json"
+    },
+    {
+      "code": "MA06",
+      "title": "HIZKUNTZA ALJEBRAIKOA",
+      "count": 115,
+      "file": "MA06.json"
+    },
+    {
+      "code": "MA07",
+      "title": "LEHEN ETA BIGARREN MAILAKO EKUAZIOAK",
+      "count": 122,
+      "file": "MA07.json"
+    },
+    {
+      "code": "MA08",
+      "title": "EKUAZIO-SISTEMAK",
+      "count": 131,
+      "file": "MA08.json"
+    },
+    {
+      "code": "MA09",
+      "title": "FUNTZIOAK ETA GRAFIKOAK",
+      "count": 117,
+      "file": "MA09.json"
+    },
+    {
+      "code": "MA10",
+      "title": "FUNTZIO LINEALAK ETA KOADRATIKOAK",
+      "count": 144,
+      "file": "MA10.json"
     }
   ]
 }
