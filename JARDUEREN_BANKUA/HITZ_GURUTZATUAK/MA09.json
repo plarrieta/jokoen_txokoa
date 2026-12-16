@@ -1,0 +1,474 @@
+{
+  "unitCode": "MA09",
+  "unitTitle": "FUNTZIOAK ETA GRAFIKOAK",
+  "rows": [
+    [
+      "ABIADURA",
+      "Posizioaren denborarekiko aldaketa adierazten duen magnitudea."
+    ],
+    [
+      "ABSOLUTUA",
+      "Zenbaki baten zerorainoko distantzia adierazten duen balioaren izenondoa."
+    ],
+    [
+      "ABSZISA",
+      "Puntu baten koordenatu horizontala."
+    ],
+    [
+      "ADARRA",
+      "Kurba baten zati bereizietako bakoitza."
+    ],
+    [
+      "AFINA",
+      "y = mx + n motako funtzioari dagokiona."
+    ],
+    [
+      "ALDAGAIA",
+      "Balio desberdinak har ditzakeen magnitudea edo ikurra."
+    ],
+    [
+      "ALDAKETA",
+      "Magnitude baten amaierako eta hasierako balioen arteko diferentzia."
+    ],
+    [
+      "ALDERANTZIZKOA",
+      "Bi magnituderen biderkadura konstantea duen proportzionaltasunari dagokiona."
+    ],
+    [
+      "ALTUERA",
+      "Erreferentzia-maila batetik neurtutako distantzia bertikala."
+    ],
+    [
+      "ARDATZA",
+      "Koordenatuak neurtzeko erabiltzen den erreferentziazko zuzena."
+    ],
+    [
+      "ARRAZOIA",
+      "Bi kantitateen arteko zatidura."
+    ],
+    [
+      "AURREIRUDIA",
+      "Funtzioak irudi jakin bat esleitzen dion sarrera-balioa."
+    ],
+    [
+      "BAKOITIA",
+      "f(-x) = -f(x) betetzen duen funtzioari dagokiona."
+    ],
+    [
+      "BEHERAKADA",
+      "Magnitude baten balioa txikitzeko joera."
+    ],
+    [
+      "BEHERAKORRA",
+      "Sarrerako balioa handitzean irteerako balioa hertsiki txikitzen duen funtzioaren izenondoa, tarte batean."
+    ],
+    [
+      "BERDINTZEA",
+      "Bi adierazpen elkarren berdin jartzea, haien balioak bat datozen puntuak aurkitzeko."
+    ],
+    [
+      "BERTIKALA",
+      "Ordenatu-ardatzarekiko paraleloa den norabidea."
+    ],
+    [
+      "BIKOITIA",
+      "f(-x) = f(x) betetzen duen funtzioari dagokiona."
+    ],
+    [
+      "BIKOTEA",
+      "Funtzioaren sarrera eta irteera adierazten dituzten bi balio ordenatuak."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputzak espazioan hartzen duen lekua."
+    ],
+    [
+      "DATUA",
+      "Grafiko edo problema bat aztertzeko emandako informazioa."
+    ],
+    [
+      "DENBORA",
+      "Gertaeren iraupena neurtzeko magnitudea."
+    ],
+    [
+      "DEPENDENTEA",
+      "Balioa beste aldagai baten mende duen aldagaiari dagokiona."
+    ],
+    [
+      "DIAGRAMA",
+      "Datuak edo erlazioak irudi bidez antolatzeko eskema."
+    ],
+    [
+      "DISKRETUA",
+      "Sarrerako balio isolatuetan soilik definitutako funtzioaren izenondoa."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi puntuen arteko tartearen luzera."
+    ],
+    [
+      "DOMEINUA",
+      "Funtzioak onartzen dituen sarrera-balioen multzoa."
+    ],
+    [
+      "EBAKIDURA",
+      "Bi grafikok edo grafikoak eta ardatz batek komunean dituzten puntuen multzoa."
+    ],
+    [
+      "EBAKIPUNTUA",
+      "Bi grafiko edo zuzen elkartzen diren puntua."
+    ],
+    [
+      "EBAKITZAILEA",
+      "Beste zuzen edo kurba batekin ebakidura duen zuzenari dagokiona."
+    ],
+    [
+      "ELEMENTUA",
+      "Multzo bateko kideetako bakoitza."
+    ],
+    [
+      "ERLAZIOA",
+      "Bi multzo edo magnituderen elementuen artean ezarritako lotura."
+    ],
+    [
+      "ERPINA",
+      "Parabolaren simetria-ardatzeko muturreko puntua."
+    ],
+    [
+      "ERRENKADA",
+      "Taulako datuen antolaketa horizontala."
+    ],
+    [
+      "ERROA",
+      "Berretura ezagun bat ematen duen zenbakia, dagokion mailan."
+    ],
+    [
+      "ESKALA",
+      "Ardatzeko tarte berdinek adierazten duten balioen gehikuntza."
+    ],
+    [
+      "ESTIMAZIOA",
+      "Balio baten gutxi gorabeherako kalkulua."
+    ],
+    [
+      "ESTRAPOLAZIOA",
+      "Ezagututako datuen tartetik kanpoko balio bat estimatzeko prozesua."
+    ],
+    [
+      "ETENA",
+      "Funtzio baten jarraitutasuna galtzen den puntu edo egoera."
+    ],
+    [
+      "FORMULA",
+      "Aldagaien arteko erlazioa ikur eta eragiketen bidez adierazten duen adierazpena."
+    ],
+    [
+      "FUNTZIOA",
+      "Sarrerako balio bakoitzari irteerako balio bakarra esleitzen dion erlazioa."
+    ],
+    [
+      "GALERA",
+      "Kostuak diru-sarrerak baino handiagoak direnean dagoen diferentzia."
+    ],
+    [
+      "GASTUA",
+      "Ondasun edo zerbitzu baten truke ordaindutako dirua."
+    ],
+    [
+      "GEHIKUNTZA",
+      "Balio bat handitzean sortzen den diferentzia positiboa."
+    ],
+    [
+      "GORAKORRA",
+      "Sarrerako balioa handitzean irteerako balioa hertsiki handitzen duen funtzioaren izenondoa, tarte batean."
+    ],
+    [
+      "GRAFIKOA",
+      "Funtzioaren balio-bikoteak koordenatu-planoan irudikatzen dituen multzoa."
+    ],
+    [
+      "HAZKUNDEA",
+      "Magnitude baten balioa handitzeko joera."
+    ],
+    [
+      "HIPERBOLA",
+      "Besteak beste, y = k/x erlazioaren grafikoak duen forma, k ez-nulua denean."
+    ],
+    [
+      "HORIZONTALA",
+      "Abszisa-ardatzarekiko paraleloa den norabidea."
+    ],
+    [
+      "HURBILKETA",
+      "Balio zehatz baten ordez balio hurbila erabiltzea."
+    ],
+    [
+      "IBILTARTEA",
+      "Funtzioak benetan hartzen dituen irteera-balioen multzoa."
+    ],
+    [
+      "INDEPENDENTEA",
+      "Funtzio batean hasieran aukeratzen den aldagaiari dagokiona."
+    ],
+    [
+      "INTERPOLAZIOA",
+      "Ezagututako datuen arteko balio bat estimatzeko prozesua."
+    ],
+    [
+      "INTERPRETAZIOA",
+      "Grafiko edo emaitza matematiko baten esanahia testuinguruan azaltzea."
+    ],
+    [
+      "IRABAZIA",
+      "Diru-sarreren eta gastuen arteko diferentzia positiboa."
+    ],
+    [
+      "IREKIA",
+      "Muturrak barne hartzen ez dituen tarteari dagokiona."
+    ],
+    [
+      "IREKIERA",
+      "Parabolaren adarrak zabaltzen diren noranzkoa eta zabaltasunarekin lotutako ezaugarria."
+    ],
+    [
+      "IRTEERA",
+      "Funtzioak sarreraren arabera ematen duen balioa."
+    ],
+    [
+      "IRUDIA",
+      "Sarrerako balio bati funtzioak esleitzen dion irteerako balioa."
+    ],
+    [
+      "IRUDIKAPENA",
+      "Datu edo erlazio matematiko bat modu grafikoan edo sinbolikoan adieraztea."
+    ],
+    [
+      "ITXIA",
+      "Bi muturrak barne hartzen dituen tarteari dagokiona."
+    ],
+    [
+      "JARRAITUA",
+      "Tarte batean etenik gabe aldatzen den funtzioaren izenondoa."
+    ],
+    [
+      "JATORRIA",
+      "Koordenatu-ardatzak ebakitzen diren puntua, (0,0)."
+    ],
+    [
+      "JOERA",
+      "Grafiko batek aldaketaren noranzkoari dagokionez erakusten duen portaera orokorra."
+    ],
+    [
+      "KOADRANTEA",
+      "Koordenatu-ardatzek planoa banatzen duten lau eremuetako bakoitza."
+    ],
+    [
+      "KOADRATIKOA",
+      "Bigarren mailako polinomio batez adierazten den funtzioari dagokiona."
+    ],
+    [
+      "KOEFIZIENTEA",
+      "Adierazpen aljebraiko baten gaia biderkatzen duen zenbakia."
+    ],
+    [
+      "KOINTZIDENTEA",
+      "Beste zuzen batekin puntu guztiak partekatzen dituen zuzenari dagokiona."
+    ],
+    [
+      "KONPARAZIOA",
+      "Bi balioren arteko ordena edo berdintasuna aztertzea."
+    ],
+    [
+      "KONSTANTEA",
+      "Tarte batean irteerako balio bera mantentzen duen funtzioaren izenondoa."
+    ],
+    [
+      "KONTSUMOA",
+      "Denbora-tarte batean erabilitako baliabide kopurua."
+    ],
+    [
+      "KOORDENATUA",
+      "Puntu baten kokapena ardatz batekiko zehazten duen zenbakia."
+    ],
+    [
+      "KOSTUA",
+      "Produktu edo zerbitzu bat lortzeko behar den gastua."
+    ],
+    [
+      "KURBA",
+      "Grafiko baten ibilbide geometrikoa, ez derrigorrez zuzena."
+    ],
+    [
+      "LINEALA",
+      "y = mx motako funtzioari dagokiona, eskola-testuinguru honetan."
+    ],
+    [
+      "MAGNITUDEA",
+      "Neurtu eta zenbakiz adieraz daitekeen ezaugarria."
+    ],
+    [
+      "MALDA",
+      "Zuzen batean ordenatuaren aldaketa abszisaren aldaketaz zatitzean lortzen den balioa."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertzia neurtzen duen magnitudea."
+    ],
+    [
+      "MAXIMOA",
+      "Funtzioak aztertutako eremu batean hartzen duen baliorik handiena."
+    ],
+    [
+      "MINIMOA",
+      "Funtzioak aztertutako eremu batean hartzen duen baliorik txikiena."
+    ],
+    [
+      "MODELIZAZIOA",
+      "Egoera erreal bat adierazpen matematikoen bidez irudikatzea."
+    ],
+    [
+      "MONOTONOA",
+      "Tarte batean goranzko edo beheranzko ordenari eusten dion funtzioari dagokiona."
+    ],
+    [
+      "MUGATUA",
+      "Balioak bi muga finituren artean dituen multzo edo funtzioari dagokiona."
+    ],
+    [
+      "MULTZOA",
+      "Ezaugarri jakin batez bildutako elementuen bilduma."
+    ],
+    [
+      "MURRIZKETA",
+      "Balio bat txikitzean sortzen den diferentzia positiboa."
+    ],
+    [
+      "MUTURRA",
+      "Tarte baten amaierako puntua edo funtzioaren muturreko balioa, testuinguruaren arabera."
+    ],
+    [
+      "ORDENA",
+      "Zenbakizko balioak txikitik handira edo alderantziz antolatzeko erlazioa."
+    ],
+    [
+      "ORDENATUA",
+      "Puntu baten koordenatu bertikala."
+    ],
+    [
+      "ORDEZKAPENA",
+      "Adierazpen batean aldagaiaren ordez zenbakizko balio bat sartzeko prozedura."
+    ],
+    [
+      "OSZILAZIOA",
+      "Balio baten inguruko aldaketa errepikakorra."
+    ],
+    [
+      "PARABOLA",
+      "Bigarren mailako funtzioaren grafikoak duen forma."
+    ],
+    [
+      "PARALELOA",
+      "Planoan beste zuzen batekin ebakidurarik ez duen zuzen desberdinari dagokiona."
+    ],
+    [
+      "PARAMETROA",
+      "Funtzio familia bateko kide bat zehazten duen balioa."
+    ],
+    [
+      "PERIODIKOA",
+      "Tarte finko bat igarotzean balioak errepikatzen dituen funtzioaren izenondoa."
+    ],
+    [
+      "PERIODOA",
+      "Funtzio periodikoaren errepikapenaren desplazamendu positibo txikiena, existitzen denean."
+    ],
+    [
+      "PERPENDIKULARRA",
+      "Beste zuzen batekin angelu zuzena osatzen duen zuzenari dagokiona."
+    ],
+    [
+      "PLANOA",
+      "Bi dimentsioko espazio geometrikoa."
+    ],
+    [
+      "POPULAZIOA",
+      "Leku edo sistema jakin batean bizi diren banakoen multzoa."
+    ],
+    [
+      "PREDIKZIOA",
+      "Datuetan edo eredu batean oinarrituta etorkizuneko balio bat aurreikustea."
+    ],
+    [
+      "PREZIOA",
+      "Produktu edo zerbitzu baten truke ordaindu beharreko diru kopurua."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi arrazoiren arteko berdintza."
+    ],
+    [
+      "PROPORTZIONALA",
+      "Bi magnitudeen arteko zatidura edo biderkadura konstantea duen erlazioari dagokiona."
+    ],
+    [
+      "PUNTUA",
+      "Planoan kokapen jakin bat adierazten duen objektu geometrikoa."
+    ],
+    [
+      "SALMENTA",
+      "Produktu bat diruaren truke emateko ekintza, grafiko bidez azter daitekeena."
+    ],
+    [
+      "SARRERA",
+      "Funtzio batean hasieran aukeratzen den aldagaiaren balioa."
+    ],
+    [
+      "SEGIDA",
+      "Zenbaki naturaletan definitutako funtzio gisa adieraz daitekeen zerrenda ordenatua."
+    ],
+    [
+      "SEGMENTUA",
+      "Bi puntuk mugatutako zuzenaren zatia."
+    ],
+    [
+      "SIMETRIA",
+      "Irudi edo grafiko batek transformazio jakin baten ondoren itxura bera mantentzeko propietatea."
+    ],
+    [
+      "TARTEA",
+      "Bi mugaren artean dauden zenbakien multzoa, muturrak barne edo kanpo utzita."
+    ],
+    [
+      "TAULA",
+      "Sarrerako eta irteerako balioak zutabe edo lerrotan antolatzeko adierazpidea."
+    ],
+    [
+      "TENPERATURA",
+      "Gorputz edo sistema baten egoera termikoa adierazten duen magnitudea."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude baten neurketa adierazteko hartutako erreferentzia."
+    ],
+    [
+      "ZEROA",
+      "Funtzioaren irteera 0 bihurtzen duen sarrerako balioa."
+    ],
+    [
+      "ZIKLOA",
+      "Behin eta berriro errepikatzen den aldaketa multzoa."
+    ],
+    [
+      "ZUTABEA",
+      "Taulako datuen antolaketa bertikala."
+    ],
+    [
+      "ZUZENA",
+      "Norabide berean mugagabe hedatzen den lerro geometrikoa."
+    ],
+    [
+      "ZUZENEKOA",
+      "Bi magnituderen zatidura konstantea duen proportzionaltasunari dagokiona."
+    ]
+  ]
+}
