@@ -4,7 +4,7 @@
   "rows": [
     [
       "ABIADURA",
-      "Erreaktibo edo produktuen kantitatea denbora-unitateko aldatzen den neurria."
+      "Erreakzio kimikoaren aurrerapena denbora-unitateko neurtzen duen magnitudea; kontzentrazioen aldaketaren bidez adieraz daiteke."
     ],
     [
       "ADIERAZLEA",
@@ -92,7 +92,7 @@
     ],
     [
       "BIKARBONATOA",
-      "HCO₃⁻ ioia duen konposatua; azidoekin karbono dioxidoa askatu dezake."
+      "HCO₃⁻ ioia edo ioia duen gatza; azidoekin erreakzionatzean karbono dioxidoa aska dezake."
     ],
     [
       "BIRRINTZEA",
@@ -144,7 +144,7 @@
     ],
     [
       "DOIKUNTZA",
-      "Ekuazio kimikoko koefizienteak ezartzea, elementu bakoitzeko atomoak kontserbatzeko."
+      "Ekuazio kimikoaren koefizienteak ezartzea, elementu bakoitzeko atomo kopurua eta, behar denean, karga elektrikoa kontserbatzeko."
     ],
     [
       "EKUAZIOA",
@@ -188,7 +188,7 @@
     ],
     [
       "ERREDUKZIOA",
-      "Espezie kimiko batek elektroiak irabazten dituen prozesua."
+      "Espezie kimiko batek elektroiak irabaztea edo haren oxidazio-zenbakia txikitzea."
     ],
     [
       "ERREGAIA",
@@ -308,7 +308,7 @@
     ],
     [
       "KATALIZATZAILEA",
-      "Erreakzioa azkartzen duen eta prozesuan guztiz kontsumitzen ez den substantzia."
+      "Aktibazio-energia txikiagoko erreakzio-bidea eskaintzen duen eta erreakzioaren amaieran birsortzen den substantzia."
     ],
     [
       "KATIOIA",
@@ -416,7 +416,7 @@
     ],
     [
       "NEUTROA",
-      "Ur-disoluzioetan, hidronio eta hidroxido ioien kontzentrazioak berdinak diren egoera."
+      "Ur-disoluzio batean hidronio eta hidroxido ioien kontzentrazioak berdinak direnean erabiltzen den izenondoa."
     ],
     [
       "NEUTROIA",
@@ -432,7 +432,7 @@
     ],
     [
       "NUKLEOA",
-      "Protoiak eta neutroiak biltzen dituen atomoaren erdigunea."
+      "Atomoaren erdialdea, protoi bat edo gehiago eta, oro har, neutroiak dituena."
     ],
     [
       "OREKA",
@@ -444,7 +444,7 @@
     ],
     [
       "OXIDAZIOA",
-      "Espezie kimiko batek elektroiak galtzen dituen prozesua."
+      "Espezie kimiko batek elektroiak galtzea edo haren oxidazio-zenbakia handitzea."
     ],
     [
       "OXIDOA",
@@ -488,7 +488,7 @@
     ],
     [
       "REDOX",
-      "Elektroi-transferentziaz gertatzen den oxidazio eta erredukzio erreakzioa."
+      "Oxidazioa eta erredukzioa batera gertatzen diren erreakzio mota, espezieen oxidazio-zenbakiak aldatzen direnean."
     ],
     [
       "SINTESIA",
