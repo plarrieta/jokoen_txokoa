@@ -8,7 +8,7 @@
     ],
     [
       "ALKALINOA",
-      "Taula periodikoko lehen taldeko metal bati dagokiona."
+      "Taula periodikoko lehen taldeko metal bati dagokiona; hidrogenoa ez da metal alkalinoa."
     ],
     [
       "ALTZAIRUA",
@@ -56,7 +56,7 @@
     ],
     [
       "AZPIINDIZEA",
-      "Formula kimikoan elementu baten atomo kopurua adierazten duen zenbakia."
+      "Formula kimikoan ikur edo talde baten eskuineko behealdean idatzitako zenbakia, dagokion atomo edo talde kopurua adierazten duena."
     ],
     [
       "BALENTZIA",
@@ -228,7 +228,7 @@
     ],
     [
       "ISOTOPOA",
-      "Protoi kopuru bera baina neutroi kopuru desberdina duen atomoa."
+      "Elementu bereko beste atomo baten protoi kopuru bera baina neutroi kopuru desberdina duen atomoa."
     ],
     [
       "KALTZIOA",
@@ -308,7 +308,7 @@
     ],
     [
       "MAGNESIOA",
-      "G letra dauka. Mg ikurra duen metal lurralkalinoa."
+      "Mg ikurra duen metal lurralkalinoa."
     ],
     [
       "MANGANESOA",
@@ -344,7 +344,7 @@
     ],
     [
       "MOL",
-      "Substantzia kantitatearen SIko unitatea."
+      "Substantzia kantitatearen SIko unitatea; zehazki 6,02214076 × 10²³ entitate elementali dagokio."
     ],
     [
       "MOLEKULA",
@@ -388,11 +388,11 @@
     ],
     [
       "NUKLEOA",
-      "Atomoaren erdialdea, protoiak eta neutroiak biltzen dituena."
+      "Atomoaren erdialdea, protoi bat edo gehiago eta, oro har, neutroiak dituena."
     ],
     [
       "OXIDOA",
-      "Oxigenoa eta beste elementu bat dituen konposatu mota."
+      "Oxigenoa, normalean −2 oxidazio-zenbakiarekin, eta beste elementu bat dituen konposatu bitarra."
     ],
     [
       "OXIGENOA",
@@ -408,7 +408,7 @@
     ],
     [
       "PEROXIDOA",
-      "Oxigeno-oxigeno lotura berezia duen konposatu mota."
+      "Oxigeno-oxigeno lotura duen konposatua, peroxido taldean oxigenoaren oxidazio-zenbakia −1 denean."
     ],
     [
       "PLATINOA",
