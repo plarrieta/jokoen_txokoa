@@ -1,0 +1,402 @@
+{
+  "unitCode": "BG13",
+  "unitTitle": "EKOSISTEMEN EGITURA",
+  "rows": [
+    [
+      "ABIOTIKOA",
+      "Ekosistemako bizigabeko baldintza fisiko edo kimikoari dagokiona."
+    ],
+    [
+      "AITZINDARIA",
+      "Ingurune berri edo eraldatu bat lehenengo kolonizatzen duen organismoari dagokiona."
+    ],
+    [
+      "AMONIOA",
+      "Nitrogenoaren zikloan agertzen den NH4+ ioia."
+    ],
+    [
+      "ANIZTASUNA",
+      "Ekosistemako organismoen eta ezaugarri biologikoen ugaritasun eta desberdintasuna."
+    ],
+    [
+      "ARGIA",
+      "Fotosintesia ahalbidetzen duen erradiazio elektromagnetikoa."
+    ],
+    [
+      "ARNASKETA",
+      "Zelulek mantenugaien energia erabilgarri bihurtzeko egiten duten prozesua."
+    ],
+    [
+      "AUTOTROFOA",
+      "Substantzia ez-organikoetatik materia organikoa sintetizatzen duen organismoa."
+    ],
+    [
+      "BAKTERIOA",
+      "Nukleo mugaturik gabeko organismo zelulabakarra."
+    ],
+    [
+      "BANAKOA",
+      "Organismo bakarra."
+    ],
+    [
+      "BELARJALEA",
+      "Nagusiki landareez elikatzen den animalia."
+    ],
+    [
+      "BIODIBERTSITATE",
+      "Geneen, espezieen eta ekosistemen aniztasuna."
+    ],
+    [
+      "BIOMASA",
+      "Eremu edo maila trofiko batean dagoen materia biologikoaren masa."
+    ],
+    [
+      "BIOTIKOA",
+      "Ekosistema bateko bizidunekin lotutako faktoreari dagokiona."
+    ],
+    [
+      "BIOTOPOA",
+      "Ekosistema bateko bizidunen ingurune fisikoa eta haren baldintzak."
+    ],
+    [
+      "BIOZENOSIA",
+      "Ekosistema bateko bizidunen komunitatea."
+    ],
+    [
+      "DENTSITATEA",
+      "Populazio bateko banako kopurua azalera edo bolumen unitateko."
+    ],
+    [
+      "DESAGERPENA",
+      "Espezie bateko azken banakoa hiltzean gertatzen den galera."
+    ],
+    [
+      "DESKONPOSATU",
+      "Materia organikoa substantzia sinpleagoetan eraldatu, organismoen jardueraz."
+    ],
+    [
+      "DESKONPOSIZIOA",
+      "Materia organikoa substantzia sinpleagoetan eraldatzeko prozesua."
+    ],
+    [
+      "DETRITIBOROA",
+      "Materia organikoaren hondar partikulatuez elikatzen den organismoa."
+    ],
+    [
+      "DETRITUA",
+      "Hildako organismoen edo haien ehunen hondar organikoa."
+    ],
+    [
+      "EGOKITZAPENA",
+      "Ingurune jakin batean bizirik irauten eta ugaltzen laguntzen duen ezaugarria edo prozesua."
+    ],
+    [
+      "EKOIZLEA",
+      "Materia ez-organikotik materia organikoa sortzen duen organismo autotrofoa."
+    ],
+    [
+      "EKOLOGIA",
+      "Bizidunen arteko eta bizidunen eta ingurunearen arteko erlazioak aztertzen dituen zientzia."
+    ],
+    [
+      "EKOSISTEMA",
+      "Bizidunek, haien ingurune fisikoak eta bien arteko erlazioek osatutako sistema."
+    ],
+    [
+      "ENERGIA",
+      "Ekosistemako maila trofikoen artean transferitzen den magnitude fisikoa."
+    ],
+    [
+      "ERRESILIENTZIA",
+      "Ekosistema batek perturbazio baten ondoren funtzioak berreskuratzeko duen gaitasuna."
+    ],
+    [
+      "ESPEZIEA",
+      "Ezaugarri biologiko komunak dituzten organismoen oinarrizko sailkapen-unitatea."
+    ],
+    [
+      "FINKAPENA",
+      "Atmosferako nitrogenoa konposatu nitrogenodun erabilgarri bihurtzeko prozesua."
+    ],
+    [
+      "FOSFOROA",
+      "ATP, azido nukleiko eta fosfolipidoen osagaia den elementua."
+    ],
+    [
+      "FOTOSINTESIA",
+      "Argiaren energia erabiliz materia organikoa sintetizatzeko prozesua."
+    ],
+    [
+      "GAZITASUNA",
+      "Uretan disolbatutako gatzen kantitatearekin lotutako ezaugarria."
+    ],
+    [
+      "GIZARTEA",
+      "Eginkizunak banatzen dituzten espezie bereko banakoen talde antolatua."
+    ],
+    [
+      "GLUKOSA",
+      "Fotosintesian lortutako energia kimikoarekin lotutako azukre sinplea."
+    ],
+    [
+      "HABITATA",
+      "Espezie bat bizi den ingurunea."
+    ],
+    [
+      "HARAGIJALEA",
+      "Beste animalia batzuez elikatzen den animalia."
+    ],
+    [
+      "HARRAPAKARITZA",
+      "Organismo batek beste bat harrapatu eta elikagai gisa erabiltzeko erlazioa."
+    ],
+    [
+      "HARRAPAKINA",
+      "Harrapari batek harrapatzen duen organismoa."
+    ],
+    [
+      "HARRAPARIA",
+      "Beste animalia batzuk harrapatu eta jaten dituen organismoa."
+    ],
+    [
+      "HAZKUNDEA",
+      "Populazio bateko banakoen kopurua handitzeko prozesua."
+    ],
+    [
+      "HERIOTZA",
+      "Organismo baten bizi-funtzioen amaiera."
+    ],
+    [
+      "HETEROTROFOA",
+      "Beste organismoetatik edo materia organikotik karbonoa eta mantenugaiak lortzen dituen organismoa."
+    ],
+    [
+      "HEZETASUNA",
+      "Ingurunean dagoen ur-edukiarekin lotutako ezaugarria."
+    ],
+    [
+      "HUMUSA",
+      "Lurzoruan materia organikoa deskonposatzean sortutako materiala."
+    ],
+    [
+      "INBADITZAILEA",
+      "Jatorrizkoa ez den eta ingurune berrian kalteak eragiten dituen espezieari dagokiona."
+    ],
+    [
+      "INFILTRAZIOA",
+      "Ura lurzoruaren edo arroketako poroen barrura sartzea."
+    ],
+    [
+      "JAIOTZA",
+      "Banako berri bat munduratzea."
+    ],
+    [
+      "KARBONOA",
+      "Materia organikoaren eta karbonoaren zikloaren funtsezko elementua."
+    ],
+    [
+      "KATEA",
+      "Organismo batetik bestera elikadura eta energia transferitzeko segida."
+    ],
+    [
+      "KLOROFILA",
+      "Fotosintesirako argia xurgatzen duen pigmentua."
+    ],
+    [
+      "KLOROPLASTOA",
+      "Landareen eta alga askoren fotosintesia gertatzen den organulua."
+    ],
+    [
+      "KOLONIA",
+      "Elkarri lotuta edo talde egonkor batean bizi diren organismoen multzoa."
+    ],
+    [
+      "KOLONIZAZIOA",
+      "Organismoak ordura arte bizi ez ziren eremu batean finkatzea."
+    ],
+    [
+      "KOMENTSALISMOA",
+      "Espezie batek onura lortzen duen eta besteak eragin nabarmenik jasaten ez duen erlazioa."
+    ],
+    [
+      "KOMUNITATEA",
+      "Eremu berean bizi eta elkarri eragiten dioten populazioen multzoa."
+    ],
+    [
+      "KONDENTSAZIOA",
+      "Ur-lurruna egoera likidora igarotzeko prozesua."
+    ],
+    [
+      "KONTSERBAZIOA",
+      "Ekosistemak eta espezieak babesteko jarduera."
+    ],
+    [
+      "KONTSUMITZAILEA",
+      "Beste organismo batzuk edo haien materia organikoa elikagai gisa erabiltzen dituen organismoa."
+    ],
+    [
+      "LANKIDETZA",
+      "Organismoek elkarri lagunduz onurak lortzeko jarduera."
+    ],
+    [
+      "LEHIA",
+      "Baliabide mugatu bera erabiltzeagatik organismoen artean sortzen den erlazioa."
+    ],
+    [
+      "LIKENA",
+      "Onddo baten eta alga edo zianobakterio baten arteko elkartze sinbiotikoa."
+    ],
+    [
+      "LURRALDETASUNA",
+      "Organismo batek eremu bat defendatzeko duen portaera."
+    ],
+    [
+      "LURRUNKETA",
+      "Ura gainazaletik gas-egoerara igarotzeko prozesua."
+    ],
+    [
+      "LURZORUA",
+      "Landareen hazkundea eta organismo askoren bizitza ahalbidetzen duen azaleko geruza."
+    ],
+    [
+      "MATERIA",
+      "Masa duen eta espazioa betetzen duen guztia."
+    ],
+    [
+      "METABOLISMOA",
+      "Zeluletan gertatzen diren erreakzio kimiko guztien multzoa."
+    ],
+    [
+      "MIGRAZIOA",
+      "Organismoek aldizka edo behin betiko beste eremu batera joatea."
+    ],
+    [
+      "MIKORRIZA",
+      "Onddo baten eta landare baten sustraien arteko elkartzea."
+    ],
+    [
+      "MINERALA",
+      "Osaera kimiko eta egitura jakinak dituen substantzia natural solidoa."
+    ],
+    [
+      "MUGA",
+      "Organismo batek baldintza jakin bat jasateko duen tartearen muturra."
+    ],
+    [
+      "MUTUALISMOA",
+      "Bi espezieek onura lortzen duten erlazio ekologikoa."
+    ],
+    [
+      "NITRATOA",
+      "Landareek nitrogenoa eskuratzeko xurga dezaketen ioia."
+    ],
+    [
+      "NITRIFIKAZIOA",
+      "Mikroorganismoek amonioa nitrito eta nitrato bihurtzeko prozesua."
+    ],
+    [
+      "NITRITOA",
+      "Nitrogenoaren zikloan agertzen den NO2− ioia."
+    ],
+    [
+      "NITROGENOA",
+      "Proteinen eta azido nukleikoen osagaia den elementua."
+    ],
+    [
+      "ONDDOA",
+      "Materia organikoa xurgatuz elikatzen den organismo eukariotoa."
+    ],
+    [
+      "OPTIMOA",
+      "Organismo batek funtzio jakin bat hobekien betetzen duen baldintza."
+    ],
+    [
+      "OREKA",
+      "Ekosistemako aldagaiak muga jakinen barruan dinamikoki mantentzea."
+    ],
+    [
+      "OROJALEA",
+      "Landare- eta animalia-jatorriko elikagaiak jaten dituen animalia."
+    ],
+    [
+      "OSTALARIA",
+      "Parasito edo beste organismo bat hartzen duen biziduna."
+    ],
+    [
+      "OXIGENOA",
+      "Arnasketa zelular aerobikoan erabiltzen den elementua."
+    ],
+    [
+      "PARASITISMOA",
+      "Organismo batek beste baten kontura onura lortzen duen erlazioa, ostalariari kalte eginez."
+    ],
+    [
+      "PARASITOA",
+      "Beste organismo baten kontura bizi den organismoa."
+    ],
+    [
+      "PERTURBAZIOA",
+      "Ekosistema baten egitura edo funtzioak aldatzen dituen gertaera."
+    ],
+    [
+      "PIRAMIDEA",
+      "Maila trofikoetako kopurua, biomasa edo energia irudikatzeko grafikoa."
+    ],
+    [
+      "POLINIZAZIOA",
+      "Polena lore bateko ugaltze-egiturara garraiatzeko prozesua."
+    ],
+    [
+      "POPULAZIOA",
+      "Eremu jakin batean bizi diren espezie bereko banakoen multzoa."
+    ],
+    [
+      "PREZIPITAZIOA",
+      "Atmosferatik ura likido edo solido gisa lurrera erortzea."
+    ],
+    [
+      "SAKABANAKETA",
+      "Banakoak edo ugaltze-egiturak jatorrizko eremutik beste lekuetara hedatzea."
+    ],
+    [
+      "SAREA",
+      "Ekosistema bateko elikadura-kate elkarlotuen multzoa."
+    ],
+    [
+      "SARRASKIJALEA",
+      "Hildako animalien hondarrez elikatzen den animalia."
+    ],
+    [
+      "SEGIDA",
+      "Komunitate ekologikoak denboran zehar ordezkatzeko prozesua."
+    ],
+    [
+      "SINBIOSIA",
+      "Espezie desberdinetako organismoen arteko elkartze estu eta iraunkorra."
+    ],
+    [
+      "TENPERATURA",
+      "Bizidunen metabolismoan eta banaketan eragiten duen magnitude termikoa."
+    ],
+    [
+      "TOLERANTZIA",
+      "Organismo batek ingurumen-faktore baten balio desberdinak jasateko duen gaitasuna."
+    ],
+    [
+      "TRANSPIRAZIOA",
+      "Landareek ura lurrun moduan galtzeko prozesua."
+    ],
+    [
+      "TROFIKOA",
+      "Organismoen elikadura-erlazioei dagokiena."
+    ],
+    [
+      "URA",
+      "Bizidunen funtzionamendurako funtsezko substantzia."
+    ],
+    [
+      "ZIKLOA",
+      "Materia ekosistemako konpartimentu desberdinen artean berriz igarotzeko prozesua."
+    ]
+  ]
+}
