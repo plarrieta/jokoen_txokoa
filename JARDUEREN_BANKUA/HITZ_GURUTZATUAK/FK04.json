@@ -16,7 +16,7 @@
     ],
     [
       "ANIOIA",
-      "Elektroiak irabazi eta karga negatiboa duen ioia."
+      "Karga elektriko garbi negatiboa duen ioia."
     ],
     [
       "ARGONA",
@@ -204,7 +204,7 @@
     ],
     [
       "HIPOTESIA",
-      "Ebidentziaren bidez egiazta daitekeen behin-behineko azalpena."
+      "Ebidentzia eta behaketen bidez probatu daitekeen behin-behineko azalpena."
     ],
     [
       "INDARRA",
@@ -252,7 +252,7 @@
     ],
     [
       "KATIOIA",
-      "Elektroiak galdu eta karga positiboa duen ioia."
+      "Karga elektriko garbi positiboa duen ioia."
     ],
     [
       "KLOROA",
@@ -316,7 +316,7 @@
     ],
     [
       "MUGIMENDUA",
-      "Partikula baten kokapenaren aldaketa."
+      "Partikula edo gorputz baten posizioa denboran zehar aldatzea."
     ],
     [
       "NEGATIBOA",
@@ -340,7 +340,7 @@
     ],
     [
       "NUKLEOA",
-      "Atomoaren erdialdeko eskualdea, ia masa guztia biltzen duena."
+      "Atomoaren erdialdea, protoi bat edo gehiago eta, oro har, neutroiak dituena; atomoaren ia masa guztia biltzen du."
     ],
     [
       "NUKLEOIA",
@@ -356,7 +356,7 @@
     ],
     [
       "ORBITALA",
-      "Elektroi bat aurkitzeko probabilitatearekin lotutako espazio-eremua."
+      "Elektroi baten egoera kuantikoa deskribatzen duen funtzioarekin lotutako kontzeptua; elektroiaren kokapen-probabilitatea adierazten laguntzen du."
     ],
     [
       "OXIGENOA",
