@@ -1,0 +1,430 @@
+{
+  "unitCode": "TE08",
+  "unitTitle": "KOMUNIKAZIO TEKNOLOGIAK",
+  "rows": [
+    [
+      "ABIADURA",
+      "Uhinaren perturbazioa hedatzeko erritmoa."
+    ],
+    [
+      "ANALOGIKOA",
+      "Tarte batean balio jarraituak har ditzakeen seinaleari dagokiona."
+    ],
+    [
+      "ANPLIFIKADOREA",
+      "Seinale baten anplitudea handitzen duen gailua."
+    ],
+    [
+      "ANPLIFIKAZIOA",
+      "Seinalearen anplitudea handitzeko prozesua."
+    ],
+    [
+      "ANPLITUDEA",
+      "Uhineko puntu baten oreka-posizioarekiko desplazamendu maximoa."
+    ],
+    [
+      "ANTENA",
+      "Uhin elektromagnetikoak igorri edo jasotzeko gailua."
+    ],
+    [
+      "ARGIA",
+      "Giza begiak hauteman dezakeen erradiazio elektromagnetikoa."
+    ],
+    [
+      "ATENUAZIOA",
+      "Seinalearen intentsitatea hedapenean murriztea."
+    ],
+    [
+      "AUTENTIFIKAZIOA",
+      "Erabiltzaile edo gailu baten identitatea egiaztatzeko prozesua."
+    ],
+    [
+      "BANDAZABALERA",
+      "Komunikazio-kanal baten maiztasun-tartearen zabalera edo datuak transmititzeko gaitasuna, testuinguruaren arabera."
+    ],
+    [
+      "BEZEROA",
+      "Zerbitzari bati datuak edo zerbitzuak eskatzen dizkion sistema."
+    ],
+    [
+      "BIBRAZIOA",
+      "Oreka-posizio baten inguruko mugimendu oszilakorra."
+    ],
+    [
+      "BITA",
+      "Informazio digitalaren oinarrizko unitatea."
+    ],
+    [
+      "BITARRA",
+      "Zeroa eta bata erabiltzen dituen zenbaki-sistemari dagokiona."
+    ],
+    [
+      "BLUETOOTH",
+      "Distantzia laburreko hari gabeko komunikazio-teknologia."
+    ],
+    [
+      "BOZGORAILUA",
+      "Seinale elektrikoa soinu bihurtzen duen gailua."
+    ],
+    [
+      "BYTEA",
+      "Zortzi biteko informazio-unitatea."
+    ],
+    [
+      "DATUA",
+      "Sistema batek prozesatu edo transmiti dezakeen informazio-unitatea."
+    ],
+    [
+      "DEKODEKETA",
+      "Kodetutako mezua jatorrizko informazio bihurtzea."
+    ],
+    [
+      "DEMODULAZIOA",
+      "Uhin modulatu batetik informazioa berreskuratzeko prozesua."
+    ],
+    [
+      "DEZIBELIOA",
+      "Maila akustiko edo seinaleen erlazioak adierazteko unitate logaritmikoa."
+    ],
+    [
+      "DIFRAKZIOA",
+      "Uhinak oztopoen edo irekiduren inguruan hedatzeko fenomenoa."
+    ],
+    [
+      "DIGITALA",
+      "Balio bereizien bidez adierazitako seinaleari dagokiona."
+    ],
+    [
+      "DOMEINUA",
+      "Interneten baliabideak izen bidez identifikatzeko erabiltzen den izena."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitudea."
+    ],
+    [
+      "ENTZUNGAILUA",
+      "Seinale elektrikoa soinu bihurtzen duen belarri ondoan erabiltzeko gailua."
+    ],
+    [
+      "ERAMAILEA",
+      "Informazioa modulazio bidez garraiatzeko erabiltzen den uhina."
+    ],
+    [
+      "EREMUA",
+      "Espazioko puntuetan eragin elektriko edo magnetikoa adierazten duen magnitudeen banaketa."
+    ],
+    [
+      "EROALEA",
+      "Karga elektrikoen mugimendua errazten duen materiala."
+    ],
+    [
+      "ERRADIAZIOA",
+      "Energia uhinen edo partikulen bidez hedatzea."
+    ],
+    [
+      "ERREFRAKZIOA",
+      "Uhinaren hedapen-abiadura aldatzean haren norabidea aldatzeko fenomenoa."
+    ],
+    [
+      "ERREPIKAGAILUA",
+      "Seinalea jaso eta berriz igortzen duen gailua."
+    ],
+    [
+      "ESPEKTROA",
+      "Uhin elektromagnetikoen maiztasun guztien multzo ordenatua."
+    ],
+    [
+      "ESTALDURA",
+      "Komunikazio-sare baten seinalea jasotzeko aukera dagoen eremua."
+    ],
+    [
+      "ESTAZIOA",
+      "Komunikazio-seinaleak igorri edo jasotzeko instalazioa."
+    ],
+    [
+      "ESTEKA",
+      "Baliabide digital batetik beste batera joateko erreferentzia."
+    ],
+    [
+      "ETHERNET",
+      "Kable bidezko sare lokaletan erabiltzen diren teknologien multzoa."
+    ],
+    [
+      "GAILURRA",
+      "Zeharkako uhin baten punturik altuena."
+    ],
+    [
+      "GPS",
+      "Sateliteen bidez kokapena zehazteko sistema global baten sigla."
+    ],
+    [
+      "HARANA",
+      "Zeharkako uhin baten punturik baxuena."
+    ],
+    [
+      "HARRERA",
+      "Igorritako seinalea jasotzeko prozesua."
+    ],
+    [
+      "HARTZAILEA",
+      "Igorritako mezua jasotzen duen komunikazio-elementua."
+    ],
+    [
+      "HELBIDEA",
+      "Sareko gailu edo baliabide bat identifikatzeko erabiltzen den datua."
+    ],
+    [
+      "HERTZA",
+      "Maiztasunaren SIko unitatea."
+    ],
+    [
+      "IGORLEA",
+      "Komunikazioan mezua bidaltzen duen elementua."
+    ],
+    [
+      "INFORMAZIOA",
+      "Mezu baten bidez transmititzen den edukia."
+    ],
+    [
+      "INFRAGORRIA",
+      "Argi gorriaren uhin-luzera baino handiagoko erradiazio elektromagnetikoa."
+    ],
+    [
+      "INTERFERENTZIA",
+      "Beste seinale batzuek komunikazioaren seinalean duten eragin desegokia."
+    ],
+    [
+      "INTERNET",
+      "Elkarri konektatutako sare informatikoen sare globala."
+    ],
+    [
+      "IRRATIA",
+      "Soinuzko informazioa uhin elektromagnetikoen bidez transmititzeko sistema."
+    ],
+    [
+      "ISLAPENA",
+      "Uhin batek gainazal batetik itzultzean norabidea aldatzea."
+    ],
+    [
+      "ISOLATZAILEA",
+      "Karga elektrikoen mugimenduari erresistentzia handia egiten dion materiala."
+    ],
+    [
+      "KABLEA",
+      "Seinale elektrikoak eroale baten bidez garraiatzeko elementua."
+    ],
+    [
+      "KANALA",
+      "Mezua igorletik hartzailera garraiatzeko bidea."
+    ],
+    [
+      "KOAXIALA",
+      "Ardatz bera duten barneko eta kanpoko eroaleak dituen kableari dagokiona."
+    ],
+    [
+      "KODEA",
+      "Informazioa adierazteko erabiltzen den ikur eta arauen multzoa."
+    ],
+    [
+      "KODEKETA",
+      "Informazioa transmititzeko egokia den kode bihurtzea."
+    ],
+    [
+      "KOMUNIKAZIOA",
+      "Informazioa igorle eta hartzaile baten artean trukatzeko prozesua."
+    ],
+    [
+      "KONEXIOA",
+      "Bi gailu edo sareen arteko komunikazio-lotura."
+    ],
+    [
+      "LATENTZIA",
+      "Datuak bidali eta erantzuna jaso artean igarotzen den atzerapena."
+    ],
+    [
+      "LUZETARAKOA",
+      "Oszilazioa hedapen-norabidearekiko paraleloa duen uhinari dagokiona."
+    ],
+    [
+      "MAIZTASUNA",
+      "Segundoko oszilazio kopurua."
+    ],
+    [
+      "MEKANIKOA",
+      "Hedatzeko ingurune materiala behar duen uhinari dagokiona."
+    ],
+    [
+      "MEZUA",
+      "Igorleak hartzaileari bidaltzen dion informazioa."
+    ],
+    [
+      "MIKROFONOA",
+      "Soinua seinale elektriko bihurtzen duen gailua."
+    ],
+    [
+      "MIKROUHINA",
+      "Irrati-uhinen espektroaren maiztasun handiko eremu bateko uhina."
+    ],
+    [
+      "MODEMA",
+      "Komunikazio-seinaleak egokitu edo bihurtzen dituen gailua."
+    ],
+    [
+      "MODULAZIOA",
+      "Uhin eramaile baten ezaugarri bat informazioaren arabera aldatzea."
+    ],
+    [
+      "MORSE",
+      "Letra eta zenbakiak puntu eta marren bidez adierazten dituen kodearen izena."
+    ],
+    [
+      "MUGIKORRA",
+      "Hari gabeko sareen bidez komunikatzeko erabiltzen den telefono eramangarria."
+    ],
+    [
+      "NABIGATZAILEA",
+      "Web-orriak ikusi eta erabiltzeko programa."
+    ],
+    [
+      "OPTIKOA",
+      "Argia erabiliz informazioa transmititzeko sistemari dagokiona."
+    ],
+    [
+      "ORBITA",
+      "Satelite batek beste gorputz baten inguruan egiten duen ibilbidea."
+    ],
+    [
+      "OSZILAZIOA",
+      "Oreka-posizioaren inguruko mugimendu errepikakorra."
+    ],
+    [
+      "OZTOPOA",
+      "Seinalearen hedapena eragotzi edo ahuldu dezakeen elementua."
+    ],
+    [
+      "PAKETEA",
+      "Sarean bidaltzeko antolatutako datu multzoa."
+    ],
+    [
+      "PANTAILA",
+      "Informazioa irudi bidez bistaratzen duen gailua."
+    ],
+    [
+      "PASAHITZA",
+      "Sistema batean sartzeko erabiltzen den gako sekretua."
+    ],
+    [
+      "PERIODOA",
+      "Ziklo oso bat egiteko behar den denbora."
+    ],
+    [
+      "PROTOKOLOA",
+      "Komunikazio-sistemek datuak trukatzeko jarraitzen dituzten arauak."
+    ],
+    [
+      "ROUTERRA",
+      "Datu-paketeak sare batetik bestera bideratzen dituen gailua."
+    ],
+    [
+      "SAREA",
+      "Energia elektrikoa garraiatu eta banatzeko instalazioen multzoa."
+    ],
+    [
+      "SATELITEA",
+      "Orbitatik komunikazio-seinaleak jaso eta berriz igor ditzakeen gailua."
+    ],
+    [
+      "SEGURTASUNA",
+      "Komunikazioaren konfidentzialtasuna eta osotasuna babesteko baldintza."
+    ],
+    [
+      "SEINALEA",
+      "Informazioa garraiatzeko erabiltzen den magnitude aldakorra."
+    ],
+    [
+      "SIM",
+      "Telefonia mugikorrean harpideduna identifikatzeko modulua."
+    ],
+    [
+      "SOINUA",
+      "Ingurune material batean hedatzen den entzunezko uhin mekanikoa."
+    ],
+    [
+      "TELEBISTA",
+      "Urrutira irudiak eta soinua transmititu eta jasotzeko sistema."
+    ],
+    [
+      "TELEFONIA",
+      "Urrutiko ahots-komunikazioa ahalbidetzen duten teknologien multzoa."
+    ],
+    [
+      "TELEFONOA",
+      "Urrutiko pertsonen arteko ahots-komunikazioa ahalbidetzen duen gailua."
+    ],
+    [
+      "TELEGRAFOA",
+      "Historikoki kode bidezko mezu elektrikoak urrutira bidaltzeko gailua."
+    ],
+    [
+      "TRANSMISIOA",
+      "Seinalea igorletik hartzailera garraiatzeko prozesua."
+    ],
+    [
+      "UHINA",
+      "Energia garraiatzen duen perturbazio hedatzailea."
+    ],
+    [
+      "UHINLUZERA",
+      "Uhinaren fase bereko bi puntu jarrairen arteko distantzia."
+    ],
+    [
+      "ULTRAMOREA",
+      "Argi morearen uhin-luzera baino txikiagoko erradiazio elektromagnetikoa."
+    ],
+    [
+      "ULTRASOINUA",
+      "Giza entzumenaren goiko mugatik gorako maiztasuneko soinua."
+    ],
+    [
+      "WEBA",
+      "Interneten bidez atzitzen diren elkarri lotutako dokumentu eta baliabideen sistema."
+    ],
+    [
+      "WIFI",
+      "Hari gabeko sare lokaletan erabiltzen den komunikazio-teknologia."
+    ],
+    [
+      "ZARATA",
+      "Seinale erabilgarriari eragiten dion nahi gabeko perturbazioa."
+    ],
+    [
+      "ZEHARKAKOA",
+      "Oszilazioa hedapen-norabidearekiko perpendikularra duen uhinari dagokiona."
+    ],
+    [
+      "ZELULA",
+      "Telefonia mugikorrean estazio batek zerbitzatzen duen eremu geografikoa."
+    ],
+    [
+      "ZENTRALA",
+      "Telefonia finkoan deiak konektatu eta bideratzen dituen instalazioa."
+    ],
+    [
+      "ZERBITZARIA",
+      "Sareko beste gailuei datuak edo zerbitzuak ematen dizkien sistema."
+    ],
+    [
+      "ZIFRATZEA",
+      "Informazioa baimendutako pertsonek soilik irakur dezaketen forma bihurtzea."
+    ],
+    [
+      "ZIKLOA",
+      "Oszilazio baten errepikapen osoa."
+    ],
+    [
+      "ZUNTZA",
+      "Argi-seinaleak garraiatzeko erabiltzen den zuntz optikoaren osagaia."
+    ]
+  ]
+}
