@@ -80,7 +80,11 @@
     ],
     [
       "DESTILATUA",
-      "Distilazioan kondentsatuz jasotzen den likidoa."
+      "Destilazioan lurruna kondentsatuz jasotzen den produktua."
+    ],
+    [
+      "DESTILAZIOA",
+      "Nahaste baten osagaiak haien lurrunkortasun desberdina baliatuz, lurrunketa eta kondentsazio bidez bereizteko teknika."
     ],
     [
       "DIFUSIOA",
@@ -115,16 +119,12 @@
       "Solutuak eta disolbatzaileak osatzen duten nahaste homogeneoa."
     ],
     [
-      "DISTILAZIOA",
-      "Osagaiak irakite-tenperaturaren aldeaz baliatuz bereiztea."
-    ],
-    [
       "EHUNEKOA",
       "Ehun zatiko proportzioa adierazten duen zenbakizko neurria."
     ],
     [
       "ELEMENTUA",
-      "Zenbaki atomiko bera duten atomoz osatutako substantzia purua."
+      "Nukleoan protoi kopuru bera duten atomoen mota."
     ],
     [
       "EMULTSIOA",
@@ -200,7 +200,7 @@
     ],
     [
       "IMANA",
-      "Burdina bezalako material ferromagnetikoak erakartzen dituen objektua."
+      "Eremu magnetikoa sortzen duen gorputza; material ferromagnetikoak erakar ditzake."
     ],
     [
       "IMANTAZIOA",
@@ -212,7 +212,7 @@
     ],
     [
       "IRAGAZKETA",
-      "Likido batetik solido disolbaezina hesi porotsu baten bidez bereizteko teknika."
+      "Fluido batean esekitako partikula solidoak iragazki porotsu baten bidez bereizteko teknika."
     ],
     [
       "IRAGAZKIA",
@@ -252,7 +252,7 @@
     ],
     [
       "KONTZENTRAZIOA",
-      "Disoluzioan dagoen solutu kantitatea adierazten duen neurria."
+      "Disoluzio bateko solutu kantitatea disoluzioaren masa edo bolumen jakin batekiko adierazten duen neurria."
     ],
     [
       "KRISTALA",
@@ -300,7 +300,7 @@
     ],
     [
       "MAGNETISMOA",
-      "Imanek zenbait material erakartzea ahalbidetzen duen fenomenoa."
+      "Imanek, korronte elektrikoek eta eremu magnetikoek eragindako fenomenoen multzoa."
     ],
     [
       "MASA",
@@ -344,7 +344,7 @@
     ],
     [
       "OSMOSIA",
-      "Disolbatzailearen igarotzea mintz erdiiragazkor baten bidez."
+      "Disolbatzailearen igarotze garbia mintz erdiiragazkor baten bidez, potentzial kimikoaren aldearen ondorioz."
     ],
     [
       "OXIGENOA",
@@ -364,7 +364,7 @@
     ],
     [
       "PREZIPITATUA",
-      "Disoluzio baten barruan eratu eta bereizten den solidoa."
+      "Disoluzio batean eratu eta bereizten den solidoa; hauspeakina ere esaten zaio."
     ],
     [
       "PROBETA",
