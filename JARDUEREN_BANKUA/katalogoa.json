@@ -1,5 +1,5 @@
 {
-  "version": 64,
+  "version": 65,
   "jarduerak": [
     {
       "id": "panel-bio-zelula-001",
@@ -3086,6 +3086,61 @@
       "izenburua": "FK05 · ELEMENTU ETA KONPOSATU KIMIKOAK",
       "egilea": "Jokoen Txokoa",
       "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK05.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk06",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "ALDAKETA KIMIKOAK",
+      "izenburua": "FK06 · ALDAKETA KIMIKOAK",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK06.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk07",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "KIMIKA JARDUNEAN",
+      "izenburua": "FK07 · KIMIKA JARDUNEAN",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK07.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk08",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "ELEKTRIZITATEA",
+      "izenburua": "FK08 · ELEKTRIZITATEA",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK08.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk09",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "ENERGIA",
+      "izenburua": "FK09 · ENERGIA",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK09.xlsx",
+      "egoera": "ARGITARATUA"
+    },
+    {
+      "id": "irak-fk10",
+      "jokoa": "IRAKURKETA PARTEKATUA",
+      "arloa": "Fisika eta Kimika",
+      "maila": "DBH 3",
+      "gaia": "INDARRAK ETA HAIEN ERAGINAK",
+      "izenburua": "FK10 · INDARRAK ETA HAIEN ERAGINAK",
+      "egilea": "Jokoen Txokoa",
+      "fitxategia": "JARDUEREN_BANKUA/08_IRAKURKETA_PARTEKATUA/UNITATEAK_50/IRAKURKETA_FK10.xlsx",
       "egoera": "ARGITARATUA"
     }
   ]
