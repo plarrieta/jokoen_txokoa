@@ -1,0 +1,398 @@
+{
+  "unitCode": "BG11",
+  "unitTitle": "INGURUMENAREN GAINEKO ERAGINAK",
+  "rows": [
+    [
+      "ADIERAZLEA",
+      "Ingurumenaren egoera ebaluatzeko erabiltzen den datua edo ezaugarria."
+    ],
+    [
+      "AEROSOLA",
+      "Gas batean esekitako partikula solido edo likidoen multzoa."
+    ],
+    [
+      "AKUIFEROA",
+      "Ura metatu eta garraiatu dezakeen lurpeko formazioa."
+    ],
+    [
+      "ARAZKETA",
+      "Ur edo aire kutsatutik osagai kaltegarriak kentzeko prozesua."
+    ],
+    [
+      "ARINTZEA",
+      "Ingurumen-kaltearen intentsitatea edo ondorioak murriztea."
+    ],
+    [
+      "ARRISKUA",
+      "Gertaera kaltegarri bat gertatzeko aukerarekin lotutako kontzeptua."
+    ],
+    [
+      "ATMOSFERA",
+      "Lurra inguratzen duen gas-geruza."
+    ],
+    [
+      "AURREZPENA",
+      "Zerbitzu bera lortzeko baliabide gutxiago erabiltzea."
+    ],
+    [
+      "AZIDOTZEA",
+      "Ingurune baten pH-a jaisteko prozesua."
+    ],
+    [
+      "BASOBERRITZEA",
+      "Baso-estaldura leheneratzeko zuhaitzak landatzea."
+    ],
+    [
+      "BEIRA",
+      "Birziklatu daitekeen material solido amorfoa."
+    ],
+    [
+      "BEROKETA",
+      "Lurraren batez besteko tenperatura igotzeko prozesua."
+    ],
+    [
+      "BERRERABILERA",
+      "Produktu bat berriro erabiltzea, hondakin bihurtu aurretik."
+    ],
+    [
+      "BERRIZTAGARRIA",
+      "Giza denbora-eskalan berriz sor daitekeen baliabideari dagokiona."
+    ],
+    [
+      "BILKETA",
+      "Hondakinak jasotzeko eta tratamendura eramateko jarduera."
+    ],
+    [
+      "BIOAKUMULAZIOA",
+      "Substantzia bat organismo baten ehunetan denboran zehar pilatzea."
+    ],
+    [
+      "BIODEGRADAZIOA",
+      "Bizidunen jardueraren bidez materialak deskonposatzea."
+    ],
+    [
+      "BIODIBERTSITATE",
+      "Bizidunen, geneen eta ekosistemen aniztasuna."
+    ],
+    [
+      "BIOSFERA",
+      "Lurreko bizidunen eta haiek bizi diren eremuen multzoa."
+    ],
+    [
+      "BIRZIKLAPENA",
+      "Hondakinak lehengai edo produktu berriak lortzeko eraldatzea."
+    ],
+    [
+      "BIZIKLETA",
+      "Pedalen bidez mugitzen den bi gurpileko ibilgailua."
+    ],
+    [
+      "DEFORESTAZIOA",
+      "Baso-estaldura beste erabilera batzuetarako kentzea."
+    ],
+    [
+      "DEGRADAZIOA",
+      "Ingurune baten kalitatea edo funtzioak pixkanaka galtzea."
+    ],
+    [
+      "DESAGERPENA",
+      "Espezie bateko azken banakoa hiltzean gertatzen den galera."
+    ],
+    [
+      "DESERTIFIKAZIOA",
+      "Eremu lehorretako lurren degradazioa."
+    ],
+    [
+      "DEZIBELIOA",
+      "Soinu-maila adierazteko erabiltzen den unitate logaritmikoa."
+    ],
+    [
+      "EBALUAZIOA",
+      "Jarduera baten ingurumen-ondorioak aztertu eta baloratzea."
+    ],
+    [
+      "EDUKIONTZIA",
+      "Hondakinak bereizita biltzeko ontzia."
+    ],
+    [
+      "EGOKITZAPENA",
+      "Ingurumen-aldaketen ondorioetara moldatzeko prozesua."
+    ],
+    [
+      "EKOSISTEMA",
+      "Bizidunek eta haien ingurune fisikoak osatzen duten sistema."
+    ],
+    [
+      "EMISIOA",
+      "Substantziak edo energia ingurura igortzea."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitude fisikoa."
+    ],
+    [
+      "ERAGINKORTASUNA",
+      "Baliabideak erabiliz emaitza erabilgarria lortzeko maila."
+    ],
+    [
+      "ERRADIAZIOA",
+      "Energia uhinen edo partikulen bidez hedatzea."
+    ],
+    [
+      "ERREGAIA",
+      "Energia lortzeko erretzen edo eraldatzen den substantzia."
+    ],
+    [
+      "ERREKUNTZA",
+      "Erregai batek oxidatzailearekin erreakzionatzean energia askatzen duen prozesua."
+    ],
+    [
+      "ESPEZIEA",
+      "Ezaugarri biologiko komunak dituzten organismoen oinarrizko sailkapen-unitatea."
+    ],
+    [
+      "ESTRATOSFERA",
+      "Troposferaren gainean dagoen atmosferako geruza."
+    ],
+    [
+      "EUTROFIZAZIOA",
+      "Uretan mantenugai gehiegi pilatzean gertatzen den prozesua."
+    ],
+    [
+      "FOSFATOA",
+      "Uretako gehiegizko mantenugaietako bat izan daitekeen fosforodun ioia."
+    ],
+    [
+      "FRAGMENTAZIOA",
+      "Habitat jarraitu bat elkarrengandik bereizitako zatitan banatzea."
+    ],
+    [
+      "FUNGIZIDA",
+      "Onddo kaltegarriak kontrolatzeko produktua."
+    ],
+    [
+      "GARRAIOA",
+      "Pertsonak edo salgaiak lekuz aldatzeko jarduera."
+    ],
+    [
+      "GEOSFERA",
+      "Lurraren atal solido eta harritsua."
+    ],
+    [
+      "HABITATA",
+      "Espezie bat bizi den ingurunea."
+    ],
+    [
+      "HERBIZIDA",
+      "Nahi ez diren landareak kontrolatzeko produktua."
+    ],
+    [
+      "HEZKUNTZA",
+      "Ingurumena zaintzeko ezagutza eta jarrerak garatzeko prozesua."
+    ],
+    [
+      "HIDROSFERA",
+      "Lurreko ur guztien multzoa."
+    ],
+    [
+      "HIGADURA",
+      "Lurrazaleko materialak askatu eta kentzeko prozesua."
+    ],
+    [
+      "HIPOXIA",
+      "Ingurune edo ehun batean oxigeno-ekarpen eskasa izatea."
+    ],
+    [
+      "HIRIGINTZA",
+      "Hirien antolaketa eta garapenarekin lotutako jarduera."
+    ],
+    [
+      "HONDAKINA",
+      "Erabili ondoren baztertzen den material edo substantzia."
+    ],
+    [
+      "INBADITZAILEA",
+      "Jatorrizkoa ez den eta ingurune berrian kalteak eragiten dituen espezieari dagokiona."
+    ],
+    [
+      "INDUSTRIA",
+      "Lehengaiak produktu bihurtzeko jarduera ekonomikoa."
+    ],
+    [
+      "INGURUMENA",
+      "Bizidunak inguratzen dituzten baldintza fisiko, biologiko eta sozialen multzoa."
+    ],
+    [
+      "INPAKTUA",
+      "Jarduera batek ingurunean eragindako aldaketa."
+    ],
+    [
+      "IRAGAZKETA",
+      "Fluido batetik partikulak iragazki baten bidez bereiztea."
+    ],
+    [
+      "ISURIA",
+      "Ingurunera askatzen den substantzia edo materiala."
+    ],
+    [
+      "JASANGARRIA",
+      "Gaur egungo beharrak asetzean etorkizuneko aukerak arriskuan jartzen ez dituen jarduerari dagokiona."
+    ],
+    [
+      "KARBONOA",
+      "Berotegi-gas batzuen eta erregai fosilen osagai den elementua."
+    ],
+    [
+      "KARTOIA",
+      "Paperezko zuntzez osatutako material lodiagoa."
+    ],
+    [
+      "KLIMA",
+      "Lurralde bateko baldintza atmosferikoen epe luzeko ezaugarriak."
+    ],
+    [
+      "KONPOSTA",
+      "Hondakin organikoen deskonposizio kontrolatutik lortutako materiala."
+    ],
+    [
+      "KONTSERBAZIOA",
+      "Naturako espezieak, habitatak eta baliabideak babesteko jarduera."
+    ],
+    [
+      "KONTSUMOA",
+      "Produktuak, energia edo baliabideak erabiltzea."
+    ],
+    [
+      "KUTSADURA",
+      "Ingurunean kaltegarriak diren substantziak edo energia sartzea."
+    ],
+    [
+      "KUTSATZAILEA",
+      "Ingurumenaren kalitatea kaltetzen duen substantzia edo eragilea."
+    ],
+    [
+      "LEHENERATZEA",
+      "Ekosistema kaltetu baten funtzioak berreskuratzeko prozesua."
+    ],
+    [
+      "LEHORTEA",
+      "Prezipitazio eskasiak denboran luzatzen duen egoera."
+    ],
+    [
+      "LOHIA",
+      "Ura araztean metatzen den material hezea."
+    ],
+    [
+      "LURZORUA",
+      "Arroken eraldaketaz eta materia organikoaz osatutako azaleko geruza."
+    ],
+    [
+      "METALA",
+      "Beroa eta elektrizitatea oro har ondo eroaten dituen material mota."
+    ],
+    [
+      "METANOA",
+      "CH4 formulako berotegi-gasa."
+    ],
+    [
+      "MIKROPLASTIKOA",
+      "Bost milimetro baino txikiagoa den plastikozko partikula."
+    ],
+    [
+      "MONITORIZAZIOA",
+      "Ingurumenaren egoera aldizka neurtu eta jarraitzea."
+    ],
+    [
+      "MONOLABORANTZA",
+      "Lur-eremu batean labore mota bakarra hazteko sistema."
+    ],
+    [
+      "MUGIKORTASUNA",
+      "Pertsonak lekuz aldatzeko moduen multzoa."
+    ],
+    [
+      "MURRIZKETA",
+      "Baliabide edo hondakin kopurua txikitzea."
+    ],
+    [
+      "NITRATOA",
+      "Uren eutrofizazioan parte har dezakeen nitrogenodun ioia."
+    ],
+    [
+      "ONGARRIA",
+      "Lurzoruari edo landareari mantenugaiak ematen dizkion produktua."
+    ],
+    [
+      "ORGANIKOA",
+      "Bizidunetatik datorren karbonodun hondakinari dagokiona, sailkapen honetan."
+    ],
+    [
+      "OXIGENOA",
+      "Uretako organismo aerobioek arnasketarako behar duten elementua."
+    ],
+    [
+      "OZONOA",
+      "Hiru oxigeno atomoz osatutako gasa, estratosferan erradiazio ultramorearen zati bat xurgatzen duena."
+    ],
+    [
+      "PAPERA",
+      "Zelulosa-zuntzez egindako materiala."
+    ],
+    [
+      "PESTIZIDA",
+      "Izurriteak kontrolatzeko erabiltzen den produktua."
+    ],
+    [
+      "PETROLIOA",
+      "Hidrokarburoen nahaste naturala, istripuz isurtzean ingurunea kutsa dezakeena."
+    ],
+    [
+      "PLASTIKOA",
+      "Polimeroetan oinarritutako material mota."
+    ],
+    [
+      "PREBENTZIOA",
+      "Kalteak gertatzeko aukera murrizteko neurrien multzoa."
+    ],
+    [
+      "SEDIMENTAZIOA",
+      "Partikula esekiek grabitatearen ondorioz hondoa hartzea."
+    ],
+    [
+      "SMOGA",
+      "Airearen kutsadurarekin lotutako laino edo uhertasun atmosferikoa."
+    ],
+    [
+      "SUTEA",
+      "Kontrolik gabeko errekuntza, landaredia eta bestelako materialak suntsi ditzakeena."
+    ],
+    [
+      "TOXIKOTASUNA",
+      "Substantzia batek organismoari kaltea eragiteko duen gaitasuna."
+    ],
+    [
+      "TROPOSFERA",
+      "Lurrazaletik hurbilen dagoen atmosferako geruza."
+    ],
+    [
+      "UHOLDEA",
+      "Urak normalean lehor dagoen eremua estaltzeko gertaera."
+    ],
+    [
+      "URA",
+      "H2O formulako substantzia eta bizitzarako funtsezko baliabidea."
+    ],
+    [
+      "URBANIZAZIOA",
+      "Lurzorua hiri-erabileretara egokitzeko prozesua."
+    ],
+    [
+      "ZABORTEGIA",
+      "Hondakinak kontrolatuta metatzeko instalazioa."
+    ],
+    [
+      "ZARATA",
+      "Nahi gabeko soinua, osasunari edo ingurumenari kalte egin diezaiokeena."
+    ]
+  ]
+}
