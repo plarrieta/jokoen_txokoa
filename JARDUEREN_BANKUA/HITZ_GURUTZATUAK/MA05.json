@@ -1,0 +1,430 @@
+{
+  "unitCode": "MA05",
+  "unitTitle": "ZENBAKI-SEGIDAK",
+  "rows": [
+    [
+      "ALDAGAIA",
+      "Balio desberdinak har ditzakeen sinbolo edo magnitudea."
+    ],
+    [
+      "ALGORITMOA",
+      "Segidako gaiak kalkulatzeko jarraitu beharreko urratsen multzo ordenatua."
+    ],
+    [
+      "ALTERNANTEA",
+      "Gaiak txandaka bi portaeraren arabera aldatzen dituen segidari dagokiona."
+    ],
+    [
+      "AMAIERAKOA",
+      "Segida finitu baten azken gaiari dagokiona."
+    ],
+    [
+      "ARDATZA",
+      "Grafikoko balioak kokatzeko erabiltzen den erreferentzia-zuzena."
+    ],
+    [
+      "ARITMETIKOA",
+      "Ondoz ondoko gai guztien arteko kendura konstantea duen progresio mota."
+    ],
+    [
+      "ARRAZIONALA",
+      "Bi zenbaki osoren zatidura moduan adieraz daitekeen zenbakia, izendatzailea zero ez bada."
+    ],
+    [
+      "ARRAZOIA",
+      "Progresio geometrikoan gai bat aurreko gai ez-nuluaz zatitzean lortzen den balio konstantea."
+    ],
+    [
+      "ARRUNTA",
+      "Zenbatzeko erabiltzen den zenbaki naturala."
+    ],
+    [
+      "AURREZKIA",
+      "Denboran zehar metatutako diru kopurua."
+    ],
+    [
+      "BAKOITIA",
+      "Bi zenbakiaz hondarrik gabe zatitzen ez den zenbaki osoa."
+    ],
+    [
+      "BALIOA",
+      "Zenbaki edo adierazpen baten zenbakizko emaitza."
+    ],
+    [
+      "BALIOKIDEA",
+      "Beste adierazpen edo zenbaki baten balio bera duena."
+    ],
+    [
+      "BATUKETA",
+      "Bi kantitate edo gehiago elkartzeko eragiketa aritmetikoa."
+    ],
+    [
+      "BATURA",
+      "Segida bateko lehen n gaiak gehituz lortzen den emaitza."
+    ],
+    [
+      "BEHERAKADA",
+      "Segidako gaien balioak txikitzeko joera."
+    ],
+    [
+      "BEHERAKORRA",
+      "Gai bakoitza aurrekoa baino txikiagoa duen segida."
+    ],
+    [
+      "BERDINTASUNA",
+      "Bi adierazpenek balio bera dutela adierazten duen erlazioa."
+    ],
+    [
+      "BERREKETA",
+      "Zenbaki baten berretura kalkulatzeko eragiketa."
+    ],
+    [
+      "BERRETURA",
+      "Progresio geometrikoaren formulan r zenbakia n−1 berretzailearekin adieraztean lortzen den adierazpena."
+    ],
+    [
+      "BIDERKADURA",
+      "Progresio geometrikoaren hurrengo gaia lortzeko aurreko gaia eta arrazoia biderkatzearen emaitza."
+    ],
+    [
+      "BIDERKAGAIA",
+      "Biderketa batean parte hartzen duen zenbakietako bakoitza."
+    ],
+    [
+      "BIDERKATZAILEA",
+      "Progresio geometrikoan aurreko gaia biderkatzeko erabiltzen den faktorea."
+    ],
+    [
+      "BIDERKETA",
+      "Bi faktore edo gehiagoren biderkadura kalkulatzeko eragiketa."
+    ],
+    [
+      "BIKOITIA",
+      "Bi zenbakiaz hondarrik gabe zatitzen den zenbaki osoa."
+    ],
+    [
+      "DEPREZIAZIOA",
+      "Ondasun baten balioa denborarekin murriztea."
+    ],
+    [
+      "DESBERDINTASUNA",
+      "Bi balioren arteko handiago edo txikiago izatearen erlazioa."
+    ],
+    [
+      "DIBERGENTEA",
+      "Muga finiturik ez duen segidari dagokiona."
+    ],
+    [
+      "DOMEINUA",
+      "Funtzio edo segida baten sarrera-balioen multzoa."
+    ],
+    [
+      "EMAITZA",
+      "Kalkulu edo eragiketa bat egin ondoren lortutako balioa."
+    ],
+    [
+      "ERAGIKETA",
+      "Zenbakietatik emaitza bat lortzeko kalkulu-araua."
+    ],
+    [
+      "EREDUA",
+      "Segidako zenbakietan antzeman daitekeen erregulartasuna."
+    ],
+    [
+      "ERREGULARTASUNA",
+      "Segida batean behin eta berriro agertzen den araua edo eredua."
+    ],
+    [
+      "ERREKURRENTZIA",
+      "Segidako gai bat aurreko gaietatik kalkulatzeko araua."
+    ],
+    [
+      "ERREKURTSIBOA",
+      "Gai berriak aurreko gaietatik definitzen dituen segidari dagokiona."
+    ],
+    [
+      "ERRENKADA",
+      "Taulako datuen antolaketa horizontala."
+    ],
+    [
+      "ERREPIKAPENA",
+      "Segida batean aurreko gaien bidez hurrengoa kalkulatzeko legearen oinarria."
+    ],
+    [
+      "ESPLIZITUA",
+      "Gaiaren posizioa zuzenean erabiliz balioa kalkulatzeko formulari dagokiona."
+    ],
+    [
+      "ESPONENTZIALA",
+      "Posizioa berretzailean agertzen den hazkunde motari dagokiona."
+    ],
+    [
+      "FAKTOREA",
+      "Biderketa osatzen duten eragigaietako bakoitza."
+    ],
+    [
+      "FAKTORIALA",
+      "Zenbaki natural baten eta aurreko natural positibo guztien biderkadura."
+    ],
+    [
+      "FIBONACCI",
+      "1, 1, 2, 3, 5, 8… segidari izena ematen dion matematikariaren izena."
+    ],
+    [
+      "FINITUA",
+      "Gai kopuru mugatua duen segidari dagokiona."
+    ],
+    [
+      "FORMULA",
+      "n-ren balioa erabiliz gai bat kalkulatzeko adierazpen matematikoa."
+    ],
+    [
+      "FUNTZIOA",
+      "Sarrera bakoitzari irteera bakarra esleitzen dion erlazioa; segida baten domeinua zenbaki naturalak izan daitezke."
+    ],
+    [
+      "GAIA",
+      "Segida osatzen duten zenbakietako bakoitza."
+    ],
+    [
+      "GEHIKUNTZA",
+      "Ondoko gaiaren eta aurrekoaren arteko diferentzia positiboa."
+    ],
+    [
+      "GORAKORRA",
+      "Ondorengo gaiak aurrekoak baino handiagoak edo berdinak dituen segida."
+    ],
+    [
+      "GRAFIKOA",
+      "Zenbakizko datuak edo erlazioak irudi bidez adierazteko modua."
+    ],
+    [
+      "HAMARTARRA",
+      "Koma bidez zati osoa eta hamartar-zatia bereiziz adieraz daitekeen zenbakia."
+    ],
+    [
+      "HASIERAKOA",
+      "Segidaren lehen gaiari edo hasierako baldintzari dagokiona."
+    ],
+    [
+      "HAZKUNDEA",
+      "Segida bateko gaiak gero eta handiagoak izatean gertatzen den bilakaera."
+    ],
+    [
+      "INDIZEA",
+      "Segidako gai baten tokia adierazten duen n zenbakia."
+    ],
+    [
+      "INFINITUA",
+      "Amaierarik gabeko gai-zerrenda duen segidari dagokiona."
+    ],
+    [
+      "INTERESA",
+      "Kapital baten hazkundea kalkulatzeko erabiltzen den etekina edo kostua."
+    ],
+    [
+      "IRUDIA",
+      "Funtzio edo segida baten sarrera bati dagokion irteera-balioa."
+    ],
+    [
+      "ITERAZIOA",
+      "Arau bat behin eta berriro aplikatzeko urrats bakoitza."
+    ],
+    [
+      "KALKULUA",
+      "Zenbakizko emaitza lortzeko egiten den prozesua."
+    ],
+    [
+      "KAPITALA",
+      "Hazkunde-problema batean interesak aplikatzen zaizkion hasierako diru kopurua."
+    ],
+    [
+      "KARRATUA",
+      "Zenbaki bat bere buruaz biderkatuta lortzen den balioa."
+    ],
+    [
+      "KENDURA",
+      "Progresio aritmetikoan hurrengo gaiari aurrekoa kenduta lortzen den balioa."
+    ],
+    [
+      "KENKETA",
+      "Zenbaki bati beste bat kentzeko eragiketa."
+    ],
+    [
+      "KOADRATIKOA",
+      "Bigarren mailako polinomio batez adieraz daitekeen segidari dagokiona."
+    ],
+    [
+      "KOEFIZIENTEA",
+      "Gai orokorraren adierazpeneko zenbakizko biderkagaia."
+    ],
+    [
+      "KONBERGENTEA",
+      "Gaiak muga finitu batera hurbiltzen zaizkion segidari dagokiona."
+    ],
+    [
+      "KONSTANTEA",
+      "Gai guztietan balio bera mantentzen duen magnitudea."
+    ],
+    [
+      "KOORDENATUA",
+      "Grafikoko puntu baten kokapena adierazten duen zenbakia."
+    ],
+    [
+      "KOPURUA",
+      "Zenbat elementu edo unitate dauden adierazten duen kantitatea."
+    ],
+    [
+      "KUBIKOA",
+      "Hirugarren mailako polinomio batez adieraz daitekeen segidari dagokiona."
+    ],
+    [
+      "KUBOA",
+      "Zenbaki bat hirugarren berreturara jasotzean lortzen den balioa."
+    ],
+    [
+      "LEHENA",
+      "Bat baino handiagoa eta zehazki bi zatitzaile positibo dituen zenbaki naturala."
+    ],
+    [
+      "LINEALA",
+      "Lehen mailako formula baten bidez adieraz daitekeen segidari dagokiona."
+    ],
+    [
+      "MONOTONOA",
+      "Goranzko edo beheranzko ordenari eusten dion segidari dagokiona."
+    ],
+    [
+      "MUGA",
+      "Segida bateko gaiak hurbil daitezkeen balioa, existitzen bada."
+    ],
+    [
+      "MUGATUA",
+      "Gai guztiak bi balio finkoren artean dituen segidari dagokiona."
+    ],
+    [
+      "MULTIPLOA",
+      "Zenbaki jakin bat zenbaki oso batez biderkatuta lortutako gaia."
+    ],
+    [
+      "MURRIZKETA",
+      "Aurreko gaiaren eta ondokoaren arteko diferentzia positiboa."
+    ],
+    [
+      "NEGATIBOA",
+      "Zero baino txikiagoa den zenbakia."
+    ],
+    [
+      "ORDENA",
+      "Zenbakiak balioaren arabera antolatzeko erlazioa."
+    ],
+    [
+      "ORDEZKAPENA",
+      "Gai orokorraren adierazpenean n-ren ordez posizioaren zenbakia jartzeko ekintza."
+    ],
+    [
+      "OROKORRA",
+      "Segidaren edozein posiziotako gaia zuzenean kalkulatzeko adierazpena duen gaiaren izenondoa."
+    ],
+    [
+      "OSOA",
+      "Z multzoko zenbakia, zati hamartarrik gabea."
+    ],
+    [
+      "OSZILAZIOA",
+      "Segida bateko gaien igoera eta jaitsiera txandakatuen portaera."
+    ],
+    [
+      "PARAMETROA",
+      "Segida mota bereko kide desberdinak zehazten dituen balioa."
+    ],
+    [
+      "PARTZIALA",
+      "Segida edo serie bateko lehen gai batzuen baturari dagokiona."
+    ],
+    [
+      "PATROIA",
+      "Segida bateko gaiak sortzeko antzematen den egitura."
+    ],
+    [
+      "PERIODIKOA",
+      "Gai multzo bera tarte finkoetan errepikatzen duen segidari dagokiona."
+    ],
+    [
+      "PERIODOA",
+      "Segida periodiko batean errepikapenaren luzera."
+    ],
+    [
+      "POLINOMIOA",
+      "Aldagaiaren berretura oso ez-negatiboen gaiak batuz osatutako adierazpena."
+    ],
+    [
+      "POPULAZIOA",
+      "Denboraren arabera hazkunde- edo murrizketa-segida batez modeliza daitekeen banakoen multzoa."
+    ],
+    [
+      "POSITIBOA",
+      "Zero baino handiagoa den zenbakia."
+    ],
+    [
+      "POSIZIOA",
+      "Gaiak segidaren barruan duen tokia."
+    ],
+    [
+      "PROGRESIOA",
+      "Ondoz ondoko gaien arteko kendura edo biderkatzailea konstantea duen segida mota."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi arrazoiren arteko berdintza."
+    ],
+    [
+      "PUNTUA",
+      "Segidako posizioa eta haren balioa irudika ditzakeen kokapena."
+    ],
+    [
+      "SEGIDA",
+      "Ordena jakin batean antolatutako zenbakien zerrenda."
+    ],
+    [
+      "SERIEA",
+      "Segida bateko gaiak batuz osatzen den adierazpena."
+    ],
+    [
+      "SIGMA",
+      "Baturak modu laburrean adierazteko erabiltzen den letra grekoa."
+    ],
+    [
+      "TAULA",
+      "Datuak errenkada eta zutabeetan antolatzeko egitura."
+    ],
+    [
+      "TRIANGELUARRA",
+      "1etik n-ra bitarteko zenbaki naturalen batura den zenbakiari dagokiona."
+    ],
+    [
+      "ZATIDURA",
+      "Progresio geometrikoaren arrazoia kalkulatzeko bi gai ez-nulu jarraian zatitzearen emaitza."
+    ],
+    [
+      "ZATIKETA",
+      "Zenbaki bat beste zenbaki ez-nulu batez zatitzeko eragiketa."
+    ],
+    [
+      "ZENBAKIA",
+      "Kantitatea, ordena edo balioa adierazteko erabiltzen den objektu matematikoa."
+    ],
+    [
+      "ZEROA",
+      "Positiboa eta negatiboa ez den zenbakia, batuketaren elementu neutroa."
+    ],
+    [
+      "ZIKLOA",
+      "Behin eta berriro errepikatzen den gai multzoa."
+    ],
+    [
+      "ZUTABEA",
+      "Taulako datuen antolaketa bertikala."
+    ]
+  ]
+}
