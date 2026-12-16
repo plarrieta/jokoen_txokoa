@@ -1,0 +1,458 @@
+{
+  "unitCode": "FK07",
+  "unitTitle": "KIMIKA JARDUNEAN",
+  "rows": [
+    [
+      "ADIERAZLEA",
+      "Disoluzio baten ezaugarri kimiko bat agerian uzten duen substantzia."
+    ],
+    [
+      "ADSORZIOA",
+      "Substantzia baten partikulak beste material baten gainazalean metatzea."
+    ],
+    [
+      "AIREZTAPENA",
+      "Ingurune bateko airea berritzeko prozesua."
+    ],
+    [
+      "ALEAZIOA",
+      "Gutxienez metal bat duen material metalikoa."
+    ],
+    [
+      "ALKOHOLA",
+      "Karbono saturatu bati lotutako hidroxilo taldea duen konposatua."
+    ],
+    [
+      "ALTZAIRUA",
+      "Burdinaren eta karbonoaren aleazioa."
+    ],
+    [
+      "AMONIAKOA",
+      "NH3 formulako konposatua, ongarriak fabrikatzeko lehengaia."
+    ],
+    [
+      "ARAZKETA",
+      "Uretatik kutsatzaileak kentzeko prozesua."
+    ],
+    [
+      "ATMOSFERA",
+      "Lurra inguratzen duen gas-geruza."
+    ],
+    [
+      "AZIDOA",
+      "Protoiak emateko gai den substantzia."
+    ],
+    [
+      "BALIABIDEA",
+      "Giza beharrak asetzeko erabil daitekeen elementu edo materiala."
+    ],
+    [
+      "BASEA",
+      "Protoiak hartzeko gai den substantzia."
+    ],
+    [
+      "BEIRA",
+      "Oro har silikatoetan oinarritutako material solido amorfoa."
+    ],
+    [
+      "BERRERABILPENA",
+      "Objektu edo material bati berriz erabilera ematea, hondakin bihurtu aurretik."
+    ],
+    [
+      "BETAURREKOAK",
+      "Begiak zipriztin edo partikula arriskutsuetatik babesteko erabil daitezkeen tresnak."
+    ],
+    [
+      "BIODEGRADAZIOA",
+      "Mikroorganismoek material bat substantzia sinpleagoetan deskonposatzeko prozesua."
+    ],
+    [
+      "BIRZIKLAPENA",
+      "Hondakinak lehengai edo produktu berriak lortzeko eraldatzea."
+    ],
+    [
+      "BUTANOA",
+      "C4H10 formulako hidrokarburo erregaia."
+    ],
+    [
+      "DEKANTAZIOA",
+      "Dentsitate desberdineko faseak pausatzen utzi eta bereiztea."
+    ],
+    [
+      "DESINFEKZIOA",
+      "Mikroorganismo patogeno gehienak ezabatzeko edo inaktibatzeko prozesua."
+    ],
+    [
+      "DESTILAZIOA",
+      "Lurrunketa eta kondentsazioaren bidez nahaste baten osagaiak bereizteko teknika."
+    ],
+    [
+      "DETERGENTEA",
+      "Zikinkeria uretan kentzea errazten duen garbiketa-produktua."
+    ],
+    [
+      "DILUZIOA",
+      "Disolbatzailea gehituz kontzentrazioa txikitzea."
+    ],
+    [
+      "DISOLBATZAILEA",
+      "Disoluzioan solutua disolbatzen duen osagaia."
+    ],
+    [
+      "DISOLUZIOA",
+      "Bi substantzia edo gehiagoko nahaste homogeneoa."
+    ],
+    [
+      "EDANGARRIA",
+      "Giza kontsumorako baldintzak betetzen dituen urari dagokiona."
+    ],
+    [
+      "EMISIOA",
+      "Substantziak edo energia ingurura igortzea."
+    ],
+    [
+      "EMULTSIOA",
+      "Elkarrekin nahasten ez diren bi likidoren dispertsioa."
+    ],
+    [
+      "ENTZIMA",
+      "Erreakzio biokimikoak katalizatzen dituen molekula biologikoa."
+    ],
+    [
+      "ERREAKTIBOA",
+      "Erreakzio kimiko baten hasierako substantzia."
+    ],
+    [
+      "ERREAKZIOA",
+      "Substantzia batzuk beste substantzia batzuetan eraldatzeko prozesua."
+    ],
+    [
+      "ERREDUKZIOA",
+      "Espezie kimiko batek elektroiak irabazteko prozesua."
+    ],
+    [
+      "ERREGAIA",
+      "Energia lortzeko erretzen den substantzia."
+    ],
+    [
+      "ERREKUNTZA",
+      "Erregai batek oxidatzailearekin erreakzionatzean energia askatzen duen prozesua."
+    ],
+    [
+      "ESKULARRUA",
+      "Eskuak arriskuetatik babesteko jantzia."
+    ],
+    [
+      "ETANOLA",
+      "Hartziduran sor daitekeen eta erregai gisa erabil daitekeen alkohola."
+    ],
+    [
+      "ETIKETA",
+      "Produktuaren osaera, erabilera edo arriskuen informazioa duen marka."
+    ],
+    [
+      "EUTROFIZAZIOA",
+      "Uretan mantenugai gehiegi pilatzearen ondoriozko prozesua."
+    ],
+    [
+      "FINTZEA",
+      "Lehengai baten osagaiak bereizi eta tratatzea."
+    ],
+    [
+      "FLOKULAZIOA",
+      "Partikulak agregatu handiagoetan biltzea, uretatik bereiztea errazteko."
+    ],
+    [
+      "FOSFATOA",
+      "PO₄³⁻ ioia duen substantzia edo ioia bera, ongarri askotan agertzen dena."
+    ],
+    [
+      "FOSILA",
+      "Antzinako organismo baten aztarna edo hondar kontserbatua; erregai fosilek antzinako materia organikoan dute jatorria."
+    ],
+    [
+      "FUNGIZIDA",
+      "Onddo kaltegarriak kontrolatzeko erabiltzen den produktua."
+    ],
+    [
+      "GARBIKETA",
+      "Gainazaletatik zikinkeria kentzeko prozesua."
+    ],
+    [
+      "GASOLINA",
+      "Motor batzuetan erabiltzen den hidrokarburoen nahaste erregaia."
+    ],
+    [
+      "GASOLIOA",
+      "Petrolioa fintzean lortzen den erregaia, diesel motorretan erabiltzen dena."
+    ],
+    [
+      "GATZA",
+      "Katioiz eta anioiz osatutako konposatu ionikoa."
+    ],
+    [
+      "GOMA",
+      "Elastikotasun handia duen material polimerikoa."
+    ],
+    [
+      "HARTZIDURA",
+      "Zelulek substantzia organikoak eraldatzeko egiten duten prozesu metabolikoa."
+    ],
+    [
+      "HERBIZIDA",
+      "Nahi ez diren landareak kontrolatzeko erabiltzen den produktua."
+    ],
+    [
+      "HERDOILA",
+      "Burdina oxidatzean sortzen diren konposatuen geruza."
+    ],
+    [
+      "HIDROKARBUROA",
+      "Karbonoz eta hidrogenoz soilik osatutako konposatua."
+    ],
+    [
+      "HONDAKINA",
+      "Erabili ondoren baztertzen den materiala edo objektua."
+    ],
+    [
+      "HORMIGOIA",
+      "Zementua, ura eta agregakinak nahasiz lortutako eraikuntza-materiala."
+    ],
+    [
+      "IKATZA",
+      "Karbonoz aberatsa den jatorri fosileko erregaia."
+    ],
+    [
+      "INDUSTRIA",
+      "Lehengaiak eskala handian produktu bihurtzen dituen jarduera ekonomikoa."
+    ],
+    [
+      "IRAGAZKETA",
+      "Fluido batetik partikula solidoak iragazkiaren bidez bereiztea."
+    ],
+    [
+      "IRAGAZKIA",
+      "Partikula batzuk atxiki eta fluidoa igarotzen uzten duen materiala."
+    ],
+    [
+      "ISURKETA",
+      "Substantzia bat ingurunera askatzea edo isurtzea."
+    ],
+    [
+      "JABOIA",
+      "Gantz-azidoen gatzetan oinarritutako garbiketa-produktua."
+    ],
+    [
+      "KATALIZATZAILEA",
+      "Erreakzioaren abiadura aldatzen duen eta prozesuan kontsumitzen ez den substantzia."
+    ],
+    [
+      "KEROSENOA",
+      "Petrolioa fintzean lortzen den erregai likidoa."
+    ],
+    [
+      "KIMIKA",
+      "Materiaren osaera, propietateak eta eraldaketak aztertzen dituen zientzia."
+    ],
+    [
+      "KLORAZIOA",
+      "Kloroaren bidez ura desinfektatzeko tratamendua."
+    ],
+    [
+      "KLOROA",
+      "Cl sinboloko elementua, haren konposatu batzuk ura desinfektatzeko erabiltzen direnak."
+    ],
+    [
+      "KOAGULAZIOA",
+      "Partikula koloidalak elkartzea errazten duen prozesua."
+    ],
+    [
+      "KONPOSTA",
+      "Hondakin organikoen deskonposizio kontrolatutik lortutako materiala."
+    ],
+    [
+      "KONTZENTRAZIOA",
+      "Disoluzioan dagoen solutu kantitatea adierazten duen neurria."
+    ],
+    [
+      "KORROSIBOA",
+      "Materialak edo ehun biziak kimikoki narriatzeko gai den substantziari dagokiona."
+    ],
+    [
+      "KORROSIOA",
+      "Material batek ingurunearekin erreakzionatzean jasaten duen narriadura."
+    ],
+    [
+      "KUTSADURA",
+      "Ingurunean kaltegarriak diren substantziak edo energia sartzea."
+    ],
+    [
+      "KUTSATZAILEA",
+      "Ingurumenaren kalitatea kaltetzen duen substantzia edo eragilea."
+    ],
+    [
+      "LEGAMIA",
+      "Hartzidura mota batzuetan parte hartzen duen onddo zelulabakarra."
+    ],
+    [
+      "LEHENGAIA",
+      "Produktu bat fabrikatzeko erabiltzen den hasierako materiala."
+    ],
+    [
+      "LIXIBA",
+      "Normalean sodio hipokloritoa duen desinfekzio- eta zuritze-produktua."
+    ],
+    [
+      "LOHIA",
+      "Ura tratatzean metatu daitekeen material hezea."
+    ],
+    [
+      "METANOA",
+      "CH₄ formulako gasa, gas naturalaren osagai nagusia."
+    ],
+    [
+      "MONOMEROA",
+      "Beste unitate batzuekin elkartuz polimeroa era dezakeen molekula txikia."
+    ],
+    [
+      "NAILONA",
+      "Poliamiden familiako zuntz sintetikoa."
+    ],
+    [
+      "NARRITAGARRIA",
+      "Azala, begiak edo arnasbideak narrita ditzakeen substantziari dagokiona."
+    ],
+    [
+      "NEUTRALIZAZIOA",
+      "Azido baten eta base baten arteko erreakzioa."
+    ],
+    [
+      "NITRATOA",
+      "NO3 anioia duen gatza edo ioia, ongarri batzuetan agertzen dena."
+    ],
+    [
+      "NITROGENOA",
+      "N sinboloko elementua, landareentzako mantenugai garrantzitsua."
+    ],
+    [
+      "ONGARRIA",
+      "Lurzoruari landareen hazkuntzarako mantenugaiak ematen dizkion produktua."
+    ],
+    [
+      "OSMOSIA",
+      "Disolbatzailea mintz erdiiragazkor baten bidez igarotzea."
+    ],
+    [
+      "OXIDAZIOA",
+      "Substantzia batek elektroiak galtzen dituen prozesua."
+    ],
+    [
+      "OZONOA",
+      "Hiru oxigeno atomoz osatutako substantzia, ura tratatzeko ere erabilia."
+    ],
+    [
+      "PESTIZIDA",
+      "Izurriteak kontrolatzeko erabiltzen den produktua."
+    ],
+    [
+      "PETROLIOA",
+      "Hidrokarburo likidoen nahaste naturala, erregai eta materialak fabrikatzeko erabiltzen dena."
+    ],
+    [
+      "PIKTOGRAMA",
+      "Arrisku edo jarraibide bat irudi bidez adierazten duen ikurra."
+    ],
+    [
+      "PLASTIKOA",
+      "Polimeroetan oinarritutako material mota."
+    ],
+    [
+      "POLIESTERRA",
+      "Ester taldeak dituen polimeroen familiako materiala."
+    ],
+    [
+      "POLIESTIRENOA",
+      "Estireno monomeroaren bidez eratutako polimeroa."
+    ],
+    [
+      "POLIETILENOA",
+      "Etileno monomeroaren bidez eratutako polimeroa."
+    ],
+    [
+      "POLIMEROA",
+      "Errepikatzen diren egitura-unitatez osatutako makromolekula."
+    ],
+    [
+      "POLIPROPILENOA",
+      "Propileno monomeroaren bidez eratutako polimeroa."
+    ],
+    [
+      "PRODUKTUA",
+      "Erreakzio kimikoan sortzen den substantzia."
+    ],
+    [
+      "PROPANOA",
+      "C3H8 formulako hidrokarburo erregaia."
+    ],
+    [
+      "SEDIMENTAZIOA",
+      "Partikula esekiek grabitatearen ondorioz hondoa hartzea."
+    ],
+    [
+      "SEGURTASUNA",
+      "Istripuak eta kalteak saihesteko baldintzen eta neurrien multzoa."
+    ],
+    [
+      "SINTESIA",
+      "Substantzia sinpleagoetatik konposatu bat lortzeko prozesu kimikoa."
+    ],
+    [
+      "SOLUTUA",
+      "Disolbatzailean disolbatutako osagaia."
+    ],
+    [
+      "SUKOIA",
+      "Erraz su har dezakeen materialari dagokiona."
+    ],
+    [
+      "TENPERATURA",
+      "Sistema baten egoera termikoa adierazten duen magnitudea."
+    ],
+    [
+      "TENTSIOAKTIBOA",
+      "Likidoaren gainazaleko tentsioa murrizten duen substantzia."
+    ],
+    [
+      "TOXIKOTASUNA",
+      "Substantzia batek organismoari kaltea eragiteko duen ahalmena."
+    ],
+    [
+      "ULTRAMOREA",
+      "Argi ikusgaia baino uhin-luzera txikiagoa duen erradiazioa, ura desinfektatzeko erabil daitekeena."
+    ],
+    [
+      "URA",
+      "H₂O formulako substantzia, edateko eta industria-prozesuetarako ezinbestekoa."
+    ],
+    [
+      "UREA",
+      "Nitrogeno ugari duen konposatu organikoa, ongarrietan erabilia."
+    ],
+    [
+      "URTEGIA",
+      "Ura metatzeko erabiltzen den eremua."
+    ],
+    [
+      "ZELULOSA",
+      "Landareen zelula-paretan ugaria den polisakaridoa."
+    ],
+    [
+      "ZEMENTUA",
+      "Urarekin nahastean gogortzen den aglomeratzaile hidraulikoa."
+    ],
+    [
+      "ZERAMIKA",
+      "Lehengai mineralak tenperatura altuan tratatuz lortutako materiala."
+    ]
+  ]
+}
