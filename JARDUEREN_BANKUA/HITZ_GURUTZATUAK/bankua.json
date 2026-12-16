@@ -264,6 +264,24 @@
       "title": "PROZESU TEKNOLOGIKOA",
       "count": 112,
       "file": "TE05.json"
+    },
+    {
+      "code": "TE06",
+      "title": "MARRAZKETA TEKNIKOA",
+      "count": 121,
+      "file": "TE06.json"
+    },
+    {
+      "code": "TE07",
+      "title": "SCRATCH-AREN BIDEZKO PROGRAMAZIOA",
+      "count": 112,
+      "file": "TE07.json"
+    },
+    {
+      "code": "TE08",
+      "title": "KOMUNIKAZIO TEKNOLOGIAK",
+      "count": 106,
+      "file": "TE08.json"
     }
   ]
 }
