@@ -39,7 +39,19 @@ footer{flex:0 0 auto;margin-top:8px}
 .art img{width:100%;height:100%;object-fit:contain}
 .details{flex:1;min-width:0;text-align:left;overflow-wrap:break-word}
 }
-</style></head><body><main class="shell"><header><div><h1>✦ JOKOEN <span>TXOKOA</span> ✦</h1><p class="tagline">AUKERATU JOKOA · KARGATU MATERIALA · JOLASTU!</p></div><div class="status">● 9 JOKO</div></header><section class="grid" aria-label="Jokoak">
+/* 10 joko: bost zutabe, bi lerro, logotipoa goian */
+@media(min-width:1000px){
+.grid{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+.game{flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:12px 8px;min-height:0}
+.art{flex:1 1 0;width:100%;height:auto;min-height:0}
+.art img{height:100%;width:100%;max-height:240px;object-fit:contain}
+.details{flex:0 0 auto;text-align:center;width:100%;min-height:78px}
+.game-title{font-size:clamp(12px,1.15vw,17px)}
+.game-sub,.game-note{font-size:clamp(10px,.8vw,12px);margin-top:4px}
+}
+@media(min-width:1000px) and (max-height:539px){.game{min-height:220px}.art{height:130px;flex:none}}
+@media(min-width:801px) and (max-width:999px){.shell{height:auto}.grid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none}.game{min-height:170px}}
+</style></head><body><main class="shell"><header><div><h1>✦ JOKOEN <span>TXOKOA</span> ✦</h1><p class="tagline">AUKERATU JOKOA · KARGATU MATERIALA · JOLASTU!</p></div><div class="status">● 10 JOKO</div></header><section class="grid" aria-label="Jokoak">
 <a class="game" href="sarrerak.html?jokoa=0" aria-label="ARGI — Jokoa ireki">
   <div class="art"><img src="irudiak/01_argi.png" alt="ARGI logotipoa" loading="eager"></div>
   <div class="details"><div class="game-title">ARGI</div><div class="game-sub">EZAGUTZAREN DORREA</div><div class="game-note">Bakarka · 8 solairu</div></div>
@@ -80,4 +92,4 @@ footer{flex:0 0 auto;margin-top:8px}
   <div class="details"><div class="game-title">IRAKURKETA PARTEKATUA</div><div class="game-sub">IRAKUR · LABURTU · ERANTZUN</div><div class="game-note">Gelan + Chromebookak · Irakurketa</div></div>
   <span class="go" aria-hidden="true">▶</span>
 </a>
-<a class="game" href="piezaz_pieza.html?rola=irakaslea" aria-label="PIEZAZ PIEZA — Jokoa ireki"><div class="art"><img src="irudiak/09_piezaz_pieza.png" alt="PIEZAZ PIEZA logotipoa" loading="eager"></div><div class="details"><div class="game-title">PIEZAZ PIEZA</div><div class="game-sub">MURALA OSATU</div><div class="game-note">Gelan + Chromebookak · Misioak</div></div><span class="go" aria-hidden="true">▶</span></a></section><footer><span><strong>JOKOEN TXOKOA</strong> · Menu nagusia</span><span>Joko bakoitzak bere prestaketa-pantaila irekitzen du.</span></footer></main></body></html>
+<a class="game" href="piezaz_pieza.html?rola=irakaslea" aria-label="PIEZAZ PIEZA — Jokoa ireki"><div class="art"><img src="irudiak/09_piezaz_pieza.png" alt="PIEZAZ PIEZA logotipoa" loading="eager"></div><div class="details"><div class="game-title">PIEZAZ PIEZA</div><div class="game-sub">MURALA OSATU</div><div class="game-note">Gelan + Chromebookak · Misioak</div></div><span class="go" aria-hidden="true">▶</span></a><a class="game" href="hitz_gurutzatuak_maketa13.html" aria-label="HITZ GURUTZATUAK — Jokoa ireki"><div class="art"><img src="irudiak/10_hitz_gurutzatuak.svg" alt="HITZ GURUTZATUAK logotipoa" loading="eager"></div><div class="details"><div class="game-title">HITZ GURUTZATUAK</div><div class="game-sub">HITZAK GURUTZATUZ</div><div class="game-note">Taldeka · Hizkien jolasa</div></div><span class="go" aria-hidden="true">▶</span></a></section><footer><span><strong>JOKOEN TXOKOA</strong> · Menu nagusia</span><span>Joko bakoitzak bere prestaketa-pantaila irekitzen du.</span></footer></main></body></html>
