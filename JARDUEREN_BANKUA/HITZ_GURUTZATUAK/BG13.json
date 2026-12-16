@@ -68,11 +68,7 @@
     ],
     [
       "DESAGERPENA",
-      "Espezie bateko azken banakoa hiltzean gertatzen den galera."
-    ],
-    [
-      "DESKONPOSATU",
-      "Materia organikoa substantzia sinpleagoetan eraldatu, organismoen jardueraz."
+      "Espezie baten banako guztiak desagertzea, haren existentzia amaituz."
     ],
     [
       "DESKONPOSIZIOA",
@@ -359,6 +355,10 @@
       "Banakoak edo ugaltze-egiturak jatorrizko eremutik beste lekuetara hedatzea."
     ],
     [
+      "SAPROTROFOA",
+      "Hildako materia organikoa kanpoan digeritu eta sortutako mantenugaiak xurgatzen dituen organismoa."
+    ],
+    [
       "SAREA",
       "Ekosistema bateko elikadura-kate elkarlotuen multzoa."
     ],
@@ -368,7 +368,7 @@
     ],
     [
       "SEGIDA",
-      "Komunitate ekologikoak denboran zehar ordezkatzeko prozesua."
+      "Ekosistema bateko komunitateak denboran zehar aldatzen eta ordezkatzen joateko prozesua: segida ekologikoa."
     ],
     [
       "SINBIOSIA",
