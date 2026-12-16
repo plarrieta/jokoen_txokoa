@@ -1,0 +1,442 @@
+{
+  "unitCode": "BG10",
+  "unitTitle": "LURRAREN BARRUKO DINAMIKA",
+  "rows": [
+    [
+      "ANDEAK",
+      "Hego Amerikako mendebaldeko subdukzioarekin lotutako mendilerroa."
+    ],
+    [
+      "ANTIKLINALA",
+      "Erdialdean geruzarik zaharrenak dituen tolestura."
+    ],
+    [
+      "ARBELA",
+      "Ale fineko arroka metamorfikoa, xafla mehetan bana daitekeena."
+    ],
+    [
+      "ARRISKUA",
+      "Fenomeno geologiko baten ondorioz kalteak gertatzeko aukera."
+    ],
+    [
+      "ARROKA",
+      "Mineral batez edo gehiagoz osatutako material naturala."
+    ],
+    [
+      "ASTENOSFERA",
+      "Litosferaren azpian dagoen eta epe luzean deformatzeko gai den mantuko eremua."
+    ],
+    [
+      "BASALTOA",
+      "Magmatik azkar hoztean eratzen den arroka bolkaniko iluna."
+    ],
+    [
+      "BEROA",
+      "Tenperatura-aldearen ondorioz transferitutako energia."
+    ],
+    [
+      "BISKOSITATEA",
+      "Magmak edo beste fluido batek isurtzeari egiten dion erresistentzia."
+    ],
+    [
+      "DEFORMAZIOA",
+      "Arroka baten forma edo bolumena aldatzea."
+    ],
+    [
+      "DENTSITATEA",
+      "Masaren eta bolumenaren arteko zatidura."
+    ],
+    [
+      "DIAGENESIA",
+      "Sedimentuak arroka sedimentario bihurtzen dituzten prozesuen multzoa."
+    ],
+    [
+      "DIAKLASA",
+      "Desplazamendu nabarmenik ez duen arroka-haustura."
+    ],
+    [
+      "DIBERGENTEA",
+      "Bi plaka elkarrengandik urruntzen diren mugari dagokiona."
+    ],
+    [
+      "DORTSALA",
+      "Plakak bereizten diren ozeano-hondoko mendilerro bolkanikoa."
+    ],
+    [
+      "ELASTIKOA",
+      "Esfortzua desagertzean hasierako forma berreskuratzen duen portaerari dagokiona."
+    ],
+    [
+      "ENDOSFERA",
+      "Lurraren nukleoarekin lotutako barne-geruza."
+    ],
+    [
+      "EPIZENTROA",
+      "Hipozentroaren gainean lurrazalean dagoen puntua."
+    ],
+    [
+      "EROAPENA",
+      "Materia makroskopikoki mugitu gabe beroa transmititzeko prozesua."
+    ],
+    [
+      "ERRADIOAKTIBOA",
+      "Nukleo ezegonkorrak desintegratzean erradiazioa igortzen duen materialari dagokiona."
+    ],
+    [
+      "ERRAUTSA",
+      "Erupzio batean askatzen diren partikula bolkaniko oso finak."
+    ],
+    [
+      "ERUPZIOA",
+      "Sumendi batek laba, gasak edo material solidoak kanporatzea."
+    ],
+    [
+      "ETENUNEA",
+      "Lurraren barnean uhinen abiadura nabarmen aldatzen den muga."
+    ],
+    [
+      "FAILA",
+      "Bi arroka-blokeren desplazamendu erlatiboa duen haustura."
+    ],
+    [
+      "FLANKOA",
+      "Tolestura baten alboko geruza inklinatua."
+    ],
+    [
+      "FUSIOA",
+      "Solido bat likido bihurtzeko prozesua."
+    ],
+    [
+      "GEOLOGIA",
+      "Lurraren osaera, egitura, historia eta prozesuak aztertzen dituen zientzia."
+    ],
+    [
+      "GEOSFERA",
+      "Lurraren atal solido eta harritsua."
+    ],
+    [
+      "GEOTERMIA",
+      "Lurraren barneko beroaren azterketa eta aprobetxamendua."
+    ],
+    [
+      "GNEISA",
+      "Mineralak banda bereizgarrietan antolatuta dituen arroka metamorfikoa."
+    ],
+    [
+      "GONDWANA",
+      "Pangea banatzean hegoaldean eratutako kontinente-masa handia."
+    ],
+    [
+      "GONTZA",
+      "Tolesturaren kurbadura handieneko eremua."
+    ],
+    [
+      "GRABENA",
+      "Faila normalen artean hondoratutako bloke tektonikoa."
+    ],
+    [
+      "GRADIENTEA",
+      "Magnitude baten balioa distantziarekin nola aldatzen den adierazten duen neurria."
+    ],
+    [
+      "GRANITOA",
+      "Magma sakonean astiro hoztean eratutako arroka plutonikoa."
+    ],
+    [
+      "GUTENBERG",
+      "Mantuaren eta nukleoaren arteko etenuneari izena eman zion sismologoa."
+    ],
+    [
+      "HAUSKORRA",
+      "Deformazio handirik gabe hausten den materialaren portaerari dagokiona."
+    ],
+    [
+      "HESS",
+      "Ozeano-hondoaren hedapenaren eredua garatu zuen geologoa."
+    ],
+    [
+      "HIMALAIA",
+      "India eta Eurasiaren arteko talkarekin lotuta eratutako mendilerroa."
+    ],
+    [
+      "HIPOZENTROA",
+      "Lurrikararen haustura hasten den Lurraren barruko puntua."
+    ],
+    [
+      "HORSTA",
+      "Faila normalen artean goratuta geratzen den bloke tektonikoa."
+    ],
+    [
+      "INTENTSITATEA",
+      "Lurrikara batek toki jakin batean dituen efektuen neurria."
+    ],
+    [
+      "JITOA",
+      "Kontinenteek denboran zehar egindako desplazamendua."
+    ],
+    [
+      "KALDERA",
+      "Sumendiaren zati bat hondoratzean sor daitekeen sakonune handia."
+    ],
+    [
+      "KOLISIOA",
+      "Bi plaka edo kontinente-masa elkarrengana hurbildu eta talka egitea."
+    ],
+    [
+      "KONBEKZIOA",
+      "Materialaren mugimenduaren bidez beroa garraiatzeko prozesua."
+    ],
+    [
+      "KONBERGENTEA",
+      "Bi plaka elkarrengana hurbiltzen diren mugari dagokiona."
+    ],
+    [
+      "KONPRESIOA",
+      "Arrokak estutzeko joera duen esfortzua."
+    ],
+    [
+      "KONTINENTEA",
+      "Lurrazal kontinentaleko lehor-masa handia."
+    ],
+    [
+      "KRATERRA",
+      "Sumendiaren gainazaleko irekidura edo sakonune nagusia."
+    ],
+    [
+      "KRISTALA",
+      "Partikulak egitura ordenatuan dituen solidoa."
+    ],
+    [
+      "KRISTALIZAZIOA",
+      "Partikulak egitura kristalino ordenatuan antolatzeko prozesua."
+    ],
+    [
+      "KUARTZITA",
+      "Kuartzoan aberatsa den arroka metamorfikoa."
+    ],
+    [
+      "LABA",
+      "Lurrazalera iritsi den magma."
+    ],
+    [
+      "LAPILLIA",
+      "Erupzio bolkanikoetan askatutako 2 eta 64 milimetro arteko partikula."
+    ],
+    [
+      "LAURASIA",
+      "Pangea banatzean iparraldean eratutako kontinente-masa handia."
+    ],
+    [
+      "LEHMANN",
+      "Kanpoko eta barneko nukleoaren arteko mugari izena eman zion sismologoa."
+    ],
+    [
+      "LITOSFERA",
+      "Lurrazala eta mantuaren goialde zurruna biltzen dituen geruza."
+    ],
+    [
+      "LURRA",
+      "Eguzkiaren inguruan orbitatzen duen planeta harritsua."
+    ],
+    [
+      "LURRAZALA",
+      "Lurraren kanpoaldeko geruza mehea."
+    ],
+    [
+      "LURRIKARA",
+      "Energia bat-batean askatzean lurrazalak jasaten duen bibrazioa."
+    ],
+    [
+      "MAGMA",
+      "Lurraren barruan dagoen arroka urtuaren, kristalen eta gasen nahastea."
+    ],
+    [
+      "MAGMATIKOA",
+      "Magma edo laba solidotzean sortutako arrokari dagokiona."
+    ],
+    [
+      "MAGNITUDEA",
+      "Lurrikaran askatutako energiari lotutako neurri logaritmikoa."
+    ],
+    [
+      "MANTUA",
+      "Lurrazalaren eta nukleoaren arteko geruza harritsua."
+    ],
+    [
+      "MARMOLA",
+      "Kareharriaren metamorfismoz sortutako arroka."
+    ],
+    [
+      "MENDILERROA",
+      "Luzetara antolatutako mendien multzoa."
+    ],
+    [
+      "MERCALLI",
+      "Lurrikararen efektuak deskribatzeko intentsitate-eskalari lotutako izena."
+    ],
+    [
+      "MESOSFERA",
+      "Astenosferaren azpiko mantuaren eskualdea, eredu mekanikoan."
+    ],
+    [
+      "METAMORFIKOA",
+      "Aurretiko arroka baten egoera solidoko eraldaketaz sortutako arrokari dagokiona."
+    ],
+    [
+      "METAMORFISMOA",
+      "Presio eta tenperaturaren eraginez arroka bat urtu gabe eraldatzea."
+    ],
+    [
+      "MINERALA",
+      "Osaera kimiko eta egitura jakinak dituen substantzia natural solidoa."
+    ],
+    [
+      "MOHOA",
+      "Lurrazalaren eta mantuaren arteko etenunea."
+    ],
+    [
+      "NUKLEOA",
+      "Lurraren barneko geruza, batez ere burdinaz eta nikelez osatua."
+    ],
+    [
+      "OBSIDIANA",
+      "Laba azkar hoztean eratutako beira bolkanikoa."
+    ],
+    [
+      "OROGENIA",
+      "Mendilerroak eratzeko prozesu geologikoen multzoa."
+    ],
+    [
+      "OZEANOA",
+      "Kontinenteen artean hedatzen den ur gaziaren masa zabala."
+    ],
+    [
+      "PANGEA",
+      "Iraganean gaur egungo kontinente gehienak biltzen zituen superkontinentea."
+    ],
+    [
+      "PANTALASA",
+      "Pangea inguratzen zuen ozeano zabala."
+    ],
+    [
+      "PIROKLASTOA",
+      "Erupzio bolkaniko batean kanporatutako arroka-zati edo partikula."
+    ],
+    [
+      "PLAKA",
+      "Litosferaren zati zurrun eta mugikorra."
+    ],
+    [
+      "PLASTIKOA",
+      "Esfortzua desagertzean deformazioa mantentzen duen portaerari dagokiona."
+    ],
+    [
+      "PREBENTZIOA",
+      "Kalteak eta arriskuak murrizteko neurrien multzoa."
+    ],
+    [
+      "PRESIOA",
+      "Azalera-unitateko indarraren neurria, sakonerarekin handitu ohi dena."
+    ],
+    [
+      "PUMITA",
+      "Gas-burbuila ugari dituen dentsitate txikiko arroka bolkanikoa."
+    ],
+    [
+      "RICHTER",
+      "Lurrikaren magnitudea neurtzeko eskala historikoari izena eman zion sismologoa."
+    ],
+    [
+      "RIFTA",
+      "Lurrazala luzatu eta haustean sortzen den sakonune tektonikoa."
+    ],
+    [
+      "SEDIMENTARIOA",
+      "Sedimentuen metaketatik edo prezipitaziotik sortutako arrokari dagokiona."
+    ],
+    [
+      "SILIZEA",
+      "Silizio dioxidoa, magmaren biskositatean eragina duen osagaia."
+    ],
+    [
+      "SINKLINALA",
+      "Erdialdean geruzarik berrienak dituen tolestura."
+    ],
+    [
+      "SISMOA",
+      "Lurrikara edo lurrazaleko bibrazio sismikoa."
+    ],
+    [
+      "SISMOGRAFOA",
+      "Lurraren bibrazioak erregistratzeko tresna."
+    ],
+    [
+      "SISMOGRAMA",
+      "Sismografoak jasotako bibrazioen erregistroa."
+    ],
+    [
+      "SOLIDOTZEA",
+      "Likido bat solido bihurtzeko prozesua."
+    ],
+    [
+      "SUBDUKZIOA",
+      "Plaka litosferiko bat beste baten azpian manturantz sartzeko prozesua."
+    ],
+    [
+      "SUMENDIA",
+      "Magma, gasak edo beste material batzuk gainazalera atera daitezkeen egitura."
+    ],
+    [
+      "TEKTONIKA",
+      "Litosferaren egitura, deformazioa eta mugimenduak aztertzen dituen geologiaren arloa."
+    ],
+    [
+      "TENPERATURA",
+      "Gorputz edo sistema baten egoera termikoa adierazten duen magnitudea."
+    ],
+    [
+      "TOLESTURA",
+      "Arroka-geruzak hautsi gabe kurbatzearen ondoriozko egitura."
+    ],
+    [
+      "TRAKZIOA",
+      "Arrokak luzatu edo bereizteko joera duen esfortzua."
+    ],
+    [
+      "TRANSFORMANTEA",
+      "Bi plaka elkarren alboan horizontalki irristatzen diren mugari dagokiona."
+    ],
+    [
+      "TRINKOTZEA",
+      "Sedimentuen arteko hutsuneak presioaren eraginez txikitzea."
+    ],
+    [
+      "TSUNAMIA",
+      "Itsasoko ur-masa bat bat-batean desplazatzean sortutako uhin luzeen multzoa."
+    ],
+    [
+      "TXIMINIA",
+      "Magma gainazalerantz igarotzen den hodi bolkanikoa."
+    ],
+    [
+      "UHINA",
+      "Lurrikaran askatutako energia Lurrean zehar hedatzen duen perturbazioa."
+    ],
+    [
+      "WEGENER",
+      "Kontinenteen jitoaren hipotesia garatu zuen zientzialaria."
+    ],
+    [
+      "WILSON",
+      "Ozeanoen irekiera eta itxieraren zikloari izena eman zion geofisikaria."
+    ],
+    [
+      "ZEMENTAZIOA",
+      "Mineralek sedimentu-aleak elkarren artean lotzeko prozesua."
+    ],
+    [
+      "ZIZAILADURA",
+      "Materialaren zatiak elkarren alboan desplazatzeko joera duen esfortzua."
+    ]
+  ]
+}
