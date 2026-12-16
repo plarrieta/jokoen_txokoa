@@ -1,0 +1,494 @@
+{
+  "unitCode": "MA07",
+  "unitTitle": "LEHEN ETA BIGARREN MAILAKO EKUAZIOAK",
+  "rows": [
+    [
+      "ABSZISA",
+      "Puntu baten koordenatu horizontala."
+    ],
+    [
+      "ADIERAZPENA",
+      "Zenbakiak, letrak eta eragiketa-ikurrak konbinatuz osatutako idazkera matematikoa."
+    ],
+    [
+      "ADINA",
+      "Ekuazio bidezko problemetan kalkulatu daitekeen denborazko magnitudea."
+    ],
+    [
+      "ALDAGAIA",
+      "Balio desberdinak har ditzakeen magnitude edo sinboloa."
+    ],
+    [
+      "ALDERANTZIZKOA",
+      "Zenbaki ez-nulu batekin biderkatuta bat ematen duen zenbakia."
+    ],
+    [
+      "ALJEBRA",
+      "Zenbakizko erlazioak letren eta sinboloen bidez aztertzen dituen matematikaren atala."
+    ],
+    [
+      "ANALITIKOA",
+      "Ebazpenean eragiketa aljebraikoak erabiltzen dituen metodoari dagokiona."
+    ],
+    [
+      "ANTZEKOA",
+      "Aldagai eta berretzaile berdinak dituzten gai aljebraikoetako bati dagokiona."
+    ],
+    [
+      "ARRAZIONALA",
+      "Bi zenbaki osoren zatidura gisa adieraz daitekeen zenbakia, izendatzailea ez-nulua izanik."
+    ],
+    [
+      "ATALA",
+      "Ekuazioaren berdintza-ikurraren aldeetako bakoitza."
+    ],
+    [
+      "AURKAKOA",
+      "Beste zenbaki batekin batuta zero ematen duen zenbakia."
+    ],
+    [
+      "AZALERA",
+      "Gainazal baten hedadura neurtzen duen magnitudea."
+    ],
+    [
+      "BAKANTZEA",
+      "Ezezaguna ekuazioaren atal batean bakarrik uzteko prozesua."
+    ],
+    [
+      "BALDINTZA",
+      "Ekuazioaren soluzio batek bete behar duen eskakizuna."
+    ],
+    [
+      "BALIOA",
+      "Adierazpen batek aldagaien balio jakinetarako hartzen duen emaitza."
+    ],
+    [
+      "BALIOKIDEA",
+      "Beste ekuazio batek dituen soluzio berberak dituen ekuazioa."
+    ],
+    [
+      "BANAKORTASUNA",
+      "Biderketa batuketaren edo kenketaren gainean banatzeko propietatea."
+    ],
+    [
+      "BATUGAIA",
+      "Batuketa batean batzen diren adierazpenetako bakoitza."
+    ],
+    [
+      "BATUKETA",
+      "Ekuazioaren bi atalei kantitate bera gehitzeko erabil daitekeen eragiketa."
+    ],
+    [
+      "BATURA",
+      "Batuketa baten emaitza."
+    ],
+    [
+      "BERDINTZA",
+      "Bi adierazpenek balio bera dutela adierazten duen erlazioa."
+    ],
+    [
+      "BERDINTZEA",
+      "Bi adierazpen elkarren berdin jartzea."
+    ],
+    [
+      "BERREKETA",
+      "Zenbaki edo adierazpen baten berretura kalkulatzeko eragiketa."
+    ],
+    [
+      "BERREKIZUNA",
+      "Berretzaileak adierazitako berreketa aplikatzen zaion oinarria."
+    ],
+    [
+      "BERRETURA",
+      "Berreketa baten emaitza."
+    ],
+    [
+      "BERRETZAILEA",
+      "Berreketaren maila adierazten duen zenbakia."
+    ],
+    [
+      "BIDERKADURA",
+      "Biderketa baten emaitza."
+    ],
+    [
+      "BIDERKAGAIA",
+      "Biderketa batean parte hartzen duen adierazpena."
+    ],
+    [
+      "BIDERKETA",
+      "Ekuazioaren bi atalak zero ez den zenbaki beraz biderkatzeko eragiketa."
+    ],
+    [
+      "BIHURKETA",
+      "Balioa edo erlazioa mantenduz adierazpen-modua aldatzea."
+    ],
+    [
+      "BIKOITZA",
+      "Ekuazio baten erroaren biderkotasuna bi denean erabiltzen den izenondoa."
+    ],
+    [
+      "BINOMIOA",
+      "Sinplifikatu ondoren bi gai ez-nulu dituen polinomioa."
+    ],
+    [
+      "DATUA",
+      "Problema batean emandako informazio edo balioa."
+    ],
+    [
+      "DESBERDINTASUNA",
+      "Bi adierazpenen arteko ordena-erlazioa."
+    ],
+    [
+      "DESKONPOSIZIOA",
+      "Adierazpen bat osagai edo faktore sinpleagoetan banatzea."
+    ],
+    [
+      "DISKRIMINANTEA",
+      "Bigarren mailako ekuazioko b² − 4ac adierazpena, erro errealen kopurua zehazten duena."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi kokapenen arteko tartearen luzera."
+    ],
+    [
+      "EBAKIDURA",
+      "Bi grafiko edo grafiko bat eta ardatz bat elkartzen diren puntuen multzoa."
+    ],
+    [
+      "EBAZPENA",
+      "Ekuazio baten soluzio guztiak aurkitzeko prozesua."
+    ],
+    [
+      "EGIAZTAPENA",
+      "Lortutako balioa hasierako ekuazioan jarri eta berdintza betetzen den aztertzea."
+    ],
+    [
+      "EKUAZIOA",
+      "Ezezagun bat edo gehiago dituen berdintza, balio jakin batzuetarako betetzen dena."
+    ],
+    [
+      "ELKARKORTASUNA",
+      "Eragigaiak modu desberdinetan taldekatuta emaitza bera mantentzeko propietatea."
+    ],
+    [
+      "EMAITZA",
+      "Kalkulu edo eragiketa bat egin ondoren lortutako balioa."
+    ],
+    [
+      "ERALDAKETA",
+      "Ekuazio baten forma aldatzea, soluzioak mantenduz."
+    ],
+    [
+      "ERPINA",
+      "Parabolaren simetria-ardatzeko muturreko puntua."
+    ],
+    [
+      "ERRADIKALA",
+      "Erro bat adierazten duen adierazpen matematikoa."
+    ],
+    [
+      "ERREALA",
+      "Zenbaki-zuzenean kokatu daitekeen zenbakia."
+    ],
+    [
+      "ERREPIKATUA",
+      "Biderkatzaile gisa behin baino gehiagotan agertzen den erroari dagokiona."
+    ],
+    [
+      "ERROA",
+      "Ekuazioko polinomioa zero bihurtzen duen ezezagunaren balioa."
+    ],
+    [
+      "ERROKIZUNA",
+      "Erroaren ikurraren barruko adierazpena."
+    ],
+    [
+      "EZEZAGUNA",
+      "Ekuazioan aurkitu nahi den zenbakia adierazten duen letra."
+    ],
+    [
+      "FAKTOREA",
+      "Biderkadura osatzen duten adierazpenetako bakoitza."
+    ],
+    [
+      "FAKTORIZAZIOA",
+      "Adierazpen bat faktoreen biderkadura gisa idaztea."
+    ],
+    [
+      "FORMULA",
+      "Bigarren mailako ekuazio osoaren soluzioak koefizienteen bidez kalkulatzeko adierazpena."
+    ],
+    [
+      "GAIA",
+      "Ekuazioko adierazpen aljebraikoaren batugaietako bakoitza."
+    ],
+    [
+      "GAKOA",
+      "Adierazpenak edo ekuazio multzoak biltzeko erabiltzen den ikurra."
+    ],
+    [
+      "GARAPENA",
+      "Biderkadurak eta parentesiak zabalduz adierazpen bat eraldatzea."
+    ],
+    [
+      "GRAFIKOA",
+      "Ekuazioen soluzioak grafikoetan aztertzeko irudikapena."
+    ],
+    [
+      "HAMARTARRA",
+      "Zati osoa eta hamartar-zatia bereiziz adieraz daitekeen zenbakia."
+    ],
+    [
+      "IDENTITATEA",
+      "Onartutako balio guztietarako egiazkoa den berdintza."
+    ],
+    [
+      "IKURRA",
+      "Zenbaki, erlazio edo eragiketa bat adierazteko marka."
+    ],
+    [
+      "INDIZEA",
+      "Erroaren maila adierazten duen zenbakia."
+    ],
+    [
+      "INFINITUA",
+      "Identitate batean onartutako balio guztiek soluzio izateari lotutako kopurua."
+    ],
+    [
+      "IRRAZIONALA",
+      "Bi zenbaki osoren zatidura gisa adierazi ezin den zenbaki erreala."
+    ],
+    [
+      "IZENDATZAILEA",
+      "Zatikiaren behealdean dagoen adierazpena."
+    ],
+    [
+      "JATORRIA",
+      "Koordenatu-sistemako zero-zero puntua."
+    ],
+    [
+      "KALKULUA",
+      "Emaitza matematiko bat lortzeko egiten den prozesua."
+    ],
+    [
+      "KANTITATEA",
+      "Zenbakiz adierazitako kopurua."
+    ],
+    [
+      "KARRATUA",
+      "Adierazpen baten bigarren berretura."
+    ],
+    [
+      "KARRATUTZEA",
+      "Adierazpen bat bigarren berreturara jasotzea."
+    ],
+    [
+      "KENDURA",
+      "Kenketa baten emaitza."
+    ],
+    [
+      "KENKETA",
+      "Adierazpen bati beste bat kentzeko eragiketa."
+    ],
+    [
+      "KOADRATIKOA",
+      "Bigarren mailako adierazpenari dagokiona."
+    ],
+    [
+      "KOEFIZIENTEA",
+      "Ekuazioko letrazko gai bat biderkatzen duen zenbakizko faktorea."
+    ],
+    [
+      "KOMUNA",
+      "Bi gai edo gehiagok partekatzen duten faktore edo izendatzaileari dagokiona."
+    ],
+    [
+      "KONSTANTEA",
+      "Aztertutako egoeran aldatzen ez den balioa."
+    ],
+    [
+      "KONTRAESANA",
+      "Inongo baliorentzat bete ezin den berdintza, adibidez 0 = 6."
+    ],
+    [
+      "KOPURUA",
+      "Zenbat unitate dauden adierazten duen kantitatea."
+    ],
+    [
+      "KORTXETEA",
+      "Adierazpenak multzokatzeko edo tarte itxiak adierazteko ikurra."
+    ],
+    [
+      "KUBOA",
+      "Adierazpen baten hirugarren berretura."
+    ],
+    [
+      "LEHENTASUNA",
+      "Eragiketak zein ordenatan egin behar diren ezartzen duen araua."
+    ],
+    [
+      "LETRA",
+      "Aljebran balio bat edo balio multzo bat adierazteko erabilitako sinboloa."
+    ],
+    [
+      "LINEALA",
+      "Lehen mailako adierazpen edo ekuazioari dagokiona."
+    ],
+    [
+      "MAILA",
+      "Aldagai bakarreko polinomio ez-nuluan ezezagunaren berretzailerik handiena."
+    ],
+    [
+      "MODELIZAZIOA",
+      "Problema baten baldintzak adierazpen eta ekuazio matematikoen bidez azaltzea."
+    ],
+    [
+      "MONOMIOA",
+      "Zenbakizko faktore batez eta berretzaile oso ez-negatiboko aldagaien biderkaduraz osatutako adierazpena."
+    ],
+    [
+      "MULTIPLOA",
+      "Zenbaki bat oso batez biderkatuz lortutako zenbakia."
+    ],
+    [
+      "MURRIZKETA",
+      "Ekuazio bateko gaiak elkartu eta forma sinpleagoa lortzea."
+    ],
+    [
+      "NEGATIBOA",
+      "Zero baino txikiagoa den zenbakia."
+    ],
+    [
+      "NEUTROA",
+      "Eragiketa batean beste eragigaiaren balioa aldatzen ez duen elementua."
+    ],
+    [
+      "OINARRIA",
+      "Berreketan berretzaileak eragiten dion zenbakia edo adierazpena."
+    ],
+    [
+      "ORDENATUA",
+      "Puntu baten koordenatu bertikala."
+    ],
+    [
+      "ORDEZKAPENA",
+      "Ezezagunaren lekuan zenbakizko balio bat jartzea."
+    ],
+    [
+      "OSATUGABEA",
+      "Mailaren bati dagokion gaia falta zaion ekuazio edo polinomioari dagokiona."
+    ],
+    [
+      "OSATZEA",
+      "Bigarren mailako adierazpen bat karratu perfektu bihurtzeko gai egokia gehitzea."
+    ],
+    [
+      "OSOA",
+      "Maila guztietako gaiak dituen polinomioari edo ekuazioari dagokiona, testuinguru honetan."
+    ],
+    [
+      "PARABOLA",
+      "Bigarren mailako polinomio baten grafikoa."
+    ],
+    [
+      "PARAMETROA",
+      "Adierazpen edo funtzio familia bateko kide bat zehazten duen balioa."
+    ],
+    [
+      "PARENTESIA",
+      "Adierazpen bateko eragiketak multzokatzeko ikurra."
+    ],
+    [
+      "PERFEKTUA",
+      "Binomio baten karratu gisa idatz daitekeen trinomioari dagokiona."
+    ],
+    [
+      "PERIMETROA",
+      "Irudi lau baten mugaren luzera."
+    ],
+    [
+      "POLINOMIOA",
+      "Monomioen batura finitu gisa adieraz daitekeen adierazpena."
+    ],
+    [
+      "POSITIBOA",
+      "Zero baino handiagoa den zenbakia."
+    ],
+    [
+      "PREZIOA",
+      "Ondasun edo zerbitzu batengatik ordaindu beharreko dirua."
+    ],
+    [
+      "PROBLEMA",
+      "Datuak erabiliz eta arrazoituz ebatzi beharreko galdera."
+    ],
+    [
+      "PUNTUA",
+      "Planoan kokapen zehatza adierazten duen objektua."
+    ],
+    [
+      "SIMETRIA",
+      "Parabolaren bi aldeak ispilu-irudiak izateko propietatea."
+    ],
+    [
+      "SINBOLOA",
+      "Objektu edo eragiketa matematiko bat adierazten duen ikurra."
+    ],
+    [
+      "SINPLEA",
+      "Biderkatzaile gisa behin agertzen den erroari dagokiona."
+    ],
+    [
+      "SINPLIFIKAZIOA",
+      "Adierazpena forma baliokide errazago batera eramatea."
+    ],
+    [
+      "SOLUZIOA",
+      "Ekuazioko ezezagunaren ordez jarrita berdintza egiazko bihurtzen duen balioa."
+    ],
+    [
+      "TRINOMIOA",
+      "Sinplifikatu ondoren hiru gai ez-nulu dituen polinomioa."
+    ],
+    [
+      "TRUKAKORTASUNA",
+      "Eragigaien ordena aldatuta emaitza bera mantentzeko propietatea."
+    ],
+    [
+      "ZATIDURA",
+      "Zatiketa baten emaitza."
+    ],
+    [
+      "ZATIGARRIA",
+      "Beste zenbaki ez-nulu batez hondarrik gabe zatitu daitekeen zenbakia."
+    ],
+    [
+      "ZATIKETA",
+      "Ezezaguna bakantzeko bi atalei zatitzaile ez-nulu bera aplika dakiekeen eragiketa."
+    ],
+    [
+      "ZATIKIA",
+      "Zenbakitzailearen eta izendatzaile ez-nuluaren zatidura adierazteko modua."
+    ],
+    [
+      "ZATIKIZUNA",
+      "Zatiketan zatitu beharreko adierazpena."
+    ],
+    [
+      "ZATITZAILEA",
+      "Zatikizuna zatitzeko erabiltzen den adierazpen ez-nulua."
+    ],
+    [
+      "ZEINUA",
+      "Kantitate baten positibotasuna edo negatibotasuna adierazten duen ikurra."
+    ],
+    [
+      "ZENBAKITZAILEA",
+      "Zatikiaren marraren gaineko adierazpena."
+    ],
+    [
+      "ZEROA",
+      "Positiboa eta negatiboa ez den zenbakia; batuketaren elementu neutroa."
+    ]
+  ]
+}
