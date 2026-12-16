@@ -120,6 +120,24 @@
       "title": "FUNTZIO LINEALAK ETA KOADRATIKOAK",
       "count": 144,
       "file": "MA10.json"
+    },
+    {
+      "code": "MA11",
+      "title": "GEOMETRIA LAUAREN ELEMENTUAK",
+      "count": 101,
+      "file": "MA11.json"
+    },
+    {
+      "code": "MA12",
+      "title": "IRUDIAK ESPAZIOAN",
+      "count": 104,
+      "file": "MA12.json"
+    },
+    {
+      "code": "MA13",
+      "title": "MUGIMENDUAK PLANOAN. FRISOAK ETA MOSAIKOAK",
+      "count": 90,
+      "file": "MA13.json"
     }
   ]
 }
