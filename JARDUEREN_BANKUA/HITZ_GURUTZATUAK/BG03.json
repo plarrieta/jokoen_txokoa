@@ -1,0 +1,438 @@
+{
+  "unitCode": "BG03",
+  "unitTitle": "NUTRIZIOA I: DIGESTIO-APARATUA ETA ARNAS APARATUA",
+  "rows": [
+    [
+      "AHOA",
+      "Elikagaiak sartzen eta digestioa hasten den barrunbea."
+    ],
+    [
+      "AIREA",
+      "Oxigenoa eta nitrogenoa nagusi dituen gas-nahastea."
+    ],
+    [
+      "AIREZTAPENA",
+      "Airea biriketara sartu eta biriketatik ateratzeko prozesua."
+    ],
+    [
+      "ALBEOLOA",
+      "Birikan airearen eta odolaren arteko gas-trukea gertatzen den zakutxoa."
+    ],
+    [
+      "AMILASA",
+      "Almidoia degradatzen laguntzen duen entzima."
+    ],
+    [
+      "APARATUA",
+      "Funtzio komun bat betetzeko elkarlanean aritzen diren organo desberdinen multzoa."
+    ],
+    [
+      "APENDIZEA",
+      "Zekumari lotutako hodi-formako egitura txikia."
+    ],
+    [
+      "APENDIZITISA",
+      "Apendizearen hantura."
+    ],
+    [
+      "ARNASBEHERA",
+      "Airea biriketatik ateratzeko arnasketaren fasea."
+    ],
+    [
+      "ARNASGORA",
+      "Airea biriketara sartzeko arnasketaren fasea."
+    ],
+    [
+      "ARNASKETA",
+      "Zelulek mantenugaien energia erabilgarri bihurtzeko egiten duten prozesua, zelula-mailan."
+    ],
+    [
+      "ASMA",
+      "Arnasbideen hantura eta estutze aldakorra eragiten dituen gaixotasuna."
+    ],
+    [
+      "ATP",
+      "Zeluletan energia transferitzeko funtsezko molekula."
+    ],
+    [
+      "BEHAZUNA",
+      "Gantzen emultsioa errazten duen gibeleko jariakina."
+    ],
+    [
+      "BEHERAKOA",
+      "Gorotz likidoak edo oso bigunak maiz kanporatzea."
+    ],
+    [
+      "BIKARBONATOA",
+      "Duodenoan urdaileko azidotasuna neutralizatzen laguntzen duen ioia."
+    ],
+    [
+      "BILOA",
+      "Heste meharraren azalera handitzen duen hatz-formako egitura."
+    ],
+    [
+      "BIRIKA",
+      "Arnas aparatuko gas-trukeko organoa."
+    ],
+    [
+      "BRONKIOA",
+      "Trakeatik biriketara airea eramaten duen adarra."
+    ],
+    [
+      "BRONKIOLOA",
+      "Biriketako bronkioen adar txikia."
+    ],
+    [
+      "BRONKITISA",
+      "Bronkioen hantura."
+    ],
+    [
+      "DENTINA",
+      "Hortzaren esmaltearen azpiko ehun mineralizatua."
+    ],
+    [
+      "DIAFRAGMA",
+      "Toraxa eta abdomena bereizten dituen arnasketako muskulu nagusia."
+    ],
+    [
+      "DIFUSIOA",
+      "Partikulen mugimenduaren ondorioz kontzentrazio-aldeak txikitzeko prozesua."
+    ],
+    [
+      "DIGESTIOA",
+      "Elikagaiak substantzia xurgagarri bihurtzeko prozesua."
+    ],
+    [
+      "DUODENOA",
+      "Heste meharraren lehen zatia."
+    ],
+    [
+      "EBAKORTZA",
+      "Elikagaia ebakitzeko egokitutako aurrealdeko hortza."
+    ],
+    [
+      "EHUNA",
+      "Funtzio komun bat betetzen duten zelulen eta haien matrizearen multzoa."
+    ],
+    [
+      "EMULTSIOA",
+      "Gantzak tanta txikitan barreiatzen dituen nahastea."
+    ],
+    [
+      "ENERGIA",
+      "Zelulen jarduerak eta bizi-funtzioak ahalbidetzen dituen magnitude fisikoa."
+    ],
+    [
+      "ENFISEMA",
+      "Albeoloen paretak narriatzen dituen biriketako gaixotasuna."
+    ],
+    [
+      "ENTZIMA",
+      "Erreakzio biokimikoak katalizatzen dituen molekula biologikoa."
+    ],
+    [
+      "EPIGLOTISA",
+      "Irenstean laringearen sarrera estaltzen laguntzen duen egitura."
+    ],
+    [
+      "ERREFLUXUA",
+      "Urdaileko edukia hestegorrira itzultzea."
+    ],
+    [
+      "ESMALTEA",
+      "Hortzaren koroa babesten duen geruza gogorra."
+    ],
+    [
+      "ESPIROMETRIA",
+      "Biriketako aire-bolumenak eta fluxuak aztertzeko proba."
+    ],
+    [
+      "ESPIROMETROA",
+      "Arnas-bolumenak edo fluxuak neurtzeko tresna."
+    ],
+    [
+      "EZTULA",
+      "Arnasbideak garbitzen laguntzen duen erantzun erreflexua."
+    ],
+    [
+      "FARINGEA",
+      "Ahoa eta sudur-barrunbea digestio- eta arnas-hodiekin lotzen dituen egitura."
+    ],
+    [
+      "GAIXOTASUNA",
+      "Organismoaren ohiko funtzionamendua aldatzen duen egoera."
+    ],
+    [
+      "GASTRITISA",
+      "Urdaileko mukosaren hantura."
+    ],
+    [
+      "GIBELA",
+      "Behazuna ekoizten duen organoa."
+    ],
+    [
+      "GLUKOSA",
+      "Zelulen energia-metabolismoan funtsezkoa den azukre sinplea."
+    ],
+    [
+      "GOROTZA",
+      "Digestio-aparatuak kanporatzen duen hondakin solidoa."
+    ],
+    [
+      "GURUINA",
+      "Substantziak ekoizten eta jariatzen dituen organoa edo zelula multzoa."
+    ],
+    [
+      "HAGINA",
+      "Elikagaia birrintzeko egokitutako hortza."
+    ],
+    [
+      "HEMOGLOBINA",
+      "Odolean oxigenoa lotu eta garraiatzen duen proteina."
+    ],
+    [
+      "HESTEA",
+      "Digestioa, xurgapena eta hondakinen garraioa egiten dituen hodia."
+    ],
+    [
+      "HESTEGORRIA",
+      "Elikagaia faringetik urdailera eramaten duen hodia."
+    ],
+    [
+      "HIPOXIA",
+      "Ehunetan oxigeno-ekarpen eskasa izatea."
+    ],
+    [
+      "HONDAKINA",
+      "Metabolismoaren ondorioz sortzen den eta kanporatu beharreko substantzia."
+    ],
+    [
+      "HORMONA",
+      "Zelula edo organo jakinen jarduera erregulatzen duen mezulari kimikoa."
+    ],
+    [
+      "HORTZA",
+      "Elikagaiak ebaki, urratu edo birrintzeko egitura gogorra."
+    ],
+    [
+      "IDORRERIA",
+      "Gorotzak kanporatzeko zailtasuna edo maiztasun txikia."
+    ],
+    [
+      "ILEONA",
+      "Heste meharraren azken zatia."
+    ],
+    [
+      "IRENSTEA",
+      "Elikagaiak ahotik digestio-hodira sartzeko ekintza."
+    ],
+    [
+      "JARIAKETA",
+      "Zelulek edo guruinek substantzia bat askatzeko prozesua."
+    ],
+    [
+      "JEJUNOA",
+      "Heste meharraren erdiko zatia."
+    ],
+    [
+      "KAPILARRA",
+      "Mantenugaien eta gasen trukea ahalbidetzen duen odol-hodi txikia."
+    ],
+    [
+      "KIMOA",
+      "Urdailean elikagaiak eta jariakin gastrikoa nahastean sortutako masa erdilikidoa."
+    ],
+    [
+      "KOLONA",
+      "Heste lodiaren zati nagusia."
+    ],
+    [
+      "LARINGEA",
+      "Faringea eta trakea lotzen dituen egitura, ahotsa sortzen laguntzen duena."
+    ],
+    [
+      "LETAGINA",
+      "Elikagaia urratzeko egokitutako hortza."
+    ],
+    [
+      "LINFA",
+      "Gantz batzuk hesteetatik garraiatzen laguntzen duen likidoa."
+    ],
+    [
+      "LIPASA",
+      "Lipidoak degradatzen dituen entzima."
+    ],
+    [
+      "LIPIDOA",
+      "Uretan oro har disolbatzen ez den biomolekula mota."
+    ],
+    [
+      "LISTUA",
+      "Ahoa hezetzen eta digestioa hasten laguntzen duen jariakina."
+    ],
+    [
+      "MANTENUGAIA",
+      "Organismoak funtzionatzeko erabiltzen duen elikagaien osagaia."
+    ],
+    [
+      "MASTIKAZIOA",
+      "Hortzek elikagaiak zatitzeko egiten duten ekintza."
+    ],
+    [
+      "METABOLISMOA",
+      "Zeluletan gertatzen diren erreakzio kimiko guztien multzoa."
+    ],
+    [
+      "MIHIA",
+      "Elikagaiak nahasi, dastatu eta irensten laguntzen duen organoa."
+    ],
+    [
+      "MIKROBILOA",
+      "Hesteetako zelulen xurgatze-azalera handitzen duen egitura mikroskopikoa."
+    ],
+    [
+      "MIKROBIOTA",
+      "Gorputzeko ingurune batean bizi diren mikroorganismoen multzoa."
+    ],
+    [
+      "MINTZA",
+      "Zelula edo konpartimentu biologiko bat mugatzen duen egitura."
+    ],
+    [
+      "MUKIA",
+      "Arnasbideetako partikulak harrapatzen eta gainazala hezetzen laguntzen duen jariakina."
+    ],
+    [
+      "NIKOTINA",
+      "Tabakoan dagoen mendekotasuna eragin dezakeen substantzia."
+    ],
+    [
+      "NITROGENOA",
+      "Airearen osagai nagusia den gasa."
+    ],
+    [
+      "NUTRIZIOA",
+      "Organismoak materia eta energia eskuratzeko eta erabiltzeko egiten dituen prozesuen multzoa."
+    ],
+    [
+      "ODOLA",
+      "Substantziak garraiatzen eta gorputzaren defentsan laguntzen duen ehun likidoa."
+    ],
+    [
+      "ONDESTEA",
+      "Gorotzak kanporatu aurretik biltzen dituen heste lodiaren azken zatia."
+    ],
+    [
+      "ORGANISMOA",
+      "Bizi-funtzioak betetzen dituen izaki biziduna."
+    ],
+    [
+      "ORGANOA",
+      "Funtzio jakin bat betetzen duten hainbat ehunez osatutako egitura."
+    ],
+    [
+      "OSASUNA",
+      "Ongizate fisiko, mental eta sozialarekin lotutako egoera."
+    ],
+    [
+      "OXIGENOA",
+      "Arnasketa zelular aerobikoan erabiltzen den elementua."
+    ],
+    [
+      "PANKREA",
+      "Digestio-entzimak eta hormonak ekoizten dituen guruina."
+    ],
+    [
+      "PEPSINA",
+      "Urdailean proteinak degradatzen dituen entzima."
+    ],
+    [
+      "PERISTALTISMOA",
+      "Digestio-hodiko uzkurdura koordinatuen bidez edukia aurrera eramatea."
+    ],
+    [
+      "PILOROA",
+      "Urdaileko edukia duodenora igarotzea erregulatzen duen egitura."
+    ],
+    [
+      "PLEURA",
+      "Biriken eta toraxaren barneko gainazalaren mintza."
+    ],
+    [
+      "PNEUMONIA",
+      "Biriketako ehunaren infekzioa."
+    ],
+    [
+      "PROTEASA",
+      "Proteinak edo peptidoak degradatzen dituen entzima."
+    ],
+    [
+      "PROTEINA",
+      "Aminoazidoen kateez osatutako biomolekula."
+    ],
+    [
+      "PULPA",
+      "Hortzaren barruko nerbioak eta odol-hodiak dituen ehuna."
+    ],
+    [
+      "SAIHETSA",
+      "Toraxaren egitura osatzen duten hezurretako bakoitza."
+    ],
+    [
+      "SISTEMA",
+      "Funtzio komun bat betetzeko elkarlanean aritzen diren organoen multzoa."
+    ],
+    [
+      "SUDURRA",
+      "Airea sartzen, berotzen eta iragazten laguntzen duen organoa."
+    ],
+    [
+      "TABAKOA",
+      "Arnas-aparatua kaltetu dezakeen landare-jatorriko produktua."
+    ],
+    [
+      "TORAXA",
+      "Birikak eta bihotza dituen gorputz-barrunbea."
+    ],
+    [
+      "TRAKEA",
+      "Airea laringetik bronkioetara eramaten duen hodia."
+    ],
+    [
+      "TRIPSINA",
+      "Heste meharrean proteinak degradatzen dituen entzima."
+    ],
+    [
+      "ULTZERA",
+      "Digestio-hodiko mukosan sortutako lesio sakona."
+    ],
+    [
+      "URA",
+      "H2O formulako substantzia, organismoaren osagai nagusietakoa."
+    ],
+    [
+      "URDAILA",
+      "Elikagaiak nahasi eta digestio kimikoan parte hartzen duen organoa."
+    ],
+    [
+      "UZKIA",
+      "Gorotzak kanporatzeko irekidura."
+    ],
+    [
+      "XURGAPENA",
+      "Digestioan lortutako mantenugaiak odolera edo linfara igarotzea."
+    ],
+    [
+      "ZEKUA",
+      "Heste lodiaren hasierako zatia."
+    ],
+    [
+      "ZELULA",
+      "Izaki bizidunen oinarrizko egitura eta funtzio-unitatea."
+    ],
+    [
+      "ZILIOA",
+      "Arnasbideetako mukia mugiarazten laguntzen duen zelula-egitura."
+    ]
+  ]
+}
