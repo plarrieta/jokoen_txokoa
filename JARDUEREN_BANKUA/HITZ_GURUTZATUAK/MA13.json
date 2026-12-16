@@ -64,7 +64,7 @@
     ],
     [
       "DESPLAZAMENDUA",
-      "Puntu baten hasierako kokapenetik amaierakora egindako lekualdaketa."
+      "Puntu baten hasierako kokapenetik amaierakora doan bektorea."
     ],
     [
       "DIAGONALA",
@@ -100,7 +100,7 @@
     ],
     [
       "ERREGULARRA",
-      "Poligono erregular mota bakarrarekin osatutako mosaikoaren ezaugarria."
+      "Poligono erregular kongruenteen mota bakar batez osatutako mosaikoari dagokiona, erpin guztietan antolaketa bera duenean."
     ],
     [
       "ERREPIKAPENA",
@@ -156,7 +156,7 @@
     ],
     [
       "HOMOTEZIA",
-      "Zentro finko batetik distantzia guztiak faktore beraz biderkatzen dituen transformazioa."
+      "Zentro finko batekiko puntu bakoitzaren posizio-bektorea faktore ez-nulu beraz biderkatzen duen transformazioa."
     ],
     [
       "IRREGULARRA",
@@ -168,7 +168,7 @@
     ],
     [
       "ISLAPENA",
-      "Zuzen baten beste aldean ispilu-irudia sortzen duen transformazioa."
+      "Puntu bakoitza simetria-ardatzaren beste aldean distantzia berera eramaten duen transformazioa; ardatzeko puntuak finko geratzen dira."
     ],
     [
       "ISOMETRIA",
@@ -224,7 +224,7 @@
     ],
     [
       "MUGIMENDUA",
-      "Irudi geometriko baten puntuen kokapena aldatzen duen transformazioa."
+      "Irudi geometriko baten puntuen arteko distantziak mantentzen dituen transformazioa."
     ],
     [
       "MUTURRA",
@@ -272,7 +272,7 @@
     ],
     [
       "PERIODOA",
-      "Friso batean motiboa errepikatzeko behar den desplazamendu erregularra."
+      "Frisoaren eredua bere buruarekin bat etorrarazten duen translazioaren luzera positibo txikiena."
     ],
     [
       "PERPENDIKULARRA",
