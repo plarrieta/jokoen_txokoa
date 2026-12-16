@@ -68,7 +68,7 @@
     ],
     [
       "BIELA",
-      "Biradera eta beste pieza mugikor bat artikulazioen bidez lotzen dituen barra."
+      "Bi pieza mugikor artikulazioen bidez lotzen dituen barra; biradera eta pistoia lotzeko erabil daiteke."
     ],
     [
       "BIRA",
@@ -76,7 +76,7 @@
     ],
     [
       "BIRABARKIA",
-      "Pistoi eta bielen joan-etorriko mugimendua biraketa bihur dezakeen ardatza."
+      "Biradera bat edo gehiago dituen ardatza, pistoi eta bielen joan-etorriko mugimendua biraketa bihur dezakeena."
     ],
     [
       "BIRADERA",
@@ -96,7 +96,7 @@
     ],
     [
       "CARDAN",
-      "Angelu bat osatzen duten ardatzen artean biraketa transmititzen duen giltzadura mota."
+      "Angelu bat osatzen duten bi ardatzen artean biraketa transmititzeko erabiltzen den giltzadura mota."
     ],
     [
       "DESPLAZAMENDUA",
@@ -160,7 +160,7 @@
     ],
     [
       "ESPEKA",
-      "Bere profilaren bidez jarraitzaile baten mugimendua gidatzen duen pieza birakaria."
+      "Bere profil bereziaren bidez jarraitzaile baten mugimendua gidatzen duen pieza, sarritan birakaria."
     ],
     [
       "ESZENTRIKOA",
@@ -280,7 +280,7 @@
     ],
     [
       "KREMAILERA",
-      "Hortzak dituen barra zuzena, pinoiaren biraketa mugimendu lineal bihur dezakeena."
+      "Hortzdun barra zuzena, pinoiarekin engranatuz biraketa mugimendu lineal bihur dezakeena edo alderantziz."
     ],
     [
       "LANA",
@@ -416,7 +416,7 @@
     ],
     [
       "TOLERANTZIA",
-      "Pieza baten neurrian baimendutako desbideratzea."
+      "Pieza baten neurriarentzat onartutako balio handienaren eta txikienaren arteko diferentzia."
     ],
     [
       "TORLOJUA",
