@@ -1,0 +1,422 @@
+{
+  "unitCode": "BG02",
+  "unitTitle": "GIZA ELIKADURA",
+  "rows": [
+    [
+      "AFARIA",
+      "Arratsalde edo gauean hartzen den otordua."
+    ],
+    [
+      "ALERGENOA",
+      "Pertsona sentikor batean erreakzio alergikoa eragin dezakeen substantzia."
+    ],
+    [
+      "ALERGIA",
+      "Immunitate-sistemak substantzia jakin baten aurrean ematen duen erantzun desegokia."
+    ],
+    [
+      "ALMIDOIA",
+      "Landareen energia-erreserbako polisakaridoa."
+    ],
+    [
+      "AMINOAZIDOA",
+      "Proteinak osatzen dituzten unitateetako bakoitza."
+    ],
+    [
+      "ANEMIA",
+      "Hemoglobina maila behar baino txikiagoa den egoera."
+    ],
+    [
+      "ARNASKETA",
+      "Zelulek mantenugaien energia erabilgarri bihurtzeko egiten duten prozesua, zelula-mailan."
+    ],
+    [
+      "ARRAINA",
+      "Proteinen eta zenbait gantz-azidoren iturri den uretako animalia."
+    ],
+    [
+      "ARRAUTZA",
+      "Proteinak, lipidoak eta beste mantenugai batzuk dituen elikagaia."
+    ],
+    [
+      "ASEGABEA",
+      "Karbono-katean lotura bikoitz bat edo gehiago dituen gantz-azidoari dagokiona."
+    ],
+    [
+      "ATP",
+      "Zeluletan energia transferitzeko funtsezko molekula."
+    ],
+    [
+      "AZUKREA",
+      "Karbohidrato sinple edo disakarido baten eguneroko izena."
+    ],
+    [
+      "BAKTERIOA",
+      "Nukleo mugaturik gabeko mikroorganismo zelulabakarra."
+    ],
+    [
+      "BARAZKIA",
+      "Landare-jatorriko elikagai jangarria."
+    ],
+    [
+      "BAZKARIA",
+      "Eguerdi inguruan hartzen den otordua."
+    ],
+    [
+      "BITAMINA",
+      "Kantitate txikitan beharrezkoa den konposatu organikoa."
+    ],
+    [
+      "BURDINA",
+      "Hemoglobinaren osagaia den elementu minerala."
+    ],
+    [
+      "DESHIDRATAZIOA",
+      "Gorputzak behar baino ur gehiago galtzen duen egoera."
+    ],
+    [
+      "DESNUTRIZIOA",
+      "Energia edo mantenugai nahikorik ez jasotzearen ondoriozko egoera."
+    ],
+    [
+      "DIETA",
+      "Pertsona batek ohikotasunez hartzen dituen elikagaien multzoa."
+    ],
+    [
+      "DISAKARIDOA",
+      "Bi monosakarido lotuz osatutako azukrea."
+    ],
+    [
+      "ELIKADURA",
+      "Elikagaiak hautatu, prestatu eta hartzeko prozesua."
+    ],
+    [
+      "ELIKAGAIA",
+      "Organismoari mantenugaiak ematen dizkion produktua."
+    ],
+    [
+      "ENERGIA",
+      "Zelulen jarduerak eta bizi-funtzioak ahalbidetzen dituen magnitude fisikoa."
+    ],
+    [
+      "ENTZIMA",
+      "Erreakzio biokimikoak katalizatzen dituen molekula biologikoa."
+    ],
+    [
+      "ESENTZIALA",
+      "Gorputzak behar adina sintetizatu ezin duen eta dietatik lortu behar duen mantenugaiari dagokiona."
+    ],
+    [
+      "ESNEA",
+      "Proteinak, laktosa eta kaltzioa dituen ugaztunen jariakina."
+    ],
+    [
+      "ESTERILIZAZIOA",
+      "Mikroorganismo bideragarriak ezabatzeko tratamendua."
+    ],
+    [
+      "ETIKETA",
+      "Elikagaiaren osaera eta bestelako informazioa adierazten duen marka."
+    ],
+    [
+      "FOSFOROA",
+      "Hezurren eta ATP molekularen osagai den elementua."
+    ],
+    [
+      "FRUKTOSA",
+      "Frutetan eta eztian aurki daitekeen monosakaridoa."
+    ],
+    [
+      "FRUTA",
+      "Landareen fruitu jangarria."
+    ],
+    [
+      "GAIXOTASUNA",
+      "Organismoaren ohiko funtzionamendua aldatzen duen egoera."
+    ],
+    [
+      "GALAKTOSA",
+      "Laktosaren osagaietako monosakaridoa."
+    ],
+    [
+      "GANTZA",
+      "Energia-erreserba gisa erabiltzen den lipido mota."
+    ],
+    [
+      "GASTUA",
+      "Organismoak denbora-tarte batean erabiltzen duen energia kopurua."
+    ],
+    [
+      "GATZA",
+      "Sodio kloruroa, elikagaiak ontzeko erabiltzen den substantzia."
+    ],
+    [
+      "GAZTA",
+      "Esnearen osagaiak koagulatuz eta prozesatuz lortutako elikagaia."
+    ],
+    [
+      "GEHIGARRIA",
+      "Elikagaiari helburu teknologiko jakin batez gehitzen zaion substantzia."
+    ],
+    [
+      "GLIKOGENOA",
+      "Animaliek glukosa biltegiratzeko erabiltzen duten polisakaridoa."
+    ],
+    [
+      "GLIZEROLA",
+      "Triglizeridoen egituran parte hartzen duen alkohola."
+    ],
+    [
+      "GLUKOSA",
+      "Zelulen energia-metabolismoan funtsezkoa den azukre sinplea."
+    ],
+    [
+      "GLUTENA",
+      "Garian eta beste zereal batzuetan dagoen proteina multzoa."
+    ],
+    [
+      "GLUZIDOA",
+      "Energia-iturri gisa erabil daitekeen karbohidrato motako biomolekula."
+    ],
+    [
+      "GOSARIA",
+      "Goizean hartzen den otordua."
+    ],
+    [
+      "HARAGIA",
+      "Animalien ehun jangarria, proteinen iturria."
+    ],
+    [
+      "HARTZIDURA",
+      "Mikroorganismoek elikagaiaren osagaiak eraldatzeko prozesua."
+    ],
+    [
+      "HIDRATAZIOA",
+      "Gorputzak behar duen ur-egoera egokia mantentzea."
+    ],
+    [
+      "HIGIENEA",
+      "Elikagaiak segurtasunez manipulatzeko garbitasun-neurrien multzoa."
+    ],
+    [
+      "HOMEOSTASIA",
+      "Organismoak barne-inguruneko baldintzak muga egokietan mantentzeko gaitasuna."
+    ],
+    [
+      "HONDAKINA",
+      "Metabolismoaren ondorioz sortzen den eta kanporatu beharreko substantzia."
+    ],
+    [
+      "HOZTEA",
+      "Tenperatura jaitsiz elikagaien hondatzea moteltzea."
+    ],
+    [
+      "INTOLERANTZIA",
+      "Elikagai baten osagairen bat behar bezala prozesatzeko zailtasuna."
+    ],
+    [
+      "INTXAURRA",
+      "Gantz asegabeak eta beste mantenugai batzuk dituen fruitu lehorra."
+    ],
+    [
+      "IODOA",
+      "Tiroide-hormonak sintetizatzeko beharrezkoa den elementua."
+    ],
+    [
+      "IRAUNGIPENA",
+      "Elikagai bat segurtasunez kontsumitzeko ezarritako epearen amaiera."
+    ],
+    [
+      "IZOZTEA",
+      "Elikagaien ura solidotzea, kontserbazioa luzatzeko."
+    ],
+    [
+      "JOGURTA",
+      "Esnearen bakterio-hartziduratik lortutako elikagaia."
+    ],
+    [
+      "KALORIA",
+      "Elikagaien energia adierazteko erabil daitekeen unitatea."
+    ],
+    [
+      "KALTZIOA",
+      "Hezurretan, muskuluen uzkurduran eta zelula-seinaleetan garrantzitsua den elementua."
+    ],
+    [
+      "KARBOHIDRATOA",
+      "Azukreak eta polisakaridoak biltzen dituen biomolekula-familia."
+    ],
+    [
+      "KILOJOULEA",
+      "Mila jouleren baliokidea den energia-unitatea."
+    ],
+    [
+      "KILOKALORIA",
+      "Mila kaloriaren baliokidea den energia-unitatea."
+    ],
+    [
+      "KOLESTEROLA",
+      "Zelula-mintzen eta hormona batzuen aitzindari den lipidoa."
+    ],
+    [
+      "KOLORAGARRIA",
+      "Elikagaiari kolorea emateko erabiltzen den gehigarria."
+    ],
+    [
+      "KONTSERBAZIOA",
+      "Elikagaiak hondatzea moteltzeko erabiltzen diren prozesuen multzoa."
+    ],
+    [
+      "KUTSADURA",
+      "Elikagaietan agente biologiko, kimiko edo fisiko kaltegarriak egotea."
+    ],
+    [
+      "LAKTOSA",
+      "Esnean dagoen glukosaz eta galaktosaz osatutako disakaridoa."
+    ],
+    [
+      "LEGAMIA",
+      "Elikagaien hartziduran parte har dezakeen onddo zelulabakarra."
+    ],
+    [
+      "LEHORTZEA",
+      "Elikagaiaren ur-edukia murriztuz kontserbatzea."
+    ],
+    [
+      "LEKALEA",
+      "Lekadun landareen hazi jangarria."
+    ],
+    [
+      "LIPIDOA",
+      "Uretan oro har disolbatzen ez den biomolekula mota."
+    ],
+    [
+      "MAGNESIOA",
+      "Entzima askoren eta muskuluen funtzionamenduan parte hartzen duen elementua."
+    ],
+    [
+      "MALNUTRIZIOA",
+      "Mantenugaien edo energiaren ekarpen desegokiaren ondoriozko egoera."
+    ],
+    [
+      "MALTOSA",
+      "Bi glukosa molekulaz osatutako disakaridoa."
+    ],
+    [
+      "MANTENUGAIA",
+      "Organismoak funtzionatzeko erabiltzen duen elikagaien osagaia."
+    ],
+    [
+      "METABOLISMOA",
+      "Zeluletan gertatzen diren erreakzio kimiko guztien multzoa."
+    ],
+    [
+      "MIKROORGANISMOA",
+      "Mikroskopioz behatu ohi den organismoa."
+    ],
+    [
+      "MINERALA",
+      "Organismoak behar duen jatorri ez-organikoko osagaia."
+    ],
+    [
+      "MONOSAKARIDOA",
+      "Unitate bakarreko azukrea."
+    ],
+    [
+      "NUTRIZIOA",
+      "Organismoak materia eta energia eskuratzeko eta erabiltzeko egiten dituen prozesuen multzoa."
+    ],
+    [
+      "OGIA",
+      "Irinarekin eta urarekin egindako elikagaia."
+    ],
+    [
+      "OLIOA",
+      "Giro-tenperaturan likidoa izan ohi den gantz mota."
+    ],
+    [
+      "OREKA",
+      "Energia-sarreren eta energia-gastuaren arteko erlazio egokia."
+    ],
+    [
+      "ORGANISMOA",
+      "Bizi-funtzioak betetzen dituen izaki biziduna."
+    ],
+    [
+      "OSAGAIA",
+      "Elikagai bat prestatzeko erabiltzen den substantzia edo produktua."
+    ],
+    [
+      "OSASUNA",
+      "Ongizate fisiko, mental eta sozialarekin lotutako egoera."
+    ],
+    [
+      "OTORDUA",
+      "Elikagaiak une jakin batean hartzeko jarduera."
+    ],
+    [
+      "OXIGENOA",
+      "Arnasketa zelular aerobikoan erabiltzen den elementua."
+    ],
+    [
+      "PASTEURIZAZIOA",
+      "Elikagaietako mikroorganismo patogenoak murrizteko bero-tratamendua."
+    ],
+    [
+      "POLISAKARIDOA",
+      "Monosakarido ugariz osatutako karbohidratoa."
+    ],
+    [
+      "POTASIOA",
+      "Zelulen funtzionamenduan eta muskuluen jardueran garrantzitsua den elementua."
+    ],
+    [
+      "PROTEINA",
+      "Aminoazidoen kateez osatutako biomolekula."
+    ],
+    [
+      "SAKAROSA",
+      "Glukosaz eta fruktosaz osatutako disakaridoa."
+    ],
+    [
+      "SALMONELLA",
+      "Elikagai kutsatuen bidez infekzioak eragin ditzakeen bakterio-generoa."
+    ],
+    [
+      "SATURATUA",
+      "Karbono-katean lotura bikoitzik ez duen gantz-azidoari dagokiona."
+    ],
+    [
+      "SODIOA",
+      "Likidoen orekan eta nerbio-bulkadetan parte hartzen duen elementua."
+    ],
+    [
+      "TRIGLIZERIDOA",
+      "Glizerol bati lotutako hiru gantz-azidoz osatutako lipidoa."
+    ],
+    [
+      "URA",
+      "H2O formulako substantzia, organismoaren osagai nagusietakoa."
+    ],
+    [
+      "ZELIAKIA",
+      "Glutenaren aurrean erantzun immunitarioa eragiten duen gaixotasuna."
+    ],
+    [
+      "ZELULA",
+      "Izaki bizidunen oinarrizko egitura eta funtzio-unitatea."
+    ],
+    [
+      "ZELULOSA",
+      "Landareen zelula-paretako polisakaridoa, elikadura-zuntzaren osagaia."
+    ],
+    [
+      "ZEREALA",
+      "Ale jangarriak ematen dituen gramineoen familiako landarea."
+    ],
+    [
+      "ZUNTZA",
+      "Digestio-entzimek guztiz degradatzen ez duten elikagaien osagai multzoa."
+    ]
+  ]
+}
