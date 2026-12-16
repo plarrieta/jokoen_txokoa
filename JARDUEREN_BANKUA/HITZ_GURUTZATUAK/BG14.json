@@ -1,0 +1,430 @@
+{
+  "unitCode": "BG14",
+  "unitTitle": "LURREKO EKOSISTEMAK",
+  "rows": [
+    [
+      "ABELTZAINTZA",
+      "Animaliak produktu edo zerbitzuak lortzeko haztea."
+    ],
+    [
+      "AFOTIKOA",
+      "Fotosintesirako argi nahikorik iristen ez den ur-eremuari dagokiona."
+    ],
+    [
+      "AINTZIRA",
+      "Lehorrez inguratutako ur-masa kontinentala."
+    ],
+    [
+      "ALGA",
+      "Nagusiki fotosintetikoa den eta benetako sustrai, zurtoin eta hostorik ez duen organismoa."
+    ],
+    [
+      "ALTITUDEA",
+      "Itsas mailarekiko puntu baten altuera."
+    ],
+    [
+      "ARANTZA",
+      "Landare batzuen defentsan edo ur-galera murrizten lagun dezakeen egitura zorrotza."
+    ],
+    [
+      "ARREZIFEA",
+      "Koralek edo beste organismo batzuek eratutako itsas egitura trinkoa."
+    ],
+    [
+      "ARTEA",
+      "Klima mediterraneoko basoetan ohikoa den hosto iraunkorreko zuhaitza."
+    ],
+    [
+      "ATLANTIKOA",
+      "Ozeano Atlantikoaren eraginpeko klima heze eta epelari dagokiona."
+    ],
+    [
+      "BASAMORTUA",
+      "Prezipitazio oso eskaseko eta landaredi urriko bioma."
+    ],
+    [
+      "BASOA",
+      "Zuhaitzak eta beste bizidun ugari dituen ekosistema."
+    ],
+    [
+      "BASOGINTZA",
+      "Basoen kudeaketa eta baliabideen erabilerarekin lotutako jarduera."
+    ],
+    [
+      "BELARDIA",
+      "Belar-landareak nagusi diren ekosistema."
+    ],
+    [
+      "BENTONIKOA",
+      "Ur-hondoarekin lotutako organismo edo habitatari dagokiona."
+    ],
+    [
+      "BENTOSA",
+      "Ur-hondoan edo haren gainean bizi diren organismoen multzoa."
+    ],
+    [
+      "BIODIBERTSITATE",
+      "Geneen, espezieen eta ekosistemen aniztasuna."
+    ],
+    [
+      "BIOMA",
+      "Klima eta landaredi nagusi antzekoak dituzten ekosistema multzo zabala."
+    ],
+    [
+      "BIOMASA",
+      "Eremu edo maila trofiko batean dagoen materia biologikoaren masa."
+    ],
+    [
+      "BIOSFERA",
+      "Lurreko bizidunen eta haiek bizi diren eremuen multzoa."
+    ],
+    [
+      "BIOTOPOA",
+      "Ekosistema bateko bizidunen ingurune fisikoa eta haren baldintzak."
+    ],
+    [
+      "BIOZENOSIA",
+      "Ekosistema bateko bizidunen komunitatea."
+    ],
+    [
+      "DEFORESTAZIOA",
+      "Baso-estaldura beste erabilera batzuetarako kentzea."
+    ],
+    [
+      "DESERTIFIKAZIOA",
+      "Eremu lehorretako lurren degradazioa."
+    ],
+    [
+      "EGOKITZAPENA",
+      "Ingurune jakin batean bizirik irauten eta ugaltzen laguntzen duen ezaugarria."
+    ],
+    [
+      "EKOIZLEA",
+      "Materia ez-organikotik materia organikoa sortzen duen organismoa."
+    ],
+    [
+      "EKOSISTEMA",
+      "Bizidunek, haien ingurune fisikoak eta bien arteko erlazioek osatutako sistema."
+    ],
+    [
+      "EKUATOREA",
+      "Lurra ipar eta hego hemisferioetan banatzen duen zirkulu maximoa."
+    ],
+    [
+      "ENDEMIKOA",
+      "Naturalki eremu geografiko mugatu batean soilik bizi den espezieari dagokiona."
+    ],
+    [
+      "EPIFITOA",
+      "Beste landare baten gainean hazten den eta normalean parasitoa ez den landarea."
+    ],
+    [
+      "ERORKORRA",
+      "Urtaro jakin batean hostoak galtzen dituen landareari dagokiona."
+    ],
+    [
+      "ERREKA",
+      "Tamaina txikiko ur-korronte naturala."
+    ],
+    [
+      "ERRESERBA",
+      "Natura babesteko edo baliabideak zaintzeko mugatutako eremua."
+    ],
+    [
+      "ESPEZIEA",
+      "Ezaugarri biologiko komunak dituzten organismoen oinarrizko sailkapen-unitatea."
+    ],
+    [
+      "ESTEPA",
+      "Klima nahiko lehorreko belar-landaredia nagusi den bioma."
+    ],
+    [
+      "ESTUARIOA",
+      "Ibaiaren bokalean ur geza eta gazia nahasten diren eremua."
+    ],
+    [
+      "FAUNA",
+      "Lurralde batean bizi diren animalien multzoa."
+    ],
+    [
+      "FITOPLANKTONA",
+      "Fotosintesia egiten duten plankton-organismoen multzoa."
+    ],
+    [
+      "FLORA",
+      "Lurralde bateko landare-espezieen multzoa."
+    ],
+    [
+      "FOTIKOA",
+      "Fotosintesirako argi nahikoa iristen den ur-eremuari dagokiona."
+    ],
+    [
+      "FOTOSINTESIA",
+      "Argiaren energia erabiliz materia organikoa sintetizatzeko prozesua."
+    ],
+    [
+      "GATZA",
+      "Uretako gazitasunean eragina duen konposatu ionikoa."
+    ],
+    [
+      "GAZITASUNA",
+      "Uretan disolbatutako gatzen kantitatearekin lotutako ezaugarria."
+    ],
+    [
+      "GOROLDIOA",
+      "Ingurune heze edo hotzetan haz daitekeen landare briofitoa."
+    ],
+    [
+      "HABITATA",
+      "Espezie bat bizi den ingurunea."
+    ],
+    [
+      "HARITZA",
+      "Quercus generoko zuhaitza, baso epeletan arrunta."
+    ],
+    [
+      "HARRAPARIA",
+      "Beste animalia batzuk harrapatu eta jaten dituen organismoa."
+    ],
+    [
+      "HEMISFERIOA",
+      "Ekuatoreak bereizten dituen Lurraren bi erdietako bakoitza."
+    ],
+    [
+      "HEZEGUNEA",
+      "Ura iraunkorki edo aldizka nagusi den ekosistema."
+    ],
+    [
+      "HEZETASUNA",
+      "Ingurunean dagoen ur-edukiarekin lotutako ezaugarria."
+    ],
+    [
+      "HIBERNAZIOA",
+      "Animalia batzuek neguan metabolismoa murriztuz igarotzen duten egoera."
+    ],
+    [
+      "HIRIA",
+      "Giza eraikuntzak eta jarduerak nagusi diren ingurune eraldatua."
+    ],
+    [
+      "IBAIA",
+      "Ibilgu batean zehar doan ur-korrontea."
+    ],
+    [
+      "INBADITZAILEA",
+      "Jatorrizkoa ez den eta ingurune berrian kalteak eragiten dituen espezieari dagokiona."
+    ],
+    [
+      "IRAUNKORRA",
+      "Urte osoan hosto-estaldura mantentzen duen landareari dagokiona, hostoei buruz."
+    ],
+    [
+      "ITSASOA",
+      "Ozeanoarekin lotutako ur gaziaren masa."
+    ],
+    [
+      "IZEIA",
+      "Abies generoko koniferoa."
+    ],
+    [
+      "KAKTUSA",
+      "Ur eskasiara egokitutako kaktazeoen familiako landarea."
+    ],
+    [
+      "KAMUFLAJEA",
+      "Organismoa ingurunearekin nahasten laguntzen duen ezaugarria."
+    ],
+    [
+      "KANTAURIARRA",
+      "Kantauri itsasertzeko klima heze eta epeleko eremuari dagokiona."
+    ],
+    [
+      "KLIMA",
+      "Lurralde bateko baldintza atmosferikoen epe luzeko ezaugarriak."
+    ],
+    [
+      "KOMUNITATEA",
+      "Eremu berean bizi eta elkarri eragiten dioten populazioen multzoa."
+    ],
+    [
+      "KONIFEROA",
+      "Haziak konoetan sortzen dituen landare gimnospermoen taldeko kidea."
+    ],
+    [
+      "KONTSERBAZIOA",
+      "Espezieak, habitatak eta ekosistemak babesteko jarduera."
+    ],
+    [
+      "KORALA",
+      "Knidarioen taldeko itsas animalia, batzuek arrezifeak eratzen dituztena."
+    ],
+    [
+      "KORRONTEA",
+      "Ur-masa baten mugimendu norabidetua."
+    ],
+    [
+      "KOSTALDEA",
+      "Lehorraren eta itsasoaren arteko eremua."
+    ],
+    [
+      "KUTSADURA",
+      "Ingurunean agente kaltegarriak sartzea."
+    ],
+    [
+      "LAKUA",
+      "Lehorrez inguratutako ur-masa handia."
+    ],
+    [
+      "LANDAREDIA",
+      "Lurralde batean hazten diren landareen multzoa."
+    ],
+    [
+      "LARREA",
+      "Belarrez estalitako eremua, askotan abereak bazkatzeko erabiltzen dena."
+    ],
+    [
+      "LATITUDEA",
+      "Ekuatoretik iparraldera edo hegoaldera neurtzen den distantzia angeluarra."
+    ],
+    [
+      "LEHENERATZEA",
+      "Ekosistema kaltetu baten funtzioak berreskuratzeko prozesua."
+    ],
+    [
+      "LIANA",
+      "Zuhaitz edo bestelako euskarriak erabiliz igotzen den landare zurezkoa."
+    ],
+    [
+      "LIKENA",
+      "Onddo baten eta alga edo zianobakterio baten arteko elkartze sinbiotikoa."
+    ],
+    [
+      "LURREKOA",
+      "Lehorrean garatzen den ekosistemari dagokiona."
+    ],
+    [
+      "MANGROBEA",
+      "Kostalde tropikaletako ur gazikara eta mareetara egokitutako zuhaitza edo zuhaixka."
+    ],
+    [
+      "MAREA",
+      "Itsas mailaren igoera eta jaitsiera periodikoa."
+    ],
+    [
+      "MEDITERRANEOA",
+      "Uda lehor eta beroekin eta negu leunagoekin lotutako klima mota."
+    ],
+    [
+      "MENDIA",
+      "Altitude handiko ekosistema desberdinak izan ditzakeen erliebe goratua."
+    ],
+    [
+      "MIGRAZIOA",
+      "Organismoek urtaro edo baldintza jakinen arabera eremuz aldatzea."
+    ],
+    [
+      "NEKAZARITZA",
+      "Laboreak hazteko eta elikagaiak ekoizteko jarduera."
+    ],
+    [
+      "NEKTONA",
+      "Ur-korronteen aurka modu aktiboan igeri egin dezaketen organismoen multzoa."
+    ],
+    [
+      "OIHANA",
+      "Landaredi oso trinkoa duen basoa, sarritan klima bero eta hezearekin lotua."
+    ],
+    [
+      "OZEANOA",
+      "Kontinenteen artean hedatzen den ur gaziaren masa zabala."
+    ],
+    [
+      "PADURA",
+      "Aldizka urak estaltzen duen kostaldeko eremu laua eta hezea."
+    ],
+    [
+      "PAGOA",
+      "Klima epel eta hezeko baso hostoerorkorretan ohikoa den zuhaitza."
+    ],
+    [
+      "PELAGIKOA",
+      "Ur-zutabeko ingurune irekiarekin lotutako bizidun edo eremuari dagokiona."
+    ],
+    [
+      "PERMAFROSTA",
+      "Gutxienez bi urtez jarraian izoztuta mantentzen den lurzorua."
+    ],
+    [
+      "PINUA",
+      "Pinus generoko koniferoa."
+    ],
+    [
+      "PLANKTONA",
+      "Ur-korronteek nagusiki garraiatzen dituzten organismoen multzoa."
+    ],
+    [
+      "POLARRA",
+      "Latitude handietako eta tenperatura oso baxuko klimari dagokiona."
+    ],
+    [
+      "POLOA",
+      "Lurraren biraketa-ardatzak gainazalarekin bat egiten duen puntuetako bakoitza."
+    ],
+    [
+      "POPULAZIOA",
+      "Eremu jakin batean bizi diren espezie bereko banakoen multzoa."
+    ],
+    [
+      "PREZIPITAZIOA",
+      "Atmosferatik lurrera erortzen den ur likido edo solidoa."
+    ],
+    [
+      "SABANA",
+      "Belardi zabalak eta zuhaitz sakabanatuak dituen bioma tropikala."
+    ],
+    [
+      "SAKONERA",
+      "Uraren gainazaletik beherako distantzia."
+    ],
+    [
+      "TAIGA",
+      "Latitude altuetako konifero-baso boreala."
+    ],
+    [
+      "TENPERATURA",
+      "Gorputz edo ingurune baten egoera termikoa adierazten duen magnitudea."
+    ],
+    [
+      "TROPIKALA",
+      "Tropikoen arteko eremu beroetan nagusi den klimari dagokiona."
+    ],
+    [
+      "TROPIKOA",
+      "Ekuatoretik 23,5 gradu ingurura dagoen paraleloetako bakoitza."
+    ],
+    [
+      "TUNDRA",
+      "Klima hotzeko bioma, zuhaitzik ia gabea eta landaredi baxukoa."
+    ],
+    [
+      "URETAKOA",
+      "Uretan bizi den organismo edo garatzen den ekosistemari dagokiona."
+    ],
+    [
+      "URTAROA",
+      "Urtean zehar klima-ezaugarri bereizgarriak dituen aldietako bat."
+    ],
+    [
+      "URTEGIA",
+      "Presa bidez ura metatzen den eremua."
+    ],
+    [
+      "XEROFILOA",
+      "Ur eskaseko inguruneetara egokitutako organismoari dagokiona."
+    ],
+    [
+      "ZOOPLANKTONA",
+      "Planktoneko organismo heterotrofoen multzoa."
+    ]
+  ]
+}
