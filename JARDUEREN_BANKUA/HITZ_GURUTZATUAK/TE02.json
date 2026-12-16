@@ -84,7 +84,7 @@
     ],
     [
       "EGONKORTASUNA",
-      "Egitura irauli edo lekuz aldatu gabe orekan mantentzeko gaitasuna."
+      "Egitura batek perturbazioen aurrean oreka-konfigurazioa mantendu edo berreskuratzeko duen gaitasuna."
     ],
     [
       "EGURRA",
@@ -116,7 +116,7 @@
     ],
     [
       "ESFORTZUA",
-      "Kanpoko kargen eraginez material baten barruan sortutako erantzun mekanikoa."
+      "Kanpoko kargen eraginez egitura-elementu batean sortzen den barneko indar edo momentu mota."
     ],
     [
       "ESKALA",
@@ -132,7 +132,7 @@
     ],
     [
       "FLEXIOA",
-      "Elementu bat tolesteko joera duen esfortzua."
+      "Indar edo momentuen eraginez egitura-elementu bat tolesten duen esfortzua."
     ],
     [
       "GANGA",
@@ -244,7 +244,7 @@
     ],
     [
       "MAKURDURA",
-      "Elementu bat okertzeko joera duen esfortzua."
+      "Flexioaren eraginez elementu zuzen batek forma kurbatua hartzea."
     ],
     [
       "MANTENTZEA",
@@ -328,7 +328,7 @@
     ],
     [
       "PRESIOA",
-      "Azalera-unitateko perpendikularki eragiten duen indarra."
+      "Gainazal baten gainean perpendikularki eragiten duen indarra azaleraz zatitzean lortzen den magnitudea."
     ],
     [
       "PROFILA",
@@ -356,7 +356,7 @@
     ],
     [
       "SOLDADURA",
-      "Materialen arteko lotura iraunkorra sortzeko prozesua."
+      "Materialak beroa, presioa edo biak erabiliz modu iraunkorrean lotzeko prozesua."
     ],
     [
       "TENAZITATEA",
