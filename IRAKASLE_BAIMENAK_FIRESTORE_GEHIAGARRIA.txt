@@ -1,0 +1,27 @@
+// GEHIGARRIA: sartu indarrean dagoen match /databases/{database}/documents blokearen BARRUAN.
+// Ez ordezkatu jokoen gainerako arauak. Ez aldatu teacher() oraindik.
+match /jt_teacher_requests/{uid} {
+  function jtAdmin() {
+    return request.auth != null && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1';
+  }
+  function jtVerifiedOwner() {
+    return request.auth != null && request.auth.uid == uid
+      && request.auth.token.email_verified == true;
+  }
+  allow get: if jtAdmin() || jtVerifiedOwner();
+  allow list: if jtAdmin();
+  allow create: if jtVerifiedOwner()
+    && request.resource.data.keys().hasAll(['name','school','email','subject','status','createdAt'])
+    && request.resource.data.keys().hasOnly(['name','school','email','subject','status','createdAt'])
+    && request.resource.data.email == request.auth.token.email
+    && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+    && request.resource.data.school is string && request.resource.data.school.size() > 0 && request.resource.data.school.size() <= 120
+    && request.resource.data.subject is string && request.resource.data.subject.size() <= 160
+    && request.resource.data.status == 'pending'
+    && request.resource.data.createdAt == request.time;
+  allow update: if jtAdmin()
+    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','reviewedAt'])
+    && request.resource.data.status in ['pending','approved','rejected','revoked']
+    && request.resource.data.reviewedAt == request.time;
+  allow delete: if jtAdmin();
+}
