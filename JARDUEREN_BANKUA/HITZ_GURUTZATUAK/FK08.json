@@ -52,7 +52,7 @@
     ],
     [
       "BATERIA",
-      "Energia kimikotik energia elektrikoa ematen duen pila multzoa edo metagailua."
+      "Energia kimikoa energia elektriko bihurtzen duen zelula elektrokimiko bat edo gehiagoko gailua."
     ],
     [
       "BEIRA",
@@ -304,7 +304,7 @@
     ],
     [
       "NODOA",
-      "Zirkuituko hiru adar edo gehiago elkartzen diren puntua."
+      "Zirkuituko bi osagai edo gehiago elektrikoki konektatzen diren puntua edo potentzial bereko konexio multzoa."
     ],
     [
       "OHM",
@@ -324,7 +324,7 @@
     ],
     [
       "PARALELOA",
-      "Osagaiak bi nodo komunen artean adar desberdinetan lotzeko antolaketa."
+      "Osagaiak bi nodo komunen artean konektatzeko antolaketa; adar guztiek tentsio bera dute."
     ],
     [
       "PERIODOA",
@@ -348,7 +348,7 @@
     ],
     [
       "POTENTZIA",
-      "Denbora-unitateko transferitzen edo eraldatzen den energia."
+      "Denbora-unitateko transferitzen edo eraldatzen den energia; wattetan neurtzen da."
     ],
     [
       "POTENTZIOMETROA",
@@ -372,7 +372,7 @@
     ],
     [
       "SERIEA",
-      "Osagai elektrikoak elkarren segidan, korrontearentzako bide bakarrean, lotzeko antolaketa."
+      "Osagaiak korrontearen bide bakarrean elkarren segidan lotzeko antolaketa; guztietatik korronte bera igarotzen da."
     ],
     [
       "SILIZIOA",
@@ -384,7 +384,7 @@
     ],
     [
       "TENTSIOA",
-      "Bi punturen arteko energia potentzial elektrikoaren aldea, karga-unitateko."
+      "Bi punturen arteko potentzial elektrikoaren diferentzia; voltetan neurtzen da."
     ],
     [
       "TERMINALA",
