@@ -15,6 +15,10 @@
       "Mugimendu jakin baten eragile nagusia den giharra."
     ],
     [
+      "AKOMODAZIOA",
+      "Kristalinoaren forma aldatzea, distantzia desberdinetako objektuak erretinan fokuratzeko."
+    ],
+    [
       "AKTINA",
       "Muskulu-zuntzen uzkurduran parte hartzen duen proteina."
     ],
@@ -37,10 +41,6 @@
     [
       "BEGIA",
       "Argia hautemateko organoa."
-    ],
-    [
-      "BEGININIA",
-      "Irisean argia sartzen uzten duen irekidura."
     ],
     [
       "BELARRIA",
@@ -111,10 +111,6 @@
       "Argia nerbio-seinale bihurtzen duten zelulak dituen begiko geruza."
     ],
     [
-      "ERREZEPTOREA",
-      "Estimulu bat hautematen duen zelula edo egitura."
-    ],
-    [
       "ERROTULA",
       "Belaunaren aurrealdeko hezurra."
     ],
@@ -137,10 +133,6 @@
     [
       "ESTRIBOA",
       "Erdiko belarritik barneko belarrira bibrazioak transmititzen dituen hezurtxoa."
-    ],
-    [
-      "EXTENTSIOA",
-      "Artikulazio bateko angelua handitzeko mugimendua."
     ],
     [
       "FALANGEA",
@@ -193,6 +185,10 @@
     [
       "HAUSTURA",
       "Hezur baten jarraitutasuna galtzea."
+    ],
+    [
+      "HEDAPENA",
+      "Artikulazio bateko angelua handitzeko mugimendua."
     ],
     [
       "HEZURRA",
@@ -248,7 +244,7 @@
     ],
     [
       "KONOA",
-      "Argitasun handiko baldintzetan koloreak bereizten dituen fotohartzailea."
+      "Erretinako fotohartzaile mota, argitasun handiko baldintzetan koloreak bereizten dituena."
     ],
     [
       "KORNEA",
@@ -292,7 +288,7 @@
     ],
     [
       "MAKILA",
-      "Argitasun txikiko baldintzetan bereziki funtzionatzen duen erretinako fotohartzailea."
+      "Erretinako fotohartzaile mota, argitasun txikiko baldintzetan bereziki funtzionatzen duena."
     ],
     [
       "MIHIA",
@@ -325,6 +321,10 @@
     [
       "NEURONA",
       "Nerbio-seinaleak jaso eta transmititzen dituen zelula."
+    ],
+    [
+      "NINIA",
+      "Irisaren erdian dagoen irekidura, argia begi barrura sartzen uzten duena."
     ],
     [
       "OREKA",
