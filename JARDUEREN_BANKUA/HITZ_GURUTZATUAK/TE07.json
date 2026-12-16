@@ -1,0 +1,454 @@
+{
+  "unitCode": "TE07",
+  "unitTitle": "SCRATCH-AREN BIDEZKO PROGRAMAZIOA",
+  "rows": [
+    [
+      "ABIADURA",
+      "Denbora-tarte batean objektuaren posizioa aldatzeko erritmoa."
+    ],
+    [
+      "ABSZISA",
+      "Objektuaren koordenatu horizontala."
+    ],
+    [
+      "ADARRA",
+      "Baldintza baten arabera exekutatzen den agindu multzoetako bakoitza."
+    ],
+    [
+      "AGINDUA",
+      "Prozesadoreak egin beharreko ekintza adierazten duen instrukzioa."
+    ],
+    [
+      "AKATSA",
+      "Programak nahi den bezala funtzionatzea eragozten duen hutsegitea."
+    ],
+    [
+      "ALDAGAIA",
+      "Programan zehar alda daitekeen balio bat gordetzeko izendatutako lekua."
+    ],
+    [
+      "ALGORITMOA",
+      "Arazo bat ebazteko urrats ordenatu eta zehatzen multzoa."
+    ],
+    [
+      "AMAIERA",
+      "Programa edo partida bukatzen den unea."
+    ],
+    [
+      "ANIMAZIOA",
+      "Irudi edo jantziak aldatuz mugimenduaren irudipena sortzea."
+    ],
+    [
+      "ARAZKETA",
+      "Programako akatsak aurkitu eta zuzentzeko prozesua."
+    ],
+    [
+      "ARDATZA",
+      "Koordenatuak neurtzeko erreferentziazko zuzena."
+    ],
+    [
+      "ATZEALDEA",
+      "Eszenatokiaren irudi grafikoetako bakoitza."
+    ],
+    [
+      "AUSAZKOA",
+      "Aurrez zehaztu gabeko balio bat zoriz aukeratzeari dagokiona."
+    ],
+    [
+      "BALDINTZA",
+      "Egia edo gezurra izan daitekeen adierazpena, erabaki bat hartzeko erabiltzen dena."
+    ],
+    [
+      "BALIOA",
+      "Aldagai edo adierazpen batek une jakin batean duen edukia."
+    ],
+    [
+      "BANDERA",
+      "Scratchen proiektuaren hasierako gertaera abiarazten duen ikurra."
+    ],
+    [
+      "BEGIZTA",
+      "Agindu multzoa errepikatzen duen programazio-egitura."
+    ],
+    [
+      "BERREZARPENA",
+      "Aldagaiak edo objektuak hasierako balio eta posizioetara itzultzea."
+    ],
+    [
+      "BIDERKETA",
+      "Bi zenbakiren biderkadura kalkulatzen duen eragiketa."
+    ],
+    [
+      "BIRAKETA",
+      "Objektuaren orientazioa ardatz baten inguruan aldatzea."
+    ],
+    [
+      "BIZITZA",
+      "Joko batean jokalariari geratzen zaizkion aukeretako bakoitza."
+    ],
+    [
+      "BLOKEA",
+      "Scratchen agindu bat edo adierazpen bat irudikatzen duen pieza grafikoa."
+    ],
+    [
+      "BOLUMENA",
+      "Soinuaren erreprodukzio-maila adierazten duen ezaugarria."
+    ],
+    [
+      "BOOLEARRA",
+      "Egia edo gezurra balioak har ditzakeen datu motari dagokiona."
+    ],
+    [
+      "DATUA",
+      "Programak gorde, jaso edo prozesatu dezakeen informazioa."
+    ],
+    [
+      "DENBORA",
+      "Gidoi baten iraupena edo itxaronaldia neurtzeko magnitudea."
+    ],
+    [
+      "DESPLAZAMENDUA",
+      "Objektuaren hasierako eta amaierako posizioen arteko aldaketa bektoriala."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi objekturen kokapenen arteko tartearen luzera."
+    ],
+    [
+      "EDITOREA",
+      "Proiektuaren kodea, irudiak edo soinuak aldatzeko tresna."
+    ],
+    [
+      "EDO",
+      "Gutxienez baldintza bat egiazkoa denean egia ematen duen eragile logikoa."
+    ],
+    [
+      "ELEMENTUA",
+      "Zerrenda bateko kideetako bakoitza."
+    ],
+    [
+      "ERABAKIA",
+      "Baldintza baten emaitzaren arabera aukeratutako ekintza."
+    ],
+    [
+      "ERAGILEA",
+      "Datuen gainean eragiketa bat egiteko erabiltzen den ikurra."
+    ],
+    [
+      "ERREBOTEA",
+      "Objektuak gainazal bat jo ondoren mugimenduaren noranzkoa aldatzea."
+    ],
+    [
+      "ERREPIKAPENA",
+      "Agindu multzo bera behin baino gehiagotan exekutatzea."
+    ],
+    [
+      "ERTZA",
+      "Eszenatokiaren muga, objektuak ukitu edo bertan errebota dezakeena."
+    ],
+    [
+      "ESZENATOKIA",
+      "Scratch proiektuko objektuak agertzen eta mugitzen diren eremua."
+    ],
+    [
+      "ETA",
+      "Bi baldintzak egiazkoak direnean egia ematen duen eragile logikoa."
+    ],
+    [
+      "EZ",
+      "Balio logiko bat alderantzikatzen duen eragilea."
+    ],
+    [
+      "EZABAKETA",
+      "Zerrendako elementu edo klon bat kentzeko ekintza."
+    ],
+    [
+      "FUNTZIOA",
+      "Zeregin jakin bat betetzen duen kode-blokea."
+    ],
+    [
+      "GARDENTASUNA",
+      "Objektuaren irudia zenbateraino ikusten den aldatzen duen efektua."
+    ],
+    [
+      "GERTAERA",
+      "Programa bateko ekintza bat abiarazten duen gertakizuna."
+    ],
+    [
+      "GIDOIA",
+      "Objektu baten portaera zehazten duen elkarri lotutako bloke multzoa."
+    ],
+    [
+      "GORDETZEA",
+      "Proiektuaren edukia gero berreskuratzeko biltegiratzea."
+    ],
+    [
+      "GRADUA",
+      "Biraketa-angeluak neurtzeko unitatea."
+    ],
+    [
+      "HASIERA",
+      "Programa edo partida abiatzen den unea."
+    ],
+    [
+      "HOBEKUNTZA",
+      "Programaren funtzionamendua edo itxura hobetzeko aldaketa."
+    ],
+    [
+      "HONDARRA",
+      "Zatiketa oso baten ondoren geratzen den kantitatea."
+    ],
+    [
+      "IF",
+      "Baldintza egiazkoa denean agindu batzuk exekutatzeko erabiltzen den ingelesezko egitura."
+    ],
+    [
+      "INTERAKZIOA",
+      "Erabiltzailearen ekintzek programan eragina izatea."
+    ],
+    [
+      "INTERFAZEA",
+      "Erabiltzaileak programarekin elkarreragiteko duen ingurunea."
+    ],
+    [
+      "IRTEERA",
+      "Programak datuak prozesatu ondoren ematen duen emaitza."
+    ],
+    [
+      "IRUZKINA",
+      "Programaren exekuzioan eraginik ez duen kodeko azalpena."
+    ],
+    [
+      "ITXARONALDIA",
+      "Hurrengo agindua exekutatu aurretik igaro beharreko denbora."
+    ],
+    [
+      "JANTZIA",
+      "Pertsonaia baten itxura grafikoetako bakoitza."
+    ],
+    [
+      "JATORRIA",
+      "Koordenatu horizontal eta bertikala zero diren puntua."
+    ],
+    [
+      "JOKALARIA",
+      "Joko interaktibo batean parte hartzen duen pertsona."
+    ],
+    [
+      "KLIKA",
+      "Saguaren botoi bat sakatzean sortzen den gertaera."
+    ],
+    [
+      "KLONA",
+      "Scratch objektu baten exekuzio-denborako kopia."
+    ],
+    [
+      "KODEA",
+      "Programa bat osatzen duten aginduen adierazpena."
+    ],
+    [
+      "KOLOREA",
+      "Objektuen itxura edo ukipena bereizteko erabil daitekeen ezaugarria."
+    ],
+    [
+      "KONPARAZIOA",
+      "Bi balioren arteko berdintasuna edo ordena aztertzeko eragiketa."
+    ],
+    [
+      "KONSTANTEA",
+      "Programan balioa aldatzen ez duen datua."
+    ],
+    [
+      "KONTAGAILUA",
+      "Gertaera edo pultsu kopurua metatzen duen programako aldagaia edo gailua."
+    ],
+    [
+      "KONTAKTUA",
+      "Bi objektuk elkar ukitzean gertatzen den eta sentsore-bloke batez hauteman daitekeen egoera."
+    ],
+    [
+      "KONTROLA",
+      "Programaren exekuzio-fluxua antolatzeko blokeen kategoria."
+    ],
+    [
+      "KOORDENATUA",
+      "Eszenatokian objektu baten kokapena zehazteko erabiltzen den zenbakia."
+    ],
+    [
+      "KOPIA",
+      "Objektu, jantzi edo gidoi baten bikoizketa."
+    ],
+    [
+      "KRONOMETROA",
+      "Denbora-tarteak neurtzen dituen gailua edo programa."
+    ],
+    [
+      "KURTSOREA",
+      "Pantailan saguaren kokapena adierazten duen ikurra."
+    ],
+    [
+      "LOGIKOA",
+      "Egia eta gezurra balioekin lan egiten duen eragiketari dagokiona."
+    ],
+    [
+      "MAILA",
+      "Joko baten zailtasun edo aurrerapen-aldietako bakoitza."
+    ],
+    [
+      "MELODIA",
+      "Ordenan antolatutako musika-noten segida."
+    ],
+    [
+      "MEZUA",
+      "Scratchen objektu batek beste gidoi batzuk abiarazteko bidal dezakeen seinalea."
+    ],
+    [
+      "MUGIMENDUA",
+      "Objektu baten kokapena aldatzeko ekintza."
+    ],
+    [
+      "NORABIDEA",
+      "Objektuak begiratzen edo higitzen duen orientazioa."
+    ],
+    [
+      "NORANZKOA",
+      "Norabide jakin bateko bi aukera kontrajarrietako bat."
+    ],
+    [
+      "OBJEKTUA",
+      "Scratchen bere programak eta jantziak izan ditzakeen pertsonaia edo elementua."
+    ],
+    [
+      "ORDENATUA",
+      "Objektuaren koordenatu bertikala."
+    ],
+    [
+      "OZTOPOA",
+      "Jokoan saihestu beharreko elementua."
+    ],
+    [
+      "PALA",
+      "Frontoiaren jokoan pilotari eragiteko jokalariak kontrolatzen duen objektua."
+    ],
+    [
+      "PARAMETROA",
+      "Funtzio bati informazioa emateko definitzen den aldagaia."
+    ],
+    [
+      "PARTEKATZEA",
+      "Proiektu bat beste erabiltzaileentzat eskuragarri jartzea."
+    ],
+    [
+      "PERTSONAIA",
+      "Scratchen gidoiak eta jantziak izan ditzakeen objektua."
+    ],
+    [
+      "PILOTA",
+      "Frontoiaren jokoan palarekin jo eta errebotatzen duen objektua."
+    ],
+    [
+      "POSIZIOA",
+      "Objektu batek eszenatokian duen kokapena."
+    ],
+    [
+      "PROBA",
+      "Programaren portaera espero bezalakoa den egiaztatzeko saiakuntza."
+    ],
+    [
+      "PROGRAMA",
+      "Helburu bat betetzeko aginduen multzo ordenatua."
+    ],
+    [
+      "PROGRAMAZIOA",
+      "Ordenagailu edo sistema batek exekutatuko dituen aginduak sortzeko jarduera."
+    ],
+    [
+      "PROIEKTUA",
+      "Scratchen gordetzen diren objektu, gidoi eta baliabideen multzoa."
+    ],
+    [
+      "PUNTUAZIOA",
+      "Jokoan lortutako puntuen kopurua."
+    ],
+    [
+      "SAGUA",
+      "Pantailako erakuslearen kokapena eta klikak kontrolatzeko gailua."
+    ],
+    [
+      "SARRERA",
+      "Programak erabiltzailearengandik edo ingurunetik jasotzen duen informazioa."
+    ],
+    [
+      "SCRATCH",
+      "Bloke grafikoen bidez programak sortzeko programazio-ingurunea."
+    ],
+    [
+      "SEKUENTZIA",
+      "Aginduak bata bestearen ondoren ordena jakin batean exekutatzeko egitura."
+    ],
+    [
+      "SENTSOREA",
+      "Inguruko edo programako egoera jakin bat hautemateko elementua."
+    ],
+    [
+      "SIMULAZIOA",
+      "Sistema edo fenomeno bat programatutako eredu bidez irudikatzea."
+    ],
+    [
+      "SOFTWAREA",
+      "Gailu baten programen eta aginduen multzoa."
+    ],
+    [
+      "SOINUA",
+      "Scratch proiektu batean erreproduzi daitekeen audio-edukia."
+    ],
+    [
+      "TALKA",
+      "Bi objekturen arteko kolpea; asteroideen jokoan ontzia edo jaurtigaia tartean egon daiteke."
+    ],
+    [
+      "TAMAINA",
+      "Objektuaren irudiaren eskala adierazten duen propietatea."
+    ],
+    [
+      "TEKLA",
+      "Teklatuaren botoietako bakoitza."
+    ],
+    [
+      "TEKLATUA",
+      "Teklen bidez jokoaren objektuak kontrolatzeko erabiltzen den gailua."
+    ],
+    [
+      "TESTUA",
+      "Karaktereen segidaz osatutako datua."
+    ],
+    [
+      "UKIPENA",
+      "Bi objektu elkar ukitzean hauteman daitekeen egoera."
+    ],
+    [
+      "URRATSA",
+      "Objektu baten mugimendua edo algoritmo baten ekintza neurtzeko unitatea."
+    ],
+    [
+      "ZATIKETA",
+      "Zenbaki bat beste ez-nulu batez zatitzeko eragiketa."
+    ],
+    [
+      "ZENBAKIA",
+      "Kantitatea edo balioa adierazteko datu mota."
+    ],
+    [
+      "ZERRENDA",
+      "Datuak ordenan biltzeko egitura."
+    ],
+    [
+      "ZIKLOA",
+      "Agindu multzo bat berriz exekutatzeko kontrol-egitura."
+    ],
+    [
+      "ZORIZKOA",
+      "Ausaz aukeratutako balio edo emaitza, aurrez zehaztu gabea."
+    ]
+  ]
+}
