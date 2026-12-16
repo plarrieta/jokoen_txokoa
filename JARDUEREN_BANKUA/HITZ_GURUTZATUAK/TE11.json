@@ -1,0 +1,466 @@
+{
+  "unitCode": "TE11",
+  "unitTitle": "MEKANIKA 2",
+  "rows": [
+    [
+      "ABIADURA",
+      "Posizioaren denborarekiko aldaketa adierazten duen magnitudea."
+    ],
+    [
+      "AHOKADURA",
+      "Bi piezaren formak elkarri egokitzeko lotura."
+    ],
+    [
+      "AKOPLAMENDUA",
+      "Bi ardatzen edo mekanismoen artean mugimendua transmititzeko lotura."
+    ],
+    [
+      "ALDIZKAKOA",
+      "Denbora-tarte erregularretan errepikatzen den mugimenduari dagokiona."
+    ],
+    [
+      "ALTERNATIBOA",
+      "Bi noranzkoetan txandaka egiten den mugimenduari dagokiona."
+    ],
+    [
+      "AMAIGABEA",
+      "Koroaren hortzekin engranatzen duen hari helikoidaldun torlojuari dagokiona."
+    ],
+    [
+      "ANGELUA",
+      "Biraketa baten irekidura adierazten duen magnitudea."
+    ],
+    [
+      "ARDATZA",
+      "Gorputz batek inguruan biratzen duen lerroa."
+    ],
+    [
+      "ARTIKULAZIOA",
+      "Bi pieza lotuta mantenduz biraketa erlatiboa ahalbidetzen duen lotura."
+    ],
+    [
+      "ATEA",
+      "Pinoi eta kremailera bidez ireki eta itxi daitekeen itxitura mugikorra."
+    ],
+    [
+      "ATSEDENA",
+      "Espekak biratzen jarraitu arren jarraitzailearen posizioa aldatzen ez den fasea."
+    ],
+    [
+      "AZELERAZIOA",
+      "Abiaduraren denborarekiko aldaketa."
+    ],
+    [
+      "BABESA",
+      "Pieza mugikor arriskutsuekin kontaktua saihesteko elementua."
+    ],
+    [
+      "BALBULA",
+      "Fluidoaren igarotzea kontrolatzen duen osagaia."
+    ],
+    [
+      "BESOA",
+      "Biraketa-ardatzetik indarraren ekintza-lerrorainoko distantzia perpendikularra."
+    ],
+    [
+      "BIBRAZIOA",
+      "Oreka-posizio baten inguruko mugimendu oszilakorra."
+    ],
+    [
+      "BIELA",
+      "Biradera eta beste pieza mugikor bat artikulazioen bidez lotzen dituen barra."
+    ],
+    [
+      "BIRA",
+      "Ardatz baten inguruko itzuli osoa."
+    ],
+    [
+      "BIRABARKIA",
+      "Pistoi eta bielen joan-etorriko mugimendua biraketa bihur dezakeen ardatza."
+    ],
+    [
+      "BIRADERA",
+      "Ardatzari lotutako beso birakaria, bielarekin batera mugimendua eraldatzen duena."
+    ],
+    [
+      "BIRAKARIA",
+      "Ardatz baten inguruan egiten den mugimenduari dagokiona."
+    ],
+    [
+      "BIRAKETA",
+      "Gorputz baten orientazioa ardatz baten inguruan aldatzea."
+    ],
+    [
+      "BOLANTEA",
+      "Gidariak ibilgailuaren norabidea kontrolatzeko biratzen duen gurpila."
+    ],
+    [
+      "CARDAN",
+      "Angelu bat osatzen duten ardatzen artean biraketa transmititzen duen giltzadura mota."
+    ],
+    [
+      "DESPLAZAMENDUA",
+      "Hasierako eta amaierako posizioen arteko aldaketa bektoriala."
+    ],
+    [
+      "DIAMETROA",
+      "Zentrotik igarota zirkunferentziako bi puntu lotzen dituen segmentuaren luzera."
+    ],
+    [
+      "DIREKZIOA",
+      "Ibilgailu baten gurpilen orientazioa kontrolatzeko mekanismoa."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi punturen arteko tartearen luzera."
+    ],
+    [
+      "EFIZIENTZIA",
+      "Energia erabilgarriaren eta sarrerako energiaren arteko erlazioa."
+    ],
+    [
+      "ELASTIKOTASUNA",
+      "Kanpoko eragilea kentzean jatorrizko forma berreskuratzeko gaitasuna."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitude fisikoa."
+    ],
+    [
+      "ENGRANAJEA",
+      "Hortzen bidez mugimendua transmititzen duen mekanismoa."
+    ],
+    [
+      "ERAGILEA",
+      "Mekanismoari hasierako mugimendua edo indarra ematen dion elementua."
+    ],
+    [
+      "ERALDAKETA",
+      "Sarrerako mugimendu mota beste mota batean bihurtzea."
+    ],
+    [
+      "ERLAZIOA",
+      "Sarrerako eta irteerako biraketa-abiadurak alderatzeko zatidura."
+    ],
+    [
+      "ERRADIOA",
+      "Pieza biribil baten zentrotik ertzerainoko distantzia."
+    ],
+    [
+      "ERREDUKTOREA",
+      "Sarrerako biraketa-abiadura murrizten duen transmisio-mekanismoa."
+    ],
+    [
+      "ERRODAMENDUA",
+      "Biratzen diren piezen arteko marruskadura murrizten duen osagaia."
+    ],
+    [
+      "ESKEMA",
+      "Mekanismoaren osagaiak eta loturak modu sinplifikatuan erakusten dituen irudikapena."
+    ],
+    [
+      "ESPEKA",
+      "Bere profilaren bidez jarraitzaile baten mugimendua gidatzen duen pieza birakaria."
+    ],
+    [
+      "ESZENTRIKOA",
+      "Biraketa-ardatza bere zentro geometrikoan ez duen pieza birakaria."
+    ],
+    [
+      "ETENGAILUA",
+      "Zirkuitu elektrikoa ireki edo ixten duen osagaia, mugimendu baten amaiera hautemateko erabil daitekeena."
+    ],
+    [
+      "EUSKARRIA",
+      "Gorputz bati eusten dion edo mugimendua mugatzen dion elementua."
+    ],
+    [
+      "FLEXIOA",
+      "Gorputz bat tolesteko joera duen esfortzua."
+    ],
+    [
+      "GARRAIATZAILEA",
+      "Objektuak etengabe leku batetik bestera eramaten dituen mekanismoari dagokiona."
+    ],
+    [
+      "GIDA",
+      "Pieza mugikor bati ibilbide jakin bat jarraitzen laguntzen dion elementua."
+    ],
+    [
+      "GILTZADURA",
+      "Ardatz edo pieza mugikorren arteko lotura mekanikoa."
+    ],
+    [
+      "GRADUA",
+      "Biraketa osoaren 360 zati berdinetako bakoitza."
+    ],
+    [
+      "GURPILA",
+      "Ardatz baten inguruan biratzen duen elementu zirkularra."
+    ],
+    [
+      "GURUTZEA",
+      "Cardan giltzadurako bi sardexkak lotzen dituen gurutze-formako pieza."
+    ],
+    [
+      "HARIA",
+      "Torloju baten inguruan helize moduan hedatzen den irtengunea edo ildoa."
+    ],
+    [
+      "HELIZEA",
+      "Ardatz baten inguruan biratuz eta luzetara aurreratuz hedatzen den kurba."
+    ],
+    [
+      "HIGADURA",
+      "Pieza baten gainazalak erabileraren ondorioz materiala galtzea."
+    ],
+    [
+      "HIGIDURA",
+      "Gorputz baten posizioa denboran zehar aldatzea."
+    ],
+    [
+      "HORTZA",
+      "Engranaje baten ertzeko irtengunea, beste pieza batekin ahokatzeko balio duena."
+    ],
+    [
+      "IBILBIDEA",
+      "Pieza batek higitzean jarraitzen duen lerroa."
+    ],
+    [
+      "IGOERA",
+      "Espekaren zikloan jarraitzailea gorantz higitzen den fasea."
+    ],
+    [
+      "INDARRA",
+      "Gorputz baten mugimendua edo forma alda dezakeen elkarrekintza."
+    ],
+    [
+      "IRTEERA",
+      "Mekanismoak eraldatu edo transmititu ondoren ematen duen mugimendua."
+    ],
+    [
+      "JAITSIERA",
+      "Espekaren zikloan jarraitzailea beherantz higitzen den fasea."
+    ],
+    [
+      "JARRAITZAILEA",
+      "Espekaren profilarekin kontaktuan higitzen den elementua."
+    ],
+    [
+      "JOKOA",
+      "Bi pieza mekanikoren artean dagoen desplazamendu libre txikia."
+    ],
+    [
+      "JOULEA",
+      "Lanaren eta energiaren SIko unitatea."
+    ],
+    [
+      "KARGA",
+      "Egitura edo gorputz bati aplikatutako indarra."
+    ],
+    [
+      "KONPRESIOA",
+      "Gorputza laburtzeko edo zanpatzeko joera duen esfortzua."
+    ],
+    [
+      "KONPRESOREA",
+      "Gas baten presioa handitzen duen makina, pistoi-mekanismo bat izan dezakeena."
+    ],
+    [
+      "KONTAKTUA",
+      "Bi pieza mekanikok elkar ukitzen duten egoera."
+    ],
+    [
+      "KONTRAPISUA",
+      "Karga edo momentu bat orekatzeko erabiltzen den masa."
+    ],
+    [
+      "KOROA",
+      "Torloju amaigabearekin engranatzen duen hortzdun gurpila."
+    ],
+    [
+      "KREMAILERA",
+      "Hortzak dituen barra zuzena, pinoiaren biraketa mugimendu lineal bihur dezakeena."
+    ],
+    [
+      "LANA",
+      "Indar batek desplazamendu baten bidez transferitutako energia."
+    ],
+    [
+      "LERRAGAILUA",
+      "Gida batean zehar mugimendu lineala egiten duen pieza."
+    ],
+    [
+      "LINEALA",
+      "Ibilbide zuzen batean egiten den mugimenduari dagokiona."
+    ],
+    [
+      "LUBRIKAZIOA",
+      "Pieza mugikorren arteko marruskadura eta higadura murrizteko jarduera."
+    ],
+    [
+      "MAHAIA",
+      "Makina bateko pieza edo erremintari eusteko gainazala."
+    ],
+    [
+      "MAIZTASUNA",
+      "Denbora-unitateko ziklo edo bira osoen kopurua."
+    ],
+    [
+      "MAKINA",
+      "Indarra, mugimendua edo energia eraldatzeko gailua."
+    ],
+    [
+      "MALGUKIA",
+      "Deformatzean indar elastikoa eragiten duen osagaia."
+    ],
+    [
+      "MANTENTZEA",
+      "Mekanismoa egoera egokian mantentzeko jardueren multzoa."
+    ],
+    [
+      "MARRUSKADURA",
+      "Ukipeneko gainazalen mugimendu erlatiboari edo horren joerari aurka egiten dion indarra."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertzia kuantifikatzen duen magnitude fisikoa."
+    ],
+    [
+      "MEKANIKA",
+      "Gorputzen higidura, oreka eta indarren eragina aztertzen dituen fisikaren atala."
+    ],
+    [
+      "MEKANISMOA",
+      "Mugimendua edo indarra transmititu eta eraldatzen duten piezen multzoa."
+    ],
+    [
+      "MOMENTUA",
+      "Indar batek ardatz baten inguruan biraketa eragiteko duen ahalmena neurtzen duen magnitudea."
+    ],
+    [
+      "MOTORRA",
+      "Energia mugimendu mekaniko bihurtzen duen gailua."
+    ],
+    [
+      "MUGIMENDUA",
+      "Gorputz edo pieza baten posizioaren aldaketa."
+    ],
+    [
+      "NEWTONA",
+      "Indarraren SI unitatea, kilogramo metro segundoko karratu baten baliokidea."
+    ],
+    [
+      "NORABIDEA",
+      "Pieza baten mugimenduaren orientazioa."
+    ],
+    [
+      "NORANZKOA",
+      "Norabide jakin bateko bi aukera kontrajarrietako bat."
+    ],
+    [
+      "OREKA",
+      "Indar erresultantea zero den egoera mekanikoa, eta biraketarik ez aldatzeko momentu garbia ere zero dena."
+    ],
+    [
+      "OSZILAZIOA",
+      "Oreka-posizio baten inguruko mugimendu errepikakorra."
+    ],
+    [
+      "PAUSOA",
+      "Kremaileraren ondoko hortzen edo hariaren ondoko biren arteko distantzia."
+    ],
+    [
+      "PERIODOA",
+      "Mugimendu-ziklo oso bat egiteko behar den denbora."
+    ],
+    [
+      "PINOIA",
+      "Hortzdun gurpil txikia, kremailerarekin edo beste engranaje batekin erabil daitekeena."
+    ],
+    [
+      "PISTOIA",
+      "Zilindro baten barruan joan-etorriko mugimendua egiten duen pieza."
+    ],
+    [
+      "PISUA",
+      "Grabitate-eremuak gorputz bati eragiten dion indarra."
+    ],
+    [
+      "PONPA",
+      "Fluidoa mugitzeko energia mekanikoa erabiltzen duen gailua."
+    ],
+    [
+      "POSIZIOA",
+      "Pieza baten kokapena erreferentzia-sistema batean."
+    ],
+    [
+      "POTENTZIA",
+      "Denbora-unitateko egindako lana edo transferitutako energia."
+    ],
+    [
+      "PROFILA",
+      "Espeka baten kanpo-forma, jarraitzailearen mugimendua zehazten duena."
+    ],
+    [
+      "RPM",
+      "Minutuko bira kopurua adierazten duen sigla."
+    ],
+    [
+      "SARDEXKA",
+      "Cardan giltzadurako gurutzearen muturrak eusten dituen pieza."
+    ],
+    [
+      "SARRERA",
+      "Mekanismoari aplikatzen zaion hasierako mugimendua edo potentzia."
+    ],
+    [
+      "TOLERANTZIA",
+      "Pieza baten neurrian baimendutako desbideratzea."
+    ],
+    [
+      "TORLOJUA",
+      "Hari helikoidala duen pieza, biraketa mugimendua transmititu edo eraldatzeko erabil daitekeena."
+    ],
+    [
+      "TORSIOA",
+      "Elementu bat bere luzetarako ardatzaren inguruan bihurritzeko joera duen esfortzua."
+    ],
+    [
+      "TRAKZIOA",
+      "Gorputza luzatzeko joera duen esfortzua."
+    ],
+    [
+      "TRANSMISIOA",
+      "Mugimendua edo potentzia elementu eragiletik beste batera igarotzea."
+    ],
+    [
+      "UHALA",
+      "Bi polearen artean biraketa transmititzen duen zinta malgua."
+    ],
+    [
+      "WATTA",
+      "Potentziaren SIko unitatea."
+    ],
+    [
+      "ZARATA",
+      "Mekanismoaren funtzionamenduak sor dezakeen nahi gabeko soinua."
+    ],
+    [
+      "ZENTROA",
+      "Pieza biribil baten erreferentziazko puntu geometrikoa."
+    ],
+    [
+      "ZIKLOA",
+      "Mekanismoak hasierako egoerara itzuli arte egiten duen mugimendu osoa."
+    ],
+    [
+      "ZILINDROA",
+      "Pistoi bat gidatzeko erabil daitekeen hodi edo ganbera."
+    ],
+    [
+      "ZULAGAILUA",
+      "Materialetan zuloak egiteko makina, kremailerazko doikuntza izan dezakeena."
+    ]
+  ]
+}
