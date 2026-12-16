@@ -1,0 +1,446 @@
+{
+  "unitCode": "MA03",
+  "unitTitle": "BERREKETAK ETA ERROAK",
+  "rows": [
+    [
+      "ABSOLUTUA",
+      "Zenbaki baten zerorainoko distantzia adierazten duen balioaren izenondoa."
+    ],
+    [
+      "ALDAGAIA",
+      "Balio desberdinak har ditzakeen sinbolo edo magnitudea."
+    ],
+    [
+      "ALDERANTZIZKOA",
+      "Zenbaki ez-nulu batekin biderkatzean bat ematen duen zenbakia."
+    ],
+    [
+      "ARRAZIONALA",
+      "Bi zenbaki osoren zatidura gisa adieraz daitekeen zenbakia, izendatzailea ez-nulua izanik."
+    ],
+    [
+      "ARRUNTA",
+      "Zenbatzeko erabiltzen den zenbaki naturala."
+    ],
+    [
+      "AURKAKOA",
+      "Beste zenbaki batekin batuta zero ematen duen zenbakia."
+    ],
+    [
+      "AZALERA",
+      "Gainazal baten hedadura; karratuaren aldearen bigarren berreturarekin erlazionatzen da."
+    ],
+    [
+      "AZPIINDIZEA",
+      "Ikur baten beheko aldean idatzitako zenbaki edo sinboloa."
+    ],
+    [
+      "BAKOITIA",
+      "Biz hondarrik gabe zatitu ezin den zenbaki osoa."
+    ],
+    [
+      "BALIOA",
+      "Zenbaki edo adierazpen baten zenbakizko emaitza."
+    ],
+    [
+      "BALIOKIDEA",
+      "Beste adierazpen baten balio bera duen adierazpena."
+    ],
+    [
+      "BANAKORTASUNA",
+      "Biderketa batuketaren edo kenketaren gainean banatzeko propietatea."
+    ],
+    [
+      "BATUKETA",
+      "Batugaiak elkartzeko eragiketa."
+    ],
+    [
+      "BATURA",
+      "Batuketa baten emaitza."
+    ],
+    [
+      "BERDINTASUNA",
+      "Bi adierazpenek balio bera dutela adierazten duen erlazioa."
+    ],
+    [
+      "BERREKETA",
+      "Zenbaki baten berretura kalkulatzeko eragiketa."
+    ],
+    [
+      "BERREKIZUNA",
+      "Berreketan errepikatzen den biderkagaia."
+    ],
+    [
+      "BERRETURA",
+      "Berreketa baten emaitza."
+    ],
+    [
+      "BERRETZAILEA",
+      "Berreketaren goialdean idazten den zenbakia; oso positiboa denean, berrekizuna zenbat biderkagai gisa agertzen den adierazten du."
+    ],
+    [
+      "BIDERKADURA",
+      "Biderketa baten emaitza."
+    ],
+    [
+      "BIDERKAGAIA",
+      "Biderketa batean parte hartzen duen zenbaki bakoitza."
+    ],
+    [
+      "BIDERKETA",
+      "Bi faktore edo gehiagoren biderkadura kalkulatzeko eragiketa."
+    ],
+    [
+      "BIKOITIA",
+      "Biz hondarrik gabe zatitu daitekeen zenbaki osoa."
+    ],
+    [
+      "BILIOIA",
+      "Milioi bat milioi, eskala luzean."
+    ],
+    [
+      "BIRIBILTZEA",
+      "Zenbaki bat eskatutako posizioko balio hurbilenaz ordezkatzea."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputzak espazioan hartzen duen lekua; kuboaren aldearen hirugarren berreturarekin erlazionatzen da."
+    ],
+    [
+      "DESBERDINTASUNA",
+      "Bi balioren arteko handiago edo txikiago izatearen erlazioa."
+    ],
+    [
+      "DESKONPOSIZIOA",
+      "Zenbaki bat zifren posizio-balioen batura gisa banatzea."
+    ],
+    [
+      "DEZI",
+      "10 ber minus 1 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "EHUNENA",
+      "Unitate baten ehun zati berdinetako bakoitza."
+    ],
+    [
+      "ELKARKORTASUNA",
+      "Eragigaiak modu desberdinetan taldekatuta emaitza bera mantentzeko propietatea."
+    ],
+    [
+      "EMAITZA",
+      "Kalkulu edo eragiketa bat egin ondoren lortutako balioa."
+    ],
+    [
+      "ERAGIKETA",
+      "Zenbakietatik emaitza bat lortzeko kalkulu-araua."
+    ],
+    [
+      "ERRADIKALA",
+      "Erroa adierazten duen adierazpen matematikoa."
+    ],
+    [
+      "ERREALA",
+      "Zenbaki-zuzenean kokatu daitekeen zenbakia."
+    ],
+    [
+      "ERROA",
+      "Berretura ezagun bat ematen duen zenbakia, dagokion mailan."
+    ],
+    [
+      "ERROKETA",
+      "Zenbaki baten erroa kalkulatzeko eragiketa."
+    ],
+    [
+      "ERROKIZUNA",
+      "Erroaren ikurraren barruan dagoen zenbakia edo adierazpena."
+    ],
+    [
+      "ERROREA",
+      "Balio zehatzaren eta hurbilduaren arteko aldea."
+    ],
+    [
+      "ERROTZAILEA",
+      "Erro bat adierazteko erabiltzen den √ ikurra."
+    ],
+    [
+      "ESKALA",
+      "Magnitude edo zenbakien tamainak alderatzeko erreferentzia."
+    ],
+    [
+      "ESPONENTZIALA",
+      "Aldagaia berretzailean duen erlazio matematikoari dagokiona."
+    ],
+    [
+      "ESTIMAZIOA",
+      "Emaitza baten gutxi gorabeherako kalkulua."
+    ],
+    [
+      "FAKTOREA",
+      "Biderketa osatzen duten eragigaietako bakoitza."
+    ],
+    [
+      "FORMULA",
+      "Magnitude edo zenbakien arteko erlazioa adierazten duen adierazpen matematikoa."
+    ],
+    [
+      "GIGA",
+      "10 ber 9 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "GOIINDIZEA",
+      "Ikur baten goiko aldean idatzitako zenbaki edo sinboloa."
+    ],
+    [
+      "HAMARRENA",
+      "Unitate baten hamar zati berdinetako bakoitza."
+    ],
+    [
+      "HAMARTARRA",
+      "Koma bidez zati osoa eta hamartar-zatia bereizita idatz daitekeen zenbakia."
+    ],
+    [
+      "HAZKUNDEA",
+      "Berretzailearen edo oinarriaren arabera balioak handitzeko joera."
+    ],
+    [
+      "HIERARKIA",
+      "Eragiketak zein hurrenkeratan egin behar diren zehazten duen araua."
+    ],
+    [
+      "HIPOTENUSA",
+      "Triangelu zuzeneko angelu zuzenaren aurkako aldea."
+    ],
+    [
+      "HURBILKETA",
+      "Balio zehatzaren ordez balio hurbil bat erabiltzea."
+    ],
+    [
+      "INDIZEA",
+      "Erroaren maila adierazten duen zenbakia."
+    ],
+    [
+      "IRRAZIONALA",
+      "Bi zenbaki osoren zatidura moduan adierazi ezin den zenbaki erreala."
+    ],
+    [
+      "KALKULUA",
+      "Zenbakizko emaitza lortzeko egiten den prozesua."
+    ],
+    [
+      "KARRATUA",
+      "Bigarren berreturara jasotako zenbakia."
+    ],
+    [
+      "KATETOA",
+      "Triangelu zuzeneko angelu zuzena osatzen duten bi aldeetako bakoitza."
+    ],
+    [
+      "KENDURA",
+      "Kenketa baten emaitza."
+    ],
+    [
+      "KENKETA",
+      "Zenbaki bati beste bat kentzeko eragiketa."
+    ],
+    [
+      "KILOA",
+      "10 ber 3 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "KOEFIZIENTEA",
+      "Berretura edo adierazpen bat biderkatzen duen zenbakizko faktorea."
+    ],
+    [
+      "KOMA",
+      "Zenbaki hamartar baten zati osoa eta hamartar-zatia bereizten dituen ikurra."
+    ],
+    [
+      "KONPOSATUA",
+      "Bi zatitzaile positibo baino gehiago dituen zenbaki naturala."
+    ],
+    [
+      "KONSTANTEA",
+      "Aztertutako egoeran balioa aldatzen ez duen kantitatea."
+    ],
+    [
+      "KUBOA",
+      "Hirugarren berreturara jasotako zenbakia."
+    ],
+    [
+      "LEHENA",
+      "Bat baino handiagoa den eta bi zatitzaile positibo baino ez dituen zenbaki naturala."
+    ],
+    [
+      "LEHENTASUNA",
+      "Eragiketak zein ordenatan egin behar diren ezartzen duen araua."
+    ],
+    [
+      "LOGARITMOA",
+      "Oinarri jakin batek zenbaki positibo bat emateko behar duen berretzailea."
+    ],
+    [
+      "LUZERA",
+      "Segmentu baten hedadura lineala."
+    ],
+    [
+      "MAGNITUDEA",
+      "Neur daitekeen propietatea."
+    ],
+    [
+      "MAILA",
+      "Erro baten indizea edo berreturaren maila adierazten duen kontzeptua."
+    ],
+    [
+      "MEGA",
+      "10 ber 6 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "MIKROA",
+      "10 ber minus 6 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "MILARENA",
+      "Unitate baten mila zati berdinetako bat."
+    ],
+    [
+      "MILI",
+      "10 ber minus 3 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "MILIOIA",
+      "10⁶ zenbakiaren izena."
+    ],
+    [
+      "MONOMIOA",
+      "Koefiziente batez eta aldagaien berreturez osatutako adierazpena."
+    ],
+    [
+      "MULTIPLOA",
+      "Zenbaki bat zenbaki oso batez biderkatuz lortutako zenbakia."
+    ],
+    [
+      "NANOA",
+      "10 ber minus 9 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "NEGATIBOA",
+      "Zerotik beherako zenbakia."
+    ],
+    [
+      "NEUTROA",
+      "Eragiketa batean beste eragigaiaren balioa aldatzen ez duen elementua."
+    ],
+    [
+      "NORMALIZAZIOA",
+      "Idazkera zientifikoko koefizientea eskatutako tartera egokitzea."
+    ],
+    [
+      "OINARRIA",
+      "Berretzaileak adierazitako berreketa aplikatzen zaion zenbakia."
+    ],
+    [
+      "ORDENA",
+      "Zenbaki baten idazkera zientifikoko hamarren berretzaileak adierazten duen maila."
+    ],
+    [
+      "OSOA",
+      "Zatiki-zatirik ez duen zenbakia, Z multzokoa."
+    ],
+    [
+      "PARENTESIA",
+      "Eragiketak multzokatzeko erabiltzen den ikur bikotearen elementua."
+    ],
+    [
+      "PERFEKTUA",
+      "Zenbaki oso baten berreketa zehatza den karratu edo kuboari dagokiona."
+    ],
+    [
+      "PIKOA",
+      "10 ber minus 12 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "PITAGORAS",
+      "Triangelu zuzeneko aldeen karratuak erlazionatzen dituen teoremari izena eman zion matematikaria."
+    ],
+    [
+      "POLINOMIOA",
+      "Aldagaiaren berretura oso ez-negatiboen gaiak batuz osatzen den adierazpena."
+    ],
+    [
+      "POSITIBOA",
+      "Zerotik gorako zenbakia."
+    ],
+    [
+      "POSIZIOA",
+      "Zifra batek zenbakiaren idazkeran hartzen duen lekua."
+    ],
+    [
+      "SIMETRIA",
+      "Zenbaki baten eta haren aurkakoaren kokapen simetrikoarekin lotutako propietatea."
+    ],
+    [
+      "SINPLIFIKAZIOA",
+      "Adierazpen baliokide bat forma errazagoan emateko prozesua."
+    ],
+    [
+      "TARTEA",
+      "Bi mugaren artean dauden zenbakien multzoa, muturrak barne edo kanpo utzita."
+    ],
+    [
+      "TERA",
+      "10 ber 12 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "TRUKAKORTASUNA",
+      "Eragigaien ordena aldatuta emaitza bera mantentzeko propietatea."
+    ],
+    [
+      "TRUNKATZEA",
+      "Posizio jakin baten ondoko zifrak kentzea, gainerakoak aldatu gabe."
+    ],
+    [
+      "UNITATEA",
+      "Baten balioa adierazten duen magnitude edo zenbaki oinarrizkoa."
+    ],
+    [
+      "ZATIDURA",
+      "Zatiketa baten emaitza."
+    ],
+    [
+      "ZATIGARRIA",
+      "Beste zenbaki ez-nulu batez hondarrik gabe zatitu daitekeen zenbakia."
+    ],
+    [
+      "ZATIKETA",
+      "Zenbaki bat beste zenbaki ez-nulu batez zatitzeko eragiketa."
+    ],
+    [
+      "ZEHAZTASUNA",
+      "Kalkulu edo neurketa bat balio zehatzera hurbiltzeko maila."
+    ],
+    [
+      "ZEINUA",
+      "Zenbaki baten positibotasuna edo negatibotasuna adierazten duen ikurra."
+    ],
+    [
+      "ZENBAKIA",
+      "Kantitatea, ordena edo balioa adierazteko erabiltzen den objektu matematikoa."
+    ],
+    [
+      "ZENTI",
+      "10 ber minus 2 faktorea adierazten duen SIko aurrizkia."
+    ],
+    [
+      "ZEROA",
+      "Positiboa eta negatiboa ez den zenbakia, batuketaren elementu neutroa."
+    ],
+    [
+      "ZIENTIFIKOA",
+      "Zenbakiak koefiziente baten eta hamarren berretura baten biderkadura gisa idazteko moduari dagokiona."
+    ],
+    [
+      "ZIFRA",
+      "Zenbakiak idazteko erabiltzen diren hamar ikurretako bakoitza."
+    ]
+  ]
+}
