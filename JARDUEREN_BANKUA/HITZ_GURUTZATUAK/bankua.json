@@ -282,6 +282,24 @@
       "title": "KOMUNIKAZIO TEKNOLOGIAK",
       "count": 106,
       "file": "TE08.json"
+    },
+    {
+      "code": "TE09",
+      "title": "TEKNOLOGIA ETA GIZARTEA",
+      "count": 128,
+      "file": "TE09.json"
+    },
+    {
+      "code": "TE10",
+      "title": "MEKANIKA 1",
+      "count": 112,
+      "file": "TE10.json"
+    },
+    {
+      "code": "TE11",
+      "title": "MEKANIKA 2",
+      "count": 115,
+      "file": "TE11.json"
     }
   ]
 }
