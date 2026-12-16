@@ -112,7 +112,7 @@
     ],
     [
       "DIBERGENTEA",
-      "Muga finiturik ez duen segidari dagokiona."
+      "Muga erreal finitu batera konbergitzen ez duen segidari dagokiona."
     ],
     [
       "DOMEINUA",
@@ -148,7 +148,7 @@
     ],
     [
       "ERREPIKAPENA",
-      "Segida batean aurreko gaien bidez hurrengoa kalkulatzeko legearen oinarria."
+      "Gai, patroi edo eragiketa bat berriro agertzea edo aplikatzea."
     ],
     [
       "ESPLIZITUA",
@@ -164,7 +164,7 @@
     ],
     [
       "FAKTORIALA",
-      "Zenbaki natural baten eta aurreko natural positibo guztien biderkadura."
+      "1etik n-ra arteko zenbaki oso positiboen biderkadura; 0! = 1 hitzarmenez."
     ],
     [
       "FIBONACCI",
@@ -192,7 +192,7 @@
     ],
     [
       "GORAKORRA",
-      "Ondorengo gaiak aurrekoak baino handiagoak edo berdinak dituen segida."
+      "Gai bakoitza aurrekoa baino handiagoa duen segida; berdintasuna onartzen bada, ez-beherakorra da."
     ],
     [
       "GRAFIKOA",
@@ -264,7 +264,7 @@
     ],
     [
       "KONSTANTEA",
-      "Gai guztietan balio bera mantentzen duen magnitudea."
+      "Aztertutako egoeran balio bera mantentzen duen kantitatea; segida konstantean gai guztiak berdinak dira."
     ],
     [
       "KOORDENATUA",
@@ -372,7 +372,7 @@
     ],
     [
       "PROGRESIOA",
-      "Ondoz ondoko gaien arteko kendura edo biderkatzailea konstantea duen segida mota."
+      "Aritmetikoa denean gai jarraituen arteko kendura konstantea du, eta geometrikoa denean gai bakoitza aurrekoa arrazoi finko batez biderkatuz lortzen da."
     ],
     [
       "PROPORTZIOA",
