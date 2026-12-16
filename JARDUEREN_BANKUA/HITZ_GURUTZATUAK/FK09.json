@@ -1,0 +1,470 @@
+{
+  "unitCode": "FK09",
+  "unitTitle": "ENERGIA",
+  "rows": [
+    [
+      "ABIADURA",
+      "Posizioaren denborarekiko aldaketa adierazten duen magnitude bektoriala."
+    ],
+    [
+      "AEROSORGAILUA",
+      "Haizearen energia mekanikoa energia elektriko bihurtzen duen gailua."
+    ],
+    [
+      "ALTERNADOREA",
+      "Biraketa mekanikoa energia elektriko alterno bihurtzen duen sorgailua."
+    ],
+    [
+      "ALTUERA",
+      "Grabitate-energia potentzialean eragina duen distantzia bertikala."
+    ],
+    [
+      "ARGIA",
+      "Giza begiak hauteman dezakeen erradiazio elektromagnetikoa."
+    ],
+    [
+      "ARGIZTAPENA",
+      "Espazio bat argiz hornitzeko prozesua."
+    ],
+    [
+      "ARNASKETA",
+      "Zelulek mantenugaien energia erabilgarri bihurtzeko prozesua."
+    ],
+    [
+      "ATMOSFERA",
+      "Lurra inguratzen duen gas-geruza."
+    ],
+    [
+      "ATP",
+      "Zeluletan energia transferitzeko funtsezko molekula."
+    ],
+    [
+      "AURREZPENA",
+      "Emaitza bera lortzeko energia gutxiago erabiltzea."
+    ],
+    [
+      "BAPORIZAZIOA",
+      "Likidotik gasera igarotzeko egoera-aldaketa."
+    ],
+    [
+      "BATERIA",
+      "Energia kimikoa biltegiratu eta elektrizitate gisa eman dezakeen gailua."
+    ],
+    [
+      "BEROA",
+      "Tenperatura-aldearen ondorioz transferitutako energia."
+    ],
+    [
+      "BEROGAILUA",
+      "Espazio edo substantzia baten tenperatura igotzeko erabiltzen den gailua."
+    ],
+    [
+      "BEROTEGIA",
+      "Eguzkiaren erradiazioa eta beroa aprobetxatzen dituen egitura."
+    ],
+    [
+      "BERRIZTAGARRIA",
+      "Giza denbora-eskalan modu naturalean berriz sor daitekeen energia-iturriari dagokiona."
+    ],
+    [
+      "BIOERREGAIA",
+      "Jatorri biologikoko materiatik lortutako erregaia."
+    ],
+    [
+      "BIOGASA",
+      "Materia organikoa oxigenorik gabe deskonposatzean sortzen den gas-nahaste erregaia."
+    ],
+    [
+      "BIOMASA",
+      "Energia lortzeko erabil daitekeen jatorri biologikoko materia organikoa."
+    ],
+    [
+      "BUTANOA",
+      "C4H10 formulako gas erregaia."
+    ],
+    [
+      "DILATAZIOA",
+      "Tenperatura igotzean gorputz askoren neurriak handitzeko fenomenoa."
+    ],
+    [
+      "DINAMOA",
+      "Biraketa mekanikotik korronte zuzena sortzen duen sorgailua."
+    ],
+    [
+      "DISIPAZIOA",
+      "Energia erabilgarria ingurunean sakabanatzea, maiz bero gisa."
+    ],
+    [
+      "EGUZKIA",
+      "Lurrera argi eta bero energia helarazten duen izarra."
+    ],
+    [
+      "ELASTIKOA",
+      "Gorputz elastiko baten deformazioari lotutako energia motari dagokiona."
+    ],
+    [
+      "ELASTIKOTASUNA",
+      "Gorputzak deformatu ondoren hasierako forma berreskuratzeko gaitasuna."
+    ],
+    [
+      "ELEKTRIKOA",
+      "Karga elektrikoekin eta haien elkarrekintzekin lotutako energia motari dagokiona."
+    ],
+    [
+      "EMISIOA",
+      "Substantziak edo energia ingurura igortzea."
+    ],
+    [
+      "ENERGIA",
+      "Sistema batek lana egiteko edo beroa transferitzeko duen ahalmenarekin lotutako magnitude fisikoa."
+    ],
+    [
+      "EOLIKOA",
+      "Haizearen energia aprobetxatzen duen teknologiari dagokiona."
+    ],
+    [
+      "ERAGINKORTASUNA",
+      "Baliabideak erabiliz emaitza erabilgarria lortzeko maila."
+    ],
+    [
+      "ERALDAKETA",
+      "Energia mota bat beste mota batean bihurtzea."
+    ],
+    [
+      "EROALEA",
+      "Beroa edo elektrizitatea transmititzea errazten duen materiala."
+    ],
+    [
+      "EROAPENA",
+      "Materiaren garraio makroskopikorik gabe gertatzen den bero-transferentzia."
+    ],
+    [
+      "ERRADIAZIOA",
+      "Uhin elektromagnetikoen bidez gertatzen den energia-transferentzia."
+    ],
+    [
+      "ERREAKTOREA",
+      "Erreakzio nuklear kontrolatuak gertatzen diren instalazioaren zatia."
+    ],
+    [
+      "ERREGAIA",
+      "Energia lortzeko erretzen edo eraldatzen den substantzia."
+    ],
+    [
+      "ERREKUNTZA",
+      "Erregai batek oxidatzailearekin erreakzionatzean energia askatzen duen prozesua."
+    ],
+    [
+      "ERRENDIMENDUA",
+      "Irteerako energia erabilgarriaren eta sarrerako energiaren arteko zatidura."
+    ],
+    [
+      "FISIOA",
+      "Nukleo astun bat nukleo arinagoetan zatitzeko prozesua."
+    ],
+    [
+      "FOSILA",
+      "Antzinako materia organikotik eratutako erregai motari dagokiona."
+    ],
+    [
+      "FOTOSINTESIA",
+      "Argiaren energia erabiliz materia organikoa sortzeko prozesua."
+    ],
+    [
+      "FOTOVOLTAIKOA",
+      "Argia zuzenean energia elektriko bihurtzen duen teknologiari dagokiona."
+    ],
+    [
+      "FUSIOA",
+      "Nukleo arinak elkartuz nukleo astunagoak eratzen dituen prozesu nuklearra."
+    ],
+    [
+      "GALERA",
+      "Prozesu batean erabilgarri izateari uzten dion energia zatia."
+    ],
+    [
+      "GASOLINA",
+      "Petrolioaren deribatu likidoen nahaste erregaia."
+    ],
+    [
+      "GASOLIOA",
+      "Diesel motorretan erabiltzen den erregai likidoa."
+    ],
+    [
+      "GEOTERMIKOA",
+      "Lurraren barneko beroa aprobetxatzen duen energia-iturriari dagokiona."
+    ],
+    [
+      "GLUKOSA",
+      "Zelulen energia-metabolismoan funtsezkoa den azukre sinplea."
+    ],
+    [
+      "GRABITATEA",
+      "Masa duten gorputzen arteko erakarpenarekin lotutako elkarrekintza."
+    ],
+    [
+      "GRABITATORIOA",
+      "Grabitate-eremuko posizioari lotutako energia motari dagokiona."
+    ],
+    [
+      "HAIZEA",
+      "Atmosferako airearen mugimendua."
+    ],
+    [
+      "HIDRAULIKOA",
+      "Uraren mugimendua edo altuera-aldea baliatzen duen teknologiari dagokiona."
+    ],
+    [
+      "HIDROKARBUROA",
+      "Karbonoz eta hidrogenoz soilik osatutako konposatua."
+    ],
+    [
+      "HOTZA",
+      "Tenperatura baxuaren eguneroko adierazpena."
+    ],
+    [
+      "HOZKAILUA",
+      "Barruko beroa kanporatzeko energia erabiltzen duen gailua."
+    ],
+    [
+      "IKATZA",
+      "Karbonoz aberatsa den erregai fosil solidoa."
+    ],
+    [
+      "INDARRA",
+      "Gorputz baten higidura edo forma alda dezakeen elkarrekintza."
+    ],
+    [
+      "INFRAGORRIA",
+      "Argi gorri ikusgaiarena baino uhin-luzera handiagoko erradiazio elektromagnetikoa."
+    ],
+    [
+      "ISOLAMENDUA",
+      "Sistema baten eta ingurunearen arteko bero-transferentzia murrizteko neurria."
+    ],
+    [
+      "ISOLATZAILEA",
+      "Beroaren eroapena zailtzen duen materiala."
+    ],
+    [
+      "JOULEA",
+      "Energiaren eta lanaren SIko unitatea."
+    ],
+    [
+      "KABLEA",
+      "Energia elektrikoa garraiatzeko eroale isolatua."
+    ],
+    [
+      "KALORIA",
+      "4,184 jouleren baliokidea den energia-unitate termokimikoa."
+    ],
+    [
+      "KALORIMETROA",
+      "Trukatutako beroa zehazteko tresna."
+    ],
+    [
+      "KARBONOA",
+      "Erregai fosil askoren osagai nagusietako elementua."
+    ],
+    [
+      "KELVINA",
+      "Tenperatura termodinamikoaren SI unitatea."
+    ],
+    [
+      "KILOWATTA",
+      "Mila watten baliokidea den potentzia-unitatea."
+    ],
+    [
+      "KIMIKOA",
+      "Substantzien osaerarekin eta erreakzioekin lotutako energia motari dagokiona."
+    ],
+    [
+      "KONBEKZIOA",
+      "Fluido baten mugimenduaren bidez gertatzen den bero-transferentzia."
+    ],
+    [
+      "KONDENTSADOREA",
+      "Lurruna likido bihurtzeko erabiltzen den bero-trukagailua."
+    ],
+    [
+      "KONDENTSAZIOA",
+      "Gasetik likidora igarotzeko egoera-aldaketa."
+    ],
+    [
+      "KONTSERBAZIOA",
+      "Sistema isolatu baten energia osoa konstante mantentzeko printzipioa."
+    ],
+    [
+      "KONTSUMOA",
+      "Denbora-tarte batean erabilitako energia kopurua."
+    ],
+    [
+      "KUTSADURA",
+      "Ingurunean kaltegarriak diren substantziak edo energia sartzea."
+    ],
+    [
+      "LANA",
+      "Indarraren eta desplazamenduaren bidez energia transferitzeko modua."
+    ],
+    [
+      "LED",
+      "Energia elektrikoa argi bihurtzen duen diodo mota."
+    ],
+    [
+      "LURRUNA",
+      "Uraren gas-fasea, turbina bat mugitzeko erabil daitekeena."
+    ],
+    [
+      "LURRUNKETA",
+      "Likidoaren gainazaletik gasera igarotzeko prozesua, energia xurgatzen duena."
+    ],
+    [
+      "MALGUKIA",
+      "Deformatzean energia potentzial elastikoa metatzen duen osagaia."
+    ],
+    [
+      "MAREA",
+      "Itsas mailaren igoera eta jaitsiera periodikoa."
+    ],
+    [
+      "MARRUSKADURA",
+      "Mugimendu mekanikoaren energia termiko bihurtzen lagun dezakeen indarra."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertzia kuantifikatzen duen magnitudea."
+    ],
+    [
+      "MEKANIKOA",
+      "Energia zinetikoaren eta potentzialaren baturari dagokiona."
+    ],
+    [
+      "METAGAILUA",
+      "Energia biltegiratu eta berriro eman dezakeen gailua."
+    ],
+    [
+      "METANOA",
+      "Gas naturalaren osagai nagusia den hidrokarburoa."
+    ],
+    [
+      "MOTORRA",
+      "Energia beste mota batetik mugimendu mekaniko bihurtzen duen makina."
+    ],
+    [
+      "NEURKETA",
+      "Magnitude baten balioa unitate batekin alderatuz zehazteko prozesua."
+    ],
+    [
+      "NUKLEARRA",
+      "Nukleo atomikoen egitura eta eraldaketekin lotutako energia motari dagokiona."
+    ],
+    [
+      "OLATUA",
+      "Itsas gainazaleko energia garraiatzen duen perturbazioa."
+    ],
+    [
+      "OREKA",
+      "Bi sistemaren artean bero-transferentzia garbirik ez dagoen egoera termikoa."
+    ],
+    [
+      "OXIGENOA",
+      "Errekuntza arrunt askotan oxidatzaile gisa parte hartzen duen elementua."
+    ],
+    [
+      "PETROLIOA",
+      "Hidrokarburo likidoen nahaste naturala, erregai fosilen iturria."
+    ],
+    [
+      "PILA",
+      "Energia kimikoa energia elektriko bihurtzen duen zelula elektrokimikoa."
+    ],
+    [
+      "PONPA",
+      "Fluido bat mugitzeko energia erabiltzen duen gailua."
+    ],
+    [
+      "POTENTZIA",
+      "Denbora-unitateko transferitutako edo eraldatutako energia."
+    ],
+    [
+      "POTENTZIALA",
+      "Sistemaren konfigurazioari edo posizioari lotutako energia motari dagokiona."
+    ],
+    [
+      "PRESA",
+      "Uraren igarotzea oztopatu eta ura metatzeko egitura."
+    ],
+    [
+      "PROPANOA",
+      "C3H8 formulako gas erregaia."
+    ],
+    [
+      "SAREA",
+      "Energia elektrikoa garraiatu eta banatzeko instalazioen multzoa."
+    ],
+    [
+      "SOLIDOTZEA",
+      "Likidotik solidora igarotzeko egoera-aldaketa."
+    ],
+    [
+      "SORGAILUA",
+      "Energia mekanikoa energia elektriko bihurtzen duen gailua."
+    ],
+    [
+      "SUBLIMAZIOA",
+      "Solidotik gasera zuzenean igarotzea."
+    ],
+    [
+      "TENPERATURA",
+      "Gorputz baten egoera termikoa adierazten duen magnitudea."
+    ],
+    [
+      "TERMIKOA",
+      "Sistema bateko partikulen mugimenduarekin eta elkarrekintzekin lotutako energia motari dagokiona."
+    ],
+    [
+      "TERMOMETROA",
+      "Tenperatura neurtzeko tresna."
+    ],
+    [
+      "TERMOSTATOA",
+      "Tenperatura ezarritako balio baten inguruan kontrolatzen duen gailua."
+    ],
+    [
+      "TRANSFERENTZIA",
+      "Energia sistema batetik bestera igarotzea."
+    ],
+    [
+      "TRANSFORMADOREA",
+      "Korronte alternoko tentsioa aldatzen duen gailua."
+    ],
+    [
+      "TURBINA",
+      "Fluido baten energia biraketa mekaniko bihurtzen duen makina."
+    ],
+    [
+      "URANIOA",
+      "Fisio nuklearreko erregaietan erabiltzen den elementua."
+    ],
+    [
+      "URTEGIA",
+      "Presa baten bidez ura metatzen den eremua."
+    ],
+    [
+      "URTZEA",
+      "Solidotik likidora igarotzeko egoera-aldaketa."
+    ],
+    [
+      "WATTA",
+      "Potentziaren SIko unitatea."
+    ],
+    [
+      "ZENTRALA",
+      "Energia elektrikoa eskala handian ekoizteko instalazioa."
+    ],
+    [
+      "ZINETIKOA",
+      "Gorputzaren mugimenduari lotutako energia motari dagokiona."
+    ]
+  ]
+}
