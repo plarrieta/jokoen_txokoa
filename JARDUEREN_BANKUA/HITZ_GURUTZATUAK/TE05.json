@@ -28,7 +28,7 @@
     ],
     [
       "ARRISKUA",
-      "Gertaera kaltegarri bat gertatzeko aukerarekin lotutako kontzeptua."
+      "Gertaera kaltegarri bat izateko aukeraren eta haren ondorioen larritasunaren araberako neurria."
     ],
     [
       "AUKERAKETA",
@@ -160,7 +160,7 @@
     ],
     [
       "FIDAGARRITASUNA",
-      "Produktu batek baldintza jakinetan behar bezala funtzionatzeko duen gaitasuna."
+      "Produktu batek baldintza eta denbora-tarte jakinetan behar bezala funtzionatzeko duen gaitasuna."
     ],
     [
       "GARBITASUNA",
@@ -176,7 +176,7 @@
     ],
     [
       "HIPOTESIA",
-      "Esperimentuaren bidez egiazta daitekeen behin-behineko azalpena."
+      "Behaketen edo esperimentuen bidez probatu daitekeen behin-behineko azalpena."
     ],
     [
       "HOBEKUNTZA",
@@ -208,7 +208,7 @@
     ],
     [
       "JASANGARRIA",
-      "Etorkizuneko beharrak arriskuan jartzen ez dituen jarduerari dagokiona."
+      "Gaur egungo beharrak asetzean etorkizuneko belaunaldiek beren beharrak asetzeko dituzten aukerak arriskuan jartzen ez dituen jarduerari dagokiona."
     ],
     [
       "KALIBREA",
@@ -252,7 +252,7 @@
     ],
     [
       "KOTA",
-      "Marrazki tekniko batean neurri bat adierazten duen zenbakia eta haren ikurrak."
+      "Marrazki teknikoan objektuaren benetako neurri bat adierazten duen zenbakia."
     ],
     [
       "KROKISA",
@@ -392,7 +392,7 @@
     ],
     [
       "TOLERANTZIA",
-      "Pieza baten neurrian baimendutako desbideratzea."
+      "Pieza baten neurriarentzat onartutako balio handienaren eta txikienaren arteko diferentzia."
     ],
     [
       "TOLESTEA",
