@@ -44,7 +44,7 @@
     ],
     [
       "ARNASKETA",
-      "Zelulek mantenugaien energia erabilgarri bihurtzeko egiten duten prozesua, zelula-mailan."
+      "Airea biriketara sartu eta ateratzea eta gas-trukea egitea, arnas aparatuaren testuinguruan."
     ],
     [
       "ASMA",
@@ -227,12 +227,16 @@
       "Elikagaiak ahotik digestio-hodira sartzeko ekintza."
     ],
     [
+      "ITSUA",
+      "Heste lodiaren hasierako zatiari ematen zaion izena: heste ... ."
+    ],
+    [
       "JARIAKETA",
       "Zelulek edo guruinek substantzia bat askatzeko prozesua."
     ],
     [
-      "JEJUNOA",
-      "Heste meharraren erdiko zatia."
+      "JEIUNOA",
+      "Heste meharrean duodenoaren eta ileonaren artean dagoen atala."
     ],
     [
       "KAPILARRA",
@@ -421,10 +425,6 @@
     [
       "XURGAPENA",
       "Digestioan lortutako mantenugaiak odolera edo linfara igarotzea."
-    ],
-    [
-      "ZEKUA",
-      "Heste lodiaren hasierako zatia."
     ],
     [
       "ZELULA",
