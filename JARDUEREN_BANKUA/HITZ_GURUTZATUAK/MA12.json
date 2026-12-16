@@ -1,0 +1,422 @@
+{
+  "unitCode": "MA12",
+  "unitTitle": "IRUDIAK ESPAZIOAN",
+  "rows": [
+    [
+      "ALBOKOA",
+      "Gorputz baten oinarriak ez diren aurpegi edo gainazalei dagokiona."
+    ],
+    [
+      "ALDEA",
+      "Poligono baten muga osatzen duten segmentuetako bakoitza."
+    ],
+    [
+      "ALTUERA",
+      "Gorputz baten oinarritik goiko oinarrira edo erpinera dagoen distantzia perpendikularra."
+    ],
+    [
+      "ALTXAERA",
+      "Gorputz baten aurretiko proiekzio ortogonala."
+    ],
+    [
+      "ANGELUA",
+      "Jatorri bereko bi zuzenerdik osatzen duten irekidura."
+    ],
+    [
+      "ANGELUZUZENA",
+      "Lau angelu zuzen dituen laukia."
+    ],
+    [
+      "ANTZEKOTASUNA",
+      "Dagozkien angeluak berdinak eta aldeak proportzionalak dituzten irudien arteko erlazioa."
+    ],
+    [
+      "APOTEMA",
+      "Piramide erregular baten alboko aurpegiaren altuera."
+    ],
+    [
+      "ARDATZA",
+      "Simetria, biraketa edo koordenatuen erreferentziazko zuzena."
+    ],
+    [
+      "AURPEGIA",
+      "Poliedro baten gainazala osatzen duten poligonoetako bakoitza."
+    ],
+    [
+      "AZALERA",
+      "Gorputz geometriko baten gainazalaren hedadura neurtzen duen magnitudea."
+    ],
+    [
+      "BIRAKETA",
+      "Irudi lau bat ardatz baten inguruan biratzean gorputz geometrikoa sortzeko mugimendua."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputz batek espazioan hartzen duen lekua neurtzen duen magnitudea."
+    ],
+    [
+      "DEZIMETROA",
+      "Metro baten hamarrena."
+    ],
+    [
+      "DIAGONALA",
+      "Poligono bateko elkarren segidakoak ez diren bi erpin lotzen dituen segmentua."
+    ],
+    [
+      "DIAMETROA",
+      "Esferaren zentrotik igarotzen den eta gainazaleko bi puntu lotzen dituen segmentua."
+    ],
+    [
+      "DIMENTSIOA",
+      "Luzera, zabalera edo altuera bezalako hedadura independentea."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi punturen arteko tartearen luzera."
+    ],
+    [
+      "DODEKAEDROA",
+      "Hamabi aurpegi pentagonal erregular dituen poliedro erregularra."
+    ],
+    [
+      "EBAKITZAILEA",
+      "Beste zuzen bat puntu batean ebakitzen duen zuzena."
+    ],
+    [
+      "EDUKIERA",
+      "Ontzi batek barruan har dezakeen bolumena."
+    ],
+    [
+      "EKUATOREA",
+      "Lurra ipar eta hego hemisferioetan banatzen duen zirkulu maximoa."
+    ],
+    [
+      "ERPINA",
+      "Poliedro baten zenbait ertz elkartzen diren puntua."
+    ],
+    [
+      "ERRADIOA",
+      "Esferaren zentrotik gainazaleko edozein puntutarainoko distantzia."
+    ],
+    [
+      "ERREGULARRA",
+      "Alde eta angelu guztiak berdinak dituen poligonoari dagokiona."
+    ],
+    [
+      "ERTZA",
+      "Poliedroaren bi aurpegik partekatzen duten segmentua."
+    ],
+    [
+      "ESFERA",
+      "Zentrotik distantzia jakin batera edo txikiagora dauden espazioko puntuek osatutako gorputza."
+    ],
+    [
+      "ESKALA",
+      "Irudikapeneko eta benetako luzeren arteko arrazoia."
+    ],
+    [
+      "ESPAZIOA",
+      "Gorputzen kokapena eta hedadura aztertzeko hiru dimentsioko ingurunea."
+    ],
+    [
+      "EULER",
+      "Poliedro konbexuen erpin, ertz eta aurpegien arteko erlazioari izena eman zion matematikaria."
+    ],
+    [
+      "FORMA",
+      "Irudi baten egitura geometrikoa."
+    ],
+    [
+      "GAINAZALA",
+      "Gorputz geometriko bat mugatzen duen bi dimentsioko multzoa."
+    ],
+    [
+      "GARAPENA",
+      "Gorputz geometriko baten gainazala planoan zabalduta lortzen den irudia."
+    ],
+    [
+      "GEOMETRIA",
+      "Irudien forma, tamaina eta espazioko erlazioak aztertzen dituen matematikaren atala."
+    ],
+    [
+      "GLOBOA",
+      "Lurraren forma eta kokapen geografikoak irudikatzen dituen esfera."
+    ],
+    [
+      "GORPUTZA",
+      "Espazioan hiru dimentsioko hedadura duen irudi geometrikoa."
+    ],
+    [
+      "GRADUA",
+      "Angelu osoaren 360 zati berdinetako bakoitza."
+    ],
+    [
+      "GREENWICH",
+      "Zero graduko longitudearen erreferentzia den meridianoaren izena."
+    ],
+    [
+      "HEMISFERIOA",
+      "Esfera bat erdibanatzean lortzen den gorputzetako bakoitza."
+    ],
+    [
+      "HEXAEDROA",
+      "Sei aurpegi dituen poliedroa."
+    ],
+    [
+      "HEXAGONALA",
+      "Sei aldeko oinarria edo aurpegia duen irudiari dagokiona."
+    ],
+    [
+      "HEXAGONOA",
+      "Sei aldeko poligonoa."
+    ],
+    [
+      "HOMOLOGOA",
+      "Bi iruditan posizio baliokidea duen elementua."
+    ],
+    [
+      "IKOSAEDROA",
+      "Hogei aurpegi triangeluar erregular dituen poliedro erregularra."
+    ],
+    [
+      "IRREGULARRA",
+      "Alde edo angelu guztiak berdinak ez dituen poligonoari dagokiona."
+    ],
+    [
+      "ISOMETRIKOA",
+      "Hiru ardatzetan eskala bera erabiltzen duen perspektibari dagokiona."
+    ],
+    [
+      "KARRATUA",
+      "Lau alde berdin eta lau angelu zuzen dituen laukia."
+    ],
+    [
+      "KONOA",
+      "Oinarri zirkularra eta erpin bakarra dituen biraketa-gorputza."
+    ],
+    [
+      "KOORDENATUA",
+      "Puntu baten kokapena erreferentzia-sistema batean adierazten duen zenbakia."
+    ],
+    [
+      "KUBIKOA",
+      "Bolumena adierazteko luzera-unitate baten hirugarren berreturari dagokiona."
+    ],
+    [
+      "KUBOA",
+      "Sei aurpegi karratu berdin dituen poliedro erregularra."
+    ],
+    [
+      "LATITUDEA",
+      "Ekuatoretik iparraldera edo hegoaldera neurtzen den distantzia angeluarra."
+    ],
+    [
+      "LAUKIA",
+      "Lau aldeko poligonoa."
+    ],
+    [
+      "LITROA",
+      "Dezimetro kubiko baten baliokidea den bolumen-unitatea."
+    ],
+    [
+      "LONGITUDEA",
+      "Greenwicheko meridianotik ekialdera edo mendebaldera neurtzen den distantzia angeluarra."
+    ],
+    [
+      "LUZERA",
+      "Segmentu baten hedadura lineala."
+    ],
+    [
+      "MERIDIANOA",
+      "Lurraren bi poloetatik igarotzen den zirkulu maximoaren erdia."
+    ],
+    [
+      "METROA",
+      "Luzeraren SIko unitatea."
+    ],
+    [
+      "MILILITROA",
+      "Litro baten milarena."
+    ],
+    [
+      "MILIMETROA",
+      "Metro baten milarena."
+    ],
+    [
+      "MUTURRA",
+      "Segmentua mugatzen duten bi puntuetako bakoitza."
+    ],
+    [
+      "NEURKETA",
+      "Magnitude baten balioa unitate batekin alderatuz zehaztea."
+    ],
+    [
+      "NORABIDEA",
+      "Zuzen edo bektore baten orientazioa."
+    ],
+    [
+      "NORANZKOA",
+      "Norabide jakin bateko bi aukera kontrajarrietako bat."
+    ],
+    [
+      "OINARRIA",
+      "Irudi baten neurriak kalkulatzeko erreferentziatzat hartutako aldea edo aurpegia."
+    ],
+    [
+      "OINPLANOA",
+      "Gorputz baten goitiko proiekzioa."
+    ],
+    [
+      "OKTAEDROA",
+      "Zortzi aurpegi triangeluar erregular dituen poliedro erregularra."
+    ],
+    [
+      "ORTOEDROA",
+      "Sei aurpegi angeluzuzen dituen prisma zuzena."
+    ],
+    [
+      "OSOA",
+      "Oinarriak eta alboko gainazala barne hartzen dituen azalerari dagokiona."
+    ],
+    [
+      "PARALELEPIPEDOA",
+      "Sei aurpegi paralelogramo dituen poliedroa."
+    ],
+    [
+      "PARALELOA",
+      "Ekuatorearekiko paraleloa den latitude bereko puntuen zirkunferentzia."
+    ],
+    [
+      "PENTAGONALA",
+      "Bost aldeko oinarria edo aurpegia duen irudiari dagokiona."
+    ],
+    [
+      "PENTAGONOA",
+      "Bost aldeko poligonoa."
+    ],
+    [
+      "PERIMETROA",
+      "Irudi lau baten mugaren luzera."
+    ],
+    [
+      "PERPENDIKULARRA",
+      "Beste zuzen batekin angelu zuzena osatzen duen zuzena."
+    ],
+    [
+      "PERSPEKTIBA",
+      "Hiru dimentsioko objektuak plano batean irudikatzeko modua."
+    ],
+    [
+      "PIRAMIDEA",
+      "Oinarri poligonal bat eta erpin komun batean elkartzen diren alboko aurpegi triangeluarrak dituen poliedroa."
+    ],
+    [
+      "PLANOA",
+      "Bi dimentsioko espazio geometriko laua."
+    ],
+    [
+      "PLATON",
+      "Bost poliedro erregularrei lotutako antzinako filosofoaren izena."
+    ],
+    [
+      "POLIEDROA",
+      "Aurpegi poligonalez mugatutako gorputz geometrikoa."
+    ],
+    [
+      "POLIGONOA",
+      "Segmentuz osatutako lerro itxi batek mugatzen duen irudi laua."
+    ],
+    [
+      "POLOA",
+      "Lurraren biraketa-ardatzak gainazalarekin bat egiten duen puntuetako bakoitza."
+    ],
+    [
+      "PRISMA",
+      "Bi oinarri poligonal paralelo eta berdin dituen poliedroa."
+    ],
+    [
+      "PROFILA",
+      "Gorputz baten alboko proiekzioa."
+    ],
+    [
+      "PROIEKZIOA",
+      "Espazioko irudi bat plano batean irudikatzeko prozedura."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi arrazoiren arteko berdintza."
+    ],
+    [
+      "PUNTUA",
+      "Kokapen zehatza adierazten duen dimentsiorik gabeko objektu geometrikoa."
+    ],
+    [
+      "SEGMENTUA",
+      "Bi muturrek mugatutako zuzenaren zatia."
+    ],
+    [
+      "SEKZIOA",
+      "Gorputz geometriko bat plano batez ebakitzean lortzen den irudia."
+    ],
+    [
+      "SIMETRIA",
+      "Irudi batek transformazio geometriko jakin baten ondoren bere itxura mantentzeko propietatea."
+    ],
+    [
+      "SORTZAILEA",
+      "Kono zuzenaren erpina oinarriaren zirkunferentziako puntu batekin lotzen duen segmentua."
+    ],
+    [
+      "TAMAINA",
+      "Irudi baten hedadura edo neurria."
+    ],
+    [
+      "TETRAEDROA",
+      "Lau aurpegi triangeluar dituen poliedroa."
+    ],
+    [
+      "TRIANGELUA",
+      "Hiru aldeko poligonoa."
+    ],
+    [
+      "TRIANGELUARRA",
+      "Oinarri triangeluarra duen prisma edo piramideari dagokiona."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude bat neurtzeko hartzen den erreferentzia."
+    ],
+    [
+      "ZABALERA",
+      "Irudi edo gorputz baten zeharkako neurria."
+    ],
+    [
+      "ZEIHARRA",
+      "Oinarriekiko perpendikularra ez den alboko norabidea duen gorputzari dagokiona."
+    ],
+    [
+      "ZENTIMETROA",
+      "Metro baten ehunena."
+    ],
+    [
+      "ZENTROA",
+      "Irudi baten simetria edo distantziak zehazteko erreferentzia-puntu finkoa."
+    ],
+    [
+      "ZILINDROA",
+      "Bi oinarri zirkular paralelo eta berdin dituen biraketa-gorputza."
+    ],
+    [
+      "ZIRKULUA",
+      "Zirkunferentziak mugatzen duen planoaren zatia."
+    ],
+    [
+      "ZIRKUNFERENTZIA",
+      "Zentrotik distantzia berera dauden planoko puntuen multzoa."
+    ],
+    [
+      "ZUZENA",
+      "Bi noranzkoetan mugagabe hedatzen den lerro geometrikoa."
+    ]
+  ]
+}
