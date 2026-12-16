@@ -36,6 +36,30 @@
       "title": "ALDAKETA KIMIKOAK",
       "count": 138,
       "file": "FK06.json"
+    },
+    {
+      "code": "FK07",
+      "title": "KIMIKA JARDUNEAN",
+      "count": 113,
+      "file": "FK07.json"
+    },
+    {
+      "code": "FK08",
+      "title": "ELEKTRIZITATEA",
+      "count": 111,
+      "file": "FK08.json"
+    },
+    {
+      "code": "FK09",
+      "title": "ENERGIA",
+      "count": 116,
+      "file": "FK09.json"
+    },
+    {
+      "code": "FK10",
+      "title": "INDARRAK ETA HAIEN ERAGINAK",
+      "count": 117,
+      "file": "FK10.json"
     }
   ]
 }
