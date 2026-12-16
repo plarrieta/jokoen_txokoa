@@ -1,0 +1,414 @@
+{
+  "unitCode": "BG08",
+  "unitTitle": "OSASUNA ETA GAIXOTASUNA",
+  "rows": [
+    [
+      "ALERGENOA",
+      "Erreakzio alergikoa eragin dezakeen substantzia."
+    ],
+    [
+      "ALERGIA",
+      "Normalean kaltegabea den substantzia baten aurkako erantzun immunitario desegokia."
+    ],
+    [
+      "ALKOHOLA",
+      "Nerbio-sistemari eragiten dion eta osasunerako arriskuak sor ditzakeen substantzia."
+    ],
+    [
+      "ANEMIA",
+      "Hemoglobina maila behar baino txikiagoa izatea."
+    ],
+    [
+      "ANTIBIOTIKOA",
+      "Bakterio-infekzio batzuk tratatzeko erabiltzen den sendagaia."
+    ],
+    [
+      "ANTIBIRALA",
+      "Birusek eragindako infekzio jakin batzuk tratatzeko sendagaia."
+    ],
+    [
+      "ANTIFUNGIKOA",
+      "Onddoen infekzioak tratatzeko substantzia."
+    ],
+    [
+      "ANTIGENOA",
+      "Erantzun immunitario espezifikoak ezagutu dezakeen egitura."
+    ],
+    [
+      "ANTIGORPUTZA",
+      "Antigeno jakin bat ezagutu eta lotu dezakeen proteina."
+    ],
+    [
+      "ANTISEPTIKOA",
+      "Ehun bizietan mikroorganismoen kopurua murrizteko erabiltzen den substantzia."
+    ],
+    [
+      "ANTSIETATEA",
+      "Kezka edo beldurrarekin lotutako erantzun emozionala."
+    ],
+    [
+      "ARIKETA",
+      "Egoera fisikoa edo osasuna hobetzeko egindako jarduera fisikoa."
+    ],
+    [
+      "ARRISKUA",
+      "Gertaera kaltegarri bat gertatzeko aukerarekin lotutako kontzeptua."
+    ],
+    [
+      "ASMA",
+      "Arnasbideen hantura eta estutze aldakorra eragiten dituen gaixotasuna."
+    ],
+    [
+      "ATSEDENA",
+      "Jardueraren ondoren organismoa suspertzeko denbora."
+    ],
+    [
+      "BABESA",
+      "Osasuna kaltetu dezaketen eragileen aurkako neurria."
+    ],
+    [
+      "BAHEKETA",
+      "Sintomarik ez duten pertsonetan gaixotasun jakin bat goiz hautemateko azterketa."
+    ],
+    [
+      "BAKTERIOA",
+      "Nukleo mugaturik gabeko organismo zelulabakarra."
+    ],
+    [
+      "BAREA",
+      "Odola iragazten eta immunitate-funtzioak betetzen dituen organoa."
+    ],
+    [
+      "BEKTOREA",
+      "Patogeno bat ostalari batetik bestera transmititzen duen organismoa."
+    ],
+    [
+      "BIRGAITZEA",
+      "Lesio edo gaixotasunaren ondoren funtzioak berreskuratzen laguntzeko prozesua."
+    ],
+    [
+      "BIRUSA",
+      "Zelula ostalari baten barruan ugaltzen den agente infekziosoa."
+    ],
+    [
+      "BOTIKINA",
+      "Lehen laguntzetarako oinarrizko materiala gordetzeko kutxa."
+    ],
+    [
+      "DEPRESIOA",
+      "Aldarte baxu iraunkorra eta interes-galera eragin ditzakeen osasun mentaleko nahasmendua."
+    ],
+    [
+      "DESINFEKZIOA",
+      "Gainazal edo objektu batean mikroorganismo patogenoak murrizteko prozesua."
+    ],
+    [
+      "DIABETESA",
+      "Odoleko glukosaren erregulazioa asaldatzen duten gaixotasunen multzoa."
+    ],
+    [
+      "DIAGNOSTIKOA",
+      "Gaixotasun edo osasun-arazo bat identifikatzeko prozesua."
+    ],
+    [
+      "DIETA",
+      "Pertsona batek ohikotasunez hartzen dituen elikagaien multzoa."
+    ],
+    [
+      "DONAZIOA",
+      "Beste pertsona batzuen tratamendurako odola, ehuna edo organoa ematea."
+    ],
+    [
+      "ELIKADURA",
+      "Elikagaiak hautatu, prestatu eta hartzeko prozesua."
+    ],
+    [
+      "EMOZIOA",
+      "Egoera edo esperientzia bati emandako erantzun psikologiko eta fisiologikoa."
+    ],
+    [
+      "ENDEMIA",
+      "Eskualde batean gaixotasun bat ohikotasunez egotea."
+    ],
+    [
+      "EPIDEMIA",
+      "Gaixotasun baten kasuak populazio batean espero baino gehiago agertzea."
+    ],
+    [
+      "ERREDURA",
+      "Beroak edo bestelako eragileek ehunean sortutako lesioa."
+    ],
+    [
+      "ERRESISTENTZIA",
+      "Mikroorganismo batek sendagai baten eraginari aurre egiteko gaitasuna."
+    ],
+    [
+      "ESTERILIZAZIOA",
+      "Mikroorganismo bideragarriak ezabatzeko prozesua."
+    ],
+    [
+      "ESTRESA",
+      "Eskakizun edo mehatxu baten aurrean organismoak ematen duen erantzuna."
+    ],
+    [
+      "FAGOZITOSIA",
+      "Zelula batek partikula edo mikroorganismo bat bere barruan sartzeko prozesua."
+    ],
+    [
+      "FARMAZIA",
+      "Sendagaien prestaketa eta banaketarekin lotutako jarduera edo establezimendua."
+    ],
+    [
+      "FISIOTERAPIA",
+      "Mugimendua eta funtzio fisikoa hobetzeko osasun-diziplina."
+    ],
+    [
+      "GAIXOTASUNA",
+      "Organismoaren ohiko funtzionamendua aldatzen duen egoera."
+    ],
+    [
+      "GENETIKOA",
+      "Gene edo material genetikoarekin lotutako ezaugarri edo gaixotasunari dagokiona."
+    ],
+    [
+      "GONGOILA",
+      "Linfa iragazten eta immunitate-erantzunean parte hartzen duen egitura."
+    ],
+    [
+      "HANTURA",
+      "Infekzio edo lesio baten aurrean ehunek ematen duten defentsa-erantzuna."
+    ],
+    [
+      "HAUSTURA",
+      "Hezur baten jarraitutasuna galtzea."
+    ],
+    [
+      "HEMORRAGIA",
+      "Odol-hodi batetik odola galtzea."
+    ],
+    [
+      "HERENTZIA",
+      "Ezaugarri genetikoak belaunaldien artean transmititzea."
+    ],
+    [
+      "HIDRATAZIOA",
+      "Gorputzak behar duen ur-egoera egokia mantentzea."
+    ],
+    [
+      "HIGIENEA",
+      "Osasuna mantentzeko garbitasun-ohituren multzoa."
+    ],
+    [
+      "HIPERTENTSIOA",
+      "Odol-presioa etengabe ohiko mailatik gora izatea."
+    ],
+    [
+      "IMMUNITATEA",
+      "Organismoak agente arrotzen aurrean defendatzeko duen gaitasuna."
+    ],
+    [
+      "INFEKZIOA",
+      "Agente infekzioso batek organismoa kolonizatu edo inbaditzea."
+    ],
+    [
+      "INKUBAZIOA",
+      "Infekzioa gertatzen denetik sintomak agertu arteko aldia."
+    ],
+    [
+      "ISOLAMENDUA",
+      "Infekzioa duten pertsonak besteengandik bereiztea, transmisioa murrizteko."
+    ],
+    [
+      "KARANTENA",
+      "Agente infekzioso baten eraginpean egon diren pertsonen mugimendua aldi baterako mugatzea."
+    ],
+    [
+      "KUTSADURA",
+      "Ingurune edo material batean agente kaltegarriak egotea."
+    ],
+    [
+      "KUTSATZEA",
+      "Agente infekzioso bat pertsona edo organismo batetik bestera transmititzea."
+    ],
+    [
+      "LARRIALDIA",
+      "Berehalako laguntza behar duen osasun-egoera."
+    ],
+    [
+      "LARRUAZALA",
+      "Patogenoen sarrera oztopatzen duen kanpoko hesi fisikoa."
+    ],
+    [
+      "LEUKOZITOA",
+      "Organismoaren defentsan parte hartzen duen globulu zuria."
+    ],
+    [
+      "LINFA",
+      "Hodi linfatikoetatik zirkulatzen duen likidoa."
+    ],
+    [
+      "LINFOZITOA",
+      "Immunitate-erantzunean parte hartzen duen leukozito mota."
+    ],
+    [
+      "LISTUA",
+      "Ahoa hezetzen eta defentsan laguntzen duen jariakina."
+    ],
+    [
+      "LOA",
+      "Organismoaren jarduera eta kontzientzia-maila aldatzen diren atseden-egoera."
+    ],
+    [
+      "MAKROFAGOA",
+      "Partikulak eta mikroorganismoak fagozita ditzakeen zelula immunitarioa."
+    ],
+    [
+      "MALKOA",
+      "Begiaren gainazala hezetu eta babesten duen likidoa."
+    ],
+    [
+      "MEMORIA",
+      "Immunitate-sistemak aurretik ezagututako antigeno bati azkarrago erantzuteko gaitasuna."
+    ],
+    [
+      "MENDEKOTASUNA",
+      "Substantzia edo portaera baten erabilera kontrolatzeko zailtasun iraunkorra."
+    ],
+    [
+      "METASTASIA",
+      "Minbizi-zelulak jatorrizko kokapenetik beste atal batzuetara hedatzea."
+    ],
+    [
+      "MIKROORGANISMOA",
+      "Mikroskopioz behatu ohi den organismoa."
+    ],
+    [
+      "MINBIZIA",
+      "Zelulen hazkunde kontrolgabearekin lotutako gaixotasunen multzoa."
+    ],
+    [
+      "MUKIA",
+      "Partikulak eta mikroorganismoak harrapatzen laguntzen duen jariakina."
+    ],
+    [
+      "MUKOSA",
+      "Gorputzeko barrunbe eta hodietako gainazalak estaltzen dituen ehuna."
+    ],
+    [
+      "MUTAZIOA",
+      "Material genetikoaren sekuentzian gertatzen den aldaketa."
+    ],
+    [
+      "NEUTROFILOA",
+      "Mikroorganismoen aurkako defentsan parte hartzen duen leukozito mota."
+    ],
+    [
+      "NIKOTINA",
+      "Mendekotasuna sor dezakeen tabakoaren substantzia psikoaktiboa."
+    ],
+    [
+      "ONDDOA",
+      "Elikagai organikoetatik mantenugaiak xurgatzen dituen organismo eukariotoa."
+    ],
+    [
+      "ONGIZATEA",
+      "Pertsonaren behar fisiko, psikologiko eta sozialak asetzearekin lotutako egoera."
+    ],
+    [
+      "ORBAINA",
+      "Lesio bat sendatu ondoren ehunean geratzen den marka."
+    ],
+    [
+      "OSASUNA",
+      "Ongizate fisiko, mental eta sozialarekin lotutako egoera."
+    ],
+    [
+      "OSTALARIA",
+      "Parasito edo agente infekzioso bat hartzen duen organismoa."
+    ],
+    [
+      "PANDEMIA",
+      "Herrialde edo kontinente askotan hedatzen den epidemia."
+    ],
+    [
+      "PARASITOA",
+      "Beste organismo baten kontura bizi den organismoa."
+    ],
+    [
+      "PATOGENOA",
+      "Gaixotasuna eragin dezakeen agente biologikoa."
+    ],
+    [
+      "PLAZEBOA",
+      "Aztertutako tratamenduaren osagai aktiboa ez duen prestakina."
+    ],
+    [
+      "PREBENTZIOA",
+      "Gaixotasunen agerpena edo ondorioak murrizteko neurrien multzoa."
+    ],
+    [
+      "PRONOSTIKOA",
+      "Gaixotasun baten bilakaerari buruzko aurreikuspena."
+    ],
+    [
+      "PROTOZOOA",
+      "Organismo eukarioto zelulabakar mota batzuen izen tradizionala."
+    ],
+    [
+      "SEDENTARISMOA",
+      "Eguneroko mugimendu fisiko eskasarekin lotutako bizimodua."
+    ],
+    [
+      "SENDAGAIA",
+      "Gaixotasunak prebenitzeko, diagnostikatzeko edo tratatzeko erabiltzen den substantzia edo prestakina."
+    ],
+    [
+      "SINTOMA",
+      "Gaixoak hautematen eta adierazten duen gaixotasunaren agerpena."
+    ],
+    [
+      "SUKARRA",
+      "Gorputzeko tenperatura erregulatuaren igoera."
+    ],
+    [
+      "TABAKOA",
+      "Osasunari kalte egin diezaiokeen nikotina duen landare-produktua."
+    ],
+    [
+      "TIMOA",
+      "T linfozitoen heltzean parte hartzen duen organoa."
+    ],
+    [
+      "TRANSPLANTEA",
+      "Organo edo ehun bat ordezkatzeko beste bat ezartzeko prozedura."
+    ],
+    [
+      "TRATAMENDUA",
+      "Gaixotasunaren ondorioak arintzeko edo haren bilakaeran eragiteko neurriak."
+    ],
+    [
+      "TRAUMATISMOA",
+      "Kanpoko eragile fisiko batek gorputzean sortutako lesioa."
+    ],
+    [
+      "TUMOREA",
+      "Zelulen ugalketaren ondoriozko ehun-masa anormala."
+    ],
+    [
+      "TXERTAKETA",
+      "Txerto bat emateko prozesua."
+    ],
+    [
+      "TXERTOA",
+      "Patogeno jakin baten aurkako immunitate-erantzuna prestatzen duen produktua."
+    ],
+    [
+      "ZAURIA",
+      "Larruazalaren edo beste ehun baten jarraitutasuna galtzea."
+    ],
+    [
+      "ZEINUA",
+      "Behaketa edo neurketa bidez hauteman daitekeen gaixotasunaren agerpena."
+    ]
+  ]
+}
