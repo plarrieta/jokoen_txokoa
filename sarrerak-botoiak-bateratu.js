@@ -416,3 +416,21 @@ sync();
 
 /* Tenth game and current standalone NOR entry. */
 (()=>{const nav=document.getElementById('nav');if(!nav||document.getElementById('jtHitzEntry'))return;const a=document.createElement('a');a.id='jtHitzEntry';a.href='hitz_gurutzatuak_maketa13.html';a.innerHTML='<img src="irudiak/10_hitz_gurutzatuak.svg" alt=""><span>HITZ GURUTZATUAK</span>';nav.append(a);const css=document.createElement('style');css.textContent='#nav #jtHitzEntry{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;background:#10243d;color:#bed7e8;border:2px solid #47617a;border-radius:7px;padding:8px 5px;min-height:80px;font:800 10px system-ui,Arial,sans-serif;text-align:center;text-decoration:none;box-sizing:border-box}#nav #jtHitzEntry img{height:40px;width:100%;object-fit:contain}#nav #jtHitzEntry:hover,#nav #jtHitzEntry:focus-visible{border-color:#ffd766;color:#ffe9a5}@media(min-width:821px){#nav{grid-template-columns:repeat(10,minmax(0,1fr))}}';document.head.append(css);const nor=nav.querySelectorAll(':scope > button')[2];if(nor)nor.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();location.href='V02_JOKOAK/NOR_DA_NOR_12_GALDERA_PROBA.html'},true);})();
+
+/* Baimendutako irakasleen sarrera ofizialak. Mantendu gainerako jokoen nabigazioa. */
+(()=>{
+ const page=location.pathname.split('/').pop();
+ const routes={6:'definizioak_irakasle_proba.html?v=20261216',7:'irakurketa.html?v=20261216'};
+ const isShared=page==='sarrerak.html';
+ const isReading=page==='irakurketa.html'||page==='irakurketa_irakasle_proba02.html';
+ if(!isShared&&!isReading)return;
+ const q=new URLSearchParams(location.search).get('jokoa');
+ if(isShared&&Object.hasOwn(routes,q)){location.replace(routes[q]);return;}
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('#nav > button');
+  if(!b)return;
+  const i=[...document.querySelectorAll('#nav > button')].indexOf(b);
+  if(!Object.hasOwn(routes,i)||(isReading&&i===7))return;
+  e.preventDefault();e.stopImmediatePropagation();location.href=routes[i];
+ },true);
+})();
