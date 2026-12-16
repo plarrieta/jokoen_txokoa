@@ -1,0 +1,426 @@
+{
+  "unitCode": "BG05",
+  "unitTitle": "HARREMANA I: NERBIO-SISTEMA ETA SISTEMA ENDOKRINOA",
+  "rows": [
+    [
+      "ADRENALINA",
+      "Estres-egoeretan gorputza jarduerarako prestatzen laguntzen duen hormona."
+    ],
+    [
+      "ALKOHOLA",
+      "Nerbio-sistemaren jarduera motel dezakeen substantzia psikoaktiboa."
+    ],
+    [
+      "ALZHEIMER",
+      "Oroimena eta beste funtzio kognitibo batzuk kaltetzen dituen gaixotasun neurodegeneratiboa."
+    ],
+    [
+      "AMIGDALA",
+      "Emozioen prozesamenduan parte hartzen duen garun-egitura."
+    ],
+    [
+      "ARAKNOIDEA",
+      "Meningeen erdiko mintza."
+    ],
+    [
+      "AUTONOMOA",
+      "Barne-organoen nahi gabeko jarduerak erregulatzen dituen nerbio-sistemari dagokiona."
+    ],
+    [
+      "AXOIA",
+      "Nerbio-bulkada zelula-gorputzetik beste zelula batzuetara garraiatzen duen luzakina."
+    ],
+    [
+      "AZETILKOLINA",
+      "Muskuluen aktibazioan eta beste nerbio-funtzio batzuetan parte hartzen duen neurotransmisorea."
+    ],
+    [
+      "BARRABILA",
+      "Espermatozoideak eta sexu-hormonak ekoizten dituen organoa."
+    ],
+    [
+      "BIRPOLARIZAZIOA",
+      "Despolarizatu ondoren mintz-potentziala hasierako egoerara itzultzeko prozesua."
+    ],
+    [
+      "BIZKARREZURRA",
+      "Bizkarrezur-muina inguratzen eta babesten duen hezur-egitura."
+    ],
+    [
+      "BULKADA",
+      "Neuronaren mintzean zehar hedatzen den seinale elektrikoa."
+    ],
+    [
+      "DENDRITA",
+      "Beste zelula batzuen seinaleak jasotzen dituen neuronaren luzakina."
+    ],
+    [
+      "DESPOLARIZAZIOA",
+      "Mintz-potentzialaren balio negatiboa txikitzen den aldaketa."
+    ],
+    [
+      "DIABETESA",
+      "Odoleko glukosaren erregulazioa asaldatzen duten gaixotasunen multzoa."
+    ],
+    [
+      "DOPAMINA",
+      "Mugimenduaren eta motibazioaren erregulazioan parte hartzen duen neurotransmisorea."
+    ],
+    [
+      "DURAMATERRA",
+      "Meningeen kanpoko mintz sendoa."
+    ],
+    [
+      "EHUNA",
+      "Funtzio komun bat betetzen duten zelulen multzoa."
+    ],
+    [
+      "ENDOKRINOA",
+      "Hormonak barne-ingurunera jariatzen dituen guruin edo sistemari dagokiona."
+    ],
+    [
+      "ENTZEFALOA",
+      "Garezurraren barruko nerbio-sistema zentralaren zatia."
+    ],
+    [
+      "ENTZIMA",
+      "Erreakzio biokimikoak katalizatzen dituen molekula biologikoa."
+    ],
+    [
+      "EPILEPSIA",
+      "Krisi epileptikoak izateko joera iraunkorrarekin lotutako gaixotasun neurologikoa."
+    ],
+    [
+      "ERAGILEA",
+      "Agindu bati erantzunez jarduera bat egiten duen organoa, adibidez gihar bat."
+    ],
+    [
+      "ERANTZUNA",
+      "Estimulu baten aurrean organismoak egiten duen jarduera."
+    ],
+    [
+      "ERREFLEXUA",
+      "Estimulu baten aurrean sortzen den erantzun azkar eta nahi gabekoa."
+    ],
+    [
+      "ERREGULAZIOA",
+      "Sistema baten jarduera baldintza jakinen arabera doitzea."
+    ],
+    [
+      "ESTIMULUA",
+      "Organismoak hauteman dezakeen barneko edo kanpoko aldaketa."
+    ],
+    [
+      "ESTRESA",
+      "Eskakizun edo mehatxu baten aurrean organismoak ematen duen erantzuna."
+    ],
+    [
+      "ESTROGENOA",
+      "Sexu-garapenean eta ugalketa-zikloan parte hartzen duen hormona motetako bat."
+    ],
+    [
+      "FRONTALA",
+      "Garunaren aurrealdeko lobuluari dagokiona."
+    ],
+    [
+      "GAREZURRA",
+      "Entzefaloa babesten duen hezur-egitura."
+    ],
+    [
+      "GARUNA",
+      "Entzefaloaren atal nagusia, informazioa prozesatzen duena."
+    ],
+    [
+      "GARUNAZALA",
+      "Garuneko hemisferioen kanpoko geruza."
+    ],
+    [
+      "GARUNTXOA",
+      "Mugimenduen koordinazioan eta orekan parte hartzen duen entzefaloaren atala."
+    ],
+    [
+      "GLIA",
+      "Neuronei euskarria, babesa eta bestelako laguntza ematen dieten zelulen multzoa."
+    ],
+    [
+      "GLUKAGOIA",
+      "Odoleko glukosa-maila igotzen laguntzen duen hormona."
+    ],
+    [
+      "GLUKEMIA",
+      "Odolean dagoen glukosaren kontzentrazioa."
+    ],
+    [
+      "GONGOILA",
+      "Nerbio-sistema periferikoan neuronen gorputzak biltzen dituen egitura."
+    ],
+    [
+      "GURUINA",
+      "Substantziak ekoizten eta jariatzen dituen organoa edo zelula multzoa."
+    ],
+    [
+      "HARREMANA",
+      "Estimuluak hauteman eta erantzunak koordinatzeko bizi-funtzioa."
+    ],
+    [
+      "HARTZAILEA",
+      "Estimulu bat hautematen duen zelula edo egitura."
+    ],
+    [
+      "HAZKUNDEA",
+      "Organismoaren tamaina edo masa handitzeko prozesua."
+    ],
+    [
+      "HEMISFERIOA",
+      "Garunaren bi erdietako bakoitza."
+    ],
+    [
+      "HIPOFISIA",
+      "Hazkundea eta beste guruin endokrino batzuen jarduera erregulatzen dituen guruina."
+    ],
+    [
+      "HIPOKAMPOA",
+      "Oroimenaren eraketan garrantzitsua den garun-egitura."
+    ],
+    [
+      "HIPOTALAMOA",
+      "Homeostasia eta hipofisiaren jarduera erregulatzen dituen garunaren eskualdea."
+    ],
+    [
+      "HIPOTIROIDISMOA",
+      "Tiroide-hormonen ekoizpena eskasa den egoera."
+    ],
+    [
+      "HOMEOSTASIA",
+      "Organismoak barne-inguruneko baldintzak muga egokietan mantentzeko gaitasuna."
+    ],
+    [
+      "HORMONA",
+      "Zelula edo organo jakinen jarduera erregulatzen duen mezulari kimikoa."
+    ],
+    [
+      "IKASKUNTZA",
+      "Esperientziaren bidez ezagutzak edo trebetasunak eskuratzeko prozesua."
+    ],
+    [
+      "INTERNEURONA",
+      "Beste neuronak elkarrekin lotzen dituen nerbio-zelula."
+    ],
+    [
+      "INTSULINA",
+      "Odoleko glukosa-maila jaisten laguntzen duen hormona."
+    ],
+    [
+      "IOIA",
+      "Karga elektriko garbia duen atomo edo molekula multzoa."
+    ],
+    [
+      "KALTZIOA",
+      "Sinapsi kimikoan neurotransmisoreen askapena eragiten laguntzen duen ioiaren elementua."
+    ],
+    [
+      "KONTZIENTZIA",
+      "Norberaren eta ingurunearen berri izateko egoera."
+    ],
+    [
+      "KOORDINAZIOA",
+      "Organoen eta sistemen jarduera modu bateratuan antolatzea."
+    ],
+    [
+      "KORTISOLA",
+      "Estresaren erantzunean eta metabolismoaren erregulazioan parte hartzen duen hormona."
+    ],
+    [
+      "LOA",
+      "Garunaren jarduera eta kontzientzia-maila aldatzen diren atseden-egoera."
+    ],
+    [
+      "LOBULUA",
+      "Garun-azalaren eskualde anatomiko nagusietako bakoitza."
+    ],
+    [
+      "MELATONINA",
+      "Loaren eta esna-egoeraren erritmoa erregulatzen laguntzen duen hormona."
+    ],
+    [
+      "MENDEKOTASUNA",
+      "Substantzia edo portaera baten erabilera kontrolatzeko zailtasun iraunkorra."
+    ],
+    [
+      "MENINGEA",
+      "Entzefaloa eta bizkarrezur-muina inguratzen dituen mintzetako bakoitza."
+    ],
+    [
+      "MENINGITISA",
+      "Meningeen hantura, maiz infekzio batek eragindakoa."
+    ],
+    [
+      "METABOLISMOA",
+      "Zeluletan gertatzen diren erreakzio kimiko guztien multzoa."
+    ],
+    [
+      "MIELINA",
+      "Axoi batzuk inguratzen eta nerbio-bulkadaren transmisioa azkartzen duen substantzia."
+    ],
+    [
+      "MINTZA",
+      "Zelula baten kanpoko muga osatzen duen egitura."
+    ],
+    [
+      "MOTORRA",
+      "Nerbio-sistema zentraletik eragileetara aginduak eramaten dituen neuronari dagokiona."
+    ],
+    [
+      "MUINA",
+      "Bizkarrezurraren kanalean dagoen nerbio-sistema zentralaren zatia, testuinguru honetan."
+    ],
+    [
+      "NERBIOA",
+      "Nerbio-zuntzen multzoa, nerbio-seinaleak garraiatzen dituena."
+    ],
+    [
+      "NEURONA",
+      "Nerbio-seinaleak jaso, prozesatu eta transmititzen dituen zelula."
+    ],
+    [
+      "NIKOTINA",
+      "Nerbio-sisteman eragiten duen eta mendekotasuna sor dezakeen substantzia."
+    ],
+    [
+      "NORADRENALINA",
+      "Nerbio-sisteman eta estresaren erantzunean parte hartzen duen mezulari kimikoa."
+    ],
+    [
+      "OBULUTEGIA",
+      "Obuluak eta sexu-hormonak ekoizten dituen organoa."
+    ],
+    [
+      "ODOLA",
+      "Hormonen garraioan parte hartzen duen ehun likidoa."
+    ],
+    [
+      "OKZIPITALA",
+      "Ikusmenaren prozesamenduan bereziki parte hartzen duen lobuluari dagokiona."
+    ],
+    [
+      "OREKA",
+      "Gorputzaren jarrera egonkor mantentzeko gaitasuna."
+    ],
+    [
+      "ORGANOA",
+      "Funtzio jakin bat betetzen duten ehunez osatutako egitura."
+    ],
+    [
+      "OROIMENA",
+      "Informazioa gorde eta berreskuratzeko gaitasuna."
+    ],
+    [
+      "OXITOZINA",
+      "Erditzean eta esnearen askapenean parte hartzen duen hormona."
+    ],
+    [
+      "PANKREA",
+      "Intsulina eta glukagoia ekoizten dituen organoa."
+    ],
+    [
+      "PARASINPATIKOA",
+      "Atsedenarekin eta digestioarekin lotutako jarduerak errazten dituen sistema autonomoaren atala."
+    ],
+    [
+      "PARATIROIDEA",
+      "Odoleko kaltzioaren erregulazioan parte hartzen duen guruin txikia."
+    ],
+    [
+      "PARIETALA",
+      "Gorputzeko zentzumen-informazioaren prozesamenduan parte hartzen duen lobuluari dagokiona."
+    ],
+    [
+      "PARKINSON",
+      "Mugimenduaren kontrola eta beste funtzio batzuk alda ditzakeen gaixotasun neurodegeneratiboa."
+    ],
+    [
+      "PIAMATERRA",
+      "Nerbio-ehunarekin kontaktu estuan dagoen meninge barnekoena."
+    ],
+    [
+      "POTASIOA",
+      "Mintz-potentzialaren erregulazioan parte hartzen duen ioiaren elementua."
+    ],
+    [
+      "POTENTZIALA",
+      "Zelula-mintzaren bi aldeen arteko tentsio elektrikoarekin lotutako magnitudea."
+    ],
+    [
+      "PROGESTERONA",
+      "Umetokia haurdunaldirako prestatzen laguntzen duen hormona."
+    ],
+    [
+      "PROLAKTINA",
+      "Esnearen ekoizpena estimulatzen duen hormona."
+    ],
+    [
+      "PUBERTAROA",
+      "Sexu-heldutasunerako aldaketa fisiko eta hormonalak gertatzen diren aldia."
+    ],
+    [
+      "SENTSITIBOA",
+      "Hartzaileetatik nerbio-sistema zentralera informazioa daraman neuronari dagokiona."
+    ],
+    [
+      "SEROTONINA",
+      "Aldartearen eta loaren erregulazioan parte hartzen duen neurotransmisorea."
+    ],
+    [
+      "SINAPSIA",
+      "Neuronen edo neurona eta beste zelula baten arteko komunikazio-gunea."
+    ],
+    [
+      "SINAPTIKOA",
+      "Neuronen arteko komunikazio-guneari dagokiona."
+    ],
+    [
+      "SINPATIKOA",
+      "Organismoa jarduera biziko egoeretarako prestatzen laguntzen duen sistema autonomoaren atala."
+    ],
+    [
+      "SISTEMA",
+      "Funtzio komun bat betetzeko elkarlanean aritzen diren organoen multzoa."
+    ],
+    [
+      "SODIOA",
+      "Nerbio-bulkaden sorreran parte hartzen duen ioiaren elementua."
+    ],
+    [
+      "SOMA",
+      "Neurona baten nukleoa duen zelula-gorputza."
+    ],
+    [
+      "SOMATIKOA",
+      "Borondatezko muskulu-mugimenduen kontrolean parte hartzen duen nerbio-sistemari dagokiona."
+    ],
+    [
+      "TALAMOA",
+      "Zentzumen-seinale asko garun-azalera bideratzen dituen egitura."
+    ],
+    [
+      "TENPORALA",
+      "Entzumenaren eta oroimenaren prozesamenduan parte hartzen duen lobuluari dagokiona."
+    ],
+    [
+      "TESTOSTERONA",
+      "Sexu-garapenarekin eta beste funtzio batzuekin lotutako hormona."
+    ],
+    [
+      "TIROIDEA",
+      "Metabolismoa erregulatzen duten hormonak ekoizten dituen lepoko guruina."
+    ],
+    [
+      "TIROXINA",
+      "Tiroideak ekoizten duen eta metabolismoan parte hartzen duen hormona."
+    ],
+    [
+      "ZELULA",
+      "Izaki bizidunen oinarrizko egitura eta funtzio-unitatea."
+    ]
+  ]
+}
