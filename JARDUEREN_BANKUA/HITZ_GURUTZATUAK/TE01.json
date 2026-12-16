@@ -1,0 +1,426 @@
+{
+  "unitCode": "TE01",
+  "unitTitle": "ARDUINO",
+  "rows": [
+    [
+      "ADC",
+      "Seinale analogiko bat balio digital bihurtzen duen bihurgailuaren sigla."
+    ],
+    [
+      "AGINDUA",
+      "Prozesadoreak egin beharreko ekintza adierazten duen instrukzioa."
+    ],
+    [
+      "ALDAGAIA",
+      "Programan balioa alda dezakeen datuaren izena."
+    ],
+    [
+      "ALGORITMOA",
+      "Problema bat ebazteko urrats zehatzen segida."
+    ],
+    [
+      "ANALOGIKOA",
+      "Tarte batean balio jarraituak har ditzakeen seinale mota."
+    ],
+    [
+      "ANALOGREAD",
+      "Sarrera analogikoaren balio digitalizatua irakurtzeko Arduino funtzioa."
+    ],
+    [
+      "ANALOGWRITE",
+      "Plaka askotan PWM bidez irteeraren lan-zikloa ezartzeko Arduino funtzioa."
+    ],
+    [
+      "ARAZKETA",
+      "Programako akatsak aurkitu eta zuzentzeko prozesua."
+    ],
+    [
+      "ARDUINO",
+      "Proiektu elektroniko interaktiboak sortzeko hardware eta software irekiko plataforma."
+    ],
+    [
+      "ARRAY",
+      "Mota bereko datuak indizeen bidez antolatzen dituen egitura."
+    ],
+    [
+      "BALDINTZA",
+      "Egia edo gezurra izan daitekeen eta programaren erabakia gidatzen duen adierazpena."
+    ],
+    [
+      "BEGIZTA",
+      "Agindu multzo bat behin eta berriro exekutatzeko programazio-egitura."
+    ],
+    [
+      "BITA",
+      "Informazio digitalaren oinarrizko unitatea, zero edo bat."
+    ],
+    [
+      "BITARRA",
+      "Zeroa eta bata erabiltzen dituen zenbaki-sistemari dagokiona."
+    ],
+    [
+      "BOOLEARRA",
+      "Egia edo gezurra balioak har ditzakeen datu motari dagokiona."
+    ],
+    [
+      "BYTEA",
+      "Zortzi biteko informazio-unitatea."
+    ],
+    [
+      "CHAR",
+      "Karaktere bat gordetzeko erabiltzen den datu mota."
+    ],
+    [
+      "DELAY",
+      "Arduino programan milisegundotan adierazitako itxaronaldia sortzeko funtzioa."
+    ],
+    [
+      "DIGITALA",
+      "Bi egoera logiko bereizten dituen seinale mota."
+    ],
+    [
+      "DIGITALREAD",
+      "Pin digital baten maila logikoa irakurtzeko Arduino funtzioa."
+    ],
+    [
+      "DIGITALWRITE",
+      "Pin digital bati maila logiko bat ezartzeko Arduino funtzioa."
+    ],
+    [
+      "DIODOA",
+      "Korrontea nagusiki noranzko bakarrean igarotzen uzten duen osagaia."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi punturen arteko tartearen luzera."
+    ],
+    [
+      "EEPROM",
+      "Elektrikoki ezabatu eta berridatz daitekeen memoria ez-lurrunkorra."
+    ],
+    [
+      "ELIKADURA",
+      "Gailuak funtzionatzeko behar duen energia elektrikoaren hornidura."
+    ],
+    [
+      "ELSE",
+      "IF baldintza betetzen ez denean kode alternatiboa exekutatzeko hitza."
+    ],
+    [
+      "ERAGILEA",
+      "Datuen gainean eragiketa bat egiteko erabiltzen den ikurra."
+    ],
+    [
+      "ERAGINGAILUA",
+      "Kontrol-agindua mugimendu, argi edo soinu bihurtzen duen gailua."
+    ],
+    [
+      "ERRELEA",
+      "Seinale elektriko batez beste zirkuitu bat kommutatzen duen gailua."
+    ],
+    [
+      "ERRESISTENTZIA",
+      "Zirkuituko korrontea mugatzeko erabiltzen den osagai pasiboa."
+    ],
+    [
+      "ERRESISTOREA",
+      "Zirkuitu bati erresistentzia elektriko jakin bat ematen dion osagaia."
+    ],
+    [
+      "FALSE",
+      "Gezurrezko balio boolearra."
+    ],
+    [
+      "FLASH",
+      "Elikadurarik gabe ere informazioa mantentzen duen memoria mota."
+    ],
+    [
+      "FLOAT",
+      "Koma higikorreko zenbakietarako Arduino lengoaian erabiltzen den datu mota."
+    ],
+    [
+      "FOR",
+      "Hasieraketa, baldintza eta eguneraketa bidez begizta bat antolatzeko hitza."
+    ],
+    [
+      "FUNTZIOA",
+      "Zeregin jakin bat betetzen duen kode-blokea."
+    ],
+    [
+      "GND",
+      "Zirkuituko potentzial elektrikoaren erreferentzia-puntuaren izendapena."
+    ],
+    [
+      "HARDWAREA",
+      "Sistema elektroniko baten osagai fisikoen multzoa."
+    ],
+    [
+      "HEZETASUNA",
+      "Inguruneko ur-edukiarekin lotutako magnitudea."
+    ],
+    [
+      "HIGH",
+      "Arduino kodean maila logiko altua adierazten duen konstantea."
+    ],
+    [
+      "IDE",
+      "Kodea idatzi, konpilatu eta kargatzeko garapen-ingurune integratuaren sigla."
+    ],
+    [
+      "IF",
+      "Baldintza betetzen denean kode-bloke bat exekutatzeko hitz erreserbatua."
+    ],
+    [
+      "INDIZEA",
+      "Datu-egitura batean elementu baten posizioa adierazten duen zenbakia."
+    ],
+    [
+      "INPUT",
+      "Pin bat sarrera gisa konfiguratzeko erabiltzen den konstantea."
+    ],
+    [
+      "INT",
+      "Zenbaki osoak gordetzeko Arduino programazioan erabiltzen den datu mota."
+    ],
+    [
+      "IRTEERA",
+      "Plakak kanpoko gailu bati seinalea bidaltzeko erabiltzen duen konexioa."
+    ],
+    [
+      "IRUZKINA",
+      "Programaren exekuzioan eraginik ez duen kodeko azalpena."
+    ],
+    [
+      "KABLEA",
+      "Osagai elektronikoen arteko konexioa egiteko eroalea."
+    ],
+    [
+      "KARGATZEA",
+      "Konpilatutako programa ordenagailutik plakara transferitzeko ekintza."
+    ],
+    [
+      "KODEA",
+      "Programazio-lengoaian idatzitako aginduen multzoa."
+    ],
+    [
+      "KONDENTSADOREA",
+      "Energia eremu elektriko batean metatzen duen osagaia."
+    ],
+    [
+      "KONPARAZIOA",
+      "Bi balioren arteko berdintasuna edo ordena aztertzeko eragiketa."
+    ],
+    [
+      "KONPILAZIOA",
+      "Iturburu-kodea prozesadoreak exekuta dezakeen kode bihurtzeko prozesua."
+    ],
+    [
+      "KONSTANTEA",
+      "Programan balioa aldatzen ez duen datua."
+    ],
+    [
+      "KONTAGAILUA",
+      "Gertaera edo pultsu kopurua metatzen duen programako aldagaia edo gailua."
+    ],
+    [
+      "KONTROLA",
+      "Sistemaren sarreren arabera irteerak gobernatzeko prozesua."
+    ],
+    [
+      "KORRONTEA",
+      "Karga elektrikoen mugimendu ordenatua."
+    ],
+    [
+      "KRONOMETROA",
+      "Denbora-tarteak neurtzen dituen gailua edo programa."
+    ],
+    [
+      "LCD",
+      "Kristal likidoen bidez informazioa bistaratzen duen pantaila motaren sigla."
+    ],
+    [
+      "LDR",
+      "Argiaren arabera erresistentzia aldatzen duen osagaiaren sigla."
+    ],
+    [
+      "LEDA",
+      "Korrontea noranzko egokian igarotzean argia igortzen duen diodoa."
+    ],
+    [
+      "LIBURUTEGIA",
+      "Programetan berrerabil daitezkeen funtzioen eta osagaien multzoa."
+    ],
+    [
+      "LOOP",
+      "Arduino programan behin eta berriro exekutatzen den funtzioa."
+    ],
+    [
+      "LOW",
+      "Maila logiko baxua adierazten duen Arduino konstantea."
+    ],
+    [
+      "MAIZTASUNA",
+      "Denbora-unitateko ziklo kopurua."
+    ],
+    [
+      "MEMORIA",
+      "Programak edo datuak gordetzeko erabiltzen den osagaia."
+    ],
+    [
+      "MILLIS",
+      "Programa hasi zenetik igarotako milisegundoak adierazten dituen Arduino funtzioa."
+    ],
+    [
+      "MODULUA",
+      "Funtzio jakin bat betetzeko prestatutako osagai elektronikoen multzoa."
+    ],
+    [
+      "MONITOREA",
+      "Serieko komunikazioaren bidez bidalitako datuak ikusteko tresna."
+    ],
+    [
+      "MOTORRA",
+      "Energia elektrikoa mugimendu mekaniko bihurtzen duen gailua."
+    ],
+    [
+      "OLED",
+      "Argia igortzen duten diodo organikoetan oinarritutako pantaila motaren sigla."
+    ],
+    [
+      "OUTPUT",
+      "Pin bat irteera gisa konfiguratzeko konstantea."
+    ],
+    [
+      "PARAMETROA",
+      "Funtzio bati informazioa emateko definitzen den aldagaia."
+    ],
+    [
+      "PIN",
+      "Plakaren sarrera, irteera edo elikadurarako kontaktua."
+    ],
+    [
+      "PINMODE",
+      "Pin baten funtzionamendu-modua konfiguratzeko Arduino funtzioa."
+    ],
+    [
+      "PLAKA",
+      "Osagai elektronikoak eta haien konexioak euskarri batean biltzen dituen egitura."
+    ],
+    [
+      "POTENTZIOMETROA",
+      "Erresistentzia aldakorreko osagai elektrikoa."
+    ],
+    [
+      "PROGRAMA",
+      "Helburu bat betetzeko aginduen multzo ordenatua."
+    ],
+    [
+      "PROTOBOARDA",
+      "Soldadurarik gabe zirkuituak muntatzeko konexio-plaka."
+    ],
+    [
+      "PROZESADOREA",
+      "Programako aginduak interpretatu eta exekutatzen dituen osagaia."
+    ],
+    [
+      "PULTSADOREA",
+      "Sakatzen den bitartean zirkuituaren egoera aldatzen duen osagaia."
+    ],
+    [
+      "PWM",
+      "Pultsuen zabalera aldatuz seinale baten batez besteko eragina kontrolatzeko teknika."
+    ],
+    [
+      "RAM",
+      "Programak exekutatu bitartean datuak aldi baterako gordetzeko memoria."
+    ],
+    [
+      "RESET",
+      "Sistema edo programa hasierako egoerara itzultzeko agindua."
+    ],
+    [
+      "RETURN",
+      "Funtzio baten exekuzioa amaitu eta, hala badagokio, balioa itzultzeko hitza."
+    ],
+    [
+      "ROBOTA",
+      "Programatutako aginduen arabera zereginak egiten dituen makina."
+    ],
+    [
+      "SARRERA",
+      "Kanpoko gailu baten seinalea jasotzeko konexioa."
+    ],
+    [
+      "SEINALEA",
+      "Informazioa garraiatzeko erabiltzen den magnitude fisikoa."
+    ],
+    [
+      "SENTSOREA",
+      "Inguruneko magnitude bat detektatu eta seinale bihurtzen duen gailua."
+    ],
+    [
+      "SERBOMOTORRA",
+      "Posizioa edo mugimendua kontrolatzeko eragingailu motorduna."
+    ],
+    [
+      "SERIAL",
+      "Serieko komunikazioa kudeatzeko Arduino objektua."
+    ],
+    [
+      "SETUP",
+      "Arduino programan abiaraztean behin exekutatzen den funtzioa."
+    ],
+    [
+      "SINTAXIA",
+      "Programazio-lengoaia batean kodea idazteko arauen multzoa."
+    ],
+    [
+      "SOFTWAREA",
+      "Gailu baten programen eta aginduen multzoa."
+    ],
+    [
+      "STRING",
+      "Karaktere-kate bat adierazteko erabiltzen den datu mota."
+    ],
+    [
+      "TENPERATURA",
+      "Sentsore baten bidez neurtu daitekeen magnitude termikoa."
+    ],
+    [
+      "TENTSIOA",
+      "Bi punturen arteko potentzial elektrikoaren diferentzia."
+    ],
+    [
+      "TERMISTOREA",
+      "Tenperaturaren arabera erresistentzia aldatzen duen osagaia."
+    ],
+    [
+      "TRANSISTOREA",
+      "Seinalea anplifikatzeko edo etengailu elektroniko gisa erabiltzeko osagaia."
+    ],
+    [
+      "TRUE",
+      "Egiazko balio boolearra."
+    ],
+    [
+      "ULTRASOINUA",
+      "Giza entzumenaren goiko mugatik gorako maiztasuneko soinua, distantzia neurtzeko erabil daitekeena."
+    ],
+    [
+      "UNO",
+      "Arduino plaka klasikoaren modelo ezaguna."
+    ],
+    [
+      "USB",
+      "Ordenagailua eta Arduino UNO plaka konektatzeko interfaze estandarra."
+    ],
+    [
+      "WHILE",
+      "Baldintza egiazkoa den bitartean kodea errepikatzeko hitza."
+    ],
+    [
+      "ZIRKUITUA",
+      "Korrontea igarotzeko elkarrekin konektatutako osagaien multzoa."
+    ]
+  ]
+}
