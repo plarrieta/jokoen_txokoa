@@ -2,6 +2,24 @@
   "version": 1,
   "units": [
     {
+      "code": "BG01",
+      "title": "GIZA GORPUTZAREN ANTOLAKUNTZA",
+      "count": 105,
+      "file": "BG01.json"
+    },
+    {
+      "code": "BG02",
+      "title": "GIZA ELIKADURA",
+      "count": 104,
+      "file": "BG02.json"
+    },
+    {
+      "code": "BG03",
+      "title": "NUTRIZIOA I: DIGESTIO-APARATUA ETA ARNAS APARATUA",
+      "count": 108,
+      "file": "BG03.json"
+    },
+    {
       "code": "FK01",
       "title": "MATERIAREN PROPIETATEAK",
       "count": 114,
