@@ -27,7 +27,7 @@ if(params.get("engine")==="1"){
  function limited(detail){clearTimeout(timer);child?.terminate();child=null;mode="entries";postMessage({type:"limited",detail:String(detail||"Hitz-zerrendaren egiaztapena")})}
  function startEngine(dic){try{const url=new URL(self.location.href);url.searchParams.set("engine","1");url.searchParams.delete("entries");const current=new Worker(url,{type:"module"});child=current;
  timer=setTimeout(()=>limited("Motor osoaren karga-denbora gaindituta"),60000);
- current.onerror=e=>{if(child===current)limited(e.message||"Motorreko errorea")};
+ current.onerror=e=>{if(child!==current)return;const detail=e.message||"Motorreko errorea";if(mode==="full"){clearTimeout(timer);child?.terminate();child=null;mode="entries";postMessage({type:"checkError",detail})}else limited(detail)};
  current.onmessage=e=>{if(child!==current)return;const m=e.data||{};if(m.type==="progress"){postMessage(m)}else if(m.type==="engineReady"){clearTimeout(timer);mode="full";postMessage({type:"ready",mode,count:entries.size})}else if(m.type==="engineError"){if(mode==="full"){clearTimeout(timer);child?.terminate();child=null;mode="entries";postMessage({type:"checkError",detail:m.detail})}else limited(m.detail)}else if(m.type==="results"&&mode==="full")postMessage(m)};
  current.postMessage({type:"init",dic});
  }catch(e){limited(e.message||e)}}
