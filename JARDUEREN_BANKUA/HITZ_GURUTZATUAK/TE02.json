@@ -1,0 +1,422 @@
+{
+  "unitCode": "TE02",
+  "unitTitle": "EGITURAK",
+  "rows": [
+    [
+      "ADREILUA",
+      "Horma edo beste eraikuntza-egitura batzuk osatzeko pieza zeramikoa."
+    ],
+    [
+      "ALDAKORRA",
+      "Denboran zehar balioa edo kokapena alda dezakeen kargari dagokiona."
+    ],
+    [
+      "ALTZAIRUA",
+      "Burdinaren eta karbonoaren aleazioa."
+    ],
+    [
+      "ALUMINIOA",
+      "Dentsitate txikiko metal arina."
+    ],
+    [
+      "ARKUA",
+      "Kargak euskarrietara transmititzen dituen egitura kurbatua."
+    ],
+    [
+      "ARTIFIZIALA",
+      "Gizakiak diseinatu eta eraikitako egitura mota."
+    ],
+    [
+      "ARTIKULAZIOA",
+      "Piezak lotuta mantenduz biraketa erlatiboa ahalbidetzen duen lotura."
+    ],
+    [
+      "AZKOINA",
+      "Torloju baten hariarekin lotzen den pieza."
+    ],
+    [
+      "BABESA",
+      "Egitura batek barruko elementuak kalteetatik gordetzeko duen funtzioa."
+    ],
+    [
+      "BABESGARRIA",
+      "Materiala kalteetatik babesteko aplikatzen den estaldura."
+    ],
+    [
+      "BEIRA",
+      "Eraikuntzan eta itxituretan erabil daitekeen material amorfoa."
+    ],
+    [
+      "BEKTOREA",
+      "Modulua, norabidea eta noranzkoa dituen magnitudea."
+    ],
+    [
+      "BIBRAZIOA",
+      "Oreka-posizio baten inguruko mugimendu oszilakorra."
+    ],
+    [
+      "BILBADURA",
+      "Habe eta zutabez osatutako egitura mota."
+    ],
+    [
+      "DEFORMAZIOA",
+      "Indarren eraginez gorputz baten forma edo neurriak aldatzea."
+    ],
+    [
+      "DIAGONALA",
+      "Laukizuzen baten aurkako bi erpin lotzen dituen segmentua."
+    ],
+    [
+      "DISEINUA",
+      "Egitura baten forma, neurriak eta materialak zehazteko prozesua."
+    ],
+    [
+      "DORREA",
+      "Altuera handiko egitura, oinarriaren aldean."
+    ],
+    [
+      "DUKTILITATEA",
+      "Material batek trakzioz deformazio plastikoa jasateko gaitasuna."
+    ],
+    [
+      "EGITURA",
+      "Kargak jasan eta forma mantentzeko antolatutako elementuen multzoa."
+    ],
+    [
+      "EGONKORTASUNA",
+      "Egitura irauli edo lekuz aldatu gabe orekan mantentzeko gaitasuna."
+    ],
+    [
+      "EGURRA",
+      "Zuhaitzetatik lortutako egitura-material naturala."
+    ],
+    [
+      "ELASTIKOTASUNA",
+      "Deformatu ondoren hasierako forma berreskuratzeko gaitasuna."
+    ],
+    [
+      "ELURRA",
+      "Teilatuen gainean karga gehigarria eragin dezakeen prezipitazio solidoa."
+    ],
+    [
+      "ERREMATXEA",
+      "Xaflak edo piezak deformazio bidez lotzeko elementua."
+    ],
+    [
+      "ERRESISTENTZIA",
+      "Egitura batek hautsi gabe kargak jasateko duen gaitasuna."
+    ],
+    [
+      "ERRESULTANTEA",
+      "Hainbat indarren batura bektoriala."
+    ],
+    [
+      "ESEKIA",
+      "Kable edo tiranteetatik zintzilik eusten zaion egitura mota."
+    ],
+    [
+      "ESFORTZUA",
+      "Kanpoko kargen eraginez material baten barruan sortutako erantzun mekanikoa."
+    ],
+    [
+      "ESKALA",
+      "Irudikapeneko eta benetako luzeren arteko erlazioa."
+    ],
+    [
+      "ESKORA",
+      "Egitura bati alboko edo zeharkako euskarria ematen dion pieza."
+    ],
+    [
+      "EUSKARRIA",
+      "Karga bat jasan eta oinarri batera transmititzen duen elementua."
+    ],
+    [
+      "FLEXIOA",
+      "Elementu bat tolesteko joera duen esfortzua."
+    ],
+    [
+      "GANGA",
+      "Arkuen printzipioan oinarritutako estalki kurbatua."
+    ],
+    [
+      "GOGORTASUNA",
+      "Materialak urradurari edo barneratzeari aurre egiteko gaitasuna."
+    ],
+    [
+      "GRABITATEA",
+      "Masa duten gorputzen arteko erakarpen-interakzioa."
+    ],
+    [
+      "HABEA",
+      "Kargak euskarrien artean transmititzen dituen elementu luzanga."
+    ],
+    [
+      "HAIZEA",
+      "Egituren gainean karga aldakorra eragin dezakeen airearen mugimendua."
+    ],
+    [
+      "HARRIA",
+      "Eraikuntzan erabil daitekeen arroka naturalaren zatia."
+    ],
+    [
+      "HAUSKORTASUNA",
+      "Deformazio plastiko handirik gabe hausteko joera."
+    ],
+    [
+      "HAUSTURA",
+      "Material baten jarraitutasuna galtzea."
+    ],
+    [
+      "HERDOILA",
+      "Burdina oxidatzean sortzen diren konposatuen geruza."
+    ],
+    [
+      "HEZURDURA",
+      "Ornodunen gorputzari eusten dion hezur multzoa."
+    ],
+    [
+      "HORMIGOIA",
+      "Zementua, ura eta agregakinak nahasiz lortutako eraikuntza-materiala."
+    ],
+    [
+      "INDARRA",
+      "Gorputz bat deformatu edo haren mugimendua alda dezakeen elkarrekintza."
+    ],
+    [
+      "IRAUNKORRA",
+      "Egituran etengabe jarduten duen karga mota, adibidez haren pisua."
+    ],
+    [
+      "ITSASGARRIA",
+      "Gainazalak elkarri atxikitzeko erabiltzen den substantzia."
+    ],
+    [
+      "JUNTURA",
+      "Bi elementu elkartzen diren eremua."
+    ],
+    [
+      "KABLEA",
+      "Trakzioz kargak transmititzen dituen hari edo hari multzoa."
+    ],
+    [
+      "KARGA",
+      "Egitura baten gainean eragiten duen indarra edo indar multzoa."
+    ],
+    [
+      "KOLAPSOA",
+      "Egitura batek kargak jasateko gaitasuna galtzea."
+    ],
+    [
+      "KONPRESIOA",
+      "Elementu bat laburtzeko edo zapaltzeko joera duen esfortzua."
+    ],
+    [
+      "KONTRAHORMA",
+      "Horma bati alboko euskarria ematen dion egitura."
+    ],
+    [
+      "KONTRAPISUA",
+      "Beste karga edo momentu bat orekatzeko erabiltzen den masa."
+    ],
+    [
+      "KORROSIOA",
+      "Material batek ingurunearekin erreakzionatzean jasaten duen narriadura."
+    ],
+    [
+      "KUPULA",
+      "Eremu bat estaltzen duen gainazal kurbatu espaziala."
+    ],
+    [
+      "LAMINARRA",
+      "Xafla edo geruza mehez osatutako egiturari dagokiona."
+    ],
+    [
+      "LODIERA",
+      "Pieza edo xafla baten bi gainazalen arteko distantzia."
+    ],
+    [
+      "LOTURA",
+      "Bi egitura-elementu elkarrekin finkatzeko antolaketa."
+    ],
+    [
+      "MAKETA",
+      "Egitura baten irudikapen fisiko eskalatua."
+    ],
+    [
+      "MAKURDURA",
+      "Elementu bat okertzeko joera duen esfortzua."
+    ],
+    [
+      "MANTENTZEA",
+      "Egitura egoera egokian mantentzeko jardueren multzoa."
+    ],
+    [
+      "MARKOA",
+      "Elkarri lotutako barra edo habeek osatutako egitura."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertziaren neurria."
+    ],
+    [
+      "MASIBOA",
+      "Material kantitate handian eta bere masan oinarritutako egitura mota."
+    ],
+    [
+      "MATERIALA",
+      "Objektuak edo egiturak egiteko erabiltzen den materia mota."
+    ],
+    [
+      "MODULUA",
+      "Indar baten zenbakizko balio absolutua."
+    ],
+    [
+      "MOMENTUA",
+      "Indar batek ardatz baten inguruan biraketa eragiteko duen ahalmenaren neurria."
+    ],
+    [
+      "NATURALA",
+      "Gizakiak diseinatu gabe naturan sortutako egiturari dagokiona."
+    ],
+    [
+      "NEKEA",
+      "Karga errepikatuen ondorioz material batean kaltea pilatzea."
+    ],
+    [
+      "NEWTONA",
+      "Indarraren SIko unitatea."
+    ],
+    [
+      "NORABIDEA",
+      "Indarraren ekintza-lerroaren orientazioa."
+    ],
+    [
+      "NORANZKOA",
+      "Norabide jakin bateko bi aukera kontrajarrietako bat."
+    ],
+    [
+      "OINARRIA",
+      "Egitura batek eusteko erabiltzen duen beheko gainazala."
+    ],
+    [
+      "OREKA",
+      "Indarren eta momentuen erresultanteak zero diren egoera mekanikoa."
+    ],
+    [
+      "PILAREA",
+      "Eraikin edo egitura baten kargak jasaten dituen euskarri bertikala."
+    ],
+    [
+      "PISUA",
+      "Grabitateak gorputz bati eragiten dion indarra."
+    ],
+    [
+      "PITZADURA",
+      "Material baten barruan edo gainazalean agertutako irekidura estua."
+    ],
+    [
+      "PLANOA",
+      "Objektu edo egitura baten forma eta neurriak adierazten dituen marrazkia."
+    ],
+    [
+      "PLASTIKOTASUNA",
+      "Deformatu ondoren forma berria mantentzeko gaitasuna."
+    ],
+    [
+      "PNEUMATIKOA",
+      "Presiopeko airearen bidez forma mantentzen duen egitura mota."
+    ],
+    [
+      "PRESIOA",
+      "Azalera-unitateko perpendikularki eragiten duen indarra."
+    ],
+    [
+      "PROFILA",
+      "Egitura-elementu luzanga baten sekzio-forma."
+    ],
+    [
+      "PROTOTIPOA",
+      "Diseinu baten funtzionamendua probatzeko lehen eredua."
+    ],
+    [
+      "SARETA",
+      "Elkarri lotutako barra ugariz osatutako egitura."
+    ],
+    [
+      "SEGURTASUNA",
+      "Egitura erabiltzean arriskuak kontrolatuta mantentzeko baldintza."
+    ],
+    [
+      "SEKZIOA",
+      "Pieza bat zeharka ebakitzean lortzen den azalera."
+    ],
+    [
+      "SOKA",
+      "Trakzioa jasateko erabil daitekeen elementu malgu luzanga."
+    ],
+    [
+      "SOLDADURA",
+      "Materialen arteko lotura iraunkorra sortzeko prozesua."
+    ],
+    [
+      "TENAZITATEA",
+      "Material batek hautsi aurretik energia xurgatzeko duen gaitasuna."
+    ],
+    [
+      "TIRANTEA",
+      "Trakzio-esfortzuak jasateko diseinatutako elementua."
+    ],
+    [
+      "TORLOJUA",
+      "Hari helikoidala duen lotura-elementua."
+    ],
+    [
+      "TORSIOA",
+      "Elementu bat bere luzetarako ardatzaren inguruan bihurritzeko joera duen esfortzua."
+    ],
+    [
+      "TRAKZIOA",
+      "Elementu bat luzatzeko joera duen esfortzua."
+    ],
+    [
+      "TRIANGELAKETA",
+      "Egitura triangelutan banatuz zurruntasuna handitzeko teknika."
+    ],
+    [
+      "TRIANGELUA",
+      "Hiru aldeko poligonoa, egitura zurrunak osatzeko oso erabilgarria."
+    ],
+    [
+      "TUBULARRA",
+      "Hodi-formako elementuez osatutako egiturari dagokiona."
+    ],
+    [
+      "ZEMENTUA",
+      "Urarekin nahastean gogortzen den aglomeratzaile hidraulikoa."
+    ],
+    [
+      "ZIMENDUA",
+      "Egitura baten kargak lurrera transmititzen dituen beheko atala."
+    ],
+    [
+      "ZIZAILADURA",
+      "Elementu baten bi atal elkarren aurka irristarazteko joera duen esfortzua."
+    ],
+    [
+      "ZUBIA",
+      "Oztopo baten gainetik igarotzea ahalbidetzen duen egitura."
+    ],
+    [
+      "ZURRUNGARRIA",
+      "Egitura baten deformazioa murrizteko erabiltzen den pieza."
+    ],
+    [
+      "ZURRUNTASUNA",
+      "Kargapean gehiegi deformatzeari aurre egiteko gaitasuna."
+    ],
+    [
+      "ZUTABEA",
+      "Kargak nagusiki konpresioz transmititzen dituen elementu bertikala."
+    ]
+  ]
+}
