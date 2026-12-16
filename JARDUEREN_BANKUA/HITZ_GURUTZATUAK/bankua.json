@@ -74,6 +74,18 @@
       "file": "BG12.json"
     },
     {
+      "code": "BG13",
+      "title": "EKOSISTEMEN EGITURA",
+      "count": 99,
+      "file": "BG13.json"
+    },
+    {
+      "code": "BG14",
+      "title": "LURREKO EKOSISTEMAK",
+      "count": 106,
+      "file": "BG14.json"
+    },
+    {
       "code": "FK01",
       "title": "MATERIAREN PROPIETATEAK",
       "count": 114,
