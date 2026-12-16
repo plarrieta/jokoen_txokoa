@@ -20,7 +20,7 @@
     ],
     [
       "ANTZEKOA",
-      "Aldagai eta berretzaile berdinak dituzten gai aljebraikoetako bati dagokiona."
+      "Aldagai berak berretzaile berekin dituzten monomioetako bati dagokiona."
     ],
     [
       "ARAUA",
@@ -96,7 +96,7 @@
     ],
     [
       "BERRETZAILEA",
-      "Berreketan oinarriaren faktore kopurua adierazten duen zenbaki oso positiboa."
+      "Berreketaren oinarriari aplikatzen zaion zenbakia; oso positiboa denean, oinarria zenbat faktore gisa agertzen den adierazten du."
     ],
     [
       "BIDERKADURA",
@@ -120,7 +120,7 @@
     ],
     [
       "BIKOITZA",
-      "Kantitate bat biz biderkatzean lortzen den balioa."
+      "Kantitate bat bi zenbakiaz biderkatzean lortzen den balioa."
     ],
     [
       "BINOMIOA",
@@ -172,7 +172,7 @@
     ],
     [
       "ERROA",
-      "Berretura ezagun bat ematen duen zenbakia, dagokion mailan."
+      "Maila jakin batera jasotzean errokiaren balioa ematen duen zenbakia."
     ],
     [
       "ESKALA",
@@ -180,7 +180,7 @@
     ],
     [
       "EZEZAGUNA",
-      "Ekuazio batean zehaztu nahi den balioa adierazten duen letra."
+      "Ekuazio batean zehaztu nahi den balioa adierazten duen letra edo sinboloa."
     ],
     [
       "FAKTOREA",
@@ -320,7 +320,7 @@
     ],
     [
       "MAILA",
-      "Monomio ez-nulu batean aldagaien berretzaileen batura; polinomioan, gai ez-nuluen mailarik handiena."
+      "Monomio ez-nulu batean aldagaien berretzaileen batura; polinomio ez-nuluan, gai ez-nuluen mailarik handiena."
     ],
     [
       "MODELIZAZIOA",
