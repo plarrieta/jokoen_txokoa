@@ -1,0 +1,410 @@
+{
+  "unitCode": "MA11",
+  "unitTitle": "GEOMETRIA LAUAREN ELEMENTUAK",
+  "rows": [
+    [
+      "ABSZISA",
+      "Puntu baten koordenatu horizontala."
+    ],
+    [
+      "ALDEA",
+      "Poligono baten muga osatzen duten segmentuetako bakoitza."
+    ],
+    [
+      "ALDEKIDEA",
+      "Hiru alde berdin dituen triangeluari dagokiona."
+    ],
+    [
+      "ALTUERA",
+      "Oinarritik neurtutako distantzia perpendikularra."
+    ],
+    [
+      "ANGELUA",
+      "Jatorri bereko bi zuzenerdik osatzen duten irekidura."
+    ],
+    [
+      "ANGELUZUZENA",
+      "Lau angelu zuzen dituen laukia."
+    ],
+    [
+      "ANTZEKOTASUNA",
+      "Forma bera eta dagozkien alde proportzionalak dituzten irudien arteko erlazioa."
+    ],
+    [
+      "ARDATZA",
+      "Simetria, biraketa edo koordenatuen erreferentziazko zuzena."
+    ],
+    [
+      "ARKUA",
+      "Zirkunferentziako bi punturen arteko zatia."
+    ],
+    [
+      "AZALERA",
+      "Gainazal baten hedadura neurtzen duen magnitudea."
+    ],
+    [
+      "BARIZENTROA",
+      "Triangeluaren hiru medianak elkartzen diren puntua."
+    ],
+    [
+      "BERTIKALA",
+      "Norabide horizontalarekiko perpendikularra den norabidea."
+    ],
+    [
+      "DEKAGONOA",
+      "Hamar aldeko poligonoa."
+    ],
+    [
+      "DIAGONALA",
+      "Poligono bateko elkarren segidakoak ez diren bi erpin lotzen dituen segmentua."
+    ],
+    [
+      "DIAMETROA",
+      "Zirkunferentziaren zentrotik igarotzen den korda."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi punturen arteko tartearen luzera."
+    ],
+    [
+      "EBAKITZAILEA",
+      "Beste zuzen bat puntu batean ebakitzen duen zuzena."
+    ],
+    [
+      "ENEAGONOA",
+      "Bederatzi aldeko poligonoa."
+    ],
+    [
+      "ERDIBITZAILEA",
+      "Segmentu baten erditik igarotzen den eta harekiko perpendikularra den zuzena."
+    ],
+    [
+      "ERDIKARIA",
+      "Angelu bat neurri bereko bi angelutan banatzen duen zuzenerdia."
+    ],
+    [
+      "ERDIZIRKULUA",
+      "Diametro batez mugatutako zirkuluaren erdia."
+    ],
+    [
+      "ERPINA",
+      "Poligonoaren bi alde elkartzen diren puntua."
+    ],
+    [
+      "ERRADIOA",
+      "Zirkunferentziaren zentroa haren puntu batekin lotzen duen segmentua."
+    ],
+    [
+      "ERREGELA",
+      "Luzerak neurtzeko eta lerro zuzenak marrazteko tresna."
+    ],
+    [
+      "ERREGULARRA",
+      "Alde eta angelu guztiak berdinak dituen poligonoari dagokiona."
+    ],
+    [
+      "ERRONBOA",
+      "Lau alde berdin dituen paralelogramoa."
+    ],
+    [
+      "ERRONBOIDEA",
+      "Aurkako alde paraleloak dituen laukia, ez angeluzuzena ez erronboa dena."
+    ],
+    [
+      "ESKALA",
+      "Irudikapeneko eta benetako luzeren arteko arrazoia."
+    ],
+    [
+      "ESKALENOA",
+      "Hiru alde desberdin dituen triangeluari dagokiona."
+    ],
+    [
+      "ESKUADRA",
+      "Angelu zuzenak eta angelu jakin batzuk marrazteko tresna."
+    ],
+    [
+      "FORMA",
+      "Irudi baten egitura geometrikoa."
+    ],
+    [
+      "FORMULA",
+      "Magnitude edo aldagaien arteko erlazioa adierazten duen idazkera."
+    ],
+    [
+      "FROGA",
+      "Baieztapen matematiko baten egia arrazoituz justifikatzea."
+    ],
+    [
+      "GARRAIAGAILUA",
+      "Angeluak gradutan neurtzeko tresna."
+    ],
+    [
+      "GEOMETRIA",
+      "Irudien forma, tamaina eta espazioko erlazioak aztertzen dituen matematikaren atala."
+    ],
+    [
+      "GRADUA",
+      "Angelu osoaren 360 zati berdinetako bakoitza."
+    ],
+    [
+      "HEPTAGONOA",
+      "Zazpi aldeko poligonoa."
+    ],
+    [
+      "HEXAGONOA",
+      "Sei aldeko poligonoa."
+    ],
+    [
+      "HIPOTENUSA",
+      "Triangelu zuzeneko angelu zuzenaren aurkako aldea."
+    ],
+    [
+      "HOMOLOGOA",
+      "Bi iruditan posizio baliokidea duen elementua."
+    ],
+    [
+      "HORIZONTALA",
+      "Erreferentziazko mailarekiko paraleloa den norabidea."
+    ],
+    [
+      "INZENTROA",
+      "Triangeluaren angeluen erdikariak elkartzen diren puntua."
+    ],
+    [
+      "IRREGULARRA",
+      "Alde edo angelu guztiak berdinak ez dituen poligonoari dagokiona."
+    ],
+    [
+      "ISOSZELEA",
+      "Gutxienez bi alde luzera berekoak dituen triangeluaren izenondoa."
+    ],
+    [
+      "JATORRIA",
+      "Koordenatu-ardatzak elkartzen diren puntua."
+    ],
+    [
+      "KAMUTSA",
+      "90 eta 180 gradu arteko angeluari dagokiona."
+    ],
+    [
+      "KARRATUA",
+      "Lau alde berdin eta lau angelu zuzen dituen laukia."
+    ],
+    [
+      "KATETOA",
+      "Triangelu zuzeneko angelu zuzena osatzen duten bi aldeetako bakoitza."
+    ],
+    [
+      "KONBEXUA",
+      "Barneko angelu guztiak 180 gradu baino txikiagoak dituen poligonoari dagokiona."
+    ],
+    [
+      "KONKABOA",
+      "180 gradu baino handiagoko barne-angeluren bat duen poligonoari dagokiona."
+    ],
+    [
+      "KONPASA",
+      "Zirkunferentziak marrazteko eta distantziak garraiatzeko tresna."
+    ],
+    [
+      "KOORDENATUA",
+      "Puntu baten kokapena erreferentzia-sistema batean adierazten duen zenbakia."
+    ],
+    [
+      "KORDA",
+      "Zirkunferentziako bi puntu lotzen dituen segmentua."
+    ],
+    [
+      "KOROA",
+      "Zentro bereko bi zirkunferentziaren arteko eraztun-formako eremua."
+    ],
+    [
+      "LAUA",
+      "180 graduko angeluari dagokiona."
+    ],
+    [
+      "LAUKIA",
+      "Lau aldeko poligonoa."
+    ],
+    [
+      "LUZERA",
+      "Segmentu baten bi muturren arteko distantzia."
+    ],
+    [
+      "MEDIANA",
+      "Triangelu baten erpina aurkako aldearen erdiko puntuarekin lotzen duen segmentua."
+    ],
+    [
+      "METROA",
+      "Luzeraren SIko unitatea."
+    ],
+    [
+      "MILIMETROA",
+      "Metro baten milarena."
+    ],
+    [
+      "MUTURRA",
+      "Segmentua mugatzen duten bi puntuetako bakoitza."
+    ],
+    [
+      "NEURKETA",
+      "Magnitude baten balioa unitate batekin alderatuz zehaztea."
+    ],
+    [
+      "NORABIDEA",
+      "Zuzen edo bektore baten orientazioa."
+    ],
+    [
+      "NORANZKOA",
+      "Norabide jakin bateko bi aukera kontrajarrietako bat."
+    ],
+    [
+      "OINARRIA",
+      "Irudi baten neurriak kalkulatzeko erreferentziatzat hartutako aldea edo aurpegia."
+    ],
+    [
+      "OKTOGONOA",
+      "Zortzi aldeko poligonoa."
+    ],
+    [
+      "ORDENATUA",
+      "Puntu baten koordenatu bertikala."
+    ],
+    [
+      "ORTOZENTROA",
+      "Triangeluaren hiru altueren zuzenak elkartzen diren puntua."
+    ],
+    [
+      "OSAGARRIA",
+      "Beste angelu batekin 90 gradu batzen dituen angeluari dagokiona."
+    ],
+    [
+      "OSOA",
+      "360 graduko angeluari dagokiona."
+    ],
+    [
+      "PARALELOA",
+      "Planoan beste zuzen desberdin batekin ebakidurarik ez duen zuzena."
+    ],
+    [
+      "PARALELOGRAMOA",
+      "Aurkako aldeak binaka paraleloak dituen laukia."
+    ],
+    [
+      "PENTAGONOA",
+      "Bost aldeko poligonoa."
+    ],
+    [
+      "PERIMETROA",
+      "Poligono baten alde guztien luzeren batura."
+    ],
+    [
+      "PERPENDIKULARRA",
+      "Beste zuzen batekin angelu zuzena osatzen duen zuzena."
+    ],
+    [
+      "PITAGORAS",
+      "Triangelu zuzenaren aldeen karratuak erlazionatzen dituen teoremaren izena."
+    ],
+    [
+      "PLANOA",
+      "Bi dimentsioko espazio geometriko laua."
+    ],
+    [
+      "POLIGONOA",
+      "Segmentuz osatutako lerro itxi batek mugatzen duen irudi laua."
+    ],
+    [
+      "PROPORTZIOA",
+      "Bi arrazoiren arteko berdintza."
+    ],
+    [
+      "PUNTUA",
+      "Kokapen zehatza adierazten duen dimentsiorik gabeko objektu geometrikoa."
+    ],
+    [
+      "SEGMENTUA",
+      "Bi muturrek mugatutako zuzenaren zatia."
+    ],
+    [
+      "SEKANTEA",
+      "Zirkunferentzia bi puntutan ebakitzen duen zuzena."
+    ],
+    [
+      "SEKTOREA",
+      "Bi erradiok eta haien arteko arkuak mugatutako zirkuluaren zatia."
+    ],
+    [
+      "SIMETRIA",
+      "Irudi baten zatiak ardatz batekiko ispilu-irudiak izateko propietatea."
+    ],
+    [
+      "TAMAINA",
+      "Irudi baten hedadura edo neurria."
+    ],
+    [
+      "TANGENTEA",
+      "Zirkunferentzia puntu bakarrean ukitzen duen zuzena."
+    ],
+    [
+      "TEOREMA",
+      "Arrazoibide matematiko baten bidez frogatutako baieztapena."
+    ],
+    [
+      "TRAPEZIOA",
+      "Aurkako alde paraleloen pare bakarra duen laukia."
+    ],
+    [
+      "TRAPEZOIDEA",
+      "Aurkako alde paraleloen parerik ez duen laukia."
+    ],
+    [
+      "TRIANGELUA",
+      "Hiru aldeko poligonoa."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude bat neurtzeko hartzen den erreferentzia."
+    ],
+    [
+      "ZABALERA",
+      "Irudi edo gorputz baten zeharkako neurria."
+    ],
+    [
+      "ZENTIMETROA",
+      "Metro baten ehunena."
+    ],
+    [
+      "ZENTROA",
+      "Irudi baten simetria edo distantziak zehazteko erreferentzia-puntu finkoa."
+    ],
+    [
+      "ZENTROKIDEA",
+      "Beste zirkunferentzia batekin zentroa partekatzen duena."
+    ],
+    [
+      "ZIRKULUA",
+      "Zirkunferentziak mugatzen duen planoaren zatia."
+    ],
+    [
+      "ZIRKUNFERENTZIA",
+      "Zentro izeneko puntu finko batetik distantzia berera dauden planoko puntuen multzoa."
+    ],
+    [
+      "ZIRKUNZENTROA",
+      "Triangeluaren aldeen erdibitzaileak elkartzen diren puntua."
+    ],
+    [
+      "ZORROTZA",
+      "90 gradu baino gutxiagoko angeluari dagokiona."
+    ],
+    [
+      "ZUZENA",
+      "Bi noranzkoetan mugagabe hedatzen den lerro geometrikoa."
+    ],
+    [
+      "ZUZENERDIA",
+      "Jatorri jakin batetik noranzko batean mugagabe hedatzen den zuzenaren zatia."
+    ]
+  ]
+}
