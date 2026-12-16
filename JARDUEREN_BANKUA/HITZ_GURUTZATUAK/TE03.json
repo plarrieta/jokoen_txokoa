@@ -36,7 +36,7 @@
     ],
     [
       "BATERIA",
-      "Energia kimikoa energia elektriko bihurtzen duten zelula elektrokimikoen multzoa."
+      "Energia kimikoa energia elektriko bihurtzen duen zelula elektrokimiko bat edo gehiagoko gailua."
     ],
     [
       "BEIRA",
@@ -280,7 +280,7 @@
     ],
     [
       "NODOA",
-      "Zirkuitu batean bi adar edo gehiago elkartzen diren puntua."
+      "Zirkuituko bi osagai edo gehiago elektrikoki konektatzen diren puntua edo potentzial bereko konexio multzoa."
     ],
     [
       "NORANZKOA",
@@ -300,7 +300,7 @@
     ],
     [
       "PARALELOA",
-      "Osagaiak bi nodo komunen artean adar desberdinetan lotzeko antolaketa."
+      "Osagaiak bi nodo komunen artean lotzeko antolaketa; adar guztiek tentsio bera dute."
     ],
     [
       "PILA",
@@ -324,7 +324,7 @@
     ],
     [
       "POTENTZIOMETROA",
-      "Erresistentzia aldakorreko osagaia."
+      "Hiru terminaleko erresistentzia aldakorra, tentsio-zatitzaile gisa ere erabil daitekeena."
     ],
     [
       "PROTOIA",
@@ -344,7 +344,7 @@
     ],
     [
       "SERIEA",
-      "Osagaiak korrontearen bide bakarrean elkarren segidan lotzeko antolaketa."
+      "Osagaiak korrontearen bide bakarrean elkarren segidan lotzeko antolaketa; guztietatik korronte bera igarotzen da."
     ],
     [
       "SINBOLOA",
@@ -380,7 +380,7 @@
     ],
     [
       "VOLTIMETROA",
-      "Tentsio elektrikoa neurtzeko tresna."
+      "Bi punturen arteko tentsioa neurtzen duen tresna, puntu horien artean paraleloan konektatzen dena."
     ],
     [
       "WATTA",
