@@ -144,7 +144,7 @@
     ],
     [
       "DISKRIMINANTEA",
-      "Bigarren mailako ekuazioko b² − 4ac adierazpena, erro errealen kopurua zehazten duena."
+      "ax² + bx + c = 0 ekuazioan, a ≠ 0 izanik, b² − 4ac adierazpena; haren zeinuak erro erreal desberdinen kopurua zehazten du."
     ],
     [
       "DISTANTZIA",
@@ -164,7 +164,7 @@
     ],
     [
       "EKUAZIOA",
-      "Ezezagun bat edo gehiago dituen berdintza, balio jakin batzuetarako betetzen dena."
+      "Ezezagun bat edo gehiago dituen berdintza, haren soluzioak bilatzen direnean."
     ],
     [
       "ELKARKORTASUNA",
@@ -176,7 +176,7 @@
     ],
     [
       "ERALDAKETA",
-      "Ekuazio baten forma aldatzea, soluzioak mantenduz."
+      "Ekuazio baten forma aldatzeko prozesua; baliokidea bada, soluzio multzoa mantentzen du."
     ],
     [
       "ERPINA",
@@ -192,7 +192,7 @@
     ],
     [
       "ERREPIKATUA",
-      "Biderkatzaile gisa behin baino gehiagotan agertzen den erroari dagokiona."
+      "Dagokion faktore lineala polinomioaren faktorizazioan behin baino gehiagotan agertzen den erroari dagokiona."
     ],
     [
       "ERROA",
@@ -260,7 +260,7 @@
     ],
     [
       "IZENDATZAILEA",
-      "Zatikiaren behealdean dagoen adierazpena."
+      "Zatikiaren marraren azpian dagoen adierazpena, zero ez den balioa izan behar duena."
     ],
     [
       "JATORRIA",
@@ -436,7 +436,7 @@
     ],
     [
       "SINPLEA",
-      "Biderkatzaile gisa behin agertzen den erroari dagokiona."
+      "Dagokion faktore lineala polinomioaren faktorizazioan behin bakarrik agertzen den erroari dagokiona."
     ],
     [
       "SINPLIFIKAZIOA",
