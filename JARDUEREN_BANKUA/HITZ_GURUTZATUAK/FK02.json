@@ -1,0 +1,418 @@
+{
+  "unitCode": "FK02",
+  "unitTitle": "MATERIA: EGOERA FISIKOAK",
+  "rows": [
+    [
+      "ABIADURA",
+      "Kokapenaren aldaketa denbora-unitateko."
+    ],
+    [
+      "ADHESIOA",
+      "Substantzia desberdinen gainazalen arteko erakarpena."
+    ],
+    [
+      "AIREA",
+      "Atmosferaren beheko geruzetan aurkitzen den gas-nahaste arrunta."
+    ],
+    [
+      "ALDAGAIA",
+      "Gas baten presioa, bolumena edo tenperatura bezalako magnitude aldakorra."
+    ],
+    [
+      "AMORFOA",
+      "Distantzia luzeko ordena kristalinorik gabeko solidoa."
+    ],
+    [
+      "ANTZIGARRA",
+      "Gainazal hotzetan eratzen diren izotz-kristalak."
+    ],
+    [
+      "ASETASUNA",
+      "Tenperatura jakin batean lurrunak orekan izan dezakeen gehieneko edukia."
+    ],
+    [
+      "ATMOSFERA",
+      "101325 Pa-ren baliokidea den presio-unitatea."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "BAPORIZAZIOA",
+      "Likidotik gasera igarotzeko egoera-aldaketa."
+    ],
+    [
+      "BARRA",
+      "100000 pascalen baliokidea den presio-unitatea."
+    ],
+    [
+      "BEROA",
+      "Tenperatura-aldearen ondorioz transferitutako energia."
+    ],
+    [
+      "BEROGAILUA",
+      "Ingurunea edo substantzia bat berotzeko gailua."
+    ],
+    [
+      "BEROTZEA",
+      "Sistema bati energia emanez haren tenperatura igotzeko prozesua, egoera-aldaketarik ez badago."
+    ],
+    [
+      "BIBRAZIOA",
+      "Oreka-posizio baten inguruko mugimendu oszilakorra."
+    ],
+    [
+      "BISKOSITATEA",
+      "Fluido batek isurtzeari egiten dion erresistentzia."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputz edo gas batek espazioan hartzen duen lekua."
+    ],
+    [
+      "BURBUILA",
+      "Likido baten barruan edo gainazalean dagoen gas-poltsa."
+    ],
+    [
+      "CELSIUS",
+      "Eguneroko tenperatura-eskalaren izena."
+    ],
+    [
+      "DENTSITATEA",
+      "Masaren eta bolumenaren arteko zatidura."
+    ],
+    [
+      "DEPOSIZIOA",
+      "Gasetik solidora zuzenean igarotzea."
+    ],
+    [
+      "DIFUSIOA",
+      "Partikulen mugimenduaren ondorioz kontzentrazio handiagoko eta txikiagoko eremuak nahasteko prozesua."
+    ],
+    [
+      "DILATAZIOA",
+      "Gorputz baten neurriak handitzea, oro har berotzearen ondorioz."
+    ],
+    [
+      "EGOERA",
+      "Materiak baldintza jakinetan duen forma fisikoa."
+    ],
+    [
+      "ELURRA",
+      "Atmosferatik erortzen diren izotz-kristalen multzoa."
+    ],
+    [
+      "ENERGIA",
+      "Sistema batek lana egiteko edo beroa transferitzeko duen ahalmena."
+    ],
+    [
+      "ERAKARPENA",
+      "Partikulak elkarrengana hurbiltzeko joera duen elkarrekintza."
+    ],
+    [
+      "EROALEA",
+      "Beroa erraz transmititzen duen materiala."
+    ],
+    [
+      "EROAPENA",
+      "Beroa materia makroskopikoki lekualdatu gabe transferitzeko mekanismoa."
+    ],
+    [
+      "ERRADIAZIOA",
+      "Uhin elektromagnetikoen bidezko energia-transferentzia."
+    ],
+    [
+      "ESKALA",
+      "Tenperatura edo beste magnitude bat adierazteko erreferentzia-sistema."
+    ],
+    [
+      "EURIA",
+      "Hodeietatik erortzen diren ur-tantak."
+    ],
+    [
+      "FASEA",
+      "Sistema baten propietate uniformeak dituen zatia."
+    ],
+    [
+      "FLUIDOA",
+      "Isur daitekeen materia, likidoa edo gasa."
+    ],
+    [
+      "FLUIDOTASUNA",
+      "Fluido bat isurtzeko erraztasuna."
+    ],
+    [
+      "FUSIOA",
+      "Solidoa likido bihurtzeko egoera-aldaketa."
+    ],
+    [
+      "GASA",
+      "Ez forma ez bolumen propiorik duen materiaren egoera."
+    ],
+    [
+      "GASOLINA",
+      "Tenperatura arruntean likidoa den erregaien nahastea."
+    ],
+    [
+      "GASOMETROA",
+      "Gasaren bolumena neurtzeko edo gordetzeko erabiltzen den gailua."
+    ],
+    [
+      "GLOBOA",
+      "Gasarekin puztu daitekeen ontzi malgua."
+    ],
+    [
+      "HEDAPENA",
+      "Gasak eskura duen espazioa betetzeko prozesua."
+    ],
+    [
+      "HELIOA",
+      "Dentsitate txikiko gas noblea."
+    ],
+    [
+      "HEZETASUNA",
+      "Airean dagoen ur-lurrunarekin lotutako ezaugarria."
+    ],
+    [
+      "HIGIDURA",
+      "Gorputz edo partikula baten kokapenaren aldaketa denboran zehar."
+    ],
+    [
+      "HOTZA",
+      "Tenperatura baxuaren eguneroko adierazpena."
+    ],
+    [
+      "HOZKAILUA",
+      "Barruko beroa kanporatuz tenperatura baxua mantentzen duen gailua."
+    ],
+    [
+      "HOZTZEA",
+      "Sistema baten tenperatura jaisteko prozesua."
+    ],
+    [
+      "HUTSA",
+      "Materia oso gutxi edo batere ez duen espazioa."
+    ],
+    [
+      "IHINTZA",
+      "Gainazal batean kondentsatutako ur-tantak."
+    ],
+    [
+      "IRAKITEA",
+      "Likidoaren masa osoan burbuilak sortuz gertatzen den baporizazioa."
+    ],
+    [
+      "ISOBAROA",
+      "Presio konstantean gertatzen den prozesua."
+    ],
+    [
+      "ISOKOROA",
+      "Bolumen konstantean gertatzen den prozesua."
+    ],
+    [
+      "ISOLAMENDUA",
+      "Energiaren transferentzia murrizteko ekintza."
+    ],
+    [
+      "ISOLATZAILEA",
+      "Beroaren transmisioa zailtzen duen materiala."
+    ],
+    [
+      "ISOTERMOA",
+      "Tenperatura konstantean gertatzen den prozesua."
+    ],
+    [
+      "IZOTZA",
+      "Uraren egoera solidoa."
+    ],
+    [
+      "IZOZKAILUA",
+      "Elikagaiak edo laginak izoztuta mantentzeko gailua."
+    ],
+    [
+      "IZOZTEA",
+      "Likido bat tenperatura jaistean solidotzea."
+    ],
+    [
+      "JOULEA",
+      "Energiaren SIko unitatea."
+    ],
+    [
+      "KAPILARITATEA",
+      "Likidoa hodi estuetan igotzeko edo jaisteko fenomenoa."
+    ],
+    [
+      "KELVINA",
+      "Nazioarteko Sistemako tenperatura termodinamikoaren unitatea."
+    ],
+    [
+      "KOHESIOA",
+      "Substantzia bereko partikulen arteko erakarpena."
+    ],
+    [
+      "KONBEKZIOA",
+      "Fluidoaren mugimenduaren bidezko bero-transferentzia."
+    ],
+    [
+      "KONDENTSAZIOA",
+      "Gasetik likidora igarotzeko egoera-aldaketa."
+    ],
+    [
+      "KONPRESIOA",
+      "Gasaren bolumena txikitzeko prozesua."
+    ],
+    [
+      "KONTRAKZIOA",
+      "Gorputz baten neurriak txikitzea."
+    ],
+    [
+      "KRISTALA",
+      "Partikulak egitura ordenatuan dituen solidoa."
+    ],
+    [
+      "LAINOA",
+      "Airean esekita dauden ur-tanta txikien multzoa."
+    ],
+    [
+      "LIKIDOA",
+      "Bolumen propioa duen eta ontziaren forma hartzen duen materiaren egoera."
+    ],
+    [
+      "LIKUEFAZIOA",
+      "Gas bat likido bihurtzea."
+    ],
+    [
+      "LURRUNA",
+      "Baldintza jakinetan likido edo solido bihur daitekeen substantzia baten gas-fasea."
+    ],
+    [
+      "LURRUNKETA",
+      "Likidoaren gainazaletik gasera igarotzeko prozesua."
+    ],
+    [
+      "MANOMETROA",
+      "Gas edo likido baten presioa neurtzeko tresna."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertziaren neurria."
+    ],
+    [
+      "MATERIA",
+      "Masa duen eta espazioa betetzen duen guztia."
+    ],
+    [
+      "MENISKOA",
+      "Ontziko likidoaren gainazal kurbatua."
+    ],
+    [
+      "MOLEKULA",
+      "Lotura kimikoen bidez elkartutako atomoen multzoa."
+    ],
+    [
+      "NEURGAILUA",
+      "Magnitude fisiko baten balioa zehazteko tresna."
+    ],
+    [
+      "NITROGENOA",
+      "Airearen osagai nagusia den gas-elementua."
+    ],
+    [
+      "ONTZIA",
+      "Likidoa edo gasa barruan edukitzeko erabiltzen den objektua."
+    ],
+    [
+      "OREKA",
+      "Aldaketa garbirik gertatzen ez den egoera."
+    ],
+    [
+      "OXIGENOA",
+      "O ikurra duen elementua, baldintza arruntetan O₂ gas moduan aurkitzen dena."
+    ],
+    [
+      "PARTIKULA",
+      "Materiaren eredu zinetikoan erabiltzen den osagai mikroskopikoetako bakoitza."
+    ],
+    [
+      "PASCALA",
+      "Presioaren SIko unitatea."
+    ],
+    [
+      "PISTOIA",
+      "Zilindroan mugituz gasaren bolumena alda dezakeen pieza."
+    ],
+    [
+      "PLASMA",
+      "Partikula kargatu aske ugari dituen materiaren egoera."
+    ],
+    [
+      "PONPA",
+      "Fluido bat mugitzeko edo presioa aldatzeko gailua."
+    ],
+    [
+      "PRESIOA",
+      "Gainazalarekiko indar normalaren eta azaleraren arteko zatidura."
+    ],
+    [
+      "SOLIDOA",
+      "Forma eta bolumen propioak mantentzen dituen materiaren egoera."
+    ],
+    [
+      "SOLIDOTZEA",
+      "Likidotik solidora igarotzeko egoera-aldaketa."
+    ],
+    [
+      "SUBLIMAZIOA",
+      "Solidotik gasera zuzenean igarotzeko egoera-aldaketa."
+    ],
+    [
+      "TALKA",
+      "Bi partikularen arteko elkarrekintza laburra."
+    ],
+    [
+      "TANTA",
+      "Likido baten zati txiki bereizia."
+    ],
+    [
+      "TENPERATURA",
+      "Sistema baten egoera termikoa adierazten duen magnitudea."
+    ],
+    [
+      "TERMIKOA",
+      "Tenperaturarekin eta beroarekin lotutakoa."
+    ],
+    [
+      "TERMOMETROA",
+      "Tenperatura neurtzeko tresna."
+    ],
+    [
+      "TERMOSTATOA",
+      "Tenperatura ezarritako balio baten inguruan kontrolatzen duen gailua."
+    ],
+    [
+      "URA",
+      "H₂O formulako substantzia, hiru egoera arruntetan aurki daitekeena."
+    ],
+    [
+      "URTZEA",
+      "Solidotik likidora igarotzeko egoera-aldaketa."
+    ],
+    [
+      "ZEROA",
+      "Kelvin eskalako beheko mugaren zenbakizko balioa."
+    ],
+    [
+      "ZINETIKOA",
+      "Gorputz edo partikula baten mugimenduari dagokiona."
+    ],
+    [
+      "ZIRINGA",
+      "Pistoiaren bidez fluido bat xurgatu edo kanporatzeko tresna."
+    ],
+    [
+      "ZURRUNTASUNA",
+      "Material batek deformazioari aurre egiteko duen ezaugarria."
+    ]
+  ]
+}
