@@ -108,7 +108,18 @@ body:not(.playing){background:radial-gradient(circle at 50% 2%,#1f325d 0%,#0b173
 .hg-brand small{color:#ffd766;font:700 12px Consolas,monospace}.hg-brand h1{font:clamp(13px,2vw,24px)/1.6 'Press Start 2P',Consolas,monospace;color:#24e6ff;text-shadow:0 0 10px #00dbff75}.hg-nav{display:flex;gap:6px;align-items:center}.hg-nav a,.hg-nav button{display:grid;place-items:center;width:40px;height:40px;padding:0;border:2px solid #24e6ff;background:#0d243a;color:#24e6ff;text-decoration:none;border-radius:5px;font-size:21px}
 .hg-entry{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px;border:3px solid #ff149c;border-radius:6px;padding:18px;max-width:1050px;margin:12px auto;box-shadow:0 0 16px #ff149c65;background:#0a1429;align-items:start}.hg-poster{display:grid;place-items:center;align-content:center;min-height:280px;border:2px solid #335b7d;border-radius:6px;background:#0c1c32;padding:12px;text-align:center}.hg-poster img{width:100%;max-height:220px;object-fit:contain}.hg-poster p{font-size:12px;color:#a5c6d7}.hg-entry>.panel{border:2px solid #24e6ff;background:#0d2138;margin:0;border-radius:5px;min-width:0}.hg-entry .good{border:2px solid #54e6aa;background:#115346;color:#dfffee;box-shadow:0 0 10px #54e6aa44}.hg-entry input,.hg-entry select{max-width:100%}.hg-entry h2{color:#24e6ff}.hg-entry label{display:block;margin:7px 0}.hg-entry .buttons label{margin:0}.hg-entry .bank-controls{border-color:#458ba4}
 @media(max-width:650px){.hg-entry{grid-template-columns:1fr;padding:10px;gap:10px}.hg-poster{min-height:0;padding:6px}.hg-poster img{height:110px}.hg-poster p{margin:3px}.hg-brand h1{font-size:12px}.hg-nav a,.hg-nav button{width:34px;height:34px}header{padding:8px}}
-</style><header><div class="hg-brand"><small>JOKOEN TXOKOA</small><h1>HITZ GURUTZATUAK</h1></div><nav class="hg-nav" aria-label="Nabigazioa"><a href="index.html" title="Menu nagusira" aria-label="Menu nagusira">⌂</a><button type="button" onclick="location.reload()" title="Berritu" aria-label="Berritu">↻</button><button id="full" title="Pantaila osoa" aria-label="Pantaila osoa">⤢</button></nav></header><main id="app"></main>
+/* Sarrera bateratua */
+body:not(.playing) .hg-entry{max-width:1180px;grid-template-columns:minmax(230px, .75fr) minmax(0,1.25fr);padding:24px;gap:26px;align-items:stretch;border-color:#24e6ff;box-shadow:0 0 16px #24e6ff44}
+body:not(.playing) .hg-poster{min-height:320px;background:transparent;border:0;padding:16px}
+body:not(.playing) .hg-poster img{max-height:340px;width:100%}
+body:not(.playing) .hg-poster p{display:none}
+body:not(.playing) .hg-entry>.panel{padding:22px;display:flex;flex-direction:column;justify-content:center;gap:9px}
+body.team:not(.playing) .hg-entry>.panel>h2{display:none}
+body.team:not(.playing) .hg-entry>.panel>h3{font-size:clamp(20px,3vw,30px);color:#24e6ff;margin:0 0 14px}
+body.team:not(.playing) .hg-entry input{display:block;width:100%;margin-top:7px;min-height:48px}
+body.team:not(.playing) .hg-entry .good{width:100%;min-height:54px;margin-top:12px;font-weight:900}
+@media(max-width:650px){body:not(.playing) .hg-entry{grid-template-columns:1fr;padding:12px;gap:12px}body:not(.playing) .hg-poster{min-height:0;padding:4px}body:not(.playing) .hg-poster img{height:150px}body:not(.playing) .hg-entry>.panel{padding:15px}}
+</style><header><div class="hg-brand"><small>JOKOEN TXOKOA</small><h1>HITZ GURUTZATUAK</h1></div><nav class="hg-nav" aria-label="Nabigazioa"><a id="hgHome" href="ikasleak.html" title="Menura itzuli" aria-label="Menura itzuli">⌂</a><button type="button" onclick="location.reload()" title="Berritu" aria-label="Berritu">↻</button><button id="full" title="Pantaila osoa" aria-label="Pantaila osoa">⤢</button></nav></header><main id="app"></main>
 <script>
 const evaluate=function evaluate(board,draft,values,prem,topics){
  const cells=Object.keys(draft).map(Number), old=Object.keys(board).length;
@@ -140,6 +151,7 @@ const T={ATOMO:"Elementu kimiko baten propietateak mantentzen dituen unitate txi
 const P={};function sym(r,c,p){for(const [a,b] of [[r,c],[c,r],[14-r,c],[r,14-c],[14-r,14-c],[14-c,r],[c,14-r],[14-c,14-r]])P[a*15+b]=p}
 [[0,0],[0,7]].forEach(x=>sym(...x,"H3"));[[1,1],[2,2],[3,3],[4,4],[7,7]].forEach(x=>sym(...x,"H2"));[[1,5],[5,5]].forEach(x=>sym(...x,"L3"));[[0,3],[2,6],[3,7],[6,6]].forEach(x=>sym(...x,"L2"));
 const Q=new URLSearchParams(location.search),role=Q.get("rola")||"irakaslea";let team=-1,selected=-1,filter="",message="",ratings={};
+const homeLink=document.getElementById("hgHome");homeLink.href=role==="irakaslea"||role==="pantaila"?"index.html":"ikasleak.html";homeLink.title=role==="taldea"?"Ikasleen menura itzuli":"Menu nagusira";homeLink.setAttribute("aria-label",homeLink.title);
 function esc(x){return String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function read(){return role==="irakaslea"?hostState:pub&&member&&role==="taldea"?{...pub,racks:Array.from({length:pub.scores.length},(_,i)=>i===team?member.rack:[])}:pub}
 function fresh(){const bag=[];for(const [l,n] of Object.entries(BAG_COUNTS))for(let i=0;i<n*3;i++)bag.push(l);shuffle(bag);return {board:{},draft:{},bag,racks:[],scores:[],turn:0,round:1,phase:"play",last:"",history:[],topicBonus:100,partialBonus:50,correctBonus:100}}
