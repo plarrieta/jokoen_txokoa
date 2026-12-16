@@ -1,0 +1,518 @@
+{
+  "unitCode": "TE09",
+  "unitTitle": "TEKNOLOGIA ETA GIZARTEA",
+  "rows": [
+    [
+      "ABELTZAINTZA",
+      "Animaliak produktu edo zerbitzuak lortzeko haztea."
+    ],
+    [
+      "AEROSORGAILUA",
+      "Haizearen energia mekanikoa energia elektriko bihurtzen duen gailua."
+    ],
+    [
+      "ALFABETATZEA",
+      "Informazioa ulertu eta erabiltzeko oinarrizko gaitasunak eskuratzea, adibidez ingurune digitalean."
+    ],
+    [
+      "ARAZOA",
+      "Konponbide bat bilatzea eskatzen duen egoera edo zailtasuna."
+    ],
+    [
+      "ARRANTZA",
+      "Uretako animaliak harrapatzeko jarduera."
+    ],
+    [
+      "ARRISKUA",
+      "Gertaera kaltegarri bat gertatzeko aukerarekin lotutako kontzeptua."
+    ],
+    [
+      "ARTISAUTZA",
+      "Produktuak nagusiki eskuz eta trebetasun teknikoaren bidez egiteko jarduera."
+    ],
+    [
+      "ASMAKUNTZA",
+      "Lehen existitzen ez zen tresna edo prozedura sortzea."
+    ],
+    [
+      "ASMATZAILEA",
+      "Gailu edo prozedura berri bat sortzen duen pertsona."
+    ],
+    [
+      "AURREKONTUA",
+      "Proiektuaren aurreikusitako gastuen kalkulua."
+    ],
+    [
+      "AURREZPENA",
+      "Zerbitzu bera lortzeko baliabide gutxiago erabiltzea."
+    ],
+    [
+      "AUTOMATIZAZIOA",
+      "Prozesuak etengabeko giza esku-hartzerik gabe kontrolatzeko sistemak ezartzea."
+    ],
+    [
+      "AZPIEGITURA",
+      "Gizartearen jarduerak ahalbidetzen dituzten instalazio eta sareen multzoa."
+    ],
+    [
+      "BALIABIDEA",
+      "Behar bat asetzeko erabil daitekeen ondasuna edo bitartekoa."
+    ],
+    [
+      "BANAKETA",
+      "Produktuak ekoizlearengandik erabiltzaileengana helarazteko prozesua."
+    ],
+    [
+      "BASOGINTZA",
+      "Basoak kudeatu eta haien baliabideak erabiltzeko jarduera."
+    ],
+    [
+      "BERDINTASUNA",
+      "Pertsona guztien eskubide eta aukeren berdintasunaren printzipioa."
+    ],
+    [
+      "BERRERABILERA",
+      "Produktu bat berriro erabiltzea, hondakin bihurtu aurretik."
+    ],
+    [
+      "BERRESKURATZEA",
+      "Hondakin edo produktu erabilietatik berriz erabil daitezkeen materialak lortzea."
+    ],
+    [
+      "BERRIKUNTZA",
+      "Produktu edo prozesu batean erabilgarria den hobekuntza txertatzea."
+    ],
+    [
+      "BERRIZTAGARRIA",
+      "Giza denbora-eskalan berriz sor daitekeen baliabideari dagokiona."
+    ],
+    [
+      "BILGARRIA",
+      "Produktua garraioan edo biltegiratzean babesten duen materiala."
+    ],
+    [
+      "BILTEGIA",
+      "Materialak edo produktuak gordetzeko instalazioa."
+    ],
+    [
+      "BIOMASA",
+      "Energia edo materialak lortzeko erabil daitekeen jatorri biologikoko materia."
+    ],
+    [
+      "BIRZIKLAPENA",
+      "Hondakinak lehengai edo produktu berriak lortzeko eraldatzea."
+    ],
+    [
+      "DEFORESTAZIOA",
+      "Baso-estaldura beste erabilera batzuetarako kentzea."
+    ],
+    [
+      "DESLOKALIZAZIOA",
+      "Enpresa baten ekoizpena beste lurralde batera eramatea."
+    ],
+    [
+      "DIGITALIZAZIOA",
+      "Informazioa edo prozesuak formatu digitalera egokitzea."
+    ],
+    [
+      "DISEINUA",
+      "Konponbidearen forma, neurriak eta funtzionamendua zehazteko fasea."
+    ],
+    [
+      "EGOKITZAPENA",
+      "Inguruneko baldintzei erantzuteko egiten den aldaketa."
+    ],
+    [
+      "EGURRA",
+      "Zuhaitzen enborretik eta adarretatik lortutako materiala."
+    ],
+    [
+      "EKODISEINUA",
+      "Produktuaren bizi-ziklo osoko ingurumen-eraginak murrizteko diseinua."
+    ],
+    [
+      "EKOIZPENA",
+      "Ondasunak edo zerbitzuak sortzeko jarduera."
+    ],
+    [
+      "EKONOMIA",
+      "Baliabide mugatuak ekoitzi, banatu eta erabiltzeko moduak aztertzen dituen arloa."
+    ],
+    [
+      "EMISIOA",
+      "Substantziak edo energia ingurura igortzea."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitude fisikoa."
+    ],
+    [
+      "ENPLEGUA",
+      "Pertsona batek ordainsari baten truke egiten duen lana."
+    ],
+    [
+      "ENPRESA",
+      "Ondasunak edo zerbitzuak ekoizten dituen erakunde ekonomikoa."
+    ],
+    [
+      "ERAGINKORTASUNA",
+      "Baliabideak erabiliz emaitza erabilgarria lortzeko maila."
+    ],
+    [
+      "ERANTZUKIZUNA",
+      "Norberaren erabakiek eta ekintzek dituzten ondorioak bere gain hartzea."
+    ],
+    [
+      "ERREGAIA",
+      "Energia lortzeko erretzen edo eraldatzen den substantzia."
+    ],
+    [
+      "ERREGULAZIOA",
+      "Jarduerak arau eta baldintza jakinen bidez antolatzea."
+    ],
+    [
+      "ESKAINTZA",
+      "Merkatuan salgai jartzen diren ondasun edo zerbitzuen multzoa."
+    ],
+    [
+      "ESKARIA",
+      "Kontsumitzaileek erosi nahi dituzten ondasun edo zerbitzuen kopurua."
+    ],
+    [
+      "ESPORTAZIOA",
+      "Ondasun edo zerbitzuak beste herrialde batera saltzea."
+    ],
+    [
+      "ETIKA",
+      "Ekintzak eta erabakiak balio moralen arabera aztertzen dituen jakintza."
+    ],
+    [
+      "FABRIKA",
+      "Produktuak modu industrialean ekoizteko instalazioa."
+    ],
+    [
+      "FOSILA",
+      "Antzinako materia organikotik eratutako erregaiari dagokiona."
+    ],
+    [
+      "FOTOVOLTAIKOA",
+      "Argia zuzenean energia elektriko bihurtzen duen teknologiari dagokiona."
+    ],
+    [
+      "GARRAIOA",
+      "Pertsonak edo salgaiak leku batetik bestera eramateko jarduera."
+    ],
+    [
+      "GARRAIOBIDEA",
+      "Pertsonak edo salgaiak lekuz aldatzeko bitartekoa."
+    ],
+    [
+      "GASTUA",
+      "Ondasun edo zerbitzu baten truke ordaindutako dirua."
+    ],
+    [
+      "GEOTERMIA",
+      "Lurraren barneko beroaren aprobetxamendua."
+    ],
+    [
+      "GIZARTEA",
+      "Arau, harreman eta erakunde komunak partekatzen dituzten pertsonen multzoa."
+    ],
+    [
+      "GLOBALIZAZIOA",
+      "Munduko herrialdeen arteko lotura ekonomiko eta sozialen areagotzea."
+    ],
+    [
+      "HEZKUNTZA",
+      "Ingurumena zaintzeko ezagutza eta jarrerak garatzeko prozesua."
+    ],
+    [
+      "HIRIGINTZA",
+      "Hirien antolaketa eta garapenarekin lotutako jarduera."
+    ],
+    [
+      "HONDAKINA",
+      "Erabili ondoren baztertzen den material edo substantzia."
+    ],
+    [
+      "IKATZA",
+      "Karbonoz aberatsa den jatorri fosileko erregai solidoa."
+    ],
+    [
+      "IKERKETA",
+      "Ezagutza berria lortzeko egiten den azterketa sistematikoa."
+    ],
+    [
+      "INBERTSIOA",
+      "Etorkizuneko emaitzak lortzeko baliabideak erabiltzea."
+    ],
+    [
+      "INDUSTRIA",
+      "Lehengaiak produktu bihurtzen dituen jarduera ekonomikoa."
+    ],
+    [
+      "INFORMATIKA",
+      "Informazioa automatikoki prozesatzeko teknikak aztertzen dituen arloa."
+    ],
+    [
+      "INGENIARITZA",
+      "Arazo praktikoak ebazteko ezagutza zientifiko eta teknikoak aplikatzen dituen jarduera."
+    ],
+    [
+      "INGURUMENA",
+      "Izaki bizidunak inguratzen dituzten elementu natural eta sozialen multzoa."
+    ],
+    [
+      "INPAKTUA",
+      "Jarduera batek ingurunean eragindako aldaketa."
+    ],
+    [
+      "INPORTAZIOA",
+      "Beste herrialde batetik ondasun edo zerbitzuak erostea."
+    ],
+    [
+      "INTERNET",
+      "Elkarri konektatutako sare informatikoen sare globala."
+    ],
+    [
+      "IRABAZIA",
+      "Diru-sarrerak kostuak baino handiagoak direnean geratzen den zenbatekoa."
+    ],
+    [
+      "IRAUNKORTASUNA",
+      "Produktu batek erabilera egokian denboran irauteko duen gaitasuna."
+    ],
+    [
+      "IRISGARRITASUNA",
+      "Pertsona guztiek produktu edo zerbitzu bat erabiltzeko duten aukera."
+    ],
+    [
+      "JASANGARRIA",
+      "Gaur egungo beharrak asetzean etorkizuneko aukerak arriskuan jartzen ez dituen jarduerari dagokiona."
+    ],
+    [
+      "KALITATEA",
+      "Produktu batek ezarritako eskakizunak betetzeko duen maila."
+    ],
+    [
+      "KAPITALA",
+      "Jarduera ekonomikoan erabiltzen diren diru eta bestelako baliabideak."
+    ],
+    [
+      "KOMUNIKAZIOA",
+      "Proiektuaren ideia edo emaitzak beste pertsonei azaltzea."
+    ],
+    [
+      "KOMUNITATEA",
+      "Ezaugarri, interes edo bizileku komunak partekatzen dituzten pertsonen multzoa."
+    ],
+    [
+      "KONPONKETA",
+      "Hondatutako objektu baten funtzionamendua berreskuratzea."
+    ],
+    [
+      "KONPOSTA",
+      "Hondakin organikoen deskonposizio kontrolatutik lortutako materiala."
+    ],
+    [
+      "KONTSERBAZIOA",
+      "Naturako espezieak, habitatak eta baliabideak babesteko jarduera."
+    ],
+    [
+      "KONTSUMOA",
+      "Beharrak asetzeko ondasunak edo zerbitzuak erabiltzea."
+    ],
+    [
+      "KOSTUA",
+      "Materiala, lana edo zerbitzua lortzeko behar den gastua."
+    ],
+    [
+      "KUDEAKETA",
+      "Baliabideen erabilera planifikatu, kontrolatu eta antolatzea."
+    ],
+    [
+      "KUTSADURA",
+      "Ingurumenean kaltegarriak diren substantziak edo energia sartzea."
+    ],
+    [
+      "LANBIDEA",
+      "Prestakuntza edo trebetasun jakinak eskatzen dituen jarduera profesionala."
+    ],
+    [
+      "LANGABEZIA",
+      "Lana bilatzen duen pertsona batek enplegurik ez izatea."
+    ],
+    [
+      "LANGILEA",
+      "Lan-jarduera bat egiten duen pertsona."
+    ],
+    [
+      "LANKIDETZA",
+      "Helburu komun bat lortzeko elkarrekin lan egitea."
+    ],
+    [
+      "LEHENGAIA",
+      "Produktu bat fabrikatzeko eraldatzen den hasierako materiala."
+    ],
+    [
+      "LEHIA",
+      "Merkatu berean dauden enpresen arteko bezeroak edo baliabideak lortzeko jarduera."
+    ],
+    [
+      "LOGISTIKA",
+      "Materialen eta produktuen biltegiratzea eta garraioa antolatzea."
+    ],
+    [
+      "LURRUNA",
+      "Industria Iraultzako makina askotan ura berotuz lortzen zen gas-egoerako fluidoa."
+    ],
+    [
+      "MAKINA",
+      "Indarra, mugimendua edo energia eraldatzeko gailua."
+    ],
+    [
+      "MANTENTZEA",
+      "Gailu baten egoera eta funtzionamendua egoki mantentzeko jarduerak."
+    ],
+    [
+      "MEATZARITZA",
+      "Mineralak eta bestelako baliabide geologikoak erauzteko jarduera."
+    ],
+    [
+      "MEDIKUNTZA",
+      "Gaixotasunak prebenitu, diagnostikatu eta tratatzeko jakintza."
+    ],
+    [
+      "MEKANIZAZIOA",
+      "Eskuzko lanak egiteko makinen erabilera zabaltzea."
+    ],
+    [
+      "MERKATARITZA",
+      "Ondasunak eta zerbitzuak erosi eta saltzeko jarduera."
+    ],
+    [
+      "MERKATUA",
+      "Ondasunak eta zerbitzuak trukatzeko sistema."
+    ],
+    [
+      "METALA",
+      "Beroa eta elektrizitatea oro har ondo eroaten dituen material mota."
+    ],
+    [
+      "MOTORRA",
+      "Energia mugimendu mekaniko bihurtzen duen gailua."
+    ],
+    [
+      "MUGIKORTASUNA",
+      "Pertsonak lekuz aldatzeko moduen multzoa."
+    ],
+    [
+      "MUNTAKETA",
+      "Produktu bat osatzeko haren piezak elkartzea."
+    ],
+    [
+      "NEKAZARITZA",
+      "Landareak haziz elikagaiak eta bestelako baliabideak lortzeko jarduera."
+    ],
+    [
+      "NORTASUNA",
+      "Pertsona bat besteengandik bereizten duten ezaugarrien multzoa."
+    ],
+    [
+      "ORDENAGAILUA",
+      "Programatutako aginduen arabera datuak prozesatzen dituen gailua."
+    ],
+    [
+      "OSASUNA",
+      "Ongizate fisiko, mental eta sozialarekin lotutako egoera."
+    ],
+    [
+      "PATENTEA",
+      "Asmakuntza jakin bat ustiatzeko denbora mugatuko eskubide juridikoa."
+    ],
+    [
+      "PETROLIOA",
+      "Hidrokarburoen nahaste naturala, istripuz isurtzean ingurunea kutsa dezakeena."
+    ],
+    [
+      "PLASTIKOA",
+      "Polimeroetan oinarritutako material mota."
+    ],
+    [
+      "PREBENTZIOA",
+      "Kalteak gertatzeko aukera murrizteko neurrien multzoa."
+    ],
+    [
+      "PREZIOA",
+      "Produktu baten truke ordaindu beharreko diru kopurua."
+    ],
+    [
+      "PRIBATUTASUNA",
+      "Norberaren informazio pertsonala babesteko eta kontrolatzeko eskubidearekin lotutako kontzeptua."
+    ],
+    [
+      "PRODUKTUA",
+      "Ekoizpen-prozesu baten bidez lortutako ondasuna."
+    ],
+    [
+      "PROIEKTUA",
+      "Helburu jakin bat betetzeko antolatutako jardueren multzoa."
+    ],
+    [
+      "PROTOTIPOA",
+      "Diseinu baten funtzionamendua probatzeko eraikitako lehen eredua."
+    ],
+    [
+      "ROBOTIKA",
+      "Robotak diseinatu, eraiki eta programatzeko arloa."
+    ],
+    [
+      "SALMENTA",
+      "Produktu bat diruaren truke bezeroari emateko ekintza."
+    ],
+    [
+      "SEGURTASUNA",
+      "Laneko arriskuak kontrolatuta mantentzeko baldintza."
+    ],
+    [
+      "SIMULAZIOA",
+      "Sistema baten portaera eredu baten bidez probatzea."
+    ],
+    [
+      "SOLDATA",
+      "Langileak bere lanaren truke jasotzen duen ordainsaria."
+    ],
+    [
+      "TEKNIKA",
+      "Helburu jakin bat betetzeko erabiltzen den prozedura edo trebetasuna."
+    ],
+    [
+      "TEKNOLOGIA",
+      "Gizakien beharrak asetzeko ezagutza eta teknikak erabiltzen dituen jarduera."
+    ],
+    [
+      "TELELANA",
+      "Komunikazio-teknologiak erabiliz lantoki arruntetik kanpo lan egitea."
+    ],
+    [
+      "TRESNA",
+      "Zeregin bat errazteko erabiltzen den objektua."
+    ],
+    [
+      "ZAHARKITZEA",
+      "Produktu edo teknologia bat denborarekin erabilgarritasuna galtzea."
+    ],
+    [
+      "ZERBITZUA",
+      "Pertsonen behar bat asetzeko eskaintzen den jarduera."
+    ],
+    [
+      "ZIENTZIA",
+      "Natura eta haren fenomenoak sistematikoki aztertzen dituen jakintza."
+    ],
+    [
+      "ZIRKULARRA",
+      "Materialak ahalik eta denbora gehien berrerabili eta zirkulazioan mantentzen dituen ekonomiari dagokiona."
+    ]
+  ]
+}
