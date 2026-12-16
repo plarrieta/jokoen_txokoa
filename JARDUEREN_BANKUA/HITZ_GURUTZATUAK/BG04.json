@@ -1,0 +1,458 @@
+{
+  "unitCode": "BG04",
+  "unitTitle": "NUTRIZIOA II: ZIRKULAZIO- ETA IRAITZ-APARATUAK",
+  "rows": [
+    [
+      "ALBUMINA",
+      "Odol-plasmako proteina ugaria, substantzien garraioan eta presio osmotikoan parte hartzen duena."
+    ],
+    [
+      "AMONIAKOA",
+      "Nitrogenodun metabolismoan sor daitekeen eta gibelean urea bihur daitekeen substantzia."
+    ],
+    [
+      "ANEMIA",
+      "Hemoglobina edo globulu gorri funtzionalen kopurua behar baino txikiagoa izatea."
+    ],
+    [
+      "ANTIGENOA",
+      "Immunitate-erantzun espezifikoak ezagutu dezakeen egitura edo substantzia."
+    ],
+    [
+      "ANTIGORPUTZA",
+      "Antigeno jakin bat ezagutu eta lotu dezakeen proteina."
+    ],
+    [
+      "AORTA",
+      "Ezkerreko bentrikulutik irten eta gorputzera odola banatzen duen arteria nagusia."
+    ],
+    [
+      "ARNASKETA",
+      "Zelulek mantenugaien energia erabilgarri bihurtzeko egiten duten prozesua."
+    ],
+    [
+      "ARRITMIA",
+      "Bihotzaren erritmoaren alterazioa."
+    ],
+    [
+      "ARTERIA",
+      "Odola bihotzetik kanpora eramaten duen hodia."
+    ],
+    [
+      "ATEROSKLEROSIA",
+      "Arterietan gantz eta bestelako substantzien plakak pilatzen diren prozesua."
+    ],
+    [
+      "AURIKULA",
+      "Bihotzean sartzen den odola jasotzen duen goiko barrunbea."
+    ],
+    [
+      "BALBULA",
+      "Odolak noranzko bakarrean zirkulatzen laguntzen duen egitura."
+    ],
+    [
+      "BAREA",
+      "Odola iragazten eta immunitate-funtzioak betetzen dituen organoa."
+    ],
+    [
+      "BARRUNBEA",
+      "Organo baten barneko espazio hutsa, adibidez bihotzeko aurikula."
+    ],
+    [
+      "BASOFILOA",
+      "Erantzun inflamatorioan parte hartzen duen leukozito mota."
+    ],
+    [
+      "BENA",
+      "Odola bihotzera eramaten duen hodia."
+    ],
+    [
+      "BENTRIKULUA",
+      "Odola bihotzetik kanpora bultzatzen duen beheko barrunbea."
+    ],
+    [
+      "BERRXURGAPENA",
+      "Nefronako hodietan ura edo solutu erabilgarriak odolera itzultzea."
+    ],
+    [
+      "BIHOTZA",
+      "Odola gorputzeko odol-hodietan zehar bultzatzen duen muskulu-organoa."
+    ],
+    [
+      "BIRIKA",
+      "Odolaren eta airearen arteko gas-trukea egiten duen organoa."
+    ],
+    [
+      "BRADIKARDIA",
+      "Bihotz-maiztasun ohi baino motela."
+    ],
+    [
+      "DESHIDRATAZIOA",
+      "Gorputzak behar baino ur gehiago galtzen duen egoera."
+    ],
+    [
+      "DIALISIA",
+      "Giltzurrunek odola behar bezala iragazten ez dutenean hondakinak kentzen laguntzen duen tratamendua."
+    ],
+    [
+      "DIASTOLEA",
+      "Bihotzeko barrunbe bat erlaxatu eta odolez betetzen den fasea."
+    ],
+    [
+      "DIFUSIOA",
+      "Partikulen mugimenduaren ondorioz kontzentrazio-aldeak txikitzeko prozesua."
+    ],
+    [
+      "DONAZIOA",
+      "Beste pertsona batzuen tratamendurako odola ematea."
+    ],
+    [
+      "EDEMA",
+      "Ehunetan likido gehiegi pilatzea."
+    ],
+    [
+      "ELEKTROLITOA",
+      "Uretan disolbatuta ioietan banatzen den eta gorputzaren orekan parte hartzen duen substantzia."
+    ],
+    [
+      "ENBOLIA",
+      "Odolean garraiatutako material batek odol-hodi bat buxatzea."
+    ],
+    [
+      "ENDOKARDIOA",
+      "Bihotzaren barruko gainazala estaltzen duen geruza."
+    ],
+    [
+      "EOSINOFILOA",
+      "Parasitoen aurkako defentsan eta alergietan parte har dezakeen leukozitoa."
+    ],
+    [
+      "ERITROPOIESIA",
+      "Globulu gorriak sortzeko prozesua."
+    ],
+    [
+      "ERITROZITOA",
+      "Globulu gorriaren beste izena."
+    ],
+    [
+      "ERRITMOA",
+      "Bihotzaren taupaden denborazko antolaketa."
+    ],
+    [
+      "ESTETOSKOPIOA",
+      "Bihotzaren edo beste organo batzuen soinuak entzuteko tresna."
+    ],
+    [
+      "FIBRINA",
+      "Odol-koaguluaren sarea osatzen duen proteina."
+    ],
+    [
+      "FIBRINOGENOA",
+      "Koagulazioan fibrina bihurtzen den plasmako proteina."
+    ],
+    [
+      "GERNUA",
+      "Giltzurrunek sortzen duten eta hondakin disolbatuak daramatzan likidoa."
+    ],
+    [
+      "GIBELA",
+      "Metabolismoan eta urea ekoizten parte hartzen duen organoa."
+    ],
+    [
+      "GILTZURRUNA",
+      "Odola iragazi eta gernua sortzen duen organoa."
+    ],
+    [
+      "GLOMERULUA",
+      "Nefronan odol-plasmaren iragazketa hasten den kapilar-sarea."
+    ],
+    [
+      "GLUKOSA",
+      "Odolak zelulei eramaten dien energia-iturri ohikoenetako azukrea."
+    ],
+    [
+      "GONGOILA",
+      "Linfa iragazten eta immunitate-erantzunean parte hartzen duen egitura."
+    ],
+    [
+      "HEMATOKRITOA",
+      "Odol-laginaren bolumenean globulu gorriek hartzen duten proportzioa."
+    ],
+    [
+      "HEMATOPOIESIA",
+      "Odol-zelulak sortzeko prozesua."
+    ],
+    [
+      "HEMOGLOBINA",
+      "Globulu gorrietan dagoen eta oxigenoa lotzen duen proteina."
+    ],
+    [
+      "HEMORRAGIA",
+      "Odol-hodi batetik odola galtzea."
+    ],
+    [
+      "HEMOSTASIA",
+      "Odoljarioa geldiarazteko organismoak dituen mekanismoen multzoa."
+    ],
+    [
+      "HIDRATAZIOA",
+      "Gorputzak funtzionatzeko behar duen ur-egoera egokia mantentzea."
+    ],
+    [
+      "HIPERTENTSIOA",
+      "Odol-presioa ohikoa baino altuagoa izaten den egoera."
+    ],
+    [
+      "HIPOTENTSIOA",
+      "Odol-presioa ohi baino baxuagoa den egoera."
+    ],
+    [
+      "HODIA",
+      "Likidoa garraiatzeko egitura tubularra."
+    ],
+    [
+      "HOMEOSTASIA",
+      "Organismoak barne-ingurunearen baldintzak muga egokietan mantentzeko gaitasuna."
+    ],
+    [
+      "IMMUNITATEA",
+      "Organismoak infekzioen eta bestelako agente kaltegarrien aurrean defendatzeko gaitasuna."
+    ],
+    [
+      "INFARTUA",
+      "Ehun batera odol nahikoa iritsi ez eta ehun horretako zelulak hiltzea."
+    ],
+    [
+      "IRAGAZKETA",
+      "Odol-plasmako ura eta solutu txikiak mintz batetik igarotzeko prozesua."
+    ],
+    [
+      "IRAIZKETA",
+      "Metabolismoan sortutako hondakinak gorputzetik kanporatzeko prozesua."
+    ],
+    [
+      "ISKEMIA",
+      "Ehun batera odol nahikorik ez iristea."
+    ],
+    [
+      "IZERDIA",
+      "Izerdi-guruinek jariatzen duten likidoa."
+    ],
+    [
+      "IZERDITZEA",
+      "Izerdi-guruinek izerdia kanporatzea, gorputzaren hoztean laguntzeko."
+    ],
+    [
+      "JARIAKETA",
+      "Odoleko substantzia batzuk nefronaren tubulura igarotzeko prozesua."
+    ],
+    [
+      "KABA",
+      "Gorputzetik eskuineko aurikulara odola ekartzen duten bi bena handien izena."
+    ],
+    [
+      "KAPILARRA",
+      "Substantzien trukea ahalbidetzen duen pareta meheko odol-hodi txikia."
+    ],
+    [
+      "KAPSULA",
+      "Glomerulua inguratzen eta iragazitako likidoa jasotzen duen egitura."
+    ],
+    [
+      "KOAGULAZIOA",
+      "Odola galtzea mugatzeko koagulua eratzen duen prozesua."
+    ],
+    [
+      "KOAGULUA",
+      "Odola koagulatzean eratzen den masa erdisolidoa."
+    ],
+    [
+      "KORONARIOAK",
+      "Bihotzeko muskuluari oxigenoa eta mantenugaiak ematen dizkioten arteriak."
+    ],
+    [
+      "KREATININA",
+      "Muskulu-metabolismotik datorren eta giltzurrunen bidez kanporatzen den hondakina."
+    ],
+    [
+      "LEUKOZITOA",
+      "Globulu zuriaren beste izena."
+    ],
+    [
+      "LINFA",
+      "Hodi linfatikoetatik zirkulatzen duen likidoa."
+    ],
+    [
+      "LINFATIKOA",
+      "Linfa garraiatzen duen sistemari dagokiona."
+    ],
+    [
+      "LINFOZITOA",
+      "Immunitate-erantzunean parte hartzen duen globulu zuri mota."
+    ],
+    [
+      "MAKROFAGOA",
+      "Partikulak eta mikroorganismoak fagozita ditzakeen zelula immunitarioa."
+    ],
+    [
+      "MASKURIA",
+      "Gernua kanporatu aurretik gordetzen duen organoa."
+    ],
+    [
+      "METABOLISMOA",
+      "Organismo bateko zeluletan gertatzen diren erreakzio kimiko guztien multzoa."
+    ],
+    [
+      "MIKZIOA",
+      "Gernua maskuritik kanporatzeko prozesua."
+    ],
+    [
+      "MIOKARDIOA",
+      "Bihotzaren hormako muskulu-geruza."
+    ],
+    [
+      "MITRALA",
+      "Ezkerreko aurikularen eta bentrikuluaren arteko balbula."
+    ],
+    [
+      "MONOZITOA",
+      "Odoleko globulu zuri mota bat, ehunetan makrofago bihur daitekeena."
+    ],
+    [
+      "NEFRITISA",
+      "Giltzurruneko ehunen hantura."
+    ],
+    [
+      "NEFRONA",
+      "Giltzurrunaren oinarrizko unitate funtzionala, iragazketa eta berrxurgapena egiten dituena."
+    ],
+    [
+      "NEUTROFILOA",
+      "Mikroorganismoen aurkako defentsan parte hartzen duen globulu zuri mota."
+    ],
+    [
+      "ODOLA",
+      "Substantziak garraiatzen eta gorputzaren defentsan laguntzen duen ehun likidoa."
+    ],
+    [
+      "OSMOSIA",
+      "Ura mintz erdiiragazkor baten bidez kontzentrazio-desberdintasunaren arabera mugitzea."
+    ],
+    [
+      "OXIGENOA",
+      "Ehunek arnasketa zelular aerobikoan erabiltzen duten gasa."
+    ],
+    [
+      "PERIKARDIOA",
+      "Bihotza inguratzen eta babesten duen mintz-zakua."
+    ],
+    [
+      "PLAKETAK",
+      "Odolaren koagulazioan parte hartzen duten zelula-zati txikiak."
+    ],
+    [
+      "PLASMA",
+      "Odolaren zati likidoa, ura eta hainbat substantzia disolbatu dituena."
+    ],
+    [
+      "PONPA",
+      "Likido bat mugitzeko gailua; bihotzak funtzio hori betetzen du."
+    ],
+    [
+      "POTASIOA",
+      "Zelulen funtzionamenduan eta muskuluen jardueran garrantzitsua den ioia."
+    ],
+    [
+      "PRESIOA",
+      "Odolak hodien hormetan azalera-unitateko egiten duen indar normalaren neurria."
+    ],
+    [
+      "PULTSUA",
+      "Arterien hormetan bihotz-taupaden ondorioz hautematen den erritmoa."
+    ],
+    [
+      "SERUMA",
+      "Odola koagulatu ondoren geratzen den zati likidoa."
+    ],
+    [
+      "SISTOLEA",
+      "Bihotzeko barrunbe batek odola bultzatzeko uzkurtzen den fasea."
+    ],
+    [
+      "SODIOA",
+      "Gorputzeko likidoen orekarekin eta nerbio-bulkadekin lotutako ioia."
+    ],
+    [
+      "SOLUTUA",
+      "Disoluzio batean disolbatuta dagoen osagaia."
+    ],
+    [
+      "TAKIKARDIA",
+      "Bihotz-maiztasun ohi baino azkarra."
+    ],
+    [
+      "TAUPADA",
+      "Bihotzaren uzkurdura eta ondorengo erlaxazioaren zikloa."
+    ],
+    [
+      "TENTSIOMETROA",
+      "Odol-presioa neurtzeko erabiltzen den tresna."
+    ],
+    [
+      "TIMOA",
+      "T linfozitoen heltzean parte hartzen duen organoa."
+    ],
+    [
+      "TRANSFUSIOA",
+      "Odola edo haren osagaiak hartzaile baten zirkulazioan sartzea."
+    ],
+    [
+      "TRANSPLANTEA",
+      "Organo bat ordezkatzeko beste organo funtzional bat ezartzeko prozedura."
+    ],
+    [
+      "TRIKUSPIDEA",
+      "Eskuineko aurikularen eta bentrikuluaren arteko balbula."
+    ],
+    [
+      "TROMBOZITOA",
+      "Odoleko plaketaren beste izena."
+    ],
+    [
+      "TRONBOA",
+      "Odol-hodi baten barruan eratzen den odol-koagulua."
+    ],
+    [
+      "TRONBOSIA",
+      "Odol-hodi baten barruan tronbo bat eratzea."
+    ],
+    [
+      "TUBULUA",
+      "Nefronaren iragazitako likidoa eraldatzen duen hodi txikia."
+    ],
+    [
+      "URA",
+      "Gorputzeko likidoen osagai nagusia."
+    ],
+    [
+      "UREA",
+      "Proteinen metabolismotik datorren nitrogenodun hondakin nagusietako bat."
+    ],
+    [
+      "URETERRA",
+      "Gernua giltzurrunetik maskurira eramaten duen hodia."
+    ],
+    [
+      "URETRA",
+      "Gernua maskuritik kanpoaldera eramaten duen hodia."
+    ],
+    [
+      "ZIRKULAZIOA",
+      "Odolak bihotzaren eta odol-hodien bidez egiten duen ibilbidea."
+    ],
+    [
+      "ZISTITISA",
+      "Gernu-maskuriaren hantura."
+    ]
+  ]
+}
