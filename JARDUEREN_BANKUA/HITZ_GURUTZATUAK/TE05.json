@@ -1,0 +1,454 @@
+{
+  "unitCode": "TE05",
+  "unitTitle": "PROZESU TEKNOLOGIKOA",
+  "rows": [
+    [
+      "AKABERA",
+      "Produktuaren gainazalari emandako azken tratamendua."
+    ],
+    [
+      "AKATSA",
+      "Prototipoak ezarritako baldintza bat betetzea eragozten duen hutsegitea."
+    ],
+    [
+      "ALIKETA",
+      "Piezak heldu, tolestu edo ebakitzeko erabiltzen den tresna."
+    ],
+    [
+      "ALTUERA",
+      "Oinarritik goiko muturrerainoko distantzia."
+    ],
+    [
+      "ARAZOA",
+      "Konponbide teknologiko baten bidez ebatzi nahi den egoera."
+    ],
+    [
+      "ARDURA",
+      "Zeregin bat betetzeko pertsona batek hartutako erantzukizuna."
+    ],
+    [
+      "ARRISKUA",
+      "Gertaera kaltegarri bat gertatzeko aukerarekin lotutako kontzeptua."
+    ],
+    [
+      "AUKERAKETA",
+      "Proposamen batzuen artean egokiena hautatzeko prozesua."
+    ],
+    [
+      "AURREKONTUA",
+      "Proiektuaren aurreikusitako gastuen kalkulua."
+    ],
+    [
+      "AZKOINA",
+      "Torloju baten hariarekin lotzen den pieza."
+    ],
+    [
+      "BABESA",
+      "Pertsonak edo materialak kalteetatik zaintzeko neurria."
+    ],
+    [
+      "BALDINTZA",
+      "Konponbideak bete behar duen eskakizunetako bakoitza."
+    ],
+    [
+      "BALIABIDEA",
+      "Proiektu bat egiteko erabil daitekeen elementu edo ahalmena."
+    ],
+    [
+      "BARAUTSA",
+      "Zuloak egiteko erabiltzen den ebaketa-osagaia."
+    ],
+    [
+      "BEHAKETA",
+      "Fenomeno bat arretaz aztertzea eta haren ezaugarriak jasotzea."
+    ],
+    [
+      "BEHARRA",
+      "Konponbide teknologiko baten bidez asetu nahi den eskakizuna."
+    ],
+    [
+      "BERRERABILERA",
+      "Objektu edo material bat berriro erabiltzea."
+    ],
+    [
+      "BERRIKUNTZA",
+      "Produktu, zerbitzu edo prozesu berri edo hobetua garatzea."
+    ],
+    [
+      "BETAURREKOAK",
+      "Begiak partikula edo zipriztinetatik babesteko erabil daitekeen tresna."
+    ],
+    [
+      "BIHURKINA",
+      "Torlojuak biratzeko erabiltzen den tresna."
+    ],
+    [
+      "BIRZIKLAPENA",
+      "Hondakinetatik lehengai edo produktu berriak lortzea."
+    ],
+    [
+      "DATUA",
+      "Behaketa edo neurketa batetik lortutako informazio-unitatea."
+    ],
+    [
+      "DENBORA",
+      "Jardueraren iraupena neurtzeko magnitudea."
+    ],
+    [
+      "DESMUNTAKETA",
+      "Objektu bat bere osagaietan banatzeko prozesua."
+    ],
+    [
+      "DISEINUA",
+      "Konponbidearen forma, neurriak eta funtzionamendua zehazteko fasea."
+    ],
+    [
+      "DOKUMENTAZIOA",
+      "Proiektuaren informazioa jasotzen duten dokumentuen multzoa."
+    ],
+    [
+      "EBAKETA",
+      "Material bat zatitzeko eragiketa."
+    ],
+    [
+      "EBALUAZIOA",
+      "Eraikitako objektuak ezarritako baldintzak betetzen dituen aztertzeko fasea."
+    ],
+    [
+      "EGURRA",
+      "Zuhaitzetatik lortutako eraikuntza-materiala."
+    ],
+    [
+      "EGUTEGIA",
+      "Jarduerak dataren arabera antolatzeko tresna."
+    ],
+    [
+      "EMAITZA",
+      "Prozesu edo proba baten ondorioz lortutako balioa."
+    ],
+    [
+      "ERABAKIA",
+      "Aukera bat hautatzearen emaitza."
+    ],
+    [
+      "EREDUA",
+      "Objektu edo prozesu bat irudikatzeko erabiltzen den bertsio sinplifikatua."
+    ],
+    [
+      "ERREGELA",
+      "Luzerak neurtzeko eta lerro zuzenak marrazteko tresna."
+    ],
+    [
+      "ERREMATXEA",
+      "Xaflak deformazio bidez lotzeko erabiltzen den elementua."
+    ],
+    [
+      "ESKAKIZUNA",
+      "Diseinuak bete behar duen ezaugarria edo baldintza."
+    ],
+    [
+      "ESKALA",
+      "Marrazkiko neurriaren eta benetako neurriaren arteko erlazioa."
+    ],
+    [
+      "ESKULARRUA",
+      "Eskuak arriskuetatik babesteko jantzia."
+    ],
+    [
+      "FASEA",
+      "Prozesu teknologikoaren aldietako bakoitza."
+    ],
+    [
+      "FIDAGARRITASUNA",
+      "Produktu batek baldintza jakinetan behar bezala funtzionatzeko duen gaitasuna."
+    ],
+    [
+      "GARBITASUNA",
+      "Lan-eremuan zikinkeria eta hondakinak kentzeko baldintza."
+    ],
+    [
+      "GURAIZEAK",
+      "Material meheak ebakitzeko bi xafladun tresna."
+    ],
+    [
+      "HELBURUA",
+      "Proiektuaren bidez lortu nahi den emaitza."
+    ],
+    [
+      "HIPOTESIA",
+      "Esperimentuaren bidez egiazta daitekeen behin-behineko azalpena."
+    ],
+    [
+      "HOBEKUNTZA",
+      "Akats bat zuzentzeko edo emaitza hobea lortzeko egindako aldaketa."
+    ],
+    [
+      "HONDAKINA",
+      "Prozesuan erabili ondoren baztertutako materiala."
+    ],
+    [
+      "IDEIA",
+      "Arazo bati erantzuteko hasierako proposamena."
+    ],
+    [
+      "IKERKETA",
+      "Galdera edo arazo bati erantzuteko informazioa modu sistematikoan bilatzea."
+    ],
+    [
+      "INBENTARIOA",
+      "Eskuragarri dauden materialen eta tresnen zerrenda."
+    ],
+    [
+      "INFORMAZIOA",
+      "Arazoa ulertzeko eta konponbidea aukeratzeko bildutako datuak."
+    ],
+    [
+      "IRIZPIDEA",
+      "Aukerak edo emaitzak baloratzeko erabiltzen den erreferentzia."
+    ],
+    [
+      "JASANGARRIA",
+      "Etorkizuneko beharrak arriskuan jartzen ez dituen jarduerari dagokiona."
+    ],
+    [
+      "KALIBREA",
+      "Pieza baten barneko, kanpoko edo sakonerako neurriak zehazteko tresna."
+    ],
+    [
+      "KALITATEA",
+      "Produktu batek ezarritako eskakizunak betetzeko duen maila."
+    ],
+    [
+      "KALKULUA",
+      "Zenbakizko emaitza bat lortzeko egiten den prozesua."
+    ],
+    [
+      "KANTITATEA",
+      "Proiektua egiteko behar den material kopurua."
+    ],
+    [
+      "KARTOIA",
+      "Paperezko zuntzez osatutako material lodia."
+    ],
+    [
+      "KOLA",
+      "Materialak elkarri itsasteko substantzia."
+    ],
+    [
+      "KOMUNIKAZIOA",
+      "Proiektuaren ideia edo emaitzak beste pertsonei azaltzea."
+    ],
+    [
+      "KONPASA",
+      "Zirkunferentziak marrazteko eta distantziak garraiatzeko tresna."
+    ],
+    [
+      "KONPONBIDEA",
+      "Arazo edo behar bati erantzuteko diseinatutako proposamena."
+    ],
+    [
+      "KOSTUA",
+      "Materiala, lana edo zerbitzua lortzeko behar den gastua."
+    ],
+    [
+      "KOTA",
+      "Marrazki tekniko batean neurri bat adierazten duen zenbakia eta haren ikurrak."
+    ],
+    [
+      "KROKISA",
+      "Eskuz egindako marrazki teknikoa, neurriak ere izan ditzakeena."
+    ],
+    [
+      "KRONOGRAMA",
+      "Zereginak eta haien iraupena denboran antolatzeko eskema."
+    ],
+    [
+      "LANABESA",
+      "Eskuzko lan bat egiteko erabiltzen den tresna."
+    ],
+    [
+      "LANKIDETZA",
+      "Helburu komun bat lortzeko elkarrekin lan egitea."
+    ],
+    [
+      "LEUNTZEA",
+      "Gainazal baten irregulartasunak murrizteko eragiketa."
+    ],
+    [
+      "LIMA",
+      "Material baten gainazala urratuz leuntzeko tresna."
+    ],
+    [
+      "LOTURA",
+      "Bi pieza elkartzeko antolaketa."
+    ],
+    [
+      "LUZERA",
+      "Bi punturen arteko distantzia neurtzen duen magnitudea."
+    ],
+    [
+      "MAILUA",
+      "Kolpeak emateko erabiltzen den eskuzko tresna."
+    ],
+    [
+      "MAKETA",
+      "Objektu edo eraikin baten irudikapen fisikoa, sarritan eskalan egina."
+    ],
+    [
+      "MARGOTZEA",
+      "Gainazal bat pintura-geruza batez estaltzeko eragiketa."
+    ],
+    [
+      "MARRAZKIA",
+      "Objektu edo ideia baten irudikapen grafikoa."
+    ],
+    [
+      "MATERIALA",
+      "Objektu bat eraikitzeko erabiltzen den substantzia edo lehengaia."
+    ],
+    [
+      "METALA",
+      "Beroa eta elektrizitatea oro har ondo eroaten dituen material mota."
+    ],
+    [
+      "MILIMETROA",
+      "Metro baten milarena."
+    ],
+    [
+      "MUGA",
+      "Proiektuaren baliabideak edo diseinu-aukerak mugatzen dituen baldintza."
+    ],
+    [
+      "MUNTAKETA",
+      "Osagaiak elkartuz objektu bat osatzeko prozesua."
+    ],
+    [
+      "NEURRIA",
+      "Objektu baten magnitude baten zenbakizko balioa."
+    ],
+    [
+      "ORDENA",
+      "Tresnak eta materialak toki egokietan antolatzeko ohitura."
+    ],
+    [
+      "PLANIFIKAZIOA",
+      "Lanak, baliabideak eta denborak eraiki aurretik antolatzea."
+    ],
+    [
+      "PLANOA",
+      "Objektu baten forma eta neurriak zehaztasunez adierazten dituen marrazki teknikoa."
+    ],
+    [
+      "PLASTIKOA",
+      "Polimeroetan oinarritutako material mota."
+    ],
+    [
+      "PREZIOA",
+      "Produktu baten truke ordaindu beharreko diru kopurua."
+    ],
+    [
+      "PROBA",
+      "Produktuak baldintza jakinak betetzen dituen egiaztatzeko saiakuntza."
+    ],
+    [
+      "PROIEKTUA",
+      "Helburu jakin bat betetzeko antolatutako jardueren multzoa."
+    ],
+    [
+      "PROTOTIPOA",
+      "Diseinu baten funtzionamendua probatzeko eraikitako lehen eredua."
+    ],
+    [
+      "PROZESUA",
+      "Emaitza jakin bat lortzeko jarraitu beharreko urratsen multzoa."
+    ],
+    [
+      "SEGURTASUNA",
+      "Laneko arriskuak kontrolatuta mantentzeko baldintza."
+    ],
+    [
+      "SIMULAZIOA",
+      "Sistema baten portaera eredu baten bidez probatzea."
+    ],
+    [
+      "SOLDADURA",
+      "Materialen arteko lotura iraunkorra sortzeko prozesua."
+    ],
+    [
+      "SORMENA",
+      "Ideia edo konponbide berriak sortzeko gaitasuna."
+    ],
+    [
+      "TAILERRA",
+      "Objektuak eraiki eta probatzeko prestatutako lan-eremua."
+    ],
+    [
+      "TALDEA",
+      "Helburu komun baten alde elkarlanean aritzen diren pertsonen multzoa."
+    ],
+    [
+      "TEKNOLOGIA",
+      "Gizakien beharrak asetzeko ezagutzak eta teknikak erabiltzen dituen jarduera."
+    ],
+    [
+      "TOLERANTZIA",
+      "Pieza baten neurrian baimendutako desbideratzea."
+    ],
+    [
+      "TOLESTEA",
+      "Material baten forma kurbatuz aldatzeko eragiketa."
+    ],
+    [
+      "TORLOJUA",
+      "Hari helikoidala duen lotura-elementua, biratuz estutzen dena."
+    ],
+    [
+      "TORNUA",
+      "Piezak biratuz mekanizatzeko makina-erreminta."
+    ],
+    [
+      "TRESNA",
+      "Lan edo eragiketa jakin bat egiteko erabiltzen den objektua."
+    ],
+    [
+      "TXOSTENA",
+      "Proiektuari, prozesuari eta emaitzei buruzko dokumentua."
+    ],
+    [
+      "ZABALERA",
+      "Objektu baten zeharkako neurria."
+    ],
+    [
+      "ZENTIMETROA",
+      "Metro baten ehunena."
+    ],
+    [
+      "ZEREGINA",
+      "Proiektua osatzeko egin beharreko lan zehatza."
+    ],
+    [
+      "ZERRA",
+      "Materiala ebakitzeko hortzak dituen tresna."
+    ],
+    [
+      "ZIENTZIA",
+      "Natura eta haren fenomenoak sistematikoki aztertzen dituen jakintza."
+    ],
+    [
+      "ZIRRIBORROA",
+      "Hasierako ideia azkar adierazteko egindako marrazki sinplea."
+    ],
+    [
+      "ZULAGAILUA",
+      "Materialetan zuloak egiteko makina."
+    ],
+    [
+      "ZULAKETA",
+      "Material batean zuloa egiteko eragiketa."
+    ],
+    [
+      "ZUNTZA",
+      "Material bat sendotzeko edo ehunak osatzeko erabil daitekeen elementu luzanga."
+    ]
+  ]
+}
