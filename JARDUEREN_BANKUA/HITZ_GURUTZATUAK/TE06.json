@@ -1,0 +1,490 @@
+{
+  "unitCode": "TE06",
+  "unitTitle": "MARRAZKETA TEKNIKOA",
+  "rows": [
+    [
+      "ABSZISA",
+      "Puntu baten koordenatu horizontala."
+    ],
+    [
+      "AKOTAZIOA",
+      "Marrazki batean objektuaren benetako neurriak adierazteko prozedura."
+    ],
+    [
+      "ALDEA",
+      "Poligono baten muga osatzen duten segmentuetako bakoitza."
+    ],
+    [
+      "ALTUERA",
+      "Oinarritik neurtutako distantzia perpendikularra."
+    ],
+    [
+      "ALTXAERA",
+      "Gorputz baten aurretiko proiekzio ortogonala."
+    ],
+    [
+      "ANGELUA",
+      "Jatorri bereko bi zuzenerdik osatzen duten irekidura."
+    ],
+    [
+      "ANGELUZUZENA",
+      "Lau angelu zuzen dituen laukia."
+    ],
+    [
+      "ARDATZA",
+      "Simetria, biraketa edo koordenatuen erreferentziazko zuzena."
+    ],
+    [
+      "ARKATZA",
+      "Grafitozko mina duen marrazteko tresna."
+    ],
+    [
+      "ARKUA",
+      "Zirkunferentziako bi punturen arteko zatia."
+    ],
+    [
+      "AURPEGIA",
+      "Poliedro baten gainazala osatzen duten poligonoetako bakoitza."
+    ],
+    [
+      "AURRETIKOA",
+      "Objektua aurrez aurre begiratuta lortzen den bista."
+    ],
+    [
+      "AXONOMETRIKOA",
+      "Espazioko ardatzak plano batean proiektatzen dituen perspektibari dagokiona."
+    ],
+    [
+      "AZALERA",
+      "Gainazal baten hedadura neurtzen duen magnitudea."
+    ],
+    [
+      "BERTIKALA",
+      "Goitik beherako norabidea duen lerroa edo ardatza."
+    ],
+    [
+      "BISTA",
+      "Objektua norabide jakin batetik ikusita lortzen den irudikapena."
+    ],
+    [
+      "BOLUMENA",
+      "Gorputz batek espazioan hartzen duen lekua neurtzen duen magnitudea."
+    ],
+    [
+      "CAD",
+      "Ordenagailuz lagundutako diseinua adierazten duen sigla."
+    ],
+    [
+      "DIAGONALA",
+      "Poligono bateko elkarren segidakoak ez diren bi erpin lotzen dituen segmentua."
+    ],
+    [
+      "DIAMETROA",
+      "Zirkunferentziaren zentrotik igarotzen den korda."
+    ],
+    [
+      "DISTANTZIA",
+      "Bi punturen arteko tartearen luzera."
+    ],
+    [
+      "EBAKIDURA",
+      "Objektu bat plano batez ebakitzean erakusten den irudia."
+    ],
+    [
+      "EBAKITZAILEA",
+      "Beste zuzen bat puntu batean ebakitzen duen zuzena."
+    ],
+    [
+      "ELKARZUTA",
+      "Beste zuzen batekin 90°-ko angelua osatzen duen zuzena."
+    ],
+    [
+      "ERDIBITZAILEA",
+      "Segmentu baten erditik igarotzen den zuzen perpendikularra."
+    ],
+    [
+      "ERDIKARIA",
+      "Angelu bat neurri bereko bi zatitan banatzen duen zuzenerdia."
+    ],
+    [
+      "ERPINA",
+      "Poligonoaren bi alde elkartzen diren puntua."
+    ],
+    [
+      "ERRADIOA",
+      "Zirkunferentziaren zentrotik haren ertzerainoko distantzia."
+    ],
+    [
+      "ERREGELA",
+      "Lerro zuzenak marrazteko eta luzerak neurtzeko tresna."
+    ],
+    [
+      "ERRONBOA",
+      "Lau alde berdin dituen paralelogramoa."
+    ],
+    [
+      "ERTZA",
+      "Poliedroaren bi aurpegik partekatzen duten segmentua."
+    ],
+    [
+      "ESFERA",
+      "Zentrotik distantzia jakin batera edo txikiagora dauden espazioko puntuek osatutako gorputza."
+    ],
+    [
+      "ESKALA",
+      "Marrazkiko neurriaren eta benetako neurriaren arteko erlazioa."
+    ],
+    [
+      "ESKUAIRA",
+      "45°, 45° eta 90°-ko angeluak dituen marrazketa-tresna."
+    ],
+    [
+      "ETENA",
+      "Tarteka hutsuneak dituen lerro motari dagokiona."
+    ],
+    [
+      "FORMA",
+      "Irudi baten egitura geometrikoa."
+    ],
+    [
+      "FORMATUA",
+      "Marrazkirako paperaren edo dokumentuaren neurri estandarizatua."
+    ],
+    [
+      "GARAPENA",
+      "Gorputz geometriko baten gainazala planoan zabalduta lortzen den irudia."
+    ],
+    [
+      "GARRAIAGAILUA",
+      "Angeluak gradutan neurtzeko tresna."
+    ],
+    [
+      "GEOMETRIA",
+      "Irudien forma, tamaina eta espazioko erlazioak aztertzen dituen matematikaren atala."
+    ],
+    [
+      "GERUZA",
+      "Marrazki digitaleko elementuak bereizita antolatzeko multzoa."
+    ],
+    [
+      "GEZIA",
+      "Kotaren muturra edo noranzkoa adierazteko marka."
+    ],
+    [
+      "GOITIKOA",
+      "Objektua goitik begiratuta lortzen den bista."
+    ],
+    [
+      "GOMA",
+      "Arkatzaren trazua ezabatzeko erabiltzen den tresna."
+    ],
+    [
+      "GORPUTZA",
+      "Espazioan hiru dimentsioko hedadura duen irudi geometrikoa."
+    ],
+    [
+      "GRADUA",
+      "Angelu osoaren 360 zati berdinetako bakoitza."
+    ],
+    [
+      "GRAFITOA",
+      "Arkatz-minaren osagai nagusietakoa."
+    ],
+    [
+      "HB",
+      "Gogortasun ertaina duen arkatz-minaren izendapena."
+    ],
+    [
+      "HEXAGONOA",
+      "Sei aldeko poligonoa."
+    ],
+    [
+      "HORIZONTALA",
+      "Erreferentziazko lerro horizontalarekiko paraleloa den norabidea."
+    ],
+    [
+      "HORIZONTEA",
+      "Perspektiba konikoan begien altueran kokatzen den erreferentzia-lerroa."
+    ],
+    [
+      "IKURRA",
+      "Marrazkian informazio teknikoa adierazteko marka."
+    ],
+    [
+      "IREKIDURA",
+      "Konpasaren bi punten arteko distantzia."
+    ],
+    [
+      "ISOMETRIKOA",
+      "Hiru ardatzetan eskala bera erabiltzen duen perspektibari dagokiona."
+    ],
+    [
+      "JARRAITUA",
+      "Etenik gabeko trazua duen lerroari dagokiona."
+    ],
+    [
+      "JATORRIA",
+      "Koordenatu-ardatzak elkartzen diren puntua."
+    ],
+    [
+      "KALIBREA",
+      "Pieza baten barneko, kanpoko edo sakonerako neurriak neurtzeko tresna."
+    ],
+    [
+      "KARRATUA",
+      "Lau alde berdin eta lau angelu zuzen dituen laukia."
+    ],
+    [
+      "KARTABOIA",
+      "30°, 60° eta 90°-ko angeluak dituen marrazketa-tresna."
+    ],
+    [
+      "KARTELA",
+      "Planoaren izenburua, eskala eta bestelako identifikazio-datuak jasotzen dituen atala."
+    ],
+    [
+      "KONIKOA",
+      "Ihes-puntuak erabiltzen dituen perspektibari dagokiona."
+    ],
+    [
+      "KONOA",
+      "Oinarri zirkularra eta erpin bakarra dituen biraketa-gorputza."
+    ],
+    [
+      "KONPASA",
+      "Zirkunferentziak marrazteko bi hankako tresna."
+    ],
+    [
+      "KONTORNOA",
+      "Objektuaren forma kanpotik mugatzen duen lerroa."
+    ],
+    [
+      "KOORDENATUA",
+      "Puntu baten kokapena erreferentzia-sistema batean adierazten duen zenbakia."
+    ],
+    [
+      "KORDA",
+      "Zirkunferentziako bi puntu lotzen dituen segmentua."
+    ],
+    [
+      "KOTA",
+      "Marrazkian objektuaren benetako neurria adierazten duen zenbakizko adierazpena."
+    ],
+    [
+      "KOTATZEA",
+      "Marrazkian objektuaren neurriak koten bidez adieraztea."
+    ],
+    [
+      "KROKISA",
+      "Eskuz egindako marrazki teknikoa, neurriak adieraz ditzakeena."
+    ],
+    [
+      "KUBOA",
+      "Sei aurpegi karratu berdin dituen poliedro erregularra."
+    ],
+    [
+      "KURBA",
+      "Norabidea aldatuz doan lerroa."
+    ],
+    [
+      "LAUKIA",
+      "Lau aldeko poligonoa."
+    ],
+    [
+      "LERROA",
+      "Marrazkian puntuen segida batez osatutako trazua."
+    ],
+    [
+      "LODIERA",
+      "Lerro baten zabaleraren neurria."
+    ],
+    [
+      "LUZERA",
+      "Segmentu baten bi muturren arteko distantzia."
+    ],
+    [
+      "MARGINA",
+      "Paperaren ertza eta marrazki-eremua bereizten dituen tartea."
+    ],
+    [
+      "MARKOA",
+      "Planoaren marrazki-eremua mugatzen duen lerroa."
+    ],
+    [
+      "MARRAZKIA",
+      "Objektu edo ideia baten irudikapen grafikoa."
+    ],
+    [
+      "METROA",
+      "Luzeraren SIko unitatea."
+    ],
+    [
+      "MILIMETROA",
+      "Metro baten milarena."
+    ],
+    [
+      "MINA",
+      "Arkatzak paperean trazua uzteko duen pieza."
+    ],
+    [
+      "MUTURRA",
+      "Segmentua mugatzen duten bi puntuetako bakoitza."
+    ],
+    [
+      "NEURKETA",
+      "Magnitude baten balioa unitate batekin alderatuz zehaztea."
+    ],
+    [
+      "NORABIDEA",
+      "Zuzen edo bektore baten orientazioa."
+    ],
+    [
+      "NORANZKOA",
+      "Norabide jakin bateko bi aukera kontrajarrietako bat."
+    ],
+    [
+      "NORMALIZAZIOA",
+      "Marrazketa teknikoan arau eta konbentzio komunak aplikatzea."
+    ],
+    [
+      "OINARRIA",
+      "Irudi baten neurriak kalkulatzeko erreferentziatzat hartutako aldea edo aurpegia."
+    ],
+    [
+      "OINPLANOA",
+      "Gorputz baten goitiko proiekzioa."
+    ],
+    [
+      "ORDENATUA",
+      "Puntu baten koordenatu bertikala."
+    ],
+    [
+      "ORTOGONALA",
+      "Proiekzio-planoarekiko norabide perpendikularrean egiten den proiekzioari dagokiona."
+    ],
+    [
+      "PAPERA",
+      "Marrazkia egiteko erabiltzen den xafla mehea."
+    ],
+    [
+      "PARALELOA",
+      "Planoan beste zuzen desberdin batekin ebakidurarik ez duen zuzena."
+    ],
+    [
+      "PENTAGONOA",
+      "Bost aldeko poligonoa."
+    ],
+    [
+      "PERSPEKTIBA",
+      "Hiru dimentsioko objektuak plano batean irudikatzeko modua."
+    ],
+    [
+      "PLANOA",
+      "Objektu baten forma eta neurriak zehaztasunez jasotzen dituen dokumentu grafikoa."
+    ],
+    [
+      "POLIEDROA",
+      "Aurpegi poligonalez mugatutako gorputz geometrikoa."
+    ],
+    [
+      "POLIGONOA",
+      "Segmentuz osatutako lerro itxi batek mugatzen duen irudi laua."
+    ],
+    [
+      "PRISMA",
+      "Bi oinarri poligonal paralelo eta berdin dituen poliedroa."
+    ],
+    [
+      "PROFILA",
+      "Objektua albotik begiratuta lortzen den bista."
+    ],
+    [
+      "PROIEKZIOA",
+      "Espazioko irudi bat plano batean irudikatzeko prozedura."
+    ],
+    [
+      "PUNTUA",
+      "Kokapen zehatza adierazten duen dimentsiorik gabeko objektu geometrikoa."
+    ],
+    [
+      "SAKONERA",
+      "Objektuaren aurrealdetik atzealderako neurria."
+    ],
+    [
+      "SARETA",
+      "Marrazkiko puntuak kokatzeko lerro edo puntu erregularren multzoa."
+    ],
+    [
+      "SEGMENTUA",
+      "Bi muturrek mugatutako zuzenaren zatia."
+    ],
+    [
+      "SEKZIOA",
+      "Gorputz geometriko bat plano batez ebakitzean lortzen den irudia."
+    ],
+    [
+      "SIMETRIA",
+      "Irudi baten zatiak ardatz batekiko ispilu-irudiak izateko propietatea."
+    ],
+    [
+      "TAMAINA",
+      "Irudi baten hedadura edo neurria."
+    ],
+    [
+      "TRAZADURA",
+      "Marrazketa-tresnez lerro edo irudi geometrikoak egiteko eragiketa."
+    ],
+    [
+      "TRIANGELUA",
+      "Hiru aldeko poligonoa."
+    ],
+    [
+      "UKITZAILEA",
+      "Kurba bat puntu batean ukitzen duen zuzena."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude bat neurtzeko hartzen den erreferentzia."
+    ],
+    [
+      "ZABALERA",
+      "Objektuaren ezkerretik eskuinerako neurria aurretiko bistan."
+    ],
+    [
+      "ZENTIMETROA",
+      "Metro baten ehunena."
+    ],
+    [
+      "ZENTROA",
+      "Irudi baten simetria edo distantziak zehazteko erreferentzia-puntu finkoa."
+    ],
+    [
+      "ZILINDROA",
+      "Bi oinarri zirkular paralelo eta berdin dituen biraketa-gorputza."
+    ],
+    [
+      "ZIRKULUA",
+      "Zirkunferentziak mugatzen duen planoaren zatia."
+    ],
+    [
+      "ZIRKUNFERENTZIA",
+      "Zentro izeneko puntu finko batetik distantzia berera dauden planoko puntuen multzoa."
+    ],
+    [
+      "ZIRRIBORROA",
+      "Ideia grafiko baten lehen marrazki azkarra."
+    ],
+    [
+      "ZOOMA",
+      "Marrazkiaren ikusizko handitze edo txikitzea, benetako geometria aldatu gabe."
+    ],
+    [
+      "ZORROZGAILUA",
+      "Arkatzaren punta zorrozteko tresna."
+    ],
+    [
+      "ZUZENA",
+      "Bi noranzkoetan mugagabe hedatzen den lerro geometrikoa."
+    ]
+  ]
+}
