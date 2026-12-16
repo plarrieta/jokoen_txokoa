@@ -271,10 +271,6 @@
       "Ingurunean agente kaltegarriak sartzea."
     ],
     [
-      "LAKUA",
-      "Lehorrez inguratutako ur-masa handia."
-    ],
-    [
       "LANDAREDIA",
       "Lurralde batean hazten diren landareen multzoa."
     ],
@@ -303,8 +299,8 @@
       "Lehorrean garatzen den ekosistemari dagokiona."
     ],
     [
-      "MANGROBEA",
-      "Kostalde tropikaletako ur gazikara eta mareetara egokitutako zuhaitza edo zuhaixka."
+      "MANGLADIA",
+      "Kostalde tropikaletan, mareetara eta ur gazikara egokitutako zuhaitzek eta zuhaixkek osatzen duten ekosistema."
     ],
     [
       "MAREA",
@@ -360,7 +356,7 @@
     ],
     [
       "PLANKTONA",
-      "Ur-korronteek nagusiki garraiatzen dituzten organismoen multzoa."
+      "Uretan esekita bizi diren eta korronteek nagusiki garraiatzen dituzten organismoen multzoa."
     ],
     [
       "POLARRA",
@@ -409,6 +405,10 @@
     [
       "URETAKOA",
       "Uretan bizi den organismo edo garatzen den ekosistemari dagokiona."
+    ],
+    [
+      "URMAELA",
+      "Tamaina txikiko eta ur geldiko ur-masa kontinentala."
     ],
     [
       "URTAROA",
