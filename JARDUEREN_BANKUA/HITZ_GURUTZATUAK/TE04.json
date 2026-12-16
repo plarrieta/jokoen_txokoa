@@ -44,7 +44,7 @@
     ],
     [
       "BALIOKIDEA",
-      "Erresistentzia multzo baten portaera elektrikoa ordezka dezakeen erresistentziaren ezaugarria."
+      "Bi terminalen artean erresistentzia multzo osoaren portaera elektrikoa ordezkatzen duen erresistentziari dagokiona."
     ],
     [
       "BANAKETA",
@@ -156,7 +156,7 @@
     ],
     [
       "GALERA",
-      "Prozesu batean erabilgarri izateari uzten dion energia zatia."
+      "Sarrerako energiaren zati bat nahi den emaitzarako erabilgarri ez den energia mota bihurtzea; energia osoa ez da desagertzen."
     ],
     [
       "HARILA",
@@ -180,7 +180,7 @@
     ],
     [
       "INDUKTANTZIA",
-      "Korrontearen aldaketek eragindako fluxu magnetikoaren erlazioarekin lotutako magnitudea."
+      "Zirkuitu baten korrontea aldatzean indukzio elektromagnetikoaren eragina kuantifikatzen duen magnitudea; henrytan neurtzen da."
     ],
     [
       "INDUKZIOA",
@@ -212,7 +212,7 @@
     ],
     [
       "KAPAZITATEA",
-      "Kondentsadore batek tentsio jakin baterako karga metatzeko duen ahalmena."
+      "Kondentsadore batean metatutako kargaren eta terminalen arteko tentsioaren zatidura; faradetan neurtzen da."
     ],
     [
       "KIRCHHOFF",
@@ -272,7 +272,7 @@
     ],
     [
       "MAGNETIZAZIOA",
-      "Material batean magnetizazio garbia sortzeko prozesua."
+      "Material batean iman-momentuen orientazioaren ondorioz magnetizazio garbia sortzeko prozesua."
     ],
     [
       "MAIZTASUNA",
@@ -380,7 +380,7 @@
     ],
     [
       "TRANSFORMADOREA",
-      "Korronte alternoko tentsioa aldatzeko gailua."
+      "Indukzio elektromagnetikoz tentsio alternoa handitu edo txikitu dezakeen gailua."
     ],
     [
       "TRANSISTOREA",
