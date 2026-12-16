@@ -108,7 +108,7 @@
     ],
     [
       "ERLAZIOA",
-      "Transmisio batean sarrerako eta irteerako abiadurak alderatzeko erabiltzen den zatidura."
+      "Transmisio batean sarrerako eta irteerako abiadurak alderatzeko zatidura; zein konbentzio erabiltzen den adierazi behar da."
     ],
     [
       "ERRADIOA",
@@ -120,7 +120,7 @@
     ],
     [
       "ERRESISTENTZIA",
-      "Palankak gainditu behar duen kargak eragindako indarra."
+      "Palankaren bidez gainditu edo orekatu beharreko indarra."
     ],
     [
       "ERRESULTANTEA",
@@ -128,7 +128,7 @@
     ],
     [
       "ERRODADURA",
-      "Gurpil batek gainazal batean biratuz aurrera egitea."
+      "Gurpil edo gorputz biribil batek gainazal baten gainean biratuz aurrera egitea; irristatu gabe gerta daiteke."
     ],
     [
       "ERRODAMENDUA",
@@ -164,7 +164,7 @@
     ],
     [
       "GALERA",
-      "Mekanismo batean erabilgarri bihurtzen ez den energia zatia."
+      "Sarrerako energiaren zati bat nahi den emaitzarako erabilgarri ez den energia mota bihurtzea, adibidez marruskaduraz."
     ],
     [
       "GARABIA",
@@ -264,7 +264,7 @@
     ],
     [
       "LANA",
-      "Indar batek desplazamendu baten bidez transferitutako energia."
+      "Indar batek desplazamendu baten bidez transferitzen duen energia; indarraren desplazamenduarekiko osagaia kontuan hartzen da."
     ],
     [
       "LINEALA",
@@ -344,7 +344,7 @@
     ],
     [
       "PALANKA",
-      "Bermapuntu baten inguruan biratzen den barra zurruna."
+      "Bermapuntu baten inguruan biratzeko aukera duen barra zurruna, indarra edo desplazamendua eraldatzeko erabiltzen dena."
     ],
     [
       "PEDALA",
