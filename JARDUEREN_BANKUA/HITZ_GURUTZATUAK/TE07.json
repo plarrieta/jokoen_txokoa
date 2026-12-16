@@ -168,11 +168,11 @@
     ],
     [
       "GARDENTASUNA",
-      "Objektuaren irudia zenbateraino ikusten den aldatzen duen efektua."
+      "Pertsonaiaren irudiaren opakutasuna aldatzen duen efektu grafikoa."
     ],
     [
       "GERTAERA",
-      "Programa bateko ekintza bat abiarazten duen gertakizuna."
+      "Gidoi baten exekuzioa abiaraz dezakeen gertakizuna, adibidez tekla bat sakatzea."
     ],
     [
       "GIDOIA",
@@ -240,7 +240,7 @@
     ],
     [
       "KLONA",
-      "Scratch objektu baten exekuzio-denborako kopia."
+      "Scratchen, programa exekutatzen ari denean sortutako pertsonaiaren kopia, bere gidoiak exekuta ditzakeena."
     ],
     [
       "KODEA",
@@ -260,7 +260,7 @@
     ],
     [
       "KONTAGAILUA",
-      "Gertaera edo pultsu kopurua metatzen duen programako aldagaia edo gailua."
+      "Gertaera, errepikapen edo puntu kopurua metatzeko erabiltzen den aldagaia."
     ],
     [
       "KONTAKTUA",
@@ -300,7 +300,7 @@
     ],
     [
       "MEZUA",
-      "Scratchen objektu batek beste gidoi batzuk abiarazteko bidal dezakeen seinalea."
+      "Scratchen beste gidoi batzuk abiarazteko igortzen den izendatutako seinalea."
     ],
     [
       "MUGIMENDUA",
@@ -388,7 +388,7 @@
     ],
     [
       "SENTSOREA",
-      "Inguruko edo programako egoera jakin bat hautemateko elementua."
+      "Scratchen, erabiltzailearen ekintzak, objektuen ukipena edo bestelako egoerak hautemateko erabil daitekeen blokea."
     ],
     [
       "SIMULAZIOA",
