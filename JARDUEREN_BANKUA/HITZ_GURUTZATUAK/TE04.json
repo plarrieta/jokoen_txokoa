@@ -1,0 +1,426 @@
+{
+  "unitCode": "TE04",
+  "unitTitle": "ELEKTRIZITATEA 2",
+  "rows": [
+    [
+      "ADARRA",
+      "Zirkuitu paralelo batean korronteak har dezakeen bideetako bakoitza."
+    ],
+    [
+      "ALDARAPENA",
+      "Izen bereko polo magnetikoek elkar urruntzeko duten joera."
+    ],
+    [
+      "ALTERNADOREA",
+      "Energia mekanikoa korronte alternoko energia elektriko bihurtzen duen sorgailua."
+    ],
+    [
+      "ALTERNOKOA",
+      "Noranzkoa aldizka aldatzen duen korronteari dagokiona."
+    ],
+    [
+      "AMPEREA",
+      "Korronte elektrikoaren intentsitatearen SIko unitatea."
+    ],
+    [
+      "AMPEREMETROA",
+      "Korronte elektrikoaren intentsitatea neurtzeko tresna."
+    ],
+    [
+      "ANPLITUDEA",
+      "Seinale aldakor baten oreka-balioarekiko gehieneko desbideratzea."
+    ],
+    [
+      "ARDATZA",
+      "Biraketa-mugimendua transmititzen duen pieza edo erreferentzia-lerroa."
+    ],
+    [
+      "ARTEZKETA",
+      "Korronte alternoa korronte zuzen bihurtzeko prozesua."
+    ],
+    [
+      "BABESA",
+      "Pertsonak eta instalazioak akats elektrikoetatik zaintzeko sistema."
+    ],
+    [
+      "BALIOKIDEA",
+      "Erresistentzia multzo baten portaera elektrikoa ordezka dezakeen erresistentziaren ezaugarria."
+    ],
+    [
+      "BANAKETA",
+      "Energia elektrikoa kontsumitzaileei helarazteko prozesua."
+    ],
+    [
+      "BEGIZTA",
+      "Zirkuituko bide itxi bat."
+    ],
+    [
+      "BEROA",
+      "Tenperatura-aldearen ondorioz transferitutako energia."
+    ],
+    [
+      "BOBINA",
+      "Bira askotan kiribildutako hari eroalea."
+    ],
+    [
+      "BURDINA",
+      "Fe ikurra duen material ferromagnetikoa."
+    ],
+    [
+      "DINAMOA",
+      "Energia mekanikoa korronte zuzeneko energia elektriko bihurtzen duen sorgailua."
+    ],
+    [
+      "DIODOA",
+      "Korrontea nagusiki noranzko bakarrean igarotzen uzten duen osagaia."
+    ],
+    [
+      "EFIZIENTZIA",
+      "Energia erabilgarriaren eta sarrerako energiaren arteko erlazioa."
+    ],
+    [
+      "ELEKTROIMANA",
+      "Korrontea igarotzean iman gisa jokatzen duen gailua, normalean bobina eta burdinazko nukleoa dituena."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo aldaketak eragiteko ahalmenarekin lotutako magnitudea."
+    ],
+    [
+      "ERAKARPENA",
+      "Izen desberdineko polo magnetikoek elkar hurbiltzeko duten joera."
+    ],
+    [
+      "ERDIEROALEA",
+      "Baldintza jakinen arabera eroankortasuna alda dezakeen materiala."
+    ],
+    [
+      "EREMUA",
+      "Espazioko puntuetan eragin elektriko edo magnetikoa adierazten duen magnitudeen banaketa."
+    ],
+    [
+      "EROALEA",
+      "Karga elektrikoen mugimendua errazten duen materiala."
+    ],
+    [
+      "ERRELEA",
+      "Seinale elektrikoak beste zirkuitu bat kommutatzeko erabiltzen duen gailua."
+    ],
+    [
+      "ERRESISTENTZIA",
+      "Korrontearen igarotzearen aurkako magnitude elektrikoa."
+    ],
+    [
+      "ERRESISTOREA",
+      "Zirkuitu bati erresistentzia jakin bat ematen dion osagaia."
+    ],
+    [
+      "ERRESONANTZIA",
+      "Sistema oszilatzaile batek maiztasun jakin batean erantzun handia izateko fenomenoa."
+    ],
+    [
+      "ERROTOREA",
+      "Makina elektriko baten biratzen den atala."
+    ],
+    [
+      "ESKUILA",
+      "Makina elektriko batzuetan biratzen den atalarekin kontaktua egiten duen eroalea."
+    ],
+    [
+      "ESPIRA",
+      "Bobina baten bira edo begiztetako bakoitza."
+    ],
+    [
+      "ESTATOREA",
+      "Makina elektriko baten atal finkoa."
+    ],
+    [
+      "FARADA",
+      "Kapazitate elektrikoaren SIko unitatea."
+    ],
+    [
+      "FARADAY",
+      "Indukzio elektromagnetikoaren legea garatu zuen zientzialaria."
+    ],
+    [
+      "FERROMAGNETIKOA",
+      "Eremu magnetiko baten eraginez magnetizazio handia izan dezakeen materialari dagokiona."
+    ],
+    [
+      "FLUXUA",
+      "Eremu magnetikoak gainazal bat zeharkatzearen neurria."
+    ],
+    [
+      "FUSIBLEA",
+      "Gehiegizko korrontearekin urtu eta zirkuitua irekitzen duen babes-osagaia."
+    ],
+    [
+      "GALERA",
+      "Prozesu batean erabilgarri izateari uzten dion energia zatia."
+    ],
+    [
+      "HARILA",
+      "Biratan bildutako eroale elektrikoa."
+    ],
+    [
+      "HEGOA",
+      "Iman baten ipar poloaren aurkako poloaren norabidea."
+    ],
+    [
+      "HENRYA",
+      "Induktantziaren SIko unitatea."
+    ],
+    [
+      "HERTZA",
+      "Maiztasunaren SIko unitatea."
+    ],
+    [
+      "IMANA",
+      "Eremu magnetikoa sortzen duen gorputza."
+    ],
+    [
+      "INDUKTANTZIA",
+      "Korrontearen aldaketek eragindako fluxu magnetikoaren erlazioarekin lotutako magnitudea."
+    ],
+    [
+      "INDUKZIOA",
+      "Fluxu magnetikoa aldatzean indar elektroeragilea sortzen duen fenomenoa."
+    ],
+    [
+      "INTENTSITATEA",
+      "Denbora-unitate batean eroalearen sekzio batetik igarotzen den karga elektrikoa."
+    ],
+    [
+      "IPARRA",
+      "Iman edo iparrorratz baten poloetako bati lotutako norabidea."
+    ],
+    [
+      "IPARRORRATZA",
+      "Lurraren eremu magnetikoaren arabera orientatzen den orratza duen tresna."
+    ],
+    [
+      "ISOLATZAILEA",
+      "Karga elektrikoen mugimenduari erresistentzia handia egiten dion materiala."
+    ],
+    [
+      "JOULEA",
+      "Energiaren SIko unitatea."
+    ],
+    [
+      "KABLEA",
+      "Korrontea garraiatzeko erabiltzen den eroale isolatua."
+    ],
+    [
+      "KAPAZITATEA",
+      "Kondentsadore batek tentsio jakin baterako karga metatzeko duen ahalmena."
+    ],
+    [
+      "KIRCHHOFF",
+      "Zirkuituetako nodoen eta begizten legeak formulatu zituen fisikaria."
+    ],
+    [
+      "KOBALTOA",
+      "Co ikurra duen metal ferromagnetikoa."
+    ],
+    [
+      "KOLEKTOREA",
+      "Motor mota batzuetan korrontearen noranzkoa aldatzeko kontaktu birakaria."
+    ],
+    [
+      "KONDENTSADOREA",
+      "Energia eremu elektriko batean metatzen duen osagaia."
+    ],
+    [
+      "KONEXIOA",
+      "Osagai elektrikoen arteko lotura."
+    ],
+    [
+      "KONTAGAILUA",
+      "Kontsumitutako energia elektrikoa neurtzeko gailua."
+    ],
+    [
+      "KONTSUMOA",
+      "Denbora-tarte batean erabilitako energia kopurua."
+    ],
+    [
+      "KORRONTEA",
+      "Karga elektrikoen mugimendu ordenatua."
+    ],
+    [
+      "LEDA",
+      "Korrontea igarotzean argia igortzen duen diodo mota."
+    ],
+    [
+      "LENZ",
+      "Indukzioz sortutako korrontearen noranzkoa azaltzen duen legeari izena eman zion fisikaria."
+    ],
+    [
+      "LURRERATZEA",
+      "Instalazioaren zati eroale bat lurrarekin elektrikoki lotzea."
+    ],
+    [
+      "MAGNETIKOA",
+      "Imanen eta korronteen efektuekin lotutako eremuari dagokiona."
+    ],
+    [
+      "MAGNETISMOA",
+      "Imanek eta korronte elektrikoek sortutako fenomeno magnetikoen multzoa."
+    ],
+    [
+      "MAGNETITA",
+      "Propietate magnetikoak dituen burdin oxidozko minerala."
+    ],
+    [
+      "MAGNETIZAZIOA",
+      "Material batean magnetizazio garbia sortzeko prozesua."
+    ],
+    [
+      "MAIZTASUNA",
+      "Denbora-unitateko ziklo osoen kopurua."
+    ],
+    [
+      "MISTOA",
+      "Serieko eta paraleloko konexioak uztartzen dituen zirkuitu mota."
+    ],
+    [
+      "MOTORRA",
+      "Energia elektrikoa mugimendu mekaniko bihurtzen duen makina."
+    ],
+    [
+      "MULTIMETROA",
+      "Magnitude elektriko desberdinak neurtzeko tresna."
+    ],
+    [
+      "NIKELA",
+      "Ni ikurra duen metal ferromagnetikoa."
+    ],
+    [
+      "NODOA",
+      "Zirkuitu batean adarrak elkartzen diren puntua."
+    ],
+    [
+      "NORANZKOA",
+      "Korronteak edo eremu magnetikoaren lerroek norabide batean duten orientazioa."
+    ],
+    [
+      "NUKLEOA",
+      "Elektroimanaren bobinaren barruan jarri ohi den material ferromagnetikozko pieza."
+    ],
+    [
+      "OERSTED",
+      "Korronte elektrikoak eremu magnetikoa sortzen duela erakutsi zuen zientzialaria."
+    ],
+    [
+      "OHM",
+      "Tentsioa, korrontea eta erresistentzia erlazionatzen dituen legeari izena eman zion fisikaria."
+    ],
+    [
+      "OHMA",
+      "Erresistentzia elektrikoaren SIko unitatea."
+    ],
+    [
+      "OHMETROA",
+      "Erresistentzia elektrikoa neurtzeko tresna."
+    ],
+    [
+      "OSZILOSKOPIOA",
+      "Seinale elektrikoen denborazko bilakaera erakusten duen tresna."
+    ],
+    [
+      "PARALELOA",
+      "Osagaien muturrak bi nodo beretara lotzen dituen konexio mota."
+    ],
+    [
+      "PERIODOA",
+      "Ziklo oso bat egiteko behar den denbora."
+    ],
+    [
+      "POLOA",
+      "Iman baten mutur magnetikoetako bakoitza."
+    ],
+    [
+      "POTENTZIA",
+      "Denbora-unitateko transferitutako energiaren neurria."
+    ],
+    [
+      "PRIMARIOA",
+      "Transformadorean sarrerako tentsioa jasotzen duen bobinari dagokiona."
+    ],
+    [
+      "SAREA",
+      "Energia elektrikoa garraiatu eta banatzeko instalazioen multzoa."
+    ],
+    [
+      "SEINALEA",
+      "Informazioa garraiatzeko erabiltzen den magnitude aldakorra."
+    ],
+    [
+      "SEKUNDARIOA",
+      "Transformadorean irteerako tentsioa ematen duen bobinari dagokiona."
+    ],
+    [
+      "SERIEA",
+      "Osagaiak bata bestearen segidan, korrontearen bide bakarrean, lotzeko konexio mota."
+    ],
+    [
+      "SOLENOIDEA",
+      "Ardatz luzanga baten inguruan kiribildutako bobina."
+    ],
+    [
+      "SORGAILUA",
+      "Energia mekanikoa energia elektriko bihur dezakeen gailua, indukzioa erabiliz."
+    ],
+    [
+      "TENTSIOA",
+      "Bi punturen arteko potentzial elektrikoaren diferentzia."
+    ],
+    [
+      "TESLA",
+      "Eremu magnetikoaren indukzioa neurtzeko SIko unitatea."
+    ],
+    [
+      "TRANSFORMADOREA",
+      "Korronte alternoko tentsioa aldatzeko gailua."
+    ],
+    [
+      "TRANSISTOREA",
+      "Seinale elektrikoa anplifikatzeko edo etengailu gisa erabiltzeko osagaia."
+    ],
+    [
+      "TURBINA",
+      "Fluido baten energia biraketa mekaniko bihurtzen duen makina."
+    ],
+    [
+      "VOLTA",
+      "Tentsio elektrikoaren SIko unitatea."
+    ],
+    [
+      "VOLTIMETROA",
+      "Tentsio elektrikoa neurtzeko tresna."
+    ],
+    [
+      "WATTA",
+      "Potentziaren SIko unitatea."
+    ],
+    [
+      "WEBERRA",
+      "Fluxu magnetikoaren SIko unitatea."
+    ],
+    [
+      "ZENTRALA",
+      "Energia elektrikoa ekoizteko instalazioa."
+    ],
+    [
+      "ZIRKUITUA",
+      "Korrontea igarotzeko osagai elektrikoen multzo konektatua."
+    ],
+    [
+      "ZIRKUITULABURRA",
+      "Tentsio desberdineko puntuen arteko erresistentzia oso txikiko konexio desegokia."
+    ],
+    [
+      "ZUZENA",
+      "Noranzko berean dabilen korronteari dagokiona."
+    ]
+  ]
+}
