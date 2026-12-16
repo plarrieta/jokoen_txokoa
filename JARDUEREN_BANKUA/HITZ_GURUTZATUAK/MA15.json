@@ -1,0 +1,454 @@
+{
+  "unitCode": "MA15",
+  "unitTitle": "PARAMETRO ESTATISTIKOAK",
+  "rows": [
+    [
+      "ABSOLUTUA",
+      "Balio bat zenbat aldiz agertu den adierazten duen maiztasun mota."
+    ],
+    [
+      "ADIERAZGARRIA",
+      "Populazioaren ezaugarri nagusiak behar bezala islatzen dituen laginari dagokiona."
+    ],
+    [
+      "ALBORAPENA",
+      "Datuak edo lagina modu sistematikoan desitxuratzen dituen joera."
+    ],
+    [
+      "ALDAGAIA",
+      "Banako bakoitzari buruz neurtzen edo behatzen den ezaugarria."
+    ],
+    [
+      "ALDAKORTASUNA",
+      "Datuen arteko desberdintasunen edo aldaketen maila."
+    ],
+    [
+      "ARDATZA",
+      "Grafikoko balioak kokatzeko erabiltzen den erreferentzia-zuzena."
+    ],
+    [
+      "ARITMETIKOA",
+      "Datu guztiak batu eta kopuruaz zatituz kalkulatzen den batez besteko mota."
+    ],
+    [
+      "ASIMETRIA",
+      "Banaketa baten bi aldeek erdigunearekiko forma berdina ez izatea."
+    ],
+    [
+      "ATIPIKOA",
+      "Banaketako ohiko balioetatik nabarmen urruntzen den datuari dagokiona."
+    ],
+    [
+      "AUSAZKOA",
+      "Zoriaren bidez egindako lagin-hautaketari dagokiona."
+    ],
+    [
+      "AZTERKETA",
+      "Datuak bildu eta galdera bati erantzuteko egiten den ikerketa."
+    ],
+    [
+      "BAKOITIA",
+      "Bi zenbakiaz hondarrik gabe zatitzen ez den zenbaki osoa."
+    ],
+    [
+      "BALIOA",
+      "Datu edo parametro baten zenbakizko emaitza."
+    ],
+    [
+      "BANAKETA",
+      "Aldagai baten balioek eta haien maiztasunek osatzen duten multzoa."
+    ],
+    [
+      "BANAKOA",
+      "Populazio estatistikoa osatzen duen elementu bakoitza."
+    ],
+    [
+      "BARIANTZA",
+      "Batez bestekoarekiko desbideratzeen karratuen batezbestekoa."
+    ],
+    [
+      "BARRA",
+      "Maiztasuna luzeraren bidez adierazten duen diagrama bateko laukizuzena."
+    ],
+    [
+      "BATEZBESTEKOA",
+      "Datu-balioak kontuan hartuta erdigunea adierazten duen neurria."
+    ],
+    [
+      "BATUKETA",
+      "Datu edo maiztasunen batura lortzeko eragiketa."
+    ],
+    [
+      "BATURA",
+      "Datu-balioak edo maiztasunak batzean lortzen den emaitza."
+    ],
+    [
+      "BEHAKETA",
+      "Fenomeno edo ezaugarri bat arretaz aztertu eta erregistratzea."
+    ],
+    [
+      "BIDERKADURA",
+      "Bi faktore edo gehiago biderkatzean lortzen den emaitza."
+    ],
+    [
+      "BIKOITIA",
+      "Bi zenbakiaz hondarrik gabe zatitzen den zenbaki osoa."
+    ],
+    [
+      "BIMODALA",
+      "Bi moda dituen banaketari dagokiona."
+    ],
+    [
+      "BIRIBILTZEA",
+      "Zenbaki bat eskatutako posizioko balio hurbilenera ordezkatzea."
+    ],
+    [
+      "DATUA",
+      "Azterketa estatistikoan jasotako balio bakoitza."
+    ],
+    [
+      "DESBERDINTASUNA",
+      "Bi datu edo parametroren balioen arteko aldea."
+    ],
+    [
+      "DESBIDERATZEA",
+      "Datu baten eta batez bestekoaren arteko diferentzia."
+    ],
+    [
+      "DEZILA",
+      "Ordenatutako datuak hamar zatitan banatzeko ebaki-balioetako bat."
+    ],
+    [
+      "DIAGRAMA",
+      "Datuen arteko erlazioa irudi bidez antolatzeko eskema."
+    ],
+    [
+      "DISKRETUA",
+      "Balio zenbakizko bereiziak har ditzakeen aldagaiari dagokiona."
+    ],
+    [
+      "EHUNEKOA",
+      "Proportzio bat ehun unitateko adierazteko modua."
+    ],
+    [
+      "EMAITZA",
+      "Kalkulu estatistiko bat egin ondoren lortutako balioa."
+    ],
+    [
+      "ERDIA",
+      "Datu kopuru osoaren bi zati berdinetako bakoitza."
+    ],
+    [
+      "ERDIGUNEA",
+      "Banaketako balioen kokapen zentralaren erreferentzia."
+    ],
+    [
+      "ERDIKOA",
+      "Mediana kalkulatzean, datu kopuru bakoitia ordenatu ondoren hautatzen den balioa."
+    ],
+    [
+      "ERLATIBOA",
+      "Maiztasun absolutua datu kopuruaz zatituta kalkulatzen den maiztasun mota."
+    ],
+    [
+      "ERREGISTROA",
+      "Banako bati buruz gordetako informazioaren multzoa."
+    ],
+    [
+      "ERRENKADA",
+      "Taulako datuen antolaketa horizontala."
+    ],
+    [
+      "ERROA",
+      "Zenbaki baten berretura jakin bat ematen duen balioa."
+    ],
+    [
+      "ERROREA",
+      "Neurketa edo estimazio baten eta erreferentziazko balioaren arteko aldea."
+    ],
+    [
+      "ESKALA",
+      "Ardatzeko tarte berdinek adierazten duten balioen gehikuntza."
+    ],
+    [
+      "ESTANDARRA",
+      "Bariantzaren erro karratua den desbideratzearen izenondoa."
+    ],
+    [
+      "ESTATISTIKA",
+      "Datuak bildu, antolatu, aztertu eta interpretatzen dituen matematikaren atala."
+    ],
+    [
+      "ESTATISTIKOA",
+      "Lagin bateko datuetatik kalkulatutako zenbakizko neurria."
+    ],
+    [
+      "ESTIMAZIOA",
+      "Balio ezezagun baten gutxi gorabeherako kalkulua."
+    ],
+    [
+      "FORMULA",
+      "Magnitude edo aldagaien arteko erlazioa adierazten duen idazkera."
+    ],
+    [
+      "GELAXKA",
+      "Taula batean errenkada eta zutabe baten elkargunea."
+    ],
+    [
+      "GRAFIKOA",
+      "Datuak ikusizko irudi baten bidez adierazteko modua."
+    ],
+    [
+      "HAMARTARRA",
+      "Zati osoa eta hamartar-zatia bereizita adieraz daitekeen zenbakia."
+    ],
+    [
+      "HETEROGENEOA",
+      "Balioen artean alde nabarmenak dituen datu-multzoari dagokiona."
+    ],
+    [
+      "HISTOGRAMA",
+      "Tartetan bildutako datuak elkarren ondoko laukizuzenen bidez erakusten dituen grafikoa."
+    ],
+    [
+      "HOMOGENEOA",
+      "Balioak elkarrengandik nahiko hurbil dituen datu-multzoari dagokiona."
+    ],
+    [
+      "HURBILKETA",
+      "Balio zehatz baten ordez nahikoa hurbil dagoen balioa erabiltzea."
+    ],
+    [
+      "IBILTARTEA",
+      "Balio handienaren eta txikienaren arteko diferentzia."
+    ],
+    [
+      "INTERPRETAZIOA",
+      "Kalkulatutako parametroek testuinguruan zer esan nahi duten azaltzea."
+    ],
+    [
+      "JARRAITUA",
+      "Tarte bateko edozein balio erreal har dezakeen aldagaiari dagokiona."
+    ],
+    [
+      "JOERA",
+      "Datuen bilakaerak erakusten duen noranzko edo portaera orokorra."
+    ],
+    [
+      "KALKULUA",
+      "Parametro baten zenbakizko balioa lortzeko eragiketen multzoa."
+    ],
+    [
+      "KARRATUA",
+      "Zenbaki bat bere buruaz biderkatuta lortzen den balioa."
+    ],
+    [
+      "KATEGORIA",
+      "Aldagai kualitatibo batek har ditzakeen balio edo multzoetako bakoitza."
+    ],
+    [
+      "KENDURA",
+      "Kenketa baten emaitza."
+    ],
+    [
+      "KLASEA",
+      "Tartetan bildutako datuen talde bakoitza."
+    ],
+    [
+      "KOARTILA",
+      "Ordenatutako datuak lau zatitan banatzeko hiru ebaki-balioetako bat."
+    ],
+    [
+      "KOARTILARTEA",
+      "Hirugarren eta lehen koartilen arteko diferentzia."
+    ],
+    [
+      "KOEFIZIENTEA",
+      "Aldakuntza-neurri erlatiboa izendatzeko erabiltzen den hitza."
+    ],
+    [
+      "KONPARAZIOA",
+      "Bi datu edo banaketaren arteko berdintasunak eta aldeak aztertzea."
+    ],
+    [
+      "KOPURUA",
+      "Azterketan jasotako elementuen zenbatekoa."
+    ],
+    [
+      "KUALITATIBOA",
+      "Kategoriak adierazten dituen aldagaiari dagokiona."
+    ],
+    [
+      "KUANTILA",
+      "Ordenatutako banaketa proportzio jakinaren arabera zatitzen duen balioa."
+    ],
+    [
+      "KUANTITATIBOA",
+      "Zenbakizko neurriak edo kopuruak adierazten dituen aldagaiari dagokiona."
+    ],
+    [
+      "KURBA",
+      "Datuen banaketaren forma adieraz dezakeen lerroa."
+    ],
+    [
+      "LAGINA",
+      "Populazio bat aztertzeko hautatutako haren azpimultzoa."
+    ],
+    [
+      "LAGINKETA",
+      "Populaziotik lagina osatzeko elementuak hautatzeko prozesua."
+    ],
+    [
+      "MAIZTASUNA",
+      "Datu-balio bat zenbat aldiz agertzen den adierazten duen kopurua."
+    ],
+    [
+      "MAXIMOA",
+      "Datu multzoko balio handiena."
+    ],
+    [
+      "MEDIANA",
+      "Ordenatutako datuen erdiko balioa, edo erdiko bien batezbestekoa."
+    ],
+    [
+      "METATUA",
+      "Balio edo tarte jakin bateraino bildutako maiztasunen batura adierazten duen maiztasun mota."
+    ],
+    [
+      "MINIMOA",
+      "Datu multzo bateko balio txikiena."
+    ],
+    [
+      "MODA",
+      "Maiztasun handiena duen balioa."
+    ],
+    [
+      "MULTIMODALA",
+      "Bi baino moda gehiago dituen banaketari dagokiona."
+    ],
+    [
+      "MUTURRA",
+      "Ordenatutako datu-multzoaren lehen edo azken balioa."
+    ],
+    [
+      "MUTURREKOA",
+      "Gainerako datuetatik bereziki urrun dagoen balioari dagokiona."
+    ],
+    [
+      "NEGATIBOA",
+      "Zero baino txikiagoa den zenbakia."
+    ],
+    [
+      "NEURKETA",
+      "Magnitude baten balioa unitate batekin alderatuz zehaztea."
+    ],
+    [
+      "NORMALA",
+      "Kanpai itxurako banaketa teoriko simetriko jakin bati dagokiona."
+    ],
+    [
+      "ONDORIOA",
+      "Datuen azterketan oinarrituta ateratako baieztapena."
+    ],
+    [
+      "ORDENAZIOA",
+      "Datuak txikienetik handienera edo alderantziz antolatzea."
+    ],
+    [
+      "PARAMETROA",
+      "Datu multzo baten ezaugarri bat laburbiltzen duen zenbakizko neurria."
+    ],
+    [
+      "PERTZENTILA",
+      "Ordenatutako datuen ehuneko jakin bati dagokion ebaki-balioa."
+    ],
+    [
+      "PISUA",
+      "Batezbesteko ponderatuan datu bati esleitutako faktorea."
+    ],
+    [
+      "POLIGONOA",
+      "Maiztasun-puntuak segmentuen bidez lotuz eratzen den grafiko poligonalaren izena."
+    ],
+    [
+      "PONDERATUA",
+      "Datu bakoitzaren pisua kontuan hartzen duen batezbestekoari dagokiona."
+    ],
+    [
+      "PONDERAZIOA",
+      "Datu bakoitzari garrantzi edo pisu jakin bat esleitzea."
+    ],
+    [
+      "POPULAZIOA",
+      "Azterketa estatistikoaren xede diren elementu guztien multzoa."
+    ],
+    [
+      "POSITIBOA",
+      "Zero baino handiagoa den zenbakia."
+    ],
+    [
+      "POSIZIOA",
+      "Koartilek ordenatutako banaketan adierazten duten kokapena."
+    ],
+    [
+      "PROPORTZIOA",
+      "Multzo osoarekiko zati baten erlazioa."
+    ],
+    [
+      "SAKABANATZEA",
+      "Datuak elkarrengandik zenbateraino urruntzen diren adierazten duen ezaugarria."
+    ],
+    [
+      "SIGMA",
+      "Desbideratze estandarra adierazteko erabiltzen den letra grekoaren izena."
+    ],
+    [
+      "SIMETRIA",
+      "Banaketa baten aldeek erdigunearekiko antzeko forma izateko propietatea."
+    ],
+    [
+      "TAMAINA",
+      "Lagin batean dauden behaketen kopurua."
+    ],
+    [
+      "TARTEA",
+      "Bi mugaren artean dauden balioen multzoa."
+    ],
+    [
+      "TAULA",
+      "Balioak eta haien maiztasunak errenkadetan eta zutabeetan antolatzeko baliabidea."
+    ],
+    [
+      "UNIMODALA",
+      "Moda bakarra duen banaketari dagokiona."
+    ],
+    [
+      "UNITATEA",
+      "Magnitude bat neurtzeko hartzen den erreferentzia."
+    ],
+    [
+      "ZATIDURA",
+      "Batura datu kopuruaz zatitzean lortzen den eragiketaren emaitza."
+    ],
+    [
+      "ZATIKETA",
+      "Batezbestekoa kalkulatzeko batura kopuruaz zatitzeko erabiltzen den eragiketa."
+    ],
+    [
+      "ZEHAZTASUNA",
+      "Neurketa edo kalkulu bat erreferentziazko baliora hurbiltzeko maila."
+    ],
+    [
+      "ZENTRALIZAZIOA",
+      "Datuen erdigunea deskribatzen duten parametroen multzoaren izena."
+    ],
+    [
+      "ZEROA",
+      "Aldakortasunik ez duen populazioaren bariantzaren balioa."
+    ],
+    [
+      "ZUTABEA",
+      "Taulako datuen antolaketa bertikala."
+    ]
+  ]
+}
