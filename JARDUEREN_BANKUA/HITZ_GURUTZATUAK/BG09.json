@@ -1,0 +1,426 @@
+{
+  "unitCode": "BG09",
+  "unitTitle": "PAISAIA ETA ERLIEBEA. KANPO-GEOLOGIA",
+  "rows": [
+    [
+      "ABRASIOA",
+      "Partikulek edo uhinek gainazalak higatzeko prozesua."
+    ],
+    [
+      "AKUIFEROA",
+      "Ura metatu eta garraiatu dezakeen lurpeko formazio geologikoa."
+    ],
+    [
+      "ALTITUDEA",
+      "Itsas mailarekiko puntu baten altuera."
+    ],
+    [
+      "ALUBIOIA",
+      "Ur-korronte batek garraiatu eta metatutako sedimentua."
+    ],
+    [
+      "ARRAKALA",
+      "Arroka edo lurzoru batean sortutako irekidura estua."
+    ],
+    [
+      "ARRISKUA",
+      "Fenomeno geologiko baten ondoriozko kalteak gertatzeko aukera."
+    ],
+    [
+      "ARROA",
+      "Ibai-sistema batera ura isurtzen duen lurraldea."
+    ],
+    [
+      "ARROILA",
+      "Higaduraz sakondu den haran estua eta horma malkartsukoa."
+    ],
+    [
+      "ARROKA",
+      "Mineral batez edo gehiagoz osatutako material naturala."
+    ],
+    [
+      "BADIA",
+      "Itsasoak lehorraren barruan egiten duen sargune zabala."
+    ],
+    [
+      "BASAMORTUA",
+      "Prezipitazio oso eskaseko eta landaredi urriko eremua."
+    ],
+    [
+      "BASOBERRITZEA",
+      "Baso-estaldura leheneratzeko zuhaitzak landatzea."
+    ],
+    [
+      "BUZTINA",
+      "Oso ale fineko sedimentua edo mineral multzoa."
+    ],
+    [
+      "DEFLAZIOA",
+      "Haizeak lurrazaleko partikula solteak kentzeko prozesua."
+    ],
+    [
+      "DELTA",
+      "Ibaiaren bokalean sedimentuak metatzean sortzen den erliebea."
+    ],
+    [
+      "DESERTIFIKAZIOA",
+      "Eremu lehorretako lurzoruaren degradazio-prozesua."
+    ],
+    [
+      "DISOLUZIOA",
+      "Substantzia bat likido batean disolbatzeko prozesua."
+    ],
+    [
+      "DOLINA",
+      "Erliebe karstikoko sakonune itxia."
+    ],
+    [
+      "DUNA",
+      "Haizeak garraiaturiko harearen metaketa."
+    ],
+    [
+      "ELURRA",
+      "Atmosferatik erortzen diren izotz-kristalak."
+    ],
+    [
+      "EMARIA",
+      "Denbora-unitateko ibaiaren sekzio batetik igarotzen den ur-bolumena."
+    ],
+    [
+      "ERLIEBEA",
+      "Lurrazaleko formen eta desnibelen multzoa."
+    ],
+    [
+      "ERREKA",
+      "Tamaina txikiko ur-korronte naturala."
+    ],
+    [
+      "ESKALA",
+      "Mapako distantziaren eta benetako distantziaren arteko erlazioa."
+    ],
+    [
+      "ESTALAGMITA",
+      "Kobazuloaren zorutik gorantz hazten den metaketa minerala."
+    ],
+    [
+      "ESTALAKTITA",
+      "Kobazuloaren sabaitik beherantz hazten den metaketa minerala."
+    ],
+    [
+      "ESTUARIOA",
+      "Ibaiaren bokalean itsasoko eta ibaiko urak nahasten diren eremua."
+    ],
+    [
+      "EURIA",
+      "Hodeietatik erortzen diren ur-tantak."
+    ],
+    [
+      "FIORDOA",
+      "Itsasoko urak betetako jatorri glaziarreko haran sakona."
+    ],
+    [
+      "GARRAIOA",
+      "Higatutako materialak beste toki batera eramatea."
+    ],
+    [
+      "GELIFRAKZIOA",
+      "Arroken arrakaletan ura izoztearen ondoriozko haustura."
+    ],
+    [
+      "GEOLOGIA",
+      "Lurraren osaera, egitura, historia eta prozesuak aztertzen dituen zientzia."
+    ],
+    [
+      "GLAZIARRA",
+      "Grabitatearen eraginez poliki mugitzen den izotz-masa."
+    ],
+    [
+      "GOIORDOKIA",
+      "Altuera nabarmenean dagoen gainazal nahiko laua."
+    ],
+    [
+      "GRABITATEA",
+      "Masa duten gorputzen arteko erakarpen-interakzioa."
+    ],
+    [
+      "GRANITOA",
+      "Kristal ikusgarriez osatutako arroka magmatiko plutonikoa."
+    ],
+    [
+      "HAIZEA",
+      "Airearen mugimendua, sedimentuak higatu eta garraia ditzakeena."
+    ],
+    [
+      "HARANA",
+      "Mendi edo erliebe goratuen artean dagoen luzetarako sakonunea."
+    ],
+    [
+      "HAREA",
+      "Tamaina jakineko ale mineral edo harritsuen sedimentua."
+    ],
+    [
+      "HAREHARRIA",
+      "Harea-aleak trinkotu eta zementatzean eratutako arroka."
+    ],
+    [
+      "HARROBIA",
+      "Arrokak edo bestelako material geologikoak erauzteko ustiategia."
+    ],
+    [
+      "HEGALA",
+      "Mendi edo muino baten albo inklinatua."
+    ],
+    [
+      "HIDROLISIA",
+      "Urak mineralekin erreakzionatzean gertatzen den aldaketa kimikoa."
+    ],
+    [
+      "HIGADURA",
+      "Lurrazaleko materialak askatu eta kentzeko prozesua."
+    ],
+    [
+      "HIRIGINTZA",
+      "Hiri-eremuen antolaketa eta garapenarekin lotutako jarduera."
+    ],
+    [
+      "HONDARTZA",
+      "Itsasertzean sedimentuak metatzen diren eremua."
+    ],
+    [
+      "HUMUSA",
+      "Lurzoruan materia organikoa deskonposatzean sortutako materiala."
+    ],
+    [
+      "IBAIA",
+      "Ibilgu batean zehar etengabe edo aldizka doan ur-korrontea."
+    ],
+    [
+      "IBILGUA",
+      "Ibaiaren ura igarotzen den bide naturala."
+    ],
+    [
+      "INFILTRAZIOA",
+      "Azaleko ura lurzoruaren edo arroketako poroen barrura sartzea."
+    ],
+    [
+      "IRAGAZKORTASUNA",
+      "Material batek fluidoa igarotzen uzteko duen gaitasuna."
+    ],
+    [
+      "ISURKETA",
+      "Urak lurrazalean zehar egiten duen mugimendua."
+    ],
+    [
+      "ITSASLABARRA",
+      "Itsasertzeko malda oso handiko horma harritsua."
+    ],
+    [
+      "ITURBURUA",
+      "Ibai edo erreka baten sorrera-puntua."
+    ],
+    [
+      "ITURRIA",
+      "Ura modu naturalean ateratzen den puntua."
+    ],
+    [
+      "IZOTZA",
+      "Uraren egoera solidoa, glaziarren osagai nagusia."
+    ],
+    [
+      "KARBONATAZIOA",
+      "Karbono dioxidoa duen urak arroka karbonatuekin erreakzionatzeko prozesua."
+    ],
+    [
+      "KAREHARRIA",
+      "Batez ere kaltzio karbonatoz osatutako arroka sedimentarioa."
+    ],
+    [
+      "KARSTA",
+      "Arroka disolbagarrien disoluzioz eratutako erliebe mota."
+    ],
+    [
+      "KLIMA",
+      "Lurralde bateko baldintza atmosferikoen epe luzeko ezaugarriak."
+    ],
+    [
+      "KOBAZULOA",
+      "Lurpean modu naturalean sortutako barrunbea."
+    ],
+    [
+      "KONGLOMERATUA",
+      "Legar biribilduak zementatuta eratutako arroka sedimentarioa."
+    ],
+    [
+      "KOSTALDEA",
+      "Lehorraren eta itsasoaren arteko eremua."
+    ],
+    [
+      "KUARTZOA",
+      "Silizio dioxidoz osatutako mineral arrunta."
+    ],
+    [
+      "KUTSADURA",
+      "Ingurunean agente kaltegarriak sartzea."
+    ],
+    [
+      "LANDAREDIA",
+      "Lurralde batean hazten diren landareen multzoa."
+    ],
+    [
+      "LAPIAZA",
+      "Kareharrizko gainazaletan disoluzioz sortutako ildaska eta arrakalen multzoa."
+    ],
+    [
+      "LAUTADA",
+      "Desnibel gutxiko lur-eremu zabala."
+    ],
+    [
+      "LEGARRA",
+      "Harea baino ale handiagoz osatutako sedimentua."
+    ],
+    [
+      "LEHORTEA",
+      "Prezipitazio eskasiak denboran luzatzen duen egoera."
+    ],
+    [
+      "LIMOA",
+      "Harea baino ale txikiagoak eta buztina baino handiagoak dituen sedimentua."
+    ],
+    [
+      "LOHIA",
+      "Urarekin nahastutako ale oso finen metaketa."
+    ],
+    [
+      "LURJAUSIA",
+      "Maldako lur edo harri-masa baten beheranzko mugimendua."
+    ],
+    [
+      "LURMUTURRA",
+      "Itsasoan sartzen den lur-zati nabarmena."
+    ],
+    [
+      "LURZORUA",
+      "Arroken eraldaketaz eta materia organikoaz osatutako azaleko geruza."
+    ],
+    [
+      "MALDA",
+      "Lurrazalaren inklinazioa."
+    ],
+    [
+      "MAPA",
+      "Lurralde baten irudikapen eskalatu laua."
+    ],
+    [
+      "MAREA",
+      "Itsas mailaren igoera eta jaitsiera periodikoa."
+    ],
+    [
+      "MEANDROA",
+      "Ibaiaren ibilguan eratzen den bihurgune handia."
+    ],
+    [
+      "MENDIA",
+      "Inguruko lurren gainetik nabarmen altxatzen den erliebe-forma."
+    ],
+    [
+      "MENDILERROA",
+      "Luzetara antolatutako mendien multzoa."
+    ],
+    [
+      "METEORIZAZIOA",
+      "Arrokak beren lekuan desegiteko edo eraldatzeko prozesua."
+    ],
+    [
+      "MINERALA",
+      "Osaera kimiko eta egitura jakinak dituen substantzia natural solidoa."
+    ],
+    [
+      "MORRENA",
+      "Glaziar batek garraiatu eta metatutako harri-zatien multzoa."
+    ],
+    [
+      "MUINOA",
+      "Altuera eta hedadura txikiko erliebe goratua."
+    ],
+    [
+      "OLATUA",
+      "Itsas gainazalean energia garraiatzen duen perturbazioa."
+    ],
+    [
+      "OXIDAZIOA",
+      "Mineral batzuen aldaketa kimikoa, sarritan oxigenoaren eraginez."
+    ],
+    [
+      "PAISAIA",
+      "Lurralde bateko elementu natural eta gizatiarren ikusizko multzoa."
+    ],
+    [
+      "PARTIKULA",
+      "Arroka edo sedimentu baten zati txikia."
+    ],
+    [
+      "POROSITATEA",
+      "Arroka edo lurzoru batek hutsuneak izateko duen ezaugarria."
+    ],
+    [
+      "PREBENTZIOA",
+      "Arrisku geologikoen ondorioak murrizteko neurrien multzoa."
+    ],
+    [
+      "PRESA",
+      "Uraren igarotzea oztopatzen eta ura metatzen duen egitura."
+    ],
+    [
+      "SAKONUNEA",
+      "Inguruko lurrak baino beherago dagoen eremua."
+    ],
+    [
+      "SEDIMENTAZIOA",
+      "Garraiatutako materialak metatzeko prozesua."
+    ],
+    [
+      "SEDIMENTUA",
+      "Garraioaren ondoren metatutako material geologikoa."
+    ],
+    [
+      "SUSTRAIA",
+      "Arroken arrakaletan haziz meteorizazio biologikoa eragin dezakeen landare-organoa."
+    ],
+    [
+      "TERMOKLASTIA",
+      "Tenperatura-aldaketek eragindako arroken pitzadura edo haustura."
+    ],
+    [
+      "TERRAZA",
+      "Ibaiaren haranean aurreko ibilguaren edo sedimentazio-mailaren aztarna goratua."
+    ],
+    [
+      "TONTORRA",
+      "Mendi baten punturik altuena."
+    ],
+    [
+      "TOPOGRAFIA",
+      "Lurrazaleko formen eta altueren deskribapena."
+    ],
+    [
+      "TORRENTEA",
+      "Emari oso aldakorreko eta malda handiko ur-korrontea."
+    ],
+    [
+      "UHOLDEA",
+      "Urak normalean lehor dagoen eremua estaltzeko gertaera."
+    ],
+    [
+      "URJAUZIA",
+      "Ur-korrontea desnibel nabarmen batetik erortzea."
+    ],
+    [
+      "URTEGIA",
+      "Presa baten bidez ura metatzen den eremua."
+    ],
+    [
+      "ZIRKUA",
+      "Glaziar baten goialdeko higadura-sakonune erdizirkularra."
+    ]
+  ]
+}
