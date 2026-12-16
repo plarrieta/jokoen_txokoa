@@ -60,7 +60,7 @@
     ],
     [
       "DIAGONALA",
-      "Poligono bateko elkarren segidakoak ez diren bi erpin lotzen dituen segmentua."
+      "Poliedro batean, ertz baten bidez zuzenean elkartuta ez dauden bi erpin lotzen dituen segmentua."
     ],
     [
       "DIAMETROA",
@@ -100,7 +100,7 @@
     ],
     [
       "ERREGULARRA",
-      "Alde eta angelu guztiak berdinak dituen poligonoari dagokiona."
+      "Poliedro ganbil batean aurpegi guztiak poligono erregular kongruenteak eta erpin guztien antolaketa berdina direnean erabiltzen den izenondoa."
     ],
     [
       "ERTZA",
@@ -156,7 +156,7 @@
     ],
     [
       "HEMISFERIOA",
-      "Esfera bat erdibanatzean lortzen den gorputzetako bakoitza."
+      "Esfera zentrotik igarotzen den plano batez erdibitzean lortzen den zatietako bakoitza."
     ],
     [
       "HEXAEDROA",
@@ -184,7 +184,7 @@
     ],
     [
       "ISOMETRIKOA",
-      "Hiru ardatzetan eskala bera erabiltzen duen perspektibari dagokiona."
+      "Hiru ardatz nagusien norabideetan laburtze-faktore bera erabiltzen duen perspektibari dagokiona."
     ],
     [
       "KARRATUA",
@@ -332,7 +332,7 @@
     ],
     [
       "PRISMA",
-      "Bi oinarri poligonal paralelo eta berdin dituen poliedroa."
+      "Bi oinarri poligonal paralelo eta kongruente eta alboko aurpegi paralelogramoak dituen poliedroa."
     ],
     [
       "PROFILA",
@@ -392,7 +392,7 @@
     ],
     [
       "ZEIHARRA",
-      "Oinarriekiko perpendikularra ez den alboko norabidea duen gorputzari dagokiona."
+      "Alboko ertzak edo sortzaileak oinarriekiko perpendikularrak ez dituen prisma edo zilindroari dagokiona."
     ],
     [
       "ZENTIMETROA",
