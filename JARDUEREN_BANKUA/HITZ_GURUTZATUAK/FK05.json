@@ -1,0 +1,518 @@
+{
+  "unitCode": "FK05",
+  "unitTitle": "ELEMENTU ETA KONPOSATU KIMIKOAK",
+  "rows": [
+    [
+      "ALEAZIOA",
+      "Gutxienez metal bat duen material metalikoa."
+    ],
+    [
+      "ALKALINOA",
+      "Taula periodikoko lehen taldeko metal bati dagokiona."
+    ],
+    [
+      "ALTZAIRUA",
+      "Burdinaren eta karbonoaren aleazioa."
+    ],
+    [
+      "ALUMINIOA",
+      "Al ikurra duen metala."
+    ],
+    [
+      "AMONIAKOA",
+      "NH3 formulako nitrogenoaren eta hidrogenoaren konposatua."
+    ],
+    [
+      "ANIOIA",
+      "Karga elektriko negatiboa duen ioia."
+    ],
+    [
+      "ANTIMONIOA",
+      "Sb ikurra duen metaloidea."
+    ],
+    [
+      "APOLARRA",
+      "Dipolo elektriko iraunkorrik ez duen molekulari dagokiona."
+    ],
+    [
+      "ARGONA",
+      "Ar ikurra duen gas noblea."
+    ],
+    [
+      "ARTSENIKOA",
+      "As ikurra duen metaloidea."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "AVOGADRO",
+      "Mol bateko partikula kopuruari izena ematen dion zientzialaria."
+    ],
+    [
+      "AZIDOA",
+      "Protoiak emateko gai den substantzia."
+    ],
+    [
+      "AZPIINDIZEA",
+      "Formula kimikoan elementu baten atomo kopurua adierazten duen zenbakia."
+    ],
+    [
+      "BALENTZIA",
+      "Atomo batek lotura kimikoak eratzeko duen ahalmena."
+    ],
+    [
+      "BARIOA",
+      "Ba ikurra duen metal lurralkalinoa."
+    ],
+    [
+      "BASEA",
+      "Protoiak hartzeko gai den substantzia."
+    ],
+    [
+      "BERILIOA",
+      "Be ikurra duen metal lurralkalinoa."
+    ],
+    [
+      "BERUNA",
+      "Pb ikurra duen metala."
+    ],
+    [
+      "BOROA",
+      "B ikurra duen metaloidea."
+    ],
+    [
+      "BROMOA",
+      "Br ikurra duen halogenoa."
+    ],
+    [
+      "BRONTZEA",
+      "Batez ere kobrez eta eztainuz osatutako aleazioa."
+    ],
+    [
+      "BURDINA",
+      "Fe ikurra duen metala."
+    ],
+    [
+      "BUTANOA",
+      "C4H10 formulako hidrokarburoa."
+    ],
+    [
+      "DENTSITATEA",
+      "Substantzia baten masa bolumen unitateko."
+    ],
+    [
+      "DIATOMIKOA",
+      "Bi atomoz osatutako molekularen ezaugarria."
+    ],
+    [
+      "DIPOLOA",
+      "Kontrako zeinuko bi karga bereizik osatutako sistema."
+    ],
+    [
+      "ELEKTROIA",
+      "Karga elektriko negatiboa duen partikula subatomikoa."
+    ],
+    [
+      "ELEMENTUA",
+      "Zenbaki atomiko bera duten atomoen mota."
+    ],
+    [
+      "EROANKORTASUNA",
+      "Beroa edo elektrizitatea transmititzeko gaitasuna."
+    ],
+    [
+      "ERREAKZIOA",
+      "Substantzia batzuk beste batzuetan eraldatzeko prozesua."
+    ],
+    [
+      "ERRUBIDIOA",
+      "Rb ikurra duen metal alkalinoa."
+    ],
+    [
+      "ESTEKIOMETRIA",
+      "Erreakzioetako substantzia kantitateen erlazio kuantitatiboen azterketa."
+    ],
+    [
+      "ESTRONTZIOA",
+      "Sr ikurra duen metal lurralkalinoa."
+    ],
+    [
+      "ETANOA",
+      "C2H6 formulako hidrokarburoa."
+    ],
+    [
+      "ETANOLA",
+      "C2H5OH formulako alkohola."
+    ],
+    [
+      "EZTAINUA",
+      "Sn ikurra duen metala."
+    ],
+    [
+      "FLUORRA",
+      "F ikurra duen halogenoa."
+    ],
+    [
+      "FLUORUROA",
+      "Fluoruro anioia duen konposatu mota."
+    ],
+    [
+      "FORMULA",
+      "Substantzia baten osaera elementuen ikurren eta azpiindizeen bidez adieraztea."
+    ],
+    [
+      "FOSFATOA",
+      "Fosfato anioia duen gatza edo esterra."
+    ],
+    [
+      "FOSFOROA",
+      "P ikurra eta 15 zenbaki atomikoa duen ez-metala."
+    ],
+    [
+      "FUSIOA",
+      "Solido bat likido bihurtzeko egoera-aldaketa."
+    ],
+    [
+      "GALIOA",
+      "Ga ikurra duen 13. taldeko metala."
+    ],
+    [
+      "GATZA",
+      "Katioiz eta anioiz osatutako konposatu ionikoa."
+    ],
+    [
+      "GERMANIOA",
+      "Ge ikurra duen metaloidea."
+    ],
+    [
+      "HALOGENOA",
+      "Taula periodikoko 17. taldeko elementua."
+    ],
+    [
+      "HELIOA",
+      "He ikurra eta 2 zenbaki atomikoa duen gas noblea."
+    ],
+    [
+      "HIDROGENOA",
+      "H ikurra eta 1 zenbaki atomikoa duen elementua."
+    ],
+    [
+      "HIDROXIDOA",
+      "Hidroxido ioia duen konposatu ionikoa."
+    ],
+    [
+      "HIDRUROA",
+      "Hidrogenoa eta beste elementu bat dituen konposatu mota."
+    ],
+    [
+      "IKURRA",
+      "Elementu kimiko bat adierazteko letra bat edo biko idazkera."
+    ],
+    [
+      "IODOA",
+      "I ikurra duen halogenoa."
+    ],
+    [
+      "IOIA",
+      "Elektroiak galdu edo irabazteagatik karga duen atomoa edo atomo multzoa."
+    ],
+    [
+      "IONIKOA",
+      "Kontrako kargadun ioien erakarpenari lotutako lotura mota."
+    ],
+    [
+      "IONIZAZIOA",
+      "Atomo edo molekula bat ioi bihurtzea."
+    ],
+    [
+      "ISOTOPOA",
+      "Protoi kopuru bera baina neutroi kopuru desberdina duen atomoa."
+    ],
+    [
+      "KALTZIOA",
+      "Ca ikurra duen metal lurralkalinoa."
+    ],
+    [
+      "KARBONATOA",
+      "Karbonato anioia duen gatza."
+    ],
+    [
+      "KARBONOA",
+      "C ikurra duen elementua."
+    ],
+    [
+      "KARGA",
+      "Partikulen elkarrekintza elektrikoak zehazten dituen propietatea."
+    ],
+    [
+      "KATIOIA",
+      "Karga positiboa duen ioia."
+    ],
+    [
+      "KLOROA",
+      "Cl ikurra duen halogenoa."
+    ],
+    [
+      "KLORUROA",
+      "Kloruro anioia duen gatza edo kloroaren konposatu mota."
+    ],
+    [
+      "KOBALENTEA",
+      "Elektroiak partekatzen dituzten atomoen lotura mota."
+    ],
+    [
+      "KOBALTOA",
+      "Co ikurra duen metala."
+    ],
+    [
+      "KOBREA",
+      "Cu ikurra duen metala."
+    ],
+    [
+      "KOEFIZIENTEA",
+      "Formula baten aurrean dagoen eta unitate kopurua adierazten duen zenbakia."
+    ],
+    [
+      "KONPOSATUA",
+      "Bi elementu edo gehiago proportzio finkoetan dituen substantzia purua."
+    ],
+    [
+      "KRIPTONA",
+      "Kr ikurra duen gas noblea."
+    ],
+    [
+      "KRISTALA",
+      "Partikulen antolaketa erregularra duen solidoa."
+    ],
+    [
+      "KROMOA",
+      "Cr ikurra duen metala."
+    ],
+    [
+      "LETOIA",
+      "Batez ere kobrez eta zinkez osatutako aleazioa."
+    ],
+    [
+      "LITIOA",
+      "Li ikurra duen metal alkalinoa."
+    ],
+    [
+      "LOTURA",
+      "Atomoak edo ioiak elkartuta mantentzen dituen elkarrekintza."
+    ],
+    [
+      "LURRALKALINOA",
+      "Taula periodikoko bigarren taldeko metal bati dagokiona."
+    ],
+    [
+      "MAGNESIOA",
+      "G letra dauka. Mg ikurra duen metal lurralkalinoa."
+    ],
+    [
+      "MANGANESOA",
+      "Mn ikurra duen metala."
+    ],
+    [
+      "MASA",
+      "Gorputz baten inertziaren neurria."
+    ],
+    [
+      "MENDELEIEV",
+      "Taula periodikoaren garapenean funtsezkoa izan zen kimikaria."
+    ],
+    [
+      "MERKURIOA",
+      "Hg ikurra duen metala, giro-tenperaturan likidoa."
+    ],
+    [
+      "METALA",
+      "Oro har eroankortasun elektriko handia duen elementu mota."
+    ],
+    [
+      "METALIKOA",
+      "Metaleko atomoen eta elektroi deslokalizatuen arteko lotura mota."
+    ],
+    [
+      "METALOIDEA",
+      "Metalen eta ez-metalen tarteko propietateak dituen elementua."
+    ],
+    [
+      "METANOA",
+      "CH4 formulako hidrokarburoa."
+    ],
+    [
+      "MOL",
+      "Substantzia kantitatearen SIko unitatea."
+    ],
+    [
+      "MOLEKULA",
+      "Elkarri lotutako bi atomoz edo gehiagoz osatutako unitate diskretua."
+    ],
+    [
+      "MOLIBDENOA",
+      "Mo ikurra duen metala."
+    ],
+    [
+      "MOSELEY",
+      "Elementuak zenbaki atomikoaren arabera antolatzeko oinarri esperimentala eman zuen fisikaria."
+    ],
+    [
+      "NEONA",
+      "Ne ikurra duen gas noblea."
+    ],
+    [
+      "NEUTROIA",
+      "Nukleoko karga elektrikorik gabeko partikula."
+    ],
+    [
+      "NIKELA",
+      "Ni ikurra duen metala."
+    ],
+    [
+      "NITRATOA",
+      "Nitrato anioia duen gatza edo esterra."
+    ],
+    [
+      "NITROGENOA",
+      "N ikurra eta 7 zenbaki atomikoa duen elementua."
+    ],
+    [
+      "NOBLEA",
+      "Erreaktibotasun oso txikiko 18. taldeko gasari dagokiona."
+    ],
+    [
+      "NOMENKLATURA",
+      "Konposatu kimikoak izendatzeko arau-sistema."
+    ],
+    [
+      "NUKLEOA",
+      "Atomoaren erdialdea, protoiak eta neutroiak biltzen dituena."
+    ],
+    [
+      "OXIDOA",
+      "Oxigenoa eta beste elementu bat dituen konposatu mota."
+    ],
+    [
+      "OXIGENOA",
+      "O ikurra eta 8 zenbaki atomikoa duen elementua."
+    ],
+    [
+      "OZONOA",
+      "Hiru oxigeno atomoz osatutako molekula duen substantzia."
+    ],
+    [
+      "PERIODOA",
+      "Taula periodikoko errenkada horizontala."
+    ],
+    [
+      "PEROXIDOA",
+      "Oxigeno-oxigeno lotura berezia duen konposatu mota."
+    ],
+    [
+      "PLATINOA",
+      "Pt ikurra duen metala."
+    ],
+    [
+      "POLARITATEA",
+      "Karga elektrikoaren banaketa desorekatuarekin lotutako ezaugarria."
+    ],
+    [
+      "POLARRA",
+      "Karga elektrikoaren banaketa asimetrikoa duen molekulari dagokiona."
+    ],
+    [
+      "POTASIOA",
+      "K ikurra duen metal alkalinoa."
+    ],
+    [
+      "PROPANOA",
+      "C3H8 formulako hidrokarburoa."
+    ],
+    [
+      "PROTOIA",
+      "Nukleoko karga positibodun partikula."
+    ],
+    [
+      "RADONA",
+      "Rn ikurra duen gas noble erradioaktiboa."
+    ],
+    [
+      "SAREA",
+      "Solido kristalino bateko partikulen antolaketa periodikoa."
+    ],
+    [
+      "SELENIOA",
+      "Se ikurra duen elementua."
+    ],
+    [
+      "SILIZIOA",
+      "Si ikurra duen metaloidea."
+    ],
+    [
+      "SODIOA",
+      "Na ikurra duen metal alkalinoa."
+    ],
+    [
+      "SUFREA",
+      "S ikurra duen ez-metala."
+    ],
+    [
+      "SULFATOA",
+      "Sulfato anioia duen gatza edo esterra."
+    ],
+    [
+      "SULFUROA",
+      "Sufrearen sulfuro anioia duen konposatu mota."
+    ],
+    [
+      "TALDEA",
+      "Taula periodikoko zutabe bertikala."
+    ],
+    [
+      "TAULA",
+      "Elementuak zenbaki atomikoaren arabera antolatzeko erabiltzen den egitura; periodikoa da."
+    ],
+    [
+      "TELURIOA",
+      "Te ikurra duen metaloidea."
+    ],
+    [
+      "TITANIOA",
+      "Ti ikurra duen metala."
+    ],
+    [
+      "URA",
+      "H₂O formula duen konposatua."
+    ],
+    [
+      "URANIOA",
+      "U ikurra eta 92 zenbaki atomikoa duen elementua."
+    ],
+    [
+      "URREA",
+      "Au ikurra duen metala."
+    ],
+    [
+      "WOLFRAMIOA",
+      "W ikurra duen metala."
+    ],
+    [
+      "XENONA",
+      "Xe ikurra duen gas noblea."
+    ],
+    [
+      "ZESIOA",
+      "Cs ikurra duen metal alkalinoa."
+    ],
+    [
+      "ZILARRA",
+      "Ag ikurra duen metala."
+    ],
+    [
+      "ZINKA",
+      "Zn ikurra duen metala."
+    ]
+  ]
+}
