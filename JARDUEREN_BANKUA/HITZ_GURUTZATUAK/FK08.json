@@ -1,0 +1,450 @@
+{
+  "unitCode": "FK08",
+  "unitTitle": "ELEKTRIZITATEA",
+  "rows": [
+    [
+      "ADARRA",
+      "Zirkuituko bi nodo lotzen dituen bidea."
+    ],
+    [
+      "ALTERNADOREA",
+      "Energia mekanikoa korronte alternoko energia elektriko bihurtzen duen sorgailua."
+    ],
+    [
+      "ALTERNOKOA",
+      "Noranzkoa aldizka aldatzen duen korronteari dagokiona."
+    ],
+    [
+      "ALUMINIOA",
+      "Energia elektrikoa garraiatzeko ere erabiltzen den metal arina."
+    ],
+    [
+      "AMPEREA",
+      "Korronte elektrikoaren intentsitatearen SI unitatea."
+    ],
+    [
+      "AMPEREMETROA",
+      "Zirkuituko korrontearen intentsitatea neurtzeko tresna, seriean konektatzen dena."
+    ],
+    [
+      "ANODOA",
+      "Oxidazioa gertatzen den elektrodoa."
+    ],
+    [
+      "ANPLITUDEA",
+      "Seinale aldakor baten oreka-balioarekiko gehieneko desbideratzea."
+    ],
+    [
+      "ARTEZKETA",
+      "Korronte alternoa korronte zuzen bihurtzeko prozesua."
+    ],
+    [
+      "ATOMOA",
+      "Elementu kimiko baten identitatea mantentzen duen unitate txikiena."
+    ],
+    [
+      "BABESA",
+      "Pertsonak eta instalazioak akats elektrikoetatik babesteko sistema."
+    ],
+    [
+      "BANAKETA",
+      "Energia elektrikoa azken kontsumitzaileei helarazteko prozesua."
+    ],
+    [
+      "BATERIA",
+      "Energia kimikotik energia elektrikoa ematen duen pila multzoa edo metagailua."
+    ],
+    [
+      "BEIRA",
+      "Elektrizitatearen eroale txarra den materiala."
+    ],
+    [
+      "BONBILLA",
+      "Argia emateko zirkuituan konektatzen den lanpara txikia."
+    ],
+    [
+      "COULOMBA",
+      "Karga elektrikoaren SIko unitatea."
+    ],
+    [
+      "DESKARGA",
+      "Karga elektrikoaren bat-bateko transferentzia."
+    ],
+    [
+      "DIFERENTZIALA",
+      "Ihes-korrontea hautematean zirkuitua deskonektatzen duen babesgailua."
+    ],
+    [
+      "DINAMOA",
+      "Energia mekanikoa korronte zuzeneko energia elektriko bihurtzen duen sorgailua."
+    ],
+    [
+      "DIODOA",
+      "Korrontea batez ere noranzko bakarrean igarotzen uzten duen osagai elektronikoa."
+    ],
+    [
+      "ELEKTRIZITATEA",
+      "Karga elektrikoekin eta haien elkarrekintzekin lotutako fenomenoen multzoa."
+    ],
+    [
+      "ELEKTRODOA",
+      "Korrontea sistema elektrokimiko batean sartzen edo ateratzen den eroalea."
+    ],
+    [
+      "ELEKTROIA",
+      "Karga elektriko negatiboa duen partikula subatomikoa."
+    ],
+    [
+      "ELEKTROIMANA",
+      "Korronte elektrikoak sortutako eremu magnetikoa erabiltzen duen imana."
+    ],
+    [
+      "ELEKTROLISIA",
+      "Energia elektrikoaren bidez erreakzio kimiko ez-espontaneoa eragitea."
+    ],
+    [
+      "ELEKTROLITOA",
+      "Ioi mugikorren bidez korronte elektrikoa garraiatzen duen substantzia."
+    ],
+    [
+      "ELEKTROSTATIKA",
+      "Atsedeneko karga elektrikoak aztertzen dituen fisikaren atala."
+    ],
+    [
+      "ENERGIA",
+      "Lana egiteko edo beroa transferitzeko ahalmenarekin lotutako magnitude fisikoa."
+    ],
+    [
+      "ENTXUFEA",
+      "Gailua sare elektrikora konektatzeko osagaia."
+    ],
+    [
+      "ERDIEROALEA",
+      "Eroankortasuna baldintza jakinen arabera alda dezakeen materiala."
+    ],
+    [
+      "EROALEA",
+      "Karga elektrikoen mugimendua erraz ahalbidetzen duen materiala."
+    ],
+    [
+      "ERRELEA",
+      "Seinale elektriko baten bidez beste zirkuitu bat kommutatzen duen gailua."
+    ],
+    [
+      "ERRESISTENTZIA",
+      "Korronte elektrikoari material edo osagai batek egiten dion oztopoa."
+    ],
+    [
+      "ERRESISTOREA",
+      "Erresistentzia elektriko jakin bat ematen duen osagaia."
+    ],
+    [
+      "ETENGAILUA",
+      "Zirkuitu elektrikoa ireki edo ixteko gailua."
+    ],
+    [
+      "FARADAY",
+      "Indukzio elektromagnetikoaren ikerketan funtsezkoa izan zen fisikaria."
+    ],
+    [
+      "FILAMENTUA",
+      "Goritasun-lanpara batean berotzean argia igortzen duen hari fina."
+    ],
+    [
+      "FUSIBLEA",
+      "Gehiegizko korrontearekin urtu eta zirkuitua eteten duen babesgailua."
+    ],
+    [
+      "GAINKARGA",
+      "Zirkuitu baten diseinuko korronte-muga gainditzen duen egoera."
+    ],
+    [
+      "GARRAIOA",
+      "Energia elektrikoa zentraletatik kontsumo-guneetara eramateko prozesua."
+    ],
+    [
+      "HARIA",
+      "Zirkuituko osagaiak lotzeko erabiltzen den eroale mehea."
+    ],
+    [
+      "HARILA",
+      "Biratan bildutako eroale elektrikoa."
+    ],
+    [
+      "HARTZAILEA",
+      "Energia elektrikoa beste energia mota batean bihurtzen duen zirkuituko osagaia."
+    ],
+    [
+      "HERTZA",
+      "Maiztasunaren SIko unitatea."
+    ],
+    [
+      "IHESA",
+      "Nahi gabeko bide batetik dabilen korrontea."
+    ],
+    [
+      "IMANA",
+      "Eremu magnetikoa sortzen duen gorputza."
+    ],
+    [
+      "INDUKZIOA",
+      "Fluxu magnetikoa aldatzean indar elektroeragilea sortzeko fenomenoa."
+    ],
+    [
+      "INTENTSITATEA",
+      "Denbora-unitateko sekzio bat zeharkatzen duen karga elektrikoa."
+    ],
+    [
+      "IOIA",
+      "Karga elektriko garbia duen atomoa edo atomo multzoa."
+    ],
+    [
+      "ISOLAMENDUA",
+      "Nahi gabeko korrontearen igarotzea oztopatzeko neurria."
+    ],
+    [
+      "ISOLATZAILEA",
+      "Karga elektrikoen mugimendua nabarmen oztopatzen duen materiala."
+    ],
+    [
+      "JOULE",
+      "Korronteak beroa sortzearekin lotutako legeari izena eman zion fisikaria."
+    ],
+    [
+      "JOULEA",
+      "Energiaren eta lanaren SI unitatea."
+    ],
+    [
+      "KABLEA",
+      "Korrontea garraiatzeko eroale isolatua edo eroale multzoa."
+    ],
+    [
+      "KARGA",
+      "Elkarrekintza elektrikoak eragiten dituen materiaren propietatea."
+    ],
+    [
+      "KARGAGAILUA",
+      "Bateria kargatzeko energia elektrikoa egokitzen duen gailua."
+    ],
+    [
+      "KATODOA",
+      "Erredukzioa gertatzen den elektrodoa."
+    ],
+    [
+      "KILOWATTA",
+      "Mila watten baliokidea den potentzia-unitatea."
+    ],
+    [
+      "KIRCHHOFF",
+      "Zirkuituetako nodoen eta begizten legeak formulatu zituen fisikaria."
+    ],
+    [
+      "KOBREA",
+      "Eroankortasun elektriko handiko metala, kableetan erabilia."
+    ],
+    [
+      "KONDENTSADOREA",
+      "Karga eta energia elektrikoa eremu elektriko batean metatzen dituen osagaia."
+    ],
+    [
+      "KONEXIOA",
+      "Osagai elektrikoak elkartzeko lotura."
+    ],
+    [
+      "KONMUTADOREA",
+      "Korrontearen bidea konexio alternatiboen artean aldatzen duen gailua."
+    ],
+    [
+      "KONTAGAILUA",
+      "Kontsumitutako energia elektrikoa neurtzen duen gailua."
+    ],
+    [
+      "KONTSUMOA",
+      "Denbora-tarte batean erabilitako energia kopurua."
+    ],
+    [
+      "KORRONTEA",
+      "Karga elektrikoen mugimendu ordenatua."
+    ],
+    [
+      "LANPARA",
+      "Energia elektrikoa argi bihurtzen duen gailua."
+    ],
+    [
+      "LED",
+      "Korrontea igarotzean argia igortzen duen diodo mota."
+    ],
+    [
+      "LURRERATZEA",
+      "Instalazioaren zati eroale bat lurrarekin elektrikoki lotzea."
+    ],
+    [
+      "MAGNETISMOA",
+      "Imanek eta korronte elektrikoek eragindako fenomenoen multzoa."
+    ],
+    [
+      "MAIZTASUNA",
+      "Segundoko oszilazio osoen kopurua."
+    ],
+    [
+      "METAGAILUA",
+      "Energia biltegiratu eta berriro eman dezakeen gailua."
+    ],
+    [
+      "METALA",
+      "Oro har korrontea ondo eroaten duen elementu mota."
+    ],
+    [
+      "MOTORRA",
+      "Energia elektrikoa mugimendu mekaniko bihurtzen duen gailua."
+    ],
+    [
+      "MULTIMETROA",
+      "Tentsioa, korrontea eta erresistentzia neurtzeko tresna multifuntzionala."
+    ],
+    [
+      "NODOA",
+      "Zirkuituko hiru adar edo gehiago elkartzen diren puntua."
+    ],
+    [
+      "OHM",
+      "Tentsioa, korrontea eta erresistentzia erlazionatzen dituen legeari izena eman zion fisikaria."
+    ],
+    [
+      "OHMA",
+      "Erresistentzia elektrikoaren SI unitatea."
+    ],
+    [
+      "OHMMETROA",
+      "Erresistentzia elektrikoa neurtzeko tresna."
+    ],
+    [
+      "OSZILOSKOPIOA",
+      "Seinale elektrikoaren bilakaera denboraren arabera erakusten duen tresna."
+    ],
+    [
+      "PARALELOA",
+      "Osagaiak bi nodo komunen artean adar desberdinetan lotzeko antolaketa."
+    ],
+    [
+      "PERIODOA",
+      "Oszilazio oso bat egiteko behar den denbora."
+    ],
+    [
+      "PILA",
+      "Energia kimikoa energia elektriko bihurtzen duen zelula elektrokimikoa."
+    ],
+    [
+      "PLASTIKOA",
+      "Kableak isolatzeko erabiltzen den material polimerikoa."
+    ],
+    [
+      "POLARITATEA",
+      "Terminal positiboaren eta negatiboaren bereizketa."
+    ],
+    [
+      "POLARIZAZIOA",
+      "Karga positiboen eta negatiboen banaketaren aldaketa."
+    ],
+    [
+      "POTENTZIA",
+      "Denbora-unitateko transferitzen edo eraldatzen den energia."
+    ],
+    [
+      "POTENTZIOMETROA",
+      "Balio aldakorreko erresistentzia duen osagaia."
+    ],
+    [
+      "PROTOIA",
+      "Karga elektriko positiboa duen partikula subatomikoa."
+    ],
+    [
+      "PULTSADOREA",
+      "Sakatzen den bitartean zirkuituaren egoera aldatzen duen gailua."
+    ],
+    [
+      "SAREA",
+      "Energia elektrikoa banatzeko elkarlotutako instalazioen multzoa."
+    ],
+    [
+      "SEINALEA",
+      "Informazioa garraiatzeko erabiltzen den magnitude aldakorra."
+    ],
+    [
+      "SERIEA",
+      "Osagai elektrikoak elkarren segidan, korrontearentzako bide bakarrean, lotzeko antolaketa."
+    ],
+    [
+      "SILIZIOA",
+      "Gailu erdieroaleetan maiz erabiltzen den elementua."
+    ],
+    [
+      "SORGAILUA",
+      "Beste energia mota bat energia elektriko bihurtzen duen gailua."
+    ],
+    [
+      "TENTSIOA",
+      "Bi punturen arteko energia potentzial elektrikoaren aldea, karga-unitateko."
+    ],
+    [
+      "TERMINALA",
+      "Osagai elektriko baten kanpo-konexioa egiteko puntua."
+    ],
+    [
+      "TERMISTOREA",
+      "Tenperaturaren arabera erresistentzia aldatzen duen osagaia."
+    ],
+    [
+      "TRANSFORMADOREA",
+      "Korronte alternoko tentsioa aldatzeko erabiltzen den gailua."
+    ],
+    [
+      "TRANSISTOREA",
+      "Seinale elektrikoak anplifikatzeko edo etengailu gisa erabiltzeko osagaia."
+    ],
+    [
+      "TXINPARTA",
+      "Gas baten ionizazioak eragindako deskarga elektriko laburra."
+    ],
+    [
+      "URTZEA",
+      "Fusiblearen haria gehiegizko korrontearen beroaz likido bihurtzeko prozesua."
+    ],
+    [
+      "VOLT",
+      "Tentsio elektrikoaren SIko unitatea."
+    ],
+    [
+      "VOLTA",
+      "Lehen pila elektrikoaren garapenari lotutako fisikaria."
+    ],
+    [
+      "VOLTIMETROA",
+      "Tentsio elektrikoa neurtzeko tresna."
+    ],
+    [
+      "WATTA",
+      "Potentziaren SIko unitatea."
+    ],
+    [
+      "WATTMETROA",
+      "Potentzia elektrikoa neurtzeko tresna."
+    ],
+    [
+      "ZARATA",
+      "Seinale erabilgarriari eragiten dion nahi gabeko perturbazioa."
+    ],
+    [
+      "ZENTRALA",
+      "Energia elektrikoa ekoizteko instalazioa."
+    ],
+    [
+      "ZIRKUITUA",
+      "Korronte elektrikoak zirkulatzeko osagaiek osatzen duten bidea."
+    ],
+    [
+      "ZUZENA",
+      "Noranzko berean dabilen korronteari dagokiona."
+    ]
+  ]
+}
