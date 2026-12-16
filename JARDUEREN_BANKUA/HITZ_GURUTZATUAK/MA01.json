@@ -92,7 +92,7 @@
     ],
     [
       "BERRETURA",
-      "Berreketa baten emaitza."
+      "Berrekizun bat berretzaile jakin batera jasotzean lortzen den adierazpena edo balioa."
     ],
     [
       "BIDERKADURA",
@@ -120,7 +120,7 @@
     ],
     [
       "BIRIBILTZEA",
-      "Zenbaki bat eskatutako posizioko balio hurbilenera ordezkatzea."
+      "Zenbaki bat eskatutako posizioko balio hurbilenaz ordezkatzea."
     ],
     [
       "BITARRA",
@@ -144,7 +144,7 @@
     ],
     [
       "EHUNEKOA",
-      "Zenbaki oso baten eskuinetik hirugarren posizioa, ehun unitate adierazten dituena."
+      "Zenbaki oso baten eskuinetik hirugarren posizioko unitatea, ehun unitateren baliokidea."
     ],
     [
       "EHUNENA",
@@ -240,7 +240,7 @@
     ],
     [
       "INFINITUA",
-      "Amaierarik ez duen zenbaki edo prozesu multzoari dagokiona."
+      "Elementu kopuru mugaturik ez duen multzoari edo amaierarik gabeko prozesuari dagokiona."
     ],
     [
       "IRABAZIA",
@@ -348,7 +348,7 @@
     ],
     [
       "MULTZOA",
-      "Ezaugarri jakin batez bildutako elementuen bilduma."
+      "Objektu edo elementu jakinen bilduma."
     ],
     [
       "MUTURRA",
@@ -444,7 +444,7 @@
     ],
     [
       "TENPERATURA",
-      "Balio positiboak eta negatiboak izan ditzakeen magnitude fisikoa."
+      "Sistema baten egoera termikoa adierazten duen magnitudea; Celsius eskalan balio positiboak, negatiboak edo zero izan ditzake."
     ],
     [
       "TRUKAKORTASUNA",
