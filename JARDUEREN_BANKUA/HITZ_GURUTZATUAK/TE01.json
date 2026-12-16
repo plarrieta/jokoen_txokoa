@@ -76,7 +76,7 @@
     ],
     [
       "DIGITALA",
-      "Bi egoera logiko bereizten dituen seinale mota."
+      "Balio diskretuen bidez informazioa adierazten duen seinaleari dagokiona; sistema bitarrean bi maila logiko erabiltzen dira."
     ],
     [
       "DIGITALREAD",
@@ -120,7 +120,7 @@
     ],
     [
       "ERRESISTENTZIA",
-      "Zirkuituko korrontea mugatzeko erabiltzen den osagai pasiboa."
+      "Korronte elektrikoaren igarotzearen aurkako magnitudea, ohmetan neurtzen dena."
     ],
     [
       "ERRESISTOREA",
@@ -268,7 +268,7 @@
     ],
     [
       "MILLIS",
-      "Programa hasi zenetik igarotako milisegundoak adierazten dituen Arduino funtzioa."
+      "Arduino plaka uneko programa exekutatzen hasi zenetik igarotako milisegundoak itzultzen dituen funtzioa."
     ],
     [
       "MODULUA",
@@ -308,7 +308,7 @@
     ],
     [
       "POTENTZIOMETROA",
-      "Erresistentzia aldakorreko osagai elektrikoa."
+      "Hiru terminaleko erresistentzia aldakorra, tentsio-zatitzaile gisa ere erabil daitekeena."
     ],
     [
       "PROGRAMA",
@@ -328,7 +328,7 @@
     ],
     [
       "PWM",
-      "Pultsuen zabalera aldatuz seinale baten batez besteko eragina kontrolatzeko teknika."
+      "Maiztasun jakin batean pultsuen lan-zikloa aldatuz seinale baten batez besteko eragina kontrolatzeko teknika."
     ],
     [
       "RAM",
@@ -360,7 +360,7 @@
     ],
     [
       "SERBOMOTORRA",
-      "Posizioa edo mugimendua kontrolatzeko eragingailu motorduna."
+      "Atzeraelikaduraz posizioa, abiadura edo mugimendua kontrolatzen duen eragingailu motorduna."
     ],
     [
       "SERIAL",
