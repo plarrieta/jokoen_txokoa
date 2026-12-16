@@ -64,7 +64,7 @@
     ],
     [
       "BARIANTZA",
-      "Batez bestekoarekiko desbideratzeen karratuen batezbestekoa."
+      "Populazio batean, datu bakoitzaren eta batezbestekoaren arteko diferentzien karratuen batezbestekoa."
     ],
     [
       "BARRA",
@@ -208,7 +208,7 @@
     ],
     [
       "HISTOGRAMA",
-      "Tartetan bildutako datuak elkarren ondoko laukizuzenen bidez erakusten dituen grafikoa."
+      "Tarteka taldekatutako datuak elkarren ondoko laukizuzenen bidez erakusten dituen grafikoa; azalerak maiztasunekiko proportzionalak dira."
     ],
     [
       "HOMOGENEOA",
@@ -264,7 +264,7 @@
     ],
     [
       "KOEFIZIENTEA",
-      "Aldakuntza-neurri erlatiboa izendatzeko erabiltzen den hitza."
+      "Desbideratze estandarraren eta batezbesteko positiboaren arteko zatiduraz kalkulatzen den aldakuntza-neurriaren izenaren zatia."
     ],
     [
       "KONPARAZIOA",
@@ -308,7 +308,7 @@
     ],
     [
       "MEDIANA",
-      "Ordenatutako datuen erdiko balioa, edo erdiko bien batezbestekoa."
+      "Ordenatutako datuen erdiko balioa, kopurua bakoitia bada; bikoitia bada, erdiko bi balioen batezbesteko aritmetikoa."
     ],
     [
       "METATUA",
@@ -320,7 +320,7 @@
     ],
     [
       "MODA",
-      "Maiztasun handiena duen balioa."
+      "Maiztasun handiena duen datu-balioa edo kategoria; bat baino gehiago egon daitezke."
     ],
     [
       "MULTIMODALA",
@@ -356,7 +356,7 @@
     ],
     [
       "PARAMETROA",
-      "Datu multzo baten ezaugarri bat laburbiltzen duen zenbakizko neurria."
+      "Populazio edo banaketa baten ezaugarri bat laburbiltzen duen zenbakizko neurria."
     ],
     [
       "PERTZENTILA",
@@ -372,7 +372,7 @@
     ],
     [
       "PONDERATUA",
-      "Datu bakoitzaren pisua kontuan hartzen duen batezbestekoari dagokiona."
+      "Datuak dagozkien pisuez biderkatu, emaitzak batu eta pisuen baturaz zatituz kalkulatzen den batezbestekoari dagokiona."
     ],
     [
       "PONDERAZIOA",
