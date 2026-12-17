@@ -1,0 +1,23 @@
+// JOKOEN TXOKOA — ESTATISTIKAK · GEHIGARRIA
+// EZ argitaratu fitxategi hau arau oso gisa.
+// Gehitu lau match bloke hauek indarreko match /databases/{database}/documents blokearen BARRUAN.
+// Ez kendu edo aldatu lehendik dauden arauak. Ez eman baimenik azpibildumei.
+// Firestore-ko count() kontsultek list baimena behar dute.
+// List baimenak administratzaileari saioen erroko dokumentuak zerrendatzea ere ahalbidetzen dio;
+// aplikazioak count() soilik erabiltzen du, ez dokumentuen edukia.
+// Ez da idazteko, eguneratzeko edo ezabatzeko baimen berririk ematen.
+match /definizioak_baimen_proba_saioak/{pin} {
+  allow list: if request.auth != null && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1';
+}
+
+match /irakurketa_saioak/{pin} {
+  allow list: if request.auth != null && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1';
+}
+
+match /piezaz_pieza_saioak/{pin} {
+  allow list: if request.auth != null && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1';
+}
+
+match /hitz_gurutzatuak_saioak/{pin} {
+  allow list: if request.auth != null && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1';
+}
