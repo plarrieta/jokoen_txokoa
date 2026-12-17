@@ -172,7 +172,7 @@ if(ENTRY_ROLE==='student'){document.getElementById('menubtn').href='ikasleak.htm
  body.pp-common .nav{grid-template-columns:repeat(10,minmax(0,1fr))}
  body.pp-common .nav button{margin:0;box-shadow:none;font-family:system-ui,Arial,sans-serif}
  body.pp-common .nav button.active{box-shadow:0 0 11px #f8b93c55}
- body.pp-common .frame{margin:0 auto 0;padding:21px}
+ body.pp-common .frame{margin:0 auto 0;padding:18px}
  body.pp-common .poster{min-height:280px}
  body.pp-common .pp-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:6px 0 2px}
  body.pp-common .pp-buttons button:disabled{opacity:.5;cursor:not-allowed}body.pp-common .pp-buttons button{width:100%;min-width:0;height:54px;margin:0;padding:6px 7px;border:2px solid #65d8ff;border-radius:6px;background:#123d62;color:white;font:900 clamp(9px,.8vw,11px)/1.25 Consolas,monospace}
@@ -181,6 +181,7 @@ if(ENTRY_ROLE==='student'){document.getElementById('menubtn').href='ikasleak.htm
  body.pp-common .pp-box p{font-size:12px}
  body.pp-common #ppbank{margin-top:12px}
  body.pp-common #ppbank select{max-width:100%;font-size:12px}
+ @media(min-width:821px) and (max-height:760px){body.pp-common #app.shell{padding-top:10px;padding-bottom:10px}body.pp-common .frame{padding:13px}body.pp-common .poster{min-height:245px}}
  @media(max-width:820px){body.pp-common .nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
  @media(max-width:570px){body.pp-common #app.shell{padding:8px}body.pp-common .frame{padding:10px}body.pp-common .poster{min-height:0}body.pp-common .pp-buttons button{font-size:8px;padding:4px 3px}}
  `;document.head.append(style);
@@ -204,4 +205,4 @@ if(ENTRY_ROLE==='student'){document.getElementById('menubtn').href='ikasleak.htm
  }
  new MutationObserver(sync).observe(app,{childList:true});sync();
 })();
-</script><script src="jokoen_gidak.js?v=1" defer></script></html>
+</script><script src="jokoen_gidak.js?v=3" defer></script></html>
