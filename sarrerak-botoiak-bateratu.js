@@ -434,3 +434,6 @@ sync();
   e.preventDefault();e.stopImmediatePropagation();location.href=routes[i];
  },true);
 })();
+
+/* Erabilera estatistikak: soilik benetako joko-pantailaren irekiera. */
+(()=>{if(location.pathname.split('/').pop()!=='sarrerak.html')return;const s=document.createElement('script');s.src='jt-erabilera.js?v=1';s.defer=true;document.head.appendChild(s)})();

@@ -21,3 +21,18 @@ match /piezaz_pieza_saioak/{pin} {
 match /hitz_gurutzatuak_saioak/{pin} {
   allow list: if request.auth != null && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1';
 }
+
+// BESTE SEI JOKOEN IREKIERAK — PRESTATUTA, ORAINDIK AKTIBATU GABE.
+// Aktibatu baino lehen pribatutasuna, Firebase Authentication anonimoa,
+// kuotak eta aplikazioaren probak egiaztatu. Ez da ikasleen daturik behar.
+match /jt_usage/{game}/events/{eventId} {
+  allow create: if request.auth != null
+    && request.auth.token.firebase.sign_in_provider == 'anonymous'
+    && game in ['argi','nor','panel','trivial','bingo','letren']
+    && eventId.matches('[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}')
+    && request.resource.data.keys().hasOnly(['createdAt'])
+    && request.resource.data.keys().hasAll(['createdAt'])
+    && request.resource.data.createdAt == request.time;
+  allow list: if request.auth != null && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1';
+  allow get, update, delete: if false;
+}
