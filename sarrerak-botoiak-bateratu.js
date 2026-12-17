@@ -18,6 +18,7 @@ if(!material||!title)return;
 const style=document.createElement('style');style.id='jtUnifiedButtonsStyle';
 style.textContent=`
 body.jt-argi-share-mode #jtArgiShare{border-color:#24e6ff!important}
+#material.jt-u-argi-empty{display:none!important}
 #jtUnifiedButtons[hidden]{display:none!important}\n#jtUnifiedButtons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:6px 0 2px;max-width:100%}
 #jtUnifiedButtons > button,#jtUnifiedButtons > a{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;min-width:0!important;width:100%!important;min-height:54px!important;height:54px!important;margin:0!important;padding:6px 7px!important;text-align:center!important;border:2px solid #65d8ff!important;border-radius:6px!important;background:#123d62!important;color:#fff!important;font:900 clamp(9px,.8vw,11px)/1.25 Consolas,monospace!important;text-decoration:none!important;letter-spacing:0!important;cursor:pointer!important}
 #jtUnifiedButtons > button[aria-expanded="true"]{background:#176c80!important;border-color:#ffe67a!important;box-shadow:0 0 7px #ffe67a88!important}
@@ -74,7 +75,7 @@ l.addEventListener('click',()=>action('local'));
 function sync(){
  const i=which();if(i===current)return;
  current=i;mode='closed';
- material.classList.remove('jt-u-ready','jt-u-bank','jt-u-local');
+ material.classList.remove('jt-u-ready','jt-u-bank','jt-u-local','jt-u-argi-empty');
  material.querySelectorAll('[data-jt-u-active-panel]').forEach(x=>x.removeAttribute('data-jt-u-active-panel'));
  const argi=document.getElementById('jtArgiShare');
  argi?.classList.remove('jt-u-argi-compact','jt-u-argi-bank','jt-u-argi-local');
@@ -86,6 +87,7 @@ function sync(){
   if(argi){
    const head=argi.querySelector('.jt59-head');
    if(head)head.after(row);else argi.prepend(row);
+   material.classList.add('jt-u-argi-empty');
    if(!document.getElementById('jtArgiBankFrameWrap')){
     const wrap=document.createElement('div');wrap.id='jtArgiBankFrameWrap';
     const iframe=document.createElement('iframe');iframe.title='ARGI · JARDUEREN BANKUA';iframe.src='argi-bankua.html';iframe.loading='lazy';
@@ -439,4 +441,4 @@ sync();
 (()=>{if(location.pathname.split('/').pop()!=='sarrerak.html')return;const s=document.createElement('script');s.src='jt-erabilera.js?v=3';s.defer=true;document.head.appendChild(s)})();
 
 /* Jokoaren gida: prestaketa-pantailan soilik. */
-(()=>{if(!['sarrerak.html','irakurketa.html','irakurketa_irakasle_proba02.html'].includes(location.pathname.split('/').pop()))return;const s=document.createElement('script');s.src='jokoen_gidak.js?v=1';document.head.appendChild(s)})();
+(()=>{if(!['sarrerak.html','irakurketa.html','irakurketa_irakasle_proba02.html'].includes(location.pathname.split('/').pop()))return;const s=document.createElement('script');s.src='jokoen_gidak.js?v=3';document.head.appendChild(s)})();
