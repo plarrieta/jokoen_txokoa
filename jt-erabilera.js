@@ -8,8 +8,9 @@
 if(window.JT_USAGE_LOADED)return;
 window.JT_USAGE_LOADED=true;
 const ENABLED=false;
+const PILOT=location.pathname.endsWith("/NOR_DA_NOR_12_GALDERA_PROBA.html")&&new URLSearchParams(location.search).get("jt_usage_test")==="1";
 window.JT_USAGE_ENABLED=ENABLED;
-if(!ENABLED||location.protocol!=="https:")return;
+if((!ENABLED&&!PILOT)||location.protocol!=="https:")return;
 const script=document.currentScript;if(!script?.src)return;
 const root=new URL(".",script.src);
 const page=location.pathname.split("/").pop();
