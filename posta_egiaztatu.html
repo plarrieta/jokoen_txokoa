@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>JOKOEN TXOKOA · Kontuaren egiaztapena / Account confirmation</title>
+<link rel="stylesheet" href="estiloa/jokoen_txokoa.css"><style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#080e20;color:#e5f1ff;font:16px system-ui,sans-serif;line-height:1.55}.wrap{max-width:660px;margin:0 auto;padding:24px 16px}.panel{background:#142543;border:2px solid #416d9f;border-radius:14px;padding:24px;box-shadow:0 6px 0 #070b1c}h1{color:#ffcc54;font:bold clamp(22px,5vw,32px) monospace;margin:0 0 16px}h2{font-size:20px;color:#64d5ff}p{margin:10px 0}p[lang=en]{color:#b6c8df;font-size:14px}button,.back-link{display:block;width:100%;text-align:center;cursor:pointer;border:2px solid #64d5ff;border-radius:7px;background:#123d62;color:#fff;padding:13px;font:700 14px system-ui,sans-serif;text-decoration:none;margin-top:12px}button{border-color:#ffcc54;color:#ffdc81}button:disabled{opacity:.5;cursor:default}input{width:100%;padding:12px;background:#0b1c34;color:white;border:1px solid #64d5ff;border-radius:6px;margin:6px 0 12px;font:inherit}label{display:block;font-size:14px}#status{padding:10px 0;white-space:pre-line;color:#ffdc81}#status.ok{color:#54e6aa}#status.bad{color:#ff9caf}[hidden]{display:none!important}.small{font-size:13px;color:#b6c8df}
+</style></head><body><main class="wrap"><section class="panel"><h1>JOKOEN TXOKOA</h1><h2 id="heading">KONTUAREN EGIAZTAPENA / ACCOUNT CONFIRMATION</h2><p id="eu">Esteka egiaztatzen...</p><p id="en" lang="en">Checking the link...</p><form id="action" hidden><div id="passwords" hidden><label>Pasahitz berria / New password<input type="password" id="pw" autocomplete="new-password" minlength="6" maxlength="128" disabled></label><label>Errepikatu pasahitza / Confirm password<input type="password" id="pw2" autocomplete="new-password" minlength="6" maxlength="128" disabled></label></div><button id="submit" type="submit">EGIAZTATU / VERIFY</button></form><p id="status" role="status" aria-live="polite"></p><a class="back-link" href="irakasleen_txokoa.html">IRAKASLEEN TXOKORA ITZULI / RETURN TO TEACHER AREA</a><p class="small">Estekarik ez baduzu edo iraungi bada, eskatu mezu berria irakasleen atalean. / If the link is missing or expired, request a new email in the teacher area.</p></section></main>
+<script src="V02_JOKOAK/IRAKURKETA_PARTEKATUA/firebase-config.js"></script>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import {getAuth,checkActionCode,applyActionCode,verifyPasswordResetCode,confirmPasswordReset,setPersistence,inMemoryPersistence} from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+const q=new URLSearchParams(location.search),mode=q.get("mode"),code=q.get("oobCode"),key=q.get("apiKey");
+// Never redirect to an untrusted continueUrl or use an API key from the link.
+try{history.replaceState(null,"",location.pathname)}catch(e){}
+const el=id=>document.getElementById(id);
+function words(heading,eu,en){el("heading").textContent=heading;el("eu").textContent=eu;el("en").textContent=en}
+function status(eu,en,cls){el("status").className=cls||"";el("status").textContent=eu+"\n"+en}
+function fail(err){const invalid=["auth/expired-action-code","auth/invalid-action-code","auth/user-disabled","auth/user-not-found"].includes(err?.code);status(invalid?"Esteka iraungi da, baliogabea da edo erabili da dagoeneko.":"Ezin izan da ekintza osatu. Egiaztatu konexioa eta saiatu berriro.",invalid?"This link has expired, is invalid or has already been used.":"The action could not be completed. Check your connection and try again.","bad")}
+const supported={verifyEmail:"VERIFY_EMAIL",resetPassword:"PASSWORD_RESET",recoverEmail:"RECOVER_EMAIL",verifyAndChangeEmail:"VERIFY_AND_CHANGE_EMAIL"};
+async function main(){
+ if(!code||!Object.hasOwn(supported,mode)||(key&&key!==window.IP_FIREBASE_CONFIG.apiKey)){words("KONTUAREN EKINTZA / ACCOUNT ACTION","Ireki posta elektronikoz jasotako esteka.","Open the link received by email.");status("Ez dago baliozko ekintza-estekarik.","No valid action link is available.","bad");return}
+ const auth=getAuth(initializeApp(window.IP_FIREBASE_CONFIG,"jt-email-action"));
+ await setPersistence(auth,inMemoryPersistence);
+ const info=await checkActionCode(auth,code);if(info.operation!==supported[mode])throw {code:"auth/invalid-action-code"};
+ if(mode==="resetPassword"){await verifyPasswordResetCode(auth,code);words("PASAHITZ BERRIA / NEW PASSWORD","Idatzi pasahitz berria eta berretsi.","Enter and confirm your new password.");el("passwords").hidden=false;for(const id of ["pw","pw2"]){el(id).disabled=false;el(id).required=true}el("submit").textContent="PASAHITZA ALDATU / RESET PASSWORD"}
+ else if(mode==="verifyEmail"){words("HELBIDEA EGIAZTATU / VERIFY EMAIL","Ongi etorri Jokoen Txokora! Sakatu botoia zure helbidea egiaztatzeko. Ondoren, itzuli irakasleen atalera eta eskatu baimena.","Welcome to Jokoen Txokoa! Verify your address below, then return to the teacher area and request access.")}
+ else if(mode==="recoverEmail"){words("HELBIDEA BERRESKURATU / RECOVER EMAIL","Berretsi aurreko helbide elektronikoa berreskuratu nahi duzula.","Confirm that you want to restore the previous email address.");el("submit").textContent="BERRESKURATU / RESTORE"}
+ else {words("HELBIDE BERRIA / NEW EMAIL","Berretsi helbide elektroniko berria.","Confirm your new email address.");el("submit").textContent="BERRETSI / CONFIRM"}
+ el("action").hidden=false;
+ el("action").onsubmit=async ev=>{ev.preventDefault();const button=el("submit");if(button.disabled)return;const pw=el("pw").value;if(mode==="resetPassword"&&(pw!==el("pw2").value||pw.length<6)){status("Pasahitzek berdinak izan behar dute (gutxienez 6 karaktere).","Passwords must match and contain at least 6 characters.","bad");return}button.disabled=true;status("Egiten...","Working...");
+ try{if(mode==="resetPassword")await confirmPasswordReset(auth,code,pw);else await applyActionCode(auth,code);el("action").reset();el("action").hidden=true;
+ if(mode==="verifyEmail")status("✓ Helbide elektronikoa egiaztatuta! Orain irakasle-baimena eskatu dezakezu. Saioa irekita baduzu, sakatu EGOERA EGUNERATU.","✓ Email verified! You can now request teacher access. If already signed in, refresh your account status.","ok");
+ else if(mode==="resetPassword")status("✓ Pasahitza aldatuta. Hasi saioa pasahitz berriarekin.","✓ Password updated. Sign in with your new password.","ok");
+ else if(mode==="recoverEmail")status("✓ Helbidea berreskuratuta. Aldatu pasahitza segurtasunagatik.","✓ Email restored. Reset your password for security.","ok");
+ else status("✓ Helbide berria egiaztatuta.","✓ New email verified.","ok");
+ }catch(e){if(e.code==="auth/weak-password"||e.code==="auth/password-does-not-meet-requirements")status("Pasahitzak ez ditu segurtasun-baldintzak betetzen.","The password does not meet the security requirements.","bad");else fail(e);button.disabled=false}};
+}
+main().catch(fail);
+</script></body></html>
