@@ -39,7 +39,7 @@ function init(){const path=location.pathname.split("/").pop(),params=new URLSear
  if(path==="NOR_DA_NOR_12_GALDERA_PROBA.html"&&params.get("rola")!=="ikaslea"){mount("nor",".nor-title","#setup");return}
  if(path==="definizioak_irakasle_proba.html"&&params.get("role")!=="student"){mount("def","#v34panel .jt-student-brand","#v34panel");return}
  if(path==="piezaz_pieza.html"&&!["ikaslea","student"].includes(params.get("rola"))&&params.get("role")!=="student"){mount("piezaz","#app .frame-head,#app .pp-title","#app");return}
- if(path==="hitz_gurutzatuak_maketa13.html"&&!["taldea","pantaila","ikaslea","student"].includes(params.get("rola")||params.get("role"))){mount("hitz","#hgCommonNav .hgCommonBrand","#hgCommonNav");return}
+ if(path==="hitz_gurutzatuak_maketa13.html"&&!["taldea","pantaila","ikaslea","student"].includes(params.get("rola")||params.get("role"))){mount("hitz","#app .hgPrepTitle","#app");return}
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
 })();
