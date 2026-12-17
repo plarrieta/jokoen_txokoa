@@ -437,3 +437,6 @@ sync();
 
 /* Erabilera estatistikak: soilik benetako joko-pantailaren irekiera. */
 (()=>{if(location.pathname.split('/').pop()!=='sarrerak.html')return;const s=document.createElement('script');s.src='jt-erabilera.js?v=1';s.defer=true;document.head.appendChild(s)})();
+
+/* Jokoaren gida: prestaketa-pantailan soilik. */
+(()=>{if(!['sarrerak.html','irakurketa.html','irakurketa_irakasle_proba02.html'].includes(location.pathname.split('/').pop()))return;const s=document.createElement('script');s.src='jokoen_gidak.js?v=1';document.head.appendChild(s)})();
