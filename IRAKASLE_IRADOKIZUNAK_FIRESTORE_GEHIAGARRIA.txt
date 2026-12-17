@@ -1,0 +1,31 @@
+// JOKOEN TXOKOA — IRADOKIZUNAK ETA HOBEKUNTZAK
+// GEHIGARRIA: indarreko match /databases/{database}/documents blokearen BARRUAN gehitu.
+// EZ ordezkatu arau osoak. Ez aldatu jokoen baimenak.
+match /jt_teacher_suggestions/{suggestionId} {
+  function suggestionAdmin() {
+    return request.auth != null && request.auth.uid == 'hW0ZtZEXfSNP6pTfBe5yu9J60Im1';
+  }
+  function suggestionApproved() {
+    return request.auth != null && request.auth.token.email_verified == true
+      && exists(/databases/$(database)/documents/jt_teacher_requests/$(request.auth.uid))
+      && get(/databases/$(database)/documents/jt_teacher_requests/$(request.auth.uid)).data.status == 'approved';
+  }
+  allow get, list: if suggestionAdmin()
+    || (suggestionApproved() && resource.data.ownerUid == request.auth.uid);
+  allow create: if suggestionApproved()
+    && request.resource.data.keys().hasAll(['ownerUid','game','kind','title','body','status','reply','createdAt','updatedAt'])
+    && request.resource.data.keys().hasOnly(['ownerUid','game','kind','title','body','status','reply','createdAt','updatedAt'])
+    && request.resource.data.ownerUid == request.auth.uid
+    && request.resource.data.game in ['general','argi','nor','panel','trivial','bingo','letren','def','irak','piezaz','hitz','new']
+    && request.resource.data.kind in ['improvement','bug','material','new_game','other']
+    && request.resource.data.title is string && request.resource.data.title.size() > 0 && request.resource.data.title.size() <= 120
+    && request.resource.data.body is string && request.resource.data.body.size() > 0 && request.resource.data.body.size() <= 3000
+    && request.resource.data.status == 'new' && request.resource.data.reply == ''
+    && request.resource.data.createdAt == request.time && request.resource.data.updatedAt == request.time;
+  allow update: if suggestionAdmin()
+    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status','reply','updatedAt'])
+    && request.resource.data.status in ['new','review','working','done','dismissed']
+    && request.resource.data.reply is string && request.resource.data.reply.size() <= 2000
+    && request.resource.data.updatedAt == request.time;
+  allow delete: if false;
+}
